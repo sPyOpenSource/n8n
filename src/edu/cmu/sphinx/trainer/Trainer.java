@@ -137,7 +137,6 @@ public class Trainer implements Configurable {
         }
     }
 
-
     /**
      * Main method of this Trainer.
      *

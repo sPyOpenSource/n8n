@@ -54,8 +54,8 @@ public class BandDetector {
     // Don't care if intensity is very low
     static final double lowIntensity = 1e+5;
 
-    private FrontEnd frontend;
-    private AudioFileDataSource source;
+    private final FrontEnd frontend;
+    private final AudioFileDataSource source;
 
     public BandDetector() {
 
@@ -67,7 +67,7 @@ public class BandDetector {
         MelFrequencyFilterBank filterbank = new MelFrequencyFilterBank(130.0,
                 6800.0, bands);
 
-        ArrayList<DataProcessor> list = new ArrayList<DataProcessor>();
+        ArrayList<DataProcessor> list = new ArrayList<>();
         list.add(source);
         list.add(windower);
         list.add(fft);
@@ -145,4 +145,5 @@ public class BandDetector {
             max = Math.max(max, energy[i]);
         return max;
     }
+    
 }

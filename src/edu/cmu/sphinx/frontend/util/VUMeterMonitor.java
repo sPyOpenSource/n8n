@@ -15,13 +15,11 @@ import java.awt.*;
  *
  * @author Holger Brandl
  */
-
 public class VUMeterMonitor extends BaseDataProcessor {
 
     final VUMeter vumeter;
     final VUMeterPanel vuMeterPanel;
     final JDialog vuMeterDialog;
-
 
     public VUMeterMonitor() {
         vumeter = new VUMeter();
@@ -39,7 +37,6 @@ public class VUMeterMonitor extends BaseDataProcessor {
         vuMeterDialog.setVisible(true);
     }
 
-
     @Override
     public Data getData() throws DataProcessingException {
         Data d = getPredecessor().getData();
@@ -54,11 +51,9 @@ public class VUMeterMonitor extends BaseDataProcessor {
         return d;
     }
 
-
     public JDialog getVuMeterDialog() {
         return vuMeterDialog;
     }
-
 
     /** A little test-function which plugs a microphone directly into the vu-meter.
      * @param args arguments to use
@@ -80,4 +75,5 @@ public class VUMeterMonitor extends BaseDataProcessor {
             monitor.getData();
         }
     }
+    
 }

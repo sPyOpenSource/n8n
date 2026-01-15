@@ -249,12 +249,16 @@ public class FeatureFileDumper {
     private void processFile(String inputFile, String outputFile, String format)
             throws MalformedURLException, IOException {
         processFile(inputFile);
-        if (format.equals("binary")) {
-            dumpBinary(outputFile);
-        } else if (format.equals("ascii")) {
-            dumpAscii(outputFile);
-        } else {
-            System.out.println("ERROR: unknown output format: " + format);
+        switch (format) {
+            case "binary":
+                dumpBinary(outputFile);
+                break;
+            case "ascii":
+                dumpAscii(outputFile);
+                break;
+            default:
+                System.out.println("ERROR: unknown output format: " + format);
+                break;
         }
     }
 
@@ -269,12 +273,16 @@ public class FeatureFileDumper {
             String outputFile = outputFolder + "/" + fileName + ".mfc";
 
             processFile(inputFile);
-            if (format.equals("binary")) {
-                dumpBinary(outputFile);
-            } else if (format.equals("ascii")) {
-                dumpAscii(outputFile);
-            } else {
-                System.out.println("ERROR: unknown output format: " + format);
+            switch (format) {
+                case "binary":
+                    dumpBinary(outputFile);
+                    break;
+                case "ascii":
+                    dumpAscii(outputFile);
+                    break;
+                default:
+                    System.out.println("ERROR: unknown output format: " + format);
+                    break;
             }
         }
         scanner.close();
