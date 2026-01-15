@@ -13,6 +13,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class SimpleTokenizer implements TextTokenizer {
+    @Override
     public List<String> expand(String text) {
 
         text = text.replace('’', '\'');

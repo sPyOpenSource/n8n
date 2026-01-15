@@ -77,7 +77,6 @@ public class BandDetector {
     }
 
     public static void main(String args[]) throws FileNotFoundException {
-
         if (args.length < 1) {
             System.out
                     .println("Usage: Detector <filename.wav> or Detector <filelist>");
@@ -98,7 +97,6 @@ public class BandDetector {
             }
             s.close();
         }
-        return;
     }
 
     public boolean bandwidth(String file) {

@@ -14,7 +14,6 @@ package edu.cmu.sphinx.tools.live;
 import java.io.File;
 import java.io.FileWriter;
 import java.io.IOException;
-import java.net.URL;
 import java.util.LinkedList;
 import java.util.List;
 
@@ -111,7 +110,7 @@ public class LiveModeRecognizer implements Configurable {
      * @throws IOException if IO went wrong
      */
     public void decode() throws IOException {
-        List<String> resultList = new LinkedList<String>();
+        List<String> resultList = new LinkedList<>();
         Result result;
         int startReference = 0;
         hypothesisTranscript = new FileWriter(hypothesisFile);
@@ -137,7 +136,7 @@ public class LiveModeRecognizer implements Configurable {
                 List<String> section = references.subList(startReference, references
                         .size());
                 alignResults(resultList, section);
-                resultList = new LinkedList<String>();
+                resultList = new LinkedList<>();
                 startReference = references.size();
             }
         }

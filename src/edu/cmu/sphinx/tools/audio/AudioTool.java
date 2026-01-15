@@ -27,7 +27,6 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.*;
-import java.net.URL;
 import java.util.Arrays;
 import java.util.StringTokenizer;
 import java.util.prefs.Preferences;
@@ -263,18 +262,15 @@ public class AudioTool {
         }
     }
 
-
     private static void zoomIn() {
         zoom *= 2.0f;
         zoomPanels();
     }
 
-
     private static void zoomOut() {
         zoom /= 2.0f;
         zoomPanels();
     }
-
 
     private static void zoomReset() {
         zoom = 1.0f;

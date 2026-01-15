@@ -26,6 +26,7 @@ import edu.cmu.sphinx.util.TimeFrame;
 public class AllphoneDemo {
 
     public static void main(String[] args) throws Exception {
+        
         System.out.println("Loading models...");
 
         Configuration configuration = new Configuration();
@@ -62,4 +63,5 @@ public class AllphoneDemo {
         recognizer.deallocate();
 
     }
+    
 }

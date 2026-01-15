@@ -19,7 +19,6 @@ import edu.cmu.sphinx.util.props.PropertyException;
 
 import java.io.*;
 import java.net.MalformedURLException;
-import java.net.URL;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Scanner;
@@ -80,7 +79,7 @@ public class FeatureFileDumper {
      */
     public void processFile(String inputAudioFile) throws FileNotFoundException {
         audioSource .setInputStream(new FileInputStream(inputAudioFile));
-        allFeatures = new LinkedList<float[]>();
+        allFeatures = new LinkedList<>();
         getAllFeatures();
         logger.info("Frames: " + allFeatures.size());
     }

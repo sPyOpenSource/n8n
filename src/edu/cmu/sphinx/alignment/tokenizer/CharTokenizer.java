@@ -158,6 +158,7 @@ public class CharTokenizer implements Iterator<Token> {
      *
      * @return the next token if it exists, <code>null</code> if no more tokens
      */
+    @Override
     public Token next() {
         lastToken = token;
         token = new Token();

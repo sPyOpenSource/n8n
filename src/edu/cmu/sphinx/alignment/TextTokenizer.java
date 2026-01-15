@@ -14,7 +14,6 @@ import java.util.List;
 
 public interface TextTokenizer {
     
-    
     /**
      * Cleans the text and returns the list of lines
      * 
@@ -22,4 +21,5 @@ public interface TextTokenizer {
      * @return a list of lines in the text.
      */
     List<String> expand(String text);
+    
 }

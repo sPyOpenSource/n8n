@@ -243,21 +243,21 @@ public class USEnglishTokenizer implements TextTokenizer {
      * Here we use a map for constant time matching, instead of using if
      * (A.equals(B) || A.equals(C) || ...) to match Strings
      */
-    private static Map<String, String> kingSectionLikeMap = new HashMap<String, String>();
+    private static Map<String, String> kingSectionLikeMap = new HashMap<>();
 
     private static final String KING_NAMES = "kingNames";
     private static final String KING_TITLES = "kingTitles";
     private static final String SECTION_TYPES = "sectionTypes";
 
     static {
-        for (int i = 0; i < kingNames.length; i++) {
-            kingSectionLikeMap.put(kingNames[i], KING_NAMES);
+        for (String kingName : kingNames) {
+            kingSectionLikeMap.put(kingName, KING_NAMES);
         }
-        for (int i = 0; i < kingTitles.length; i++) {
-            kingSectionLikeMap.put(kingTitles[i], KING_TITLES);
+        for (String kingTitle : kingTitles) {
+            kingSectionLikeMap.put(kingTitle, KING_TITLES);
         }
-        for (int i = 0; i < sectionTypes.length; i++) {
-            kingSectionLikeMap.put(sectionTypes[i], SECTION_TYPES);
+        for (String sectionType : sectionTypes) {
+            kingSectionLikeMap.put(sectionType, SECTION_TYPES);
         }
     }
 
@@ -333,10 +333,10 @@ public class USEnglishTokenizer implements TextTokenizer {
             {"Wyo", "", "wyoming"}, {"PR", "ambiguous", "puerto", "rico"}};
 
     // Again map for constant time searching.
-    private static Map<String, String[]> usStatesMap = new HashMap<String, String[]>();
+    private static final Map<String, String[]> usStatesMap = new HashMap<>();
     static {
-        for (int i = 0; i < usStates.length; i++) {
-            usStatesMap.put(usStates[i][0], usStates[i]);
+        for (String[] usState : usStates) {
+            usStatesMap.put(usState[0], usState);
         }
     };
 
@@ -411,7 +411,7 @@ public class USEnglishTokenizer implements TextTokenizer {
             tokenToWords(tokenVal);
         }
 
-        List<String> words = new ArrayList<String>();
+        List<String> words = new ArrayList<>();
         for (Item item = utterance.getRelation(Relation.WORD).getHead(); item != null; item =
                 item.getNext()) {
             if (!item.toString().isEmpty() && !item.toString().contains("#")) {
@@ -668,7 +668,7 @@ public class USEnglishTokenizer implements TextTokenizer {
             NumberExpander.expandID(tokenVal, wordRelation);
         } else {
             String rName = featureSet.getString("name");
-            String digitsType = null;
+            String digitsType;
 
             if (tokenVal.equals(rName)) {
                 digitsType = (String) cart.interpret(tokenItem);
@@ -678,14 +678,19 @@ public class USEnglishTokenizer implements TextTokenizer {
                 featureSet.setString("name", rName);
             }
 
-            if (digitsType.equals("ordinal")) {
-                NumberExpander.expandOrdinal(tokenVal, wordRelation);
-            } else if (digitsType.equals("digits")) {
-                NumberExpander.expandDigits(tokenVal, wordRelation);
-            } else if (digitsType.equals("year")) {
-                NumberExpander.expandID(tokenVal, wordRelation);
-            } else {
-                NumberExpander.expandNumber(tokenVal, wordRelation);
+            switch (digitsType) {
+                case "ordinal":
+                    NumberExpander.expandOrdinal(tokenVal, wordRelation);
+                    break;
+                case "digits":
+                    NumberExpander.expandDigits(tokenVal, wordRelation);
+                    break;
+                case "year":
+                    NumberExpander.expandID(tokenVal, wordRelation);
+                    break;
+                default:
+                    NumberExpander.expandNumber(tokenVal, wordRelation);
+                    break;
             }
         }
     }
@@ -774,8 +779,8 @@ public class USEnglishTokenizer implements TextTokenizer {
      * @param drStString the string with "St" and "Dr"
      */
     private void drStToWords(String drStString) {
-        String street = null;
-        String saint = null;
+        String street;
+        String saint;
         char c0 = drStString.charAt(0);
 
         if (c0 == 's' || c0 == 'S') {

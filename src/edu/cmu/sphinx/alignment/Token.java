@@ -138,8 +138,9 @@ public class Token {
      * 
      * @return the string representation of this object
      */
+    @Override
     public String toString() {
-        StringBuffer fullToken = new StringBuffer();
+        StringBuilder fullToken = new StringBuilder();
 
         if (whitespace != null) {
             fullToken.append(whitespace);
@@ -155,4 +156,5 @@ public class Token {
         }
         return fullToken.toString();
     }
+    
 }

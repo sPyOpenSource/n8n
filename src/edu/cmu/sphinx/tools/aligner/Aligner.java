@@ -51,7 +51,7 @@ public class Aligner {
     {
         System.err.println(results.size());
 
-        List<List<WordResult>> utts = new ArrayList<List<WordResult>>();
+        List<List<WordResult>> utts = new ArrayList<>();
         List<WordResult> currentUtt = null;
         int fillerLength = 0;
 
@@ -67,7 +67,7 @@ public class Aligner {
             } else {
                 fillerLength = 0;
                 if (currentUtt == null)
-                    currentUtt = new ArrayList<WordResult>();
+                    currentUtt = new ArrayList<>();
 
                 currentUtt.add(result);
             }

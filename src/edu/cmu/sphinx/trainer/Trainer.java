@@ -45,11 +45,12 @@ public class Trainer implements Configurable {
     private String initialStage;
     private String finalStage;
     private boolean isStageActive;
-    private List<Stage> StageList = new LinkedList<Stage>();
-    private Set<String> StageNames = new HashSet<String>();
+    private final List<Stage> StageList = new LinkedList<>();
+    private final Set<String> StageNames = new HashSet<>();
 
     private TrainManager trainManager;
     
+    @Override
     public void newProperties(PropertySheet ps) throws PropertyException {
         trainManager = (TrainManager) ps.getComponent(TRAIN_MANAGER);
 
@@ -143,7 +144,6 @@ public class Trainer implements Configurable {
      * @param argv argv[0] : XML configuration file
      */
     public static void main(String[] argv) {
-
         if (argv.length > 1) {
             System.out.println
                     ("Usage: Trainer [config]");
