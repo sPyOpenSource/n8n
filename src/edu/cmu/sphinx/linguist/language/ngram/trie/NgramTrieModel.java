@@ -1,5 +1,6 @@
 package edu.cmu.sphinx.linguist.language.ngram.trie;
 
+import edu.cmu.sphinx.api.Configuration;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -210,7 +211,7 @@ public class NgramTrieModel implements LanguageModel {
         BinaryLoader loader;
         if (location != null) {
             try {
-                loader = new BinaryLoader(location);
+                loader = new BinaryLoader(Configuration.class.getResourceAsStream("/edu/cmu/sphinx/models/en-us/en-us.lm.bin"));
             } catch (Exception ex) {
                 loader = new BinaryLoader(location);
             }

@@ -12,6 +12,7 @@
 
 package edu.cmu.sphinx.linguist.dictionary;
 
+import edu.cmu.sphinx.api.Configuration;
 import edu.cmu.sphinx.linguist.acoustic.Context;
 import edu.cmu.sphinx.linguist.acoustic.Unit;
 import edu.cmu.sphinx.linguist.acoustic.UnitManager;
@@ -24,6 +25,7 @@ import edu.cmu.sphinx.util.props.PropertyException;
 import edu.cmu.sphinx.util.props.PropertySheet;
 
 import java.io.BufferedReader;
+import java.io.FileReader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -217,7 +219,7 @@ public class TextDictionary implements Dictionary {
      *             if there is an error reading the dictionary
      */
     protected void loadDictionary(InputStream inputStream, boolean isFillerDict) throws IOException {
-        InputStreamReader isr = new InputStreamReader(inputStream);
+        InputStreamReader isr = new InputStreamReader(Configuration.class.getResourceAsStream("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict"));
         BufferedReader br = new BufferedReader(isr);
         String line;
 

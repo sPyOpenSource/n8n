@@ -39,6 +39,8 @@ import edu.cmu.sphinx.fst.operations.RmEpsilon;
 import edu.cmu.sphinx.fst.semiring.Semiring;
 import edu.cmu.sphinx.fst.semiring.TropicalSemiring;
 import edu.cmu.sphinx.fst.utils.Utils;
+import java.io.File;
+import java.io.FileInputStream;
 
 /**
  * The grapheme-to-phoneme (g2p) decoder
@@ -83,7 +85,7 @@ public class G2PConverter {
      */
     public G2PConverter(InputStream g2pModelUrl) throws IOException {
         try {
-            g2pmodel = ImmutableFst.loadModel(g2pModelUrl);
+            g2pmodel = ImmutableFst.loadModel(new FileInputStream(new File("/Users/xuyi/Downloads/en_us_nostress/model.fst.ser")));
         } catch (Exception e) {
             throw new IOException("Failed to load the model from " + g2pModelUrl, e);
         }
