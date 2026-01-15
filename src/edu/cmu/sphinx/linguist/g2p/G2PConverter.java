@@ -13,8 +13,8 @@
 
 package edu.cmu.sphinx.linguist.g2p;
 
+import java.io.InputStream;
 import java.io.IOException;
-import java.net.URL;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -39,7 +39,6 @@ import edu.cmu.sphinx.fst.operations.RmEpsilon;
 import edu.cmu.sphinx.fst.semiring.Semiring;
 import edu.cmu.sphinx.fst.semiring.TropicalSemiring;
 import edu.cmu.sphinx.fst.utils.Utils;
-import java.io.InputStream;
 
 /**
  * The grapheme-to-phoneme (g2p) decoder
@@ -172,7 +171,7 @@ public class G2PConverter {
      * @return the pronunciation(s) of the input word
      */
     public ArrayList<Path> phoneticize(String word, int nbest) {
-        ArrayList<String> entry = new ArrayList<String>(word.length());
+        ArrayList<String> entry = new ArrayList<>(word.length());
         for (int i = 0; i < word.length(); i++) {
             String ch = word.substring(i, i + 1);
             if (Utils.getIndex(g2pmodel.getIsyms(), ch) >= 0) {
@@ -263,9 +262,9 @@ public class G2PConverter {
         Semiring semiring = fst.getSemiring();
 
         // ArrayList<Path> finalPaths = new ArrayList<Path>();
-        HashMap<String, Path> finalPaths = new HashMap<String, Path>();
-        HashMap<State, Path> paths = new HashMap<State, Path>();
-        Queue<State> queue = new LinkedList<State>();
+        HashMap<String, Path> finalPaths = new HashMap<>();
+        HashMap<State, Path> paths = new HashMap<>();
+        Queue<State> queue = new LinkedList<>();
         Path p = new Path(fst.getSemiring());
         p.setCost(semiring.one());
         paths.put(fst.getStart(), p);
@@ -302,8 +301,7 @@ public class G2PConverter {
 
                 String[] symsArray = sym.split("\\" + tie);
 
-                for (int i = 0; i < symsArray.length; i++) {
-                    String phone = symsArray[i];
+                for (String phone : symsArray) {
                     if (!skipSeqs.contains(phone)) {
                         p.getPath().add(phone);
                     }
@@ -317,7 +315,7 @@ public class G2PConverter {
             }
         }
 
-        ArrayList<Path> res = new ArrayList<Path>();
+        ArrayList<Path> res = new ArrayList<>();
         for (Path path : finalPaths.values()) {
             res.add(path);
         }
@@ -344,7 +342,7 @@ public class G2PConverter {
             String sym = syms[i];
             if (sym.contains(tie)) {
                 String split[] = sym.split(Pattern.quote(tie));
-                ArrayList<String> cluster = new ArrayList<String>(
+                ArrayList<String> cluster = new ArrayList<>(
                         Arrays.asList(split));
                 clusters[i] = cluster;
             }

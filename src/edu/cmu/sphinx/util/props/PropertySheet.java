@@ -40,7 +40,6 @@ public class PropertySheet implements Cloneable {
         owner = configurable;
     }
 
-
     public PropertySheet(Class<? extends Configurable> confClass, String name, ConfigurationManager cm, RawPropertyData rpd) {
         ownerClass = confClass;
         this.cm = cm;

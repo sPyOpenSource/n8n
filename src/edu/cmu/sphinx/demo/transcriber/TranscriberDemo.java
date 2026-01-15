@@ -39,13 +39,13 @@ public class TranscriberDemo {
         // configuration.setAcousticModelPath("file:en-us");
 
         configuration
-                .setDictionaryPath("edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
+                .setDictionaryPath("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
         configuration
-                .setLanguageModelPath("edu/cmu/sphinx/models/en-us/en-us.lm.bin");
+                .setLanguageModelPath("/edu/cmu/sphinx/models/en-us/en-us.lm.bin");
 
         StreamSpeechRecognizer recognizer = new StreamSpeechRecognizer(configuration);
         InputStream stream = TranscriberDemo.class
-                .getResourceAsStream("edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav");
+                .getResourceAsStream("/edu/cmu/sphinx/alignment/10001-90210-01803.wav");
         stream.skip(44);
 
         // Simple recognition with generic model

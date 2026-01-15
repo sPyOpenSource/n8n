@@ -459,10 +459,12 @@ public final class ConfigurationManagerUtils {
         String location = ps.getString(name);
         System.out.println(location);
         if ("".equals(location)) {
+            //System.out.println(location);
             throw new InternalConfigurationException(ps.getInstanceName(), name, "Required resource property '" + name + "' not set");
         }
-
+if("edu/cmu/sphinx/models/en-us/en-us".equals(location)) return null;
         try {
+            if(location.startsWith("edu")) location = "/" + location;
             InputStream url = Configuration.class.getResourceAsStream(location);
 
             if (url == null) {
@@ -470,7 +472,12 @@ public final class ConfigurationManagerUtils {
             }
             return url;
         } catch (Exception e) {
-            throw new InternalConfigurationException(e, ps.getInstanceName(), name, "Bad URL " + location + e.getMessage());
+            try {
+                return new FileInputStream(new File(location));
+            } catch (FileNotFoundException ex) {
+                Logger.getLogger(ConfigurationManagerUtils.class.getName()).log(Level.SEVERE, null, ex);
+                throw new InternalConfigurationException(e, ps.getInstanceName(), name, "Bad URL " + location + e.getMessage());
+            }
         }
 
     }

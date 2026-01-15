@@ -67,7 +67,6 @@ public class TextDictionary implements Dictionary {
     // Configuration data
     // --------------------------------
     protected Logger logger;
-
     protected InputStream wordDictionaryFile;
     protected InputStream fillerDictionaryFile;
     protected List<URL> addendaUrlList;
@@ -78,7 +77,6 @@ public class TextDictionary implements Dictionary {
     // G2P model to use if word replacement is not specified and word is missing
     protected InputStream g2pModelFile;
     protected int g2pMaxPron = 0;
-
     protected UnitManager unitManager;
 
     // -------------------------------
@@ -128,7 +126,7 @@ public class TextDictionary implements Dictionary {
      * edu.cmu.sphinx.util.props.Configurable#newProperties(edu.cmu.sphinx.util
      * .props.PropertySheet)
      */
-
+    @Override
     public void newProperties(PropertySheet ps) throws PropertyException {
         logger = ps.getLogger();
 
@@ -198,7 +196,7 @@ public class TextDictionary implements Dictionary {
      * 
      * @see edu.cmu.sphinx.linguist.dictionary.Dictionary#deallocate()
      */
-
+    @Override
     public void deallocate() {
         if (allocated) {
             dictionary = null;
@@ -284,6 +282,7 @@ public class TextDictionary implements Dictionary {
      * 
      * @return the sentence start word
      */
+    @Override
     public Word getSentenceStartWord() {
         return getWord(SENTENCE_START_SPELLING);
     }
@@ -293,6 +292,7 @@ public class TextDictionary implements Dictionary {
      * 
      * @return the sentence end word
      */
+    @Override
     public Word getSentenceEndWord() {
         return getWord(SENTENCE_END_SPELLING);
     }
@@ -302,6 +302,7 @@ public class TextDictionary implements Dictionary {
      * 
      * @return the silence word
      */
+    @Override
     public Word getSilenceWord() {
         return getWord(SILENCE_SPELLING);
     }
@@ -316,6 +317,7 @@ public class TextDictionary implements Dictionary {
      * @return a Word object
      * @see edu.cmu.sphinx.linguist.dictionary.Word
      */
+    @Override
     public Word getWord(String text) {
         Word wordObject = wordDictionary.get(text);
 
@@ -343,14 +345,14 @@ public class TextDictionary implements Dictionary {
     private Word extractPronunciation(String text) {
         Word wordObject;
         ArrayList<Path> paths = g2pDecoder.phoneticize(text, g2pMaxPron);
-        List<Pronunciation> pronunciations = new LinkedList<Pronunciation>();
+        List<Pronunciation> pronunciations = new LinkedList<>();
         for (Path p : paths) {
             int unitCount = p.getPath().size();
-            ArrayList<Unit> units = new ArrayList<Unit>(unitCount);
+            ArrayList<Unit> units = new ArrayList<>(unitCount);
             for (String token : p.getPath()) {
                 units.add(getCIUnit(token, false));
             }
-            if (units.size() == 0) {
+            if (units.isEmpty()) {
                 units.add(UnitManager.SILENCE);
             }
             pronunciations.add(new Pronunciation(units));
@@ -388,7 +390,7 @@ public class TextDictionary implements Dictionary {
      * pronunciations massaged into an array of pronunciations.
      */
     private Word processEntry(String word) {
-        List<Pronunciation> pronunciations = new LinkedList<Pronunciation>();
+        List<Pronunciation> pronunciations = new LinkedList<>();
         String line;
         int count = 0;
         boolean isFiller = false;
@@ -407,7 +409,7 @@ public class TextDictionary implements Dictionary {
                 isFiller = tag.startsWith(FILLER_TAG);
                 int unitCount = st.countTokens();
 
-                ArrayList<Unit> units = new ArrayList<Unit>(unitCount);
+                ArrayList<Unit> units = new ArrayList<>(unitCount);
                 for (int i = 0; i < unitCount; i++) {
                     String unitName = st.nextToken();
                     units.add(getCIUnit(unitName, isFiller));
@@ -435,7 +437,7 @@ public class TextDictionary implements Dictionary {
      */
     @Override
     public String toString() {
-        SortedMap<String, String> sorted = new TreeMap<String, String>(dictionary);
+        SortedMap<String, String> sorted = new TreeMap<>(dictionary);
         StringBuilder result = new StringBuilder();
 
         for (Map.Entry<String, String> entry : sorted.entrySet()) {
@@ -451,6 +453,7 @@ public class TextDictionary implements Dictionary {
      * 
      * @return an array (possibly empty) of all filler words
      */
+    @Override
     public Word[] getFillerWords() {
         Word[] fillerWordArray = new Word[fillerWords.size()];
         int index = 0;
