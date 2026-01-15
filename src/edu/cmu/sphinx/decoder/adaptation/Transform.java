@@ -17,8 +17,8 @@ public class Transform {
 
     private float[][][][] As;
     private float[][][] Bs;
-    private Sphinx3Loader loader;
-    private int nrOfClusters;
+    private final Sphinx3Loader loader;
+    private final int nrOfClusters;
 
     public Transform(Sphinx3Loader loader, int nrOfClusters) {
         this.loader = loader;
@@ -132,7 +132,6 @@ public class Transform {
      *             if something went wrong
      */
     public void load(String filePath) throws Exception {
-
         Scanner input = new Scanner(new File(filePath));
         int numStreams, nMllrClass;
 

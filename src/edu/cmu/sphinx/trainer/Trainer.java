@@ -12,7 +12,6 @@
 
 package edu.cmu.sphinx.trainer;
 
-
 import java.io.IOException;
 import java.util.*;
 
@@ -23,14 +22,12 @@ import edu.cmu.sphinx.util.props.PropertySheet;
 import edu.cmu.sphinx.util.props.S4Component;
 import edu.cmu.sphinx.util.props.S4String;
 
-
 /**
  * Trains models given a set of audio files.
  * <p>
  * At this point, a very simple file that helps us debug the code.
  */
 public class Trainer implements Configurable {
-
     @S4Component(type = TrainManager.class)
     public static final String TRAIN_MANAGER = "trainManager";
 
@@ -65,7 +62,6 @@ public class Trainer implements Configurable {
         addStage(Stage._90_CP_MODEL);
     }
 
-
     /**
      * Add Stage to a list of stages.
      *
@@ -75,7 +71,6 @@ public class Trainer implements Configurable {
         StageList.add(stage);
         StageNames.add(stage.toString());
     }
-
 
     /**
      * Process this stage.

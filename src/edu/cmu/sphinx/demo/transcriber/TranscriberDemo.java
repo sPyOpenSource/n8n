@@ -53,23 +53,23 @@ public class TranscriberDemo {
         SpeechResult result;
         while ((result = recognizer.getResult()) != null) {
 
-            System.out.format("Hypothesis: %s\n", result.getHypothesis());
+            //System.out.format("Hypothesis: %s\n", result.getHypothesis());
 
             System.out.println("List of recognized words and their times:");
             for (WordResult r : result.getWords()) {
                 System.out.println(r);
             }
 
-            System.out.println("Best 3 hypothesis:");
+            /*System.out.println("Best 3 hypothesis:");
             for (String s : result.getNbest(3))
-                System.out.println(s);
+                System.out.println(s);*/
 
         }
         recognizer.stopRecognition();
 
         // Live adaptation to speaker with speaker profiles
 
-        stream = TranscriberDemo.class
+        /*stream = TranscriberDemo.class
                 .getResourceAsStream("/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav");
         stream.skip(44);
 
@@ -93,7 +93,7 @@ public class TranscriberDemo {
         while ((result = recognizer.getResult()) != null) {
             System.out.format("Hypothesis: %s\n", result.getHypothesis());
         }
-        recognizer.stopRecognition();
+        recognizer.stopRecognition();*/
 
     }
 }
