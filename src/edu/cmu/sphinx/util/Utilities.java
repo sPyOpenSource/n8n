@@ -17,17 +17,14 @@ import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.List;
 
-
 /** Provides a set of generic utilities */
 public class Utilities {
 
     private final static boolean TRACKING_OBJECTS = false;
 
-
     // Unconstructable.
     private Utilities() {
     }
-
 
     /**
      * Returns a string with the given number of spaces.
@@ -47,7 +44,6 @@ public class Utilities {
         }
     }
 
-
     /**
      * Pads with spaces or truncates the given string to guarantee that it is exactly the desired length.
      *
@@ -66,7 +62,6 @@ public class Utilities {
         return result;
     }
 
-
     /**
      * Pads with spaces or truncates the given int to guarantee that it is exactly the desired length.
      *
@@ -77,7 +72,6 @@ public class Utilities {
     public static String pad(int val, int minLength) {
         return pad(String.valueOf(val), minLength);
     }
-
 
     /**
      * Pads with spaces or truncates the given double to guarantee that it is exactly the desired length.
@@ -102,7 +96,6 @@ public class Utilities {
         pw.println(string);
     }
 
-
     /**
      * utility method for tracking object counts
      *
@@ -117,16 +110,13 @@ public class Utilities {
         }
     }
 
-
     static long maxUsed;
-
 
     /**
      * Dumps  out memory information
      *
      * @param msg addditional text for the dump
      */
-
     public static void dumpMemoryInfo(String msg) {
         Runtime rt = Runtime.getRuntime();
         long free = rt.freeMemory();
@@ -148,7 +138,6 @@ public class Utilities {
                 + " Max Used: " + (maxUsed / (1024 * 1024))
                 + " -- " + msg);
     }
-
 
     /**
      * Returns the string representation of the given double value in normalized scientific notation. The
@@ -182,7 +171,6 @@ public class Utilities {
         }
     }
 
-
     /**
      * Returns true if the given binary cepstra file is in big-endian format. It assumes that the first 4 bytes of the
      * file tells you how many 4-byte floating point cepstra values are in the file.
@@ -201,7 +189,6 @@ public class Utilities {
         stream.close();
         return (fileSize == numberBytes);
     }
-
 
     /**
      * Reads the next float from the given DataInputStream, where the data is in little endian.

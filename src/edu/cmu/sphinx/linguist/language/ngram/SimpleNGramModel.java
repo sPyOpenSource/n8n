@@ -75,9 +75,9 @@ public class SimpleNGramModel implements LanguageModel {
         this.logMath = LogMath.getLogMath();
         this.desiredMaxDepth = desiredMaxDepth;
         this.dictionary = dictionary;
-        this.map = new HashMap<WordSequence, Probability>();
-        this.vocabulary = new HashSet<String>();
-        this.tokens = new LinkedList<WordSequence>();
+        this.map = new HashMap<>();
+        this.vocabulary = new HashSet<>();
+        this.tokens = new LinkedList<>();
     }
 
     public SimpleNGramModel() {
@@ -90,6 +90,7 @@ public class SimpleNGramModel implements LanguageModel {
      * edu.cmu.sphinx.util.props.Configurable#newProperties(edu.cmu.sphinx.
      * util.props.PropertySheet)
      */
+    @Override
     public void newProperties(PropertySheet ps) throws PropertyException {
         logMath = LogMath.getLogMath();
 
@@ -101,15 +102,16 @@ public class SimpleNGramModel implements LanguageModel {
         unigramWeight = ps.getFloat(PROP_UNIGRAM_WEIGHT);
         desiredMaxDepth = ps.getInt(PROP_MAX_DEPTH);
         dictionary = (Dictionary) ps.getComponent(PROP_DICTIONARY);
-        map = new HashMap<WordSequence, Probability>();
-        vocabulary = new HashSet<String>();
-        tokens = new LinkedList<WordSequence>();
+        map = new HashMap<>();
+        vocabulary = new HashSet<>();
+        tokens = new LinkedList<>();
     }
 
     /*
      * (non-Javadoc)
      * @see edu.cmu.sphinx.linguist.language.ngram.LanguageModel#allocate()
      */
+    @Override
     public void allocate() throws IOException {
         allocated = true;
         load(urlLocation, unigramWeight, dictionary);
@@ -124,6 +126,7 @@ public class SimpleNGramModel implements LanguageModel {
      * (non-Javadoc)
      * @see edu.cmu.sphinx.linguist.language.ngram.LanguageModel#deallocate()
      */
+    @Override
     public void deallocate() {
         allocated = false;
     }

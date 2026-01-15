@@ -45,7 +45,6 @@ public class BinaryStreamLoader extends BinaryLoader {
         loadModelData(stream);
     }
 
-    
     /**
      * Reads whole data into memory
      * 
@@ -70,4 +69,5 @@ public class BinaryStreamLoader extends BinaryLoader {
         System.arraycopy(modelData, (int)position, result, 0, size);
         return result;
     }
+    
 }

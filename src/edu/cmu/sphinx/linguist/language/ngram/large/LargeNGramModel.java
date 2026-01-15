@@ -212,7 +212,7 @@ public class LargeNGramModel implements LanguageModel {
                     unigramWeight);
         }
 
-        unigramIDMap = new HashMap<Word, UnigramProbability>();
+        unigramIDMap = new HashMap<>();
         unigrams = loader.getUnigrams();
         loadedNGramBuffers = new Map[loader.getMaxDepth()];
         ngramProbTable = new float[loader.getMaxDepth()][];
@@ -220,7 +220,7 @@ public class LargeNGramModel implements LanguageModel {
         ngramSegmentTable = new int[loader.getMaxDepth()][];
 
         for (int i = 1; i <= loader.getMaxDepth(); i++) {
-            loadedNGramBuffers[i - 1] = new HashMap<WordSequence, NGramBuffer>();
+            loadedNGramBuffers[i - 1] = new HashMap<>();
 
             if (i >= 2)
                 ngramProbTable[i - 1] = loader.getNGramProbabilities(i);
@@ -231,7 +231,7 @@ public class LargeNGramModel implements LanguageModel {
             }
         }
 
-        ngramProbCache = new LRUCache<WordSequence, Float>(ngramCacheSize);
+        ngramProbCache = new LRUCache<>(ngramCacheSize);
         if (dictionary != null)
             buildUnigramIDMap(dictionary);
         else
@@ -269,6 +269,7 @@ public class LargeNGramModel implements LanguageModel {
      * 
      * @see edu.cmu.sphinx.linguist.language.ngram.LanguageModel#deallocate()
      */
+    @Override
     public void deallocate() throws IOException {
         loader.deallocate();
     }
@@ -336,12 +337,12 @@ public class LargeNGramModel implements LanguageModel {
 
         loadedBigramBuffers = new NGramBuffer[unigrams.length];
         for (int i = 2; i <= loader.getMaxDepth(); i++) {
-            loadedNGramBuffers[i - 1] = new HashMap<WordSequence, NGramBuffer>();
+            loadedNGramBuffers[i - 1] = new HashMap<>();
         }
         logger.info("LM Cache Size: " + ngramProbCache.size() + " Hits: "
                 + ngramHits + " Misses: " + ngramMisses);
         if (clearCacheAfterUtterance) {
-            ngramProbCache = new LRUCache<WordSequence, Float>(ngramCacheSize);
+            ngramProbCache = new LRUCache<>(ngramCacheSize);
         }
     }
 
@@ -354,6 +355,7 @@ public class LargeNGramModel implements LanguageModel {
      * @return the probability of the word sequence. Probability is in logMath
      *         log base
      */
+    @Override
     public float getProbability(WordSequence wordSequence) {
         int numberWords = wordSequence.size();
         Float probability;

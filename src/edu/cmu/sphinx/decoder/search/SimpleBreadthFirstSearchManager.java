@@ -382,7 +382,6 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
         return hasMoreFrames;
     }
 
-
     /**
      * Returns the total time since we start4ed
      *
@@ -392,7 +391,6 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
         return (System.currentTimeMillis() - startTime) / 1000.0;
     }
 
-
     /** Removes unpromising branches from the active list */
     protected void pruneBranches() {
         int startSize = activeList.size();
@@ -401,7 +399,6 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
         beamPruned.value += startSize - activeList.size();
         pruneTimer.stop();
     }
-
 
     /**
      * Gets the best token for this state
@@ -643,7 +640,6 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
                 .getStatisticsVariable("viterbiPruned");
         beamPruned = StatisticsVariable.getStatisticsVariable("beamPruned");
 
-
         try {
             linguist.allocate();
             pruner.allocate();
@@ -657,12 +653,12 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
         growTimer = TimerPool.getTimer(this, "Grow");
     }
 
-
     /*
     * (non-Javadoc)
     *
     * @see edu.cmu.sphinx.decoder.search.SearchManager#deallocate()
     */
+    @Override
     public void deallocate() {
 	try {
             scorer.deallocate();
@@ -672,7 +668,6 @@ public class SimpleBreadthFirstSearchManager extends TokenSearchManager {
             throw new RuntimeException("Deallocation of search manager resources failed", e);
         }
     }
-
 
     @Override
     public String toString() {

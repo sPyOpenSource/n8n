@@ -458,7 +458,7 @@ public final class ConfigurationManagerUtils {
 
         String location = ps.getString(name);
         System.out.println(location);
-        if (location == null) {
+        if ("".equals(location)) {
             throw new InternalConfigurationException(ps.getInstanceName(), name, "Required resource property '" + name + "' not set");
         }
 

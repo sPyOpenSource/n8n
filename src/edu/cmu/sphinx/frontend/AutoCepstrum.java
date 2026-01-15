@@ -22,7 +22,6 @@ import edu.cmu.sphinx.linguist.acoustic.tiedstate.KaldiLoader;
 import edu.cmu.sphinx.linguist.acoustic.tiedstate.Loader;
 import edu.cmu.sphinx.util.props.*;
 
-
 /**
  * Cepstrum is an auto-configurable DataProcessor which is used to compute a
  * specific cepstrum (for a target acoustic model) given the spectrum. The
@@ -125,7 +124,7 @@ public class AutoCepstrum extends BaseDataProcessor {
     private void initDataProcessors() {
         try {
             Properties featParams = loader.getProperties();
-            selectedDataProcessors = new ArrayList<DataProcessor>();
+            selectedDataProcessors = new ArrayList<>();
 
             double lowFreq = parseDouble(featParams.getProperty("-lowerf"));
             double hiFreq = parseDouble(featParams.getProperty("-upperf"));
