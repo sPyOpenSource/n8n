@@ -34,7 +34,7 @@ public class DemoRunner {
     }
 
     public static void main(String[] args) throws Throwable {
-        args = new String[]{"transcriber"};
+        args = new String[]{"dialog"};
         if (0 == args.length || !classes.containsKey(args[0])) {
             printUsage();
             System.exit(1);

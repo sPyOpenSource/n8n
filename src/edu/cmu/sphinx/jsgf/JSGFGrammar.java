@@ -12,26 +12,18 @@
 
 package edu.cmu.sphinx.jsgf;
 
+import edu.cmu.sphinx.api.Configuration;
+import java.io.InputStream;
 import java.io.IOException;
 import java.net.MalformedURLException;
 import java.net.URL;
-import java.util.HashMap;
-import java.util.LinkedList;
-import java.util.List;
 import java.util.logging.Level;
-import java.util.logging.Logger;
 
 import edu.cmu.sphinx.jsgf.parser.JSGFParser;
 import edu.cmu.sphinx.jsgf.rule.*;
 import edu.cmu.sphinx.linguist.dictionary.Dictionary;
-import edu.cmu.sphinx.linguist.language.grammar.Grammar;
 import edu.cmu.sphinx.linguist.language.grammar.GrammarNode;
-import edu.cmu.sphinx.util.LogMath;
 import edu.cmu.sphinx.util.props.ConfigurationManagerUtils;
-import edu.cmu.sphinx.util.props.PropertyException;
-import edu.cmu.sphinx.util.props.PropertySheet;
-import edu.cmu.sphinx.util.props.S4String;
-import java.io.InputStream;
 
 /**
  * <h3>Defines a BNF-style grammar based on JSGF grammar rules in a file.</h3>
@@ -192,13 +184,13 @@ public class JSGFGrammar extends JSGFBaseGrammar {
     // Loading part
     // //////////////////////////////////////////////////////////////////
 
-    private static URL grammarNameToURL(InputStream baseURL, String grammarName)
+    private static InputStream grammarNameToURL(InputStream baseURL, String grammarName)
             throws MalformedURLException {
 
         // Convert each period in the grammar name to a slash "/"
         // Append a slash and the converted grammar name to the base URL
         // Append the ".gram" suffix
-        grammarName = grammarName.replace('.', '/');
+        /*grammarName = grammarName.replace('.', '/');
         StringBuilder sb = new StringBuilder();
         if (baseURL != null) {
             sb.append(baseURL);
@@ -208,16 +200,16 @@ public class JSGFGrammar extends JSGFBaseGrammar {
         sb.append(grammarName).append(".gram");
         String urlstr = sb.toString();
 
-        URL grammarURL = null;
+        URL grammarURL;
         try {
             grammarURL = new URL(urlstr);
         } catch (MalformedURLException me) {
             grammarURL = ClassLoader.getSystemResource(urlstr);
             if (grammarURL == null)
                 throw new MalformedURLException(urlstr);
-        }
+        }*/
 
-        return grammarURL;
+        return Configuration.class.getResourceAsStream("/edu/cmu/sphinx/demo/dialog/"+grammarName + ".gram");
     }
 
     /**
@@ -318,7 +310,7 @@ public class JSGFGrammar extends JSGFBaseGrammar {
     private JSGFRuleGrammar loadNamedGrammar(String grammarName)
             throws JSGFGrammarParseException, IOException {
 
-        URL url = grammarNameToURL(baseURL, grammarName);
+        InputStream url = grammarNameToURL(baseURL, grammarName);
         JSGFRuleGrammar ruleGrammar = JSGFParser.newGrammarFromJSGF(url,
                 new JSGFRuleGrammarFactory(manager));
         ruleGrammar.setEnabled(true);
