@@ -14,9 +14,9 @@ public class LiveRecognizerTest {
     public void testLm() throws IOException {
         Configuration configuration = new Configuration();
 
-        configuration.setAcousticModelPath("resource:/edu/cmu/sphinx/models/en-us/en-us");
-        configuration.setDictionaryPath("resource:/edu/cmu/sphinx/linguist/language/ngram/arpa/test.dic");
-        configuration.setLanguageModelPath("resource:/edu/cmu/sphinx/linguist/language/ngram/arpa/test.lm");
+        configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
+        configuration.setDictionaryPath("/edu/cmu/sphinx/linguist/language/ngram/arpa/test.dic");
+        configuration.setLanguageModelPath("/edu/cmu/sphinx/linguist/language/ngram/arpa/test.lm");
 
         StreamSpeechRecognizer recognizer = new StreamSpeechRecognizer(configuration);
         InputStream stream = LiveRecognizerTest.class
@@ -38,9 +38,9 @@ public class LiveRecognizerTest {
     public void testGram() throws IOException {
         Configuration configuration = new Configuration();
 
-        configuration.setAcousticModelPath("resource:/edu/cmu/sphinx/models/en-us/en-us");
-        configuration.setDictionaryPath("resource:/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
-        configuration.setGrammarPath("resource:/edu/cmu/sphinx/jsgf/test/");
+        configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
+        configuration.setDictionaryPath("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
+        configuration.setGrammarPath("/edu/cmu/sphinx/jsgf/test/");
         configuration.setGrammarName("digits.grxml");
         configuration.setUseGrammar(true);
 
@@ -63,9 +63,9 @@ public class LiveRecognizerTest {
     public void testGramWeights() throws IOException {
         Configuration configuration = new Configuration();
 
-        configuration.setAcousticModelPath("resource:/edu/cmu/sphinx/models/en-us/en-us");
-        configuration.setDictionaryPath("resource:/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
-        configuration.setGrammarPath("resource:/edu/cmu/sphinx/jsgf/test");
+        configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
+        configuration.setDictionaryPath("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
+        configuration.setGrammarPath("/edu/cmu/sphinx/jsgf/test");
         configuration.setGrammarName("weights");
         configuration.setUseGrammar(true);
 

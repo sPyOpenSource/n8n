@@ -41,9 +41,9 @@ public class LatticeCompTest {
         Configuration configuration = new Configuration();
 
         // Load model from the jar
-        configuration.setAcousticModelPath("resource:/edu/cmu/sphinx/models/en-us/en-us");
-        configuration.setDictionaryPath("resource:/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
-        configuration.setLanguageModelPath("resource:/edu/cmu/sphinx/result/hellongram.trigram.lm");
+        configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
+        configuration.setDictionaryPath("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
+        configuration.setLanguageModelPath("/edu/cmu/sphinx/result/hellongram.trigram.lm");
 
         StreamSpeechRecognizer recognizer = new StreamSpeechRecognizer(configuration);
         InputStream stream = LatticeCompTest.class.getResourceAsStream("green.wav");
