@@ -457,7 +457,7 @@ public final class ConfigurationManagerUtils {
     public static InputStream getResource(String name, PropertySheet ps) throws PropertyException {
 
         String location = ps.getString(name);
-        System.out.println(location);
+        //System.out.println(location);
         if ("".equals(location)) {
             //System.out.println(location);
             throw new InternalConfigurationException(ps.getInstanceName(), name, "Required resource property '" + name + "' not set");
