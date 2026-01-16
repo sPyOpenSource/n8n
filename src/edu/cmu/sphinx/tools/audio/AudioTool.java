@@ -304,6 +304,7 @@ public class AudioTool {
         saveMenuItem.setAccelerator(KeyStroke.getKeyStroke("control S"));
         saveMenuItem.setEnabled(false);
         saveMenuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 if (filename != null && !filename.isEmpty()) {
                     try {
@@ -320,6 +321,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Save As...");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control V"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 getFilename("Save As...", JFileChooser.SAVE_DIALOG);
                 if (filename == null || filename.isEmpty()) {
@@ -338,6 +340,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Quit");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control Q"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 System.exit(0);
             }
@@ -351,6 +354,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Select All");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control A"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 audioPanel.selectAll();
             }
@@ -360,6 +364,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Crop");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control X"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 audioPanel.crop();
             }
@@ -373,6 +378,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Zoom In");
         menuItem.setAccelerator(KeyStroke.getKeyStroke('>'));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 zoomIn();
             }
@@ -382,6 +388,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Zoom Out");
         menuItem.setAccelerator(KeyStroke.getKeyStroke('<'));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 zoomOut();
             }
@@ -391,6 +398,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Original Size");
         menuItem.setAccelerator(KeyStroke.getKeyStroke('!'));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 zoomReset();
             }
@@ -404,6 +412,7 @@ public class AudioTool {
         menuItem = new JMenuItem("Play");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control P"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 player.play(audioPanel.getSelectionStart(),
                         audioPanel.getSelectionEnd());
@@ -412,6 +421,7 @@ public class AudioTool {
         menu.add(menuItem);
 
         recordListener = new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 if (!recording) {
                     recording = true;

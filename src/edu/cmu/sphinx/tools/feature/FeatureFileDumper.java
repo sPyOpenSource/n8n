@@ -176,7 +176,6 @@ public class FeatureFileDumper {
     }
 
     public static void main(String[] argv) {
-
         String configFile = null;
         String frontEndName = null;
         String inputFile = null;
@@ -265,7 +264,6 @@ public class FeatureFileDumper {
     private void processCtl(String inputCtl, String inputFolder,
             String outputFolder, String format) throws MalformedURLException,
             IOException {
-
         Scanner scanner = new Scanner(new File(inputCtl));
         while (scanner.hasNext()) {
             String fileName = scanner.next();

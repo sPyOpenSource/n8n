@@ -93,6 +93,7 @@ public class LiveModeRecognizer implements Configurable {
     *
     * @see edu.cmu.sphinx.util.props.Configurable#newProperties(edu.cmu.sphinx.util.props.PropertySheet)
     */
+    @Override
     public void newProperties(PropertySheet ps) throws PropertyException {
         recognizer = (Recognizer) ps.getComponent(PROP_RECOGNIZER);
         dataSource = (ConcatFileDataSource) ps.getComponent(PROP_INPUT_SOURCE);
@@ -228,7 +229,6 @@ public class LiveModeRecognizer implements Configurable {
         }
     }
 
-
     /**
      * Converts the given list of strings into one string, putting a space character in between the strings.
      *
@@ -243,12 +243,10 @@ public class LiveModeRecognizer implements Configurable {
         return sb.toString();
     }
 
-
     /** Return the timer for alignment. */
     private Timer getAlignTimer() {
         return TimerPool.getTimer(this, "Align");
     }
-
 
     /** Do clean up 
      * @throws IOException if something went wrong
@@ -256,7 +254,6 @@ public class LiveModeRecognizer implements Configurable {
     public void close() throws IOException {
         hypothesisTranscript.close();
     }
-
 
     /**
      * Main method of this BatchDecoder.
@@ -293,8 +290,7 @@ public class LiveModeRecognizer implements Configurable {
         try {
             lmr.decode();
         } catch (IOException ioe) {
-            System.err
-                    .println("I/O error during decoding: " + ioe.getMessage());
+            System.err.println("I/O error during decoding: " + ioe.getMessage());
         }
     }
 
