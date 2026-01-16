@@ -261,6 +261,7 @@ public class LiveModeRecognizer implements Configurable {
      * @param argv argv[0] : config file argv[1] : a file listing all the audio files to decode
      */
     public static void main(String[] argv) {
+        //argv = new String[]{"/Users/xuyi/Source/Java/sphinx4/src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml"};
         if (argv.length != 1) {
             System.out.println("Usage: LiveModeRecognizer config-file.xml ");
             System.exit(1);
