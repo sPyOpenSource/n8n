@@ -357,7 +357,7 @@ public class CommandInterpreter extends Thread {
     /** Dumps the commands in the interpreter */
 
     private void dumpCommands() {
-        for (Map.Entry<String, CommandInterface> entry : new TreeMap<String, CommandInterface>(commandList).entrySet())
+        for (Map.Entry<String, CommandInterface> entry : new TreeMap<>(commandList).entrySet())
             putResponse(entry.getKey() + " - " + entry.getValue().getHelp());
     }
 

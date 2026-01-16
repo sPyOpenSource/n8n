@@ -31,13 +31,11 @@ import java.util.Arrays;
 import java.util.StringTokenizer;
 import java.util.prefs.Preferences;
 
-
 /**
  * Records and displays the waveform and spectrogram of an audio signal.  See <a href="doc-files/HowToRunAudioTool.html">How
  * to Run AudioTool</a> for information on how to run AudioTool.
  */
 public class AudioTool {
-
     static final String CONTEXT = "AudioTool";
     static final String PREFS_CONTEXT = "/edu/cmu/sphinx/tools/audio/"
             + CONTEXT;

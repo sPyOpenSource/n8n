@@ -58,7 +58,6 @@ public class BandDetector {
     private final AudioFileDataSource source;
 
     public BandDetector() {
-
         // standard frontend
         source = new AudioFileDataSource(320, null);
         RaisedCosineWindower windower = new RaisedCosineWindower(0.97f,
