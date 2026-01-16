@@ -18,27 +18,23 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 
-
 /**
  * This class is a command interpreter. It reads strings from an input stream, parses them into commands and executes
  * them, results are sent back on the output stream.
  *
  * @see CommandInterpreter
  */
-
 public class CommandInterpreter extends Thread {
-
     private Map<String, CommandInterface> commandList;
     private int totalCommands;
     private BufferedReader in;
     private PrintWriter out;
     private String prompt;
+    
     private boolean done;
     private boolean trace;
     private final CommandHistory history = new CommandHistory();
-
     private Socket socket;
-
 
     /**
      * Creates a command interpreter that reads/writes on the given streams.
@@ -46,22 +42,18 @@ public class CommandInterpreter extends Thread {
      * @param in  the input stream.
      * @param out the output stream.
      */
-
     public CommandInterpreter(BufferedReader in, PrintWriter out) {
         init(in, out);
     }
-
 
     /**
      * Sets the trace mode of the command interpreter.
      *
      * @param trace true if tracing.
      */
-
     public void setTrace(boolean trace) {
         this.trace = trace;
     }
-
 
     /** Creates a command interpreter that won't read a stream. */
 
@@ -77,11 +69,10 @@ public class CommandInterpreter extends Thread {
     /** Initializes the CI */
 
     private void init(BufferedReader in, PrintWriter out) {
-        commandList = new HashMap<String, CommandInterface>();
+        commandList = new HashMap<>();
         addStandardCommands();
         setStreams(in, out);
     }
-
 
     /**
      * Sets the I/O streams
@@ -94,12 +85,10 @@ public class CommandInterpreter extends Thread {
         this.out = out;
     }
 
-
     /** @return the Socket this CommandInterpreter uses. */
     public Socket getSocket() {
         return socket;
     }
-
 
     /**
      * Sets the Socket for this CommandInterpreter.
@@ -110,35 +99,39 @@ public class CommandInterpreter extends Thread {
         socket = skt;
     }
 
-
     /** Adds the set of standard commands */
 
     private void addStandardCommands() {
         add("help", new CommandInterface() {
+            @Override
             public String execute(CommandInterpreter ci, String[] args) {
                 dumpCommands();
                 return "";
             }
 
 
+            @Override
             public String getHelp() {
                 return "lists available commands";
             }
         });
 
         add("history", new CommandInterface() {
+            @Override
             public String execute(CommandInterpreter ci, String[] args) {
                 history.dump();
                 return "";
             }
 
 
+            @Override
             public String getHelp() {
                 return "shows command history";
             }
         });
 
         add("status", new CommandInterface() {
+            @Override
             public String execute(CommandInterpreter ci, String[] args) {
                 putResponse("Total number of commands: " + totalCommands);
                 return "";

@@ -211,6 +211,7 @@ public class NISTAlign {
         //
         alignWords(backtrace(createBacktraceTable(referenceItems,
                 hypothesisItems, new  Comparator () {
+                    @Override
                     public boolean isSimilar(Object ref, Object hyp) {
                         if (ref instanceof String && hyp instanceof String) {
                             return ((String)ref).equals(hyp);
@@ -219,9 +220,11 @@ public class NISTAlign {
                     }          
         })), new StringRenderer () {
 
+            @Override
             public String getRef(Object ref, Object hyp) {
                 return (String)ref;
             }
+            @Override
             public String getHyp(Object ref, Object hyp) {
                 return (String)hyp;
             }
