@@ -117,7 +117,7 @@ public class SpeechAligner {
                 InputStream stream = audioUrl.openStream();
                 context.setSpeechSource(stream, frame);
 
-                List<WordResult> hypothesis = new ArrayList<WordResult>();
+                List<WordResult> hypothesis = new ArrayList<>();
                 Result result;
                 while (null != (result = recognizer.recognize())) {
                     logger.info("Utterance result " + result.getTimedBestResult(true));
@@ -125,12 +125,12 @@ public class SpeechAligner {
                 }
 
                 if (i == 0) {
-                    if (hypothesis.size() > 0) {
+                    if (!hypothesis.isEmpty()) {
                         lastFrame = hypothesis.get(hypothesis.size() - 1).getTimeFrame().getEnd();
                     }
                 }
 
-                List<String> words = new ArrayList<String>();
+                List<String> words = new ArrayList<>();
                 for (WordResult wr : hypothesis) {
                     words.add(wr.getWord().getSpelling());
                 }
@@ -156,11 +156,11 @@ public class SpeechAligner {
             scheduleNextAlignment(transcript, alignedWords, ranges, texts, timeFrames, lastFrame);
         }
 
-        return new ArrayList<WordResult>(alignedWords.values());
+        return new ArrayList<>(alignedWords.values());
     }
 
     public List<String> sentenceToWords(List<String> sentenceTranscript) {
-        ArrayList<String> transcript = new ArrayList<String>();
+        ArrayList<String> transcript = new ArrayList<>();
         for (String sentence : sentenceTranscript) {
             String[] words = sentence.split("\\s+");
             for (String word : words) {
