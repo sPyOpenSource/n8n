@@ -29,6 +29,7 @@ import edu.cmu.sphinx.util.props.S4Boolean;
 import edu.cmu.sphinx.util.props.S4Double;
 import edu.cmu.sphinx.util.props.S4Integer;
 import edu.cmu.sphinx.util.props.S4String;
+import java.io.FileInputStream;
 import java.io.InputStream;
 
 /**
@@ -211,7 +212,9 @@ public class NgramTrieModel implements LanguageModel {
         BinaryLoader loader;
         if (location != null) {
             try {
-                loader = new BinaryLoader(Configuration.class.getResourceAsStream("/edu/cmu/sphinx/models/en-us/en-us.lm.bin"));
+                loader = new BinaryLoader(new FileInputStream(new File("/Users/xuyi/Downloads/cmusphinx-nl-5.2/etc/voxforge_nl_sphinx.lm.bin"))
+                        //Configuration.class.getResourceAsStream("/edu/cmu/sphinx/models/en-us/en-us.lm.bin")
+                );
             } catch (Exception ex) {
                 loader = new BinaryLoader(location);
             }

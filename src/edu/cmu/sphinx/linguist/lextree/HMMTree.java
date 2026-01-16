@@ -17,6 +17,7 @@ import edu.cmu.sphinx.linguist.acoustic.HMM;
 import edu.cmu.sphinx.linguist.acoustic.HMMPool;
 import edu.cmu.sphinx.linguist.acoustic.HMMPosition;
 import edu.cmu.sphinx.linguist.acoustic.Unit;
+import edu.cmu.sphinx.linguist.acoustic.tiedstate.SenoneHMM;
 import edu.cmu.sphinx.linguist.dictionary.Dictionary;
 import edu.cmu.sphinx.linguist.dictionary.Pronunciation;
 import edu.cmu.sphinx.linguist.dictionary.Word;
@@ -324,7 +325,6 @@ class WordNode extends Node {
         return units[units.length - 1];
     }
 
-
     /**
      * Returns the successors for this node
      *
@@ -334,7 +334,6 @@ class WordNode extends Node {
     Node[] getSuccessors() {
         throw new Error("Not supported");
     }
-
 
     /**
      * Returns a string representation for this object
@@ -346,7 +345,6 @@ class WordNode extends Node {
         return "WordNode " + pronunciation + " p " +
                 getUnigramProbability();
     }
-
 
     public boolean isFinal() {
         return isFinal;
@@ -663,14 +661,14 @@ class EndNode extends UnitNode {
 class HMMTree {
 
     private final HMMPool hmmPool;
-    private InitialWordNode initialNode;
+    private InitialWordNode initialNode;// = new InitialWordNode(new Pronunciation(null,"",0), new HMMNode(new SenoneHMM(null,null,null,null),0));
     private Dictionary dictionary;
 
     private LanguageModel lm;
     private final boolean addFillerWords;
     private final boolean addSilenceWord = true;
-    private final Set<Unit> entryPoints = new HashSet<Unit>();
-    private Set<Unit> exitPoints = new HashSet<Unit>();
+    private final Set<Unit> entryPoints = new HashSet<>();
+    private Set<Unit> exitPoints = new HashSet<>();
     private Set<Word> allWords;
     private EntryPointTable entryPointTable;
     private boolean debug;
@@ -680,7 +678,7 @@ class HMMTree {
     private final Map<Pronunciation, WordNode> wordNodeMap;
     
     private WordNode sentenceEndWordNode;
-    private Logger logger;
+    private final Logger logger;
 
 
     /**
@@ -697,8 +695,8 @@ class HMMTree {
         this.hmmPool = pool;
         this.dictionary = dictionary;
         this.lm = lm;
-        this.endNodeMap = new HashMap<Object, HMMNode[]>();
-        this.wordNodeMap = new HashMap<Pronunciation, WordNode>();
+        this.endNodeMap = new HashMap<>();
+        this.wordNodeMap = new HashMap<>();
         this.addFillerWords = addFillerWords;
         this.languageWeight = languageWeight;
         
@@ -731,7 +729,7 @@ class HMMTree {
         if (results == null) {
             // System.out.println("Filling cache for " + endNode.getKey()
             //        + " size " + endNodeMap.size());
-            Map<HMM, HMMNode> resultMap = new HashMap<HMM, HMMNode>();
+            Map<HMM, HMMNode> resultMap = new HashMap<>();
             Unit baseUnit = endNode.getBaseUnit();
             Unit lc = endNode.getLeftContext();
             for (Unit rc : entryPoints) {
@@ -789,7 +787,7 @@ class HMMTree {
     /** Dumps the tree */
     void dumpTree() {
         System.out.println("Dumping Tree ...");
-        Map<Node, Node> dupNode = new HashMap<Node, Node>();
+        Map<Node, Node> dupNode = new HashMap<>();
         dumpTree(0, getInitialNode(), dupNode);
         System.out.println("... done Dumping Tree");
     }
@@ -819,8 +817,7 @@ class HMMTree {
     private void collectEntryAndExitUnits() {
         Collection<Word> words = getAllWords();
         for (Word word : words) {
-            for (int j = 0; j < word.getPronunciations().length; j++) {
-                Pronunciation p = word.getPronunciations()[j];
+            for (Pronunciation p : word.getPronunciations()) {
                 Unit first = p.getUnits()[0];
                 Unit last = p.getUnits()[p.getUnits().length - 1];
                 entryPoints.add(first);
@@ -948,7 +945,7 @@ class HMMTree {
      */
     private Set<Word> getAllWords() {
         if (allWords == null) {
-            allWords = new HashSet<Word>();
+            allWords = new HashSet<>();
             for (String spelling : lm.getVocabulary()) {
                 Word word = dictionary.getWord(spelling);
                 if (word != null) {
@@ -1051,8 +1048,8 @@ class HMMTree {
         EntryPoint(Unit baseUnit) {
             this.baseUnit = baseUnit;
             this.baseNode = new Node(LogMath.LOG_ZERO);
-            this.unitToEntryPointMap = new HashMap<Unit, Node>();
-            this.singleUnitWords = new ArrayList<Pronunciation>();
+            this.unitToEntryPointMap = new HashMap<>();
+            this.singleUnitWords = new ArrayList<>();
             this.totalProbability = LogMath.LOG_ZERO;
         }
 

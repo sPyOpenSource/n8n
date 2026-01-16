@@ -31,7 +31,6 @@ import java.io.InputStream;
  * defaults to audio files.
  */
 public class LiveModeRecognizer implements Configurable {
-
     /** The property that specifies the recognizer to use */
     @S4Component(type = Recognizer.class)
     public final static String PROP_RECOGNIZER = "recognizer";
@@ -88,11 +87,11 @@ public class LiveModeRecognizer implements Configurable {
 
     }
 
-    /*
-    * (non-Javadoc)
-    *
-    * @see edu.cmu.sphinx.util.props.Configurable#newProperties(edu.cmu.sphinx.util.props.PropertySheet)
-    */
+    /**
+     * (non-Javadoc)
+     *
+     * @see edu.cmu.sphinx.util.props.Configurable#newProperties(edu.cmu.sphinx.util.props.PropertySheet)
+     */
     @Override
     public void newProperties(PropertySheet ps) throws PropertyException {
         recognizer = (Recognizer) ps.getComponent(PROP_RECOGNIZER);
@@ -105,7 +104,6 @@ public class LiveModeRecognizer implements Configurable {
 
         referenceSource = dataSource;
     }
-
 
     /** Decodes the batch of audio files 
      * @throws IOException if IO went wrong
@@ -159,7 +157,6 @@ public class LiveModeRecognizer implements Configurable {
         System.out.println();
     }
 
-
     /** Shows the test statistics that relates to live mode decoding. */
     private void showLiveSummary() throws IOException {
         int actualUtterances = referenceSource.getReferences().size();
@@ -172,7 +169,6 @@ public class LiveModeRecognizer implements Configurable {
                 ("   Gap Insertions: " + gapInsertions);
     }
 
-
     /** Detect gap insertion errors. */
     private int detectGapInsertionErrors() throws IOException {
         Timer gapTimer = TimerPool.getTimer(this, "GapInsertionDetector");
@@ -183,7 +179,6 @@ public class LiveModeRecognizer implements Configurable {
         gapTimer.stop();
         return gapInsertions;
     }
-
 
     /**
      * Align the list of results with reference text. This method figures out how many words and sentences match, and
@@ -209,7 +204,6 @@ public class LiveModeRecognizer implements Configurable {
         System.out.println(" ...done aligning");
         System.out.println();
     }
-
 
     /**
      * Saves the aligned hypothesis and reference text to the aligned text file.

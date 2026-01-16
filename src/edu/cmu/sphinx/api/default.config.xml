@@ -198,7 +198,7 @@
 
   <component name="simpleNGramModel"
     type="edu.cmu.sphinx.linguist.language.ngram.SimpleNGramModel">
-    <property name="location" value=""/>
+    <property name="location" value="/Users/xuyi/Downloads/cmusphinx-nl-5.2/etc/voxforge_nl_sphinx.lm.bin"/>
     <property name="dictionary" value="dictionary"/>
     <property name="maxDepth" value="3"/>
     <property name="unigramWeight" value=".7"/>

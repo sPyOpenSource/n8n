@@ -328,13 +328,13 @@ public class LexTreeLinguist implements Linguist {
     *
     * @see edu.cmu.sphinx.linguist.Linguist#allocate()
     */
+    @Override
     public void allocate() throws IOException {
         dictionary.allocate();
         acousticModel.allocate();
         languageModel.allocate();
         compileGrammar();
     }
-
 
     /*
     * (non-Javadoc)
