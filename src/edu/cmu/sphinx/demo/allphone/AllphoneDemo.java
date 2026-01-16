@@ -18,6 +18,8 @@ import edu.cmu.sphinx.recognizer.Recognizer;
 import edu.cmu.sphinx.result.Result;
 import edu.cmu.sphinx.result.WordResult;
 import edu.cmu.sphinx.util.TimeFrame;
+import java.io.File;
+import java.io.FileInputStream;
 
 /**
  * A simple example that shows how to transcribe a continuous audio file that
@@ -43,8 +45,9 @@ public class AllphoneDemo {
         Context context = new Context(configuration);
         context.setLocalProperty("decoder->searchManager", "allphoneSearchManager");
         Recognizer recognizer = context.getInstance(Recognizer.class);
-        InputStream stream = AllphoneDemo.class
-                .getResourceAsStream("/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav");
+        InputStream stream = 
+                AllphoneDemo.class.getResourceAsStream("/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav");
+                //new FileInputStream(new File("/Users/xuyi/Downloads/luvvoice.com-20260116-cjv8su.mp3"));
         stream.skip(44);
 
         // Simple recognition with generic model

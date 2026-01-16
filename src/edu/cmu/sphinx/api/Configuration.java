@@ -136,4 +136,5 @@ public class Configuration {
     public void setSampleRate(int sampleRate) {
         this.sampleRate = sampleRate;
     }
+    
 }

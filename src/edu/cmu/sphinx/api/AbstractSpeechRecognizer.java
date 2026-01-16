@@ -20,7 +20,6 @@ import edu.cmu.sphinx.linguist.acoustic.tiedstate.Sphinx3Loader;
 import edu.cmu.sphinx.recognizer.Recognizer;
 import edu.cmu.sphinx.result.Result;
 
-
 /**
  * Base class for high-level speech recognizers.
  */
@@ -78,4 +77,5 @@ public class AbstractSpeechRecognizer {
     	transform.load(path);
     	context.getLoader().update(transform, clusters);
     }
+    
 }

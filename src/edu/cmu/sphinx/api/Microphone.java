@@ -25,10 +25,10 @@ public class Microphone {
     private final InputStream inputStream;
 
     public Microphone(
-            float sampleRate,
-            int sampleSize,
-            boolean signed,
-            boolean bigEndian) {
+        float sampleRate,
+        int sampleSize,
+        boolean signed,
+        boolean bigEndian) {
         AudioFormat format =
             new AudioFormat(sampleRate, sampleSize, 1, signed, bigEndian);
         try {
@@ -55,4 +55,5 @@ public class Microphone {
     public InputStream getStream() {
         return inputStream;
     }
+    
 }

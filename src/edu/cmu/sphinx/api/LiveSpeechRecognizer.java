@@ -72,4 +72,5 @@ public class LiveSpeechRecognizer extends AbstractSpeechRecognizer {
         recognizer.deallocate();
         microphone.closeConnection();
     }
+    
 }

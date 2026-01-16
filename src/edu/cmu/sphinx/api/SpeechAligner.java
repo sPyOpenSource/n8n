@@ -79,10 +79,10 @@ public class SpeechAligner {
         List<String> transcript = sentenceToWords(sentenceTranscript);
 
         LongTextAligner aligner = new LongTextAligner(transcript, TUPLE_SIZE);
-        Map<Integer, WordResult> alignedWords = new TreeMap<Integer, WordResult>();
-        Queue<Range> ranges = new LinkedList<Range>();
-        Queue<List<String>> texts = new ArrayDeque<List<String>>();
-        Queue<TimeFrame> timeFrames = new ArrayDeque<TimeFrame>();
+        Map<Integer, WordResult> alignedWords = new TreeMap<>();
+        Queue<Range> ranges = new LinkedList<>();
+        Queue<List<String>> texts = new ArrayDeque<>();
+        Queue<TimeFrame> timeFrames = new ArrayDeque<>();
 
         ranges.offer(new Range(0, transcript.size()));
         texts.offer(transcript);

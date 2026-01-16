@@ -26,12 +26,10 @@ import edu.cmu.sphinx.util.Utilities;
 import edu.cmu.sphinx.util.props.Configurable;
 import edu.cmu.sphinx.util.props.ConfigurationManager;
 
-
 /**
  * Helps to tweak configuration without touching XML-file directly.
  */
 public class Context {
-
     private final ConfigurationManager configurationManager;
 
     /**

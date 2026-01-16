@@ -63,4 +63,5 @@ public class StreamSpeechRecognizer extends AbstractSpeechRecognizer {
     public void stopRecognition() {
         recognizer.deallocate();
     }
+    
 }

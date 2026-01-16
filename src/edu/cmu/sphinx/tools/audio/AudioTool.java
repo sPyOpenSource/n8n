@@ -286,6 +286,7 @@ public class AudioTool {
         JMenuItem menuItem = new JMenuItem("Open...");
         menuItem.setAccelerator(KeyStroke.getKeyStroke("control O"));
         menuItem.addActionListener(new ActionListener() {
+            @Override
             public void actionPerformed(ActionEvent evt) {
                 getFilename("Open...", JFileChooser.OPEN_DIALOG);
                 if (filename == null || filename.isEmpty()) {
