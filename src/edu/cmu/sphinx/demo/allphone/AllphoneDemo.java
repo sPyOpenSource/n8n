@@ -58,6 +58,7 @@ public class AllphoneDemo {
             System.out.println("List of recognized words and their times:");
             for (WordResult r : speechResult.getWords()) {
                 System.out.println(r);
+                //System.out.println(r.getWord());
             }
         }
         recognizer.deallocate();
