@@ -69,4 +69,5 @@ public class EnergyFilter extends BaseDataProcessor {
         
         return input;
     }
+    
 }

@@ -46,13 +46,13 @@ public class DiscreteCosineTransform2 extends DiscreteCosineTransform {
 
         for (int i = 1; i < cepstrum.length; i++) {
             double[] melcosine_i = melcosine[i];
-            int j = 0;
             cepstrum[i] = 0;
-            for (j = 0; j < numberMelFilters; j++) {
+            for (int j = 0; j < numberMelFilters; j++) {
                 cepstrum[i] += (melspectrum[j] * melcosine_i[j]);
             }
             cepstrum[i] *= sqrt_inv_2n;
         }
         return cepstrum;
     }
+    
 }

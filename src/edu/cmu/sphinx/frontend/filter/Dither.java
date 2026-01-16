@@ -133,4 +133,5 @@ public class Dither extends BaseDataProcessor {
 
         return output;
     }
+    
 }

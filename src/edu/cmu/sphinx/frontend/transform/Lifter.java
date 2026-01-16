@@ -105,4 +105,5 @@ public class Lifter extends BaseDataProcessor {
                     * Math.sin(i * Math.PI / lifterValue);
         }
     }
+    
 }
