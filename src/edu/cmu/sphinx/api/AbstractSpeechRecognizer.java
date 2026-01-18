@@ -45,6 +45,7 @@ public class AbstractSpeechRecognizer {
 
     protected AbstractSpeechRecognizer(Context context) throws IOException {
         this.context = context;
+        context.setLocalProperty("decoder->searchManager", "allphoneSearchManager");
         recognizer = context.getInstance(Recognizer.class);
         speechSourceProvider = new SpeechSourceProvider();
     }

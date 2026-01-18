@@ -1,6 +1,7 @@
 package edu.cmu.sphinx.demo;
 
 import edu.cmu.sphinx.api.Configuration;
+import edu.cmu.sphinx.api.Context;
 import edu.cmu.sphinx.api.LiveSpeechRecognizer;
 import edu.cmu.sphinx.api.SpeechResult;
 
@@ -8,6 +9,7 @@ import edu.cmu.sphinx.demo.aligner.AlignerDemo;
 import edu.cmu.sphinx.demo.dialog.DialogDemo;
 import edu.cmu.sphinx.demo.speakerid.SpeakerIdentificationDemo;
 import edu.cmu.sphinx.demo.transcriber.TranscriberDemo;
+import edu.cmu.sphinx.recognizer.Recognizer;
 import edu.cmu.sphinx.result.WordResult;
 
 import java.io.IOException;
@@ -46,6 +48,9 @@ public class DemoRunner {
 
         try {
                 recognizer = new LiveSpeechRecognizer(configuration);
+                //Context context = new Context(configuration);
+                //context.setLocalProperty("decoder->searchManager", "allphoneSearchManager");
+                //recognizer = context.getInstance(Recognizer.class);
         } catch (IOException ex) {
                 //logger.log(Level.SEVERE, null, ex);
         }
