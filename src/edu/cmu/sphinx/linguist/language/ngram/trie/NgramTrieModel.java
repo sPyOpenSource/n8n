@@ -236,7 +236,7 @@ public class NgramTrieModel implements LanguageModel {
         //string words can be read here
         words = loader.readWords(counts[0]);
         buildUnigramIDMap();
-        ngramProbCache = new LRUCache<WordSequence, Float>(ngramCacheSize);
+        ngramProbCache = new LRUCache<>(ngramCacheSize);
         loader.close();
         TimerPool.getTimer(this, "Load LM").stop();
     }
