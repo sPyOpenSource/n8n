@@ -25,6 +25,11 @@ class ConfigManager:
             "MODEL_NAME": "copilot",
             "MODEL_CONFIG_PATH": "config/models.json",
             "MAX_MESSAGES": 15,
+            "COMPRESS_ENABLED": True,
+            "COMPRESS_MAX_CHARS": 2000,
+            "COMPRESS_RELEVANCE_THRESHOLD": 0.1,
+            "COMPRESS_MIN_KEEP": 5,
+            "COMPRESS_DEDUP_THRESHOLD": 0.9,
         }
         
         # Initial load
