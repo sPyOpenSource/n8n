@@ -52,6 +52,72 @@ def trim_messages(messages: list[dict], max_messages: int = 15) -> list[dict]:
     return system + trimmed
 
 
+_STOPWORDS = frozenset({
+    "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
+    "have", "has", "had", "do", "does", "did", "will", "would", "could",
+    "should", "may", "might", "shall", "can", "to", "of", "in", "for",
+    "on", "with", "at", "by", "from", "as", "into", "it", "its", "very",
+})
+
+
+def _tokenize(text: str) -> set:
+    """Lowercase word set with stopwords removed."""
+    import re
+    words = re.findall(r"[a-z']+", text.lower())
+    return {w for w in words if w not in _STOPWORDS}
+
+
+def _jaccard(a: set, b: set) -> float:
+    """Jaccard similarity between two sets."""
+    if not a and not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
+def _remove_empty(messages: list) -> list:
+    """Stage 1: Drop messages with empty/null/whitespace-only content."""
+    result = []
+    for m in messages:
+        content = m.get("content")
+        if content is None:
+            continue
+        if isinstance(content, str) and not content.strip():
+            continue
+        result.append(m)
+    return result
+
+
+def _dedup(messages: list, threshold: float = 0.9) -> list:
+    """Stage 2: Remove consecutive near-duplicates, keeping the last."""
+    if len(messages) < 2:
+        return messages
+
+    result = [messages[0]]
+    for m in messages[1:]:
+        prev = result[-1]
+        if m.get("role") == prev.get("role"):
+            words_a = _tokenize(str(prev.get("content", "")))
+            words_b = _tokenize(str(m.get("content", "")))
+            if _jaccard(words_a, words_b) > threshold:
+                result[-1] = m
+                continue
+        result.append(m)
+    return result
+
+
+def compress_messages(messages: list, enabled: bool = True,
+                      max_chars: int = 2000, relevance_threshold: float = 0.1,
+                      min_keep: int = 5, dedup_threshold: float = 0.9) -> list:
+    """4-stage compression pipeline. Placeholder — stages 3-4 added in later tasks."""
+    if not enabled or not messages:
+        return messages
+
+    result = _remove_empty(messages)
+    result = _dedup(result, threshold=dedup_threshold)
+    # Stage 3 and 4 added in Tasks 3-4
+    return result
+
+
 def messages_to_prompt(messages: List[ChatMessage]) -> str:
     """Flatten an OpenAI ``messages`` array into a single Copilot prompt."""
     system = "\n\n".join(
