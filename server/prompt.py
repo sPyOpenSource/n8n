@@ -105,16 +105,83 @@ def _dedup(messages: list, threshold: float = 0.9) -> list:
     return result
 
 
+def _truncate(messages: list, max_chars: int = 2000) -> list:
+    """Stage 3: Truncate oversized non-system messages to head+tail."""
+    result = []
+    for m in messages:
+        if m.get("role") == "system":
+            result.append(m)
+            continue
+        content = m.get("content", "")
+        if isinstance(content, str) and len(content) > max_chars:
+            head_size = int(max_chars * 0.8)
+            tail_size = max_chars - head_size
+            truncated = content[:head_size] + "... [truncated] ..." + content[-tail_size:]
+            result.append({**m, "content": truncated})
+        else:
+            result.append(m)
+    return result
+
+
+def _relevance_filter(messages: list, threshold: float = 0.1,
+                      min_keep: int = 5) -> list:
+    """Stage 4: Drop low-relevance messages, keeping system + recent + min_keep."""
+    if not messages:
+        return messages
+
+    # Find the latest user message for keyword extraction
+    latest_user_idx = None
+    for i in range(len(messages) - 1, -1, -1):
+        if messages[i].get("role") == "user":
+            latest_user_idx = i
+            break
+
+    if latest_user_idx is None:
+        return messages
+
+    user_keywords = _tokenize(str(messages[latest_user_idx].get("content", "")))
+    if not user_keywords:
+        return messages
+
+    system = [m for m in messages if m.get("role") == "system"]
+    non_system = [m for m in messages if m.get("role") != "system"]
+
+    # Always keep last min_keep messages
+    keep_from = max(0, len(non_system) - min_keep)
+    kept = non_system[keep_from:]
+    candidate = non_system[:keep_from]
+
+    # Filter candidates by relevance
+    for m in candidate:
+        msg_words = _tokenize(str(m.get("content", "")))
+        if _jaccard(msg_words, user_keywords) >= threshold:
+            kept.append(m)
+
+    # Sort to preserve original order: system first, then non-system in original order
+    non_system_indices = {id(m): i for i, m in enumerate(non_system)}
+    kept.sort(key=lambda m: non_system_indices.get(id(m), 0))
+
+    return system + kept
+
+
 def compress_messages(messages: list, enabled: bool = True,
                       max_chars: int = 2000, relevance_threshold: float = 0.1,
                       min_keep: int = 5, dedup_threshold: float = 0.9) -> list:
-    """4-stage compression pipeline. Placeholder — stages 3-4 added in later tasks."""
+    """4-stage compression pipeline."""
     if not enabled or not messages:
         return messages
 
     result = _remove_empty(messages)
     result = _dedup(result, threshold=dedup_threshold)
-    # Stage 3 and 4 added in Tasks 3-4
+    result = _truncate(result, max_chars=max_chars)
+    result = _relevance_filter(result, threshold=relevance_threshold, min_keep=min_keep)
+
+    if not result:
+        # Safety: never return empty — fall back to system + last user message
+        system = [m for m in messages if m.get("role") == "system"]
+        last_user = next((m for m in reversed(messages) if m.get("role") == "user"), None)
+        result = system + ([last_user] if last_user else [])
+
     return result
 
 

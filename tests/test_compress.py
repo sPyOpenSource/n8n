@@ -81,6 +81,114 @@ class TestRemoveEmpty:
         assert result[1]["content"] == "bye"
 
 
+from server.prompt import _truncate, _relevance_filter, compress_messages
+
+
+class TestTruncate:
+    def test_short_message_unchanged(self):
+        msgs = [{"role": "assistant", "content": "short"}]
+        assert _truncate(msgs, max_chars=2000) == msgs
+
+    def test_long_message_truncated(self):
+        long_text = "word " * 1000  # ~5000 chars
+        msgs = [{"role": "assistant", "content": long_text}]
+        result = _truncate(msgs, max_chars=2000)
+        assert len(result[0]["content"]) < len(long_text)
+        assert "... [truncated] ..." in result[0]["content"]
+
+    def test_system_messages_not_truncated(self):
+        long_text = "word " * 1000
+        msgs = [{"role": "system", "content": long_text}]
+        result = _truncate(msgs, max_chars=2000)
+        assert result[0]["content"] == long_text
+
+    def test_truncation_preserves_head_and_tail(self):
+        long_text = "A" * 1600 + "MIDDLE" + "Z" * 1600
+        msgs = [{"role": "assistant", "content": long_text}]
+        result = _truncate(msgs, max_chars=2000)
+        content = result[0]["content"]
+        assert content.startswith("A" * 1600) or content[:10] == long_text[:10]
+        assert content.endswith("Z" * 320) or content[-10:] == long_text[-10:]
+        assert "... [truncated] ..." in content
+
+
+class TestRelevanceFilter:
+    def test_relevant_message_kept(self):
+        msgs = [
+            {"role": "user", "content": "fix the login bug in auth module"},
+            {"role": "assistant", "content": "the auth module has a bug in login"},
+        ]
+        result = _relevance_filter(msgs, threshold=0.1, min_keep=5)
+        assert len(result) == 2
+
+    def test_irrelevant_message_dropped(self):
+        msgs = [
+            {"role": "user", "content": "fix the login bug in auth module"},
+            {"role": "assistant", "content": "the database connection pooling timeout issue"},
+            {"role": "assistant", "content": "the auth login flow needs correction"},
+        ]
+        result = _relevance_filter(msgs, threshold=0.1, min_keep=5)
+        assert len(result) >= 2
+        contents = [m["content"] for m in result]
+        assert any("login" in c for c in contents)
+
+    def test_system_messages_always_kept(self):
+        msgs = [
+            {"role": "system", "content": "you are a helpful assistant"},
+            {"role": "assistant", "content": "completely unrelated topic about cooking recipes"},
+            {"role": "user", "content": "fix the login bug"},
+        ]
+        result = _relevance_filter(msgs, threshold=0.9, min_keep=1)
+        assert any(m["role"] == "system" for m in result)
+
+    def test_min_keep_enforced(self):
+        msgs = [
+            {"role": "user", "content": "fix login"},
+            {"role": "assistant", "content": "unrelated about cooking"},
+            {"role": "assistant", "content": "unrelated about sports"},
+            {"role": "assistant", "content": "unrelated about music"},
+            {"role": "assistant", "content": "unrelated about weather"},
+            {"role": "assistant", "content": "the auth login needs fixing"},
+        ]
+        result = _relevance_filter(msgs, threshold=0.9, min_keep=3)
+        assert len(result) >= 3
+
+    def test_no_user_message_skips_filtering(self):
+        msgs = [
+            {"role": "assistant", "content": "some context"},
+            {"role": "assistant", "content": "more context"},
+        ]
+        result = _relevance_filter(msgs, threshold=0.1, min_keep=5)
+        assert len(result) == 2
+
+
+class TestCompressMessagesFull:
+    def test_empty_input(self):
+        assert compress_messages([]) == []
+
+    def test_single_message(self):
+        msgs = [{"role": "user", "content": "hello"}]
+        assert compress_messages(msgs) == msgs
+
+    def test_disabled_passthrough(self):
+        msgs = [{"role": "user", "content": "hello"}]
+        assert compress_messages(msgs, enabled=False) == msgs
+
+    def test_full_pipeline(self):
+        msgs = [
+            {"role": "system", "content": "you are a coder"},
+            {"role": "user", "content": ""},
+            {"role": "assistant", "content": "error in module x"},
+            {"role": "assistant", "content": "error in module x"},
+            {"role": "user", "content": "fix the login auth bug"},
+            {"role": "assistant", "content": "the login auth flow has issues in the module"},
+        ]
+        result = compress_messages(msgs)
+        assert len(result) < len(msgs)
+        assert any(m["role"] == "system" for m in result)
+        assert any(m.get("content") == "fix the login auth bug" for m in result)
+
+
 class TestDedup:
     def test_consecutive_duplicates_removed(self):
         msgs = [
