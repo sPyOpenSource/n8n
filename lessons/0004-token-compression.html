@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 4: Token Compression — The Full Picture</title>
+    <link rel="stylesheet" href="../assets/style.css">
+    <style>
+        .diagram { background: #1e293b; border: 1px solid #3b82f6; border-radius: 0.5rem; padding: 1.5rem; margin: 1.5rem 0; text-align: center; }
+        .stage { display: inline-block; padding: 0.4rem 0.8rem; margin: 0.2rem; border-radius: 0.25rem; font-size: 0.8rem; font-weight: bold; }
+        .stage-empty { background: #64748b; color: #fff; }
+        .stage-dedup { background: #f59e0b; color: #000; }
+        .stage-trunc { background: #ef4444; color: #fff; }
+        .stage-relev { background: #22c55e; color: #fff; }
+        .arrow { color: #94a3b8; font-size: 1.2rem; margin: 0 0.3rem; }
+        .comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+        .comparison-item { background: #0f172a; border: 1px solid #334155; border-radius: 0.5rem; padding: 1rem; }
+        .comparison-item h4 { margin-top: 0; color: #3b82f6; }
+        .tag { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 1rem; font-size: 0.75rem; font-weight: bold; margin-right: 0.3rem; }
+        .tag-fast { background: #22c55e33; color: #22c55e; border: 1px solid #22c55e55; }
+        .tag-slow { background: #ef444433; color: #ef4444; border: 1px solid #ef444455; }
+        .tag-free { background: #3b82f633; color: #3b82f6; border: 1px solid #3b82f655; }
+        .tag-cost { background: #f59e0b33; color: #f59e0b; border: 1px solid #f59e0b55; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        th, td { padding: 0.5rem; text-align: left; border-bottom: 1px solid #334155; }
+        th { color: #3b82f6; }
+        .savings { color: #22c55e; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Token Compression — The Full Picture</h1>
+
+        <div class="card">
+            <h2>What Is Token Compression?</h2>
+            <p>Every token you send to an LLM costs money and takes time. Token compression is the practice of <strong>reducing the size of what you send</strong> without losing the information the model needs.</p>
+            <p>There are two directions:</p>
+            <ul>
+                <li><strong>Inbound</strong> — compress what you send to the model (system prompts, conversation history, tool results)</li>
+                <li><strong>Outbound</strong> — compress what the model generates back (terse output, fewer words)</li>
+            </ul>
+            <p>Your server does <strong>inbound compression</strong> — it shrinks the messages array before forwarding to providers.</p>
+        </div>
+
+        <div class="card">
+            <h2>The Three Levels</h2>
+            <p>Token compression operates at three distinct levels. Each one is a different trade-off between simplicity and intelligence.</p>
+
+            <div class="comparison">
+                <div class="comparison-item">
+                    <h4>Level 1: Structural</h4>
+                    <p>Remove redundant structure — empty messages, duplicate content, oversized payloads.</p>
+                    <span class="tag tag-fast">Fast</span>
+                    <span class="tag tag-free">Free</span>
+                    <p style="margin-top:0.5rem; font-size:0.9rem;">Your <code>trim_messages()</code> and the new <code>_remove_empty()</code>, <code>_dedup()</code>, <code>_truncate()</code>.</p>
+                </div>
+                <div class="comparison-item">
+                    <h4>Level 2: Relevance</h4>
+                    <p>Score each message's relevance to the current request. Drop what doesn't matter.</p>
+                    <span class="tag tag-fast">Fast</span>
+                    <span class="tag tag-free">Free</span>
+                    <p style="margin-top:0.5rem; font-size:0.9rem;">Your <code>_relevance_filter()</code> — keyword-based scoring.</p>
+                </div>
+            </div>
+            <div class="comparison" style="grid-template-columns: 1fr;">
+                <div class="comparison-item">
+                    <h4>Level 3: Semantic</h4>
+                    <p>Use another LLM or embedding model to understand meaning and compress intelligently.</p>
+                    <span class="tag tag-slow">Slower</span>
+                    <span class="tag tag-cost">Costs tokens</span>
+                    <p style="margin-top:0.5rem; font-size:0.9rem;">Caveman (prompt-level), RTK (structural), or an LLM rewriting step. External tools, not in your server.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Your 4-Stage Pipeline</h2>
+            <p>Every request to <code>/v1/chat/completions</code> passes through this pipeline <em>after</em> the sliding window trim:</p>
+
+            <div class="diagram">
+                <span class="stage stage-empty">1. Empty Removal</span>
+                <span class="arrow">&rarr;</span>
+                <span class="stage stage-dedup">2. Dedup</span>
+                <span class="arrow">&rarr;</span>
+                <span class="stage stage-trunc">3. Truncation</span>
+                <span class="arrow">&rarr;</span>
+                <span class="stage stage-relev">4. Relevance</span>
+            </div>
+
+            <table>
+                <tr><th>Stage</th><th>What It Does</th><th>Example</th></tr>
+                <tr>
+                    <td><span class="stage stage-empty" style="font-size:0.75rem;">1. Empty</span></td>
+                    <td>Drop messages with no content</td>
+                    <td><code>{"role":"user","content":""}</code> &rarr; removed</td>
+                </tr>
+                <tr>
+                    <td><span class="stage stage-dedup" style="font-size:0.75rem;">2. Dedup</span></td>
+                    <td>Remove consecutive near-duplicates</td>
+                    <td>"error in module x" + "error in module x" &rarr; keep last</td>
+                </tr>
+                <tr>
+                    <td><span class="stage stage-trunc" style="font-size:0.75rem;">3. Trunc</span></td>
+                    <td>Truncate large messages to head+tail</td>
+                    <td>5000-char tool output &rarr; 1600 + marker + 400</td>
+                </tr>
+                <tr>
+                    <td><span class="stage stage-relev" style="font-size:0.75rem;">4. Relev</span></td>
+                    <td>Drop messages irrelevant to current request</td>
+                    <td>"fix login bug" drops "database timeout" messages</td>
+                </tr>
+            </table>
+
+            <p>Configurable via environment variables:</p>
+            <pre>COMPRESS_ENABLED=true          # master toggle
+COMPRESS_MAX_CHARS=2000        # truncation threshold
+COMPRESS_RELEVANCE_THRESHOLD=0.1  # min keyword overlap to keep
+COMPRESS_MIN_KEEP=5            # always keep last N messages
+COMPRESS_DEDUP_THRESHOLD=0.9   # Jaccard similarity for dedup</pre>
+        </div>
+
+        <div class="card">
+            <h2>How Relevance Scoring Works</h2>
+            <p>The relevance filter answers: <em>"Does this message relate to what the user just asked?"</em></p>
+            <ol>
+                <li>Extract keywords from the <strong>latest user message</strong></li>
+                <li>Remove stopwords ("the", "is", "in" — ~35 common words)</li>
+                <li>For each message, compute <strong>Jaccard similarity</strong> between its word set and the user's keywords</li>
+                <li>Drop messages scoring below the threshold</li>
+                <li>Always keep: all system messages + last N messages (min_keep)</li>
+            </ol>
+            <p>Jaccard similarity = size of intersection / size of union. Two identical sets = 1.0, completely disjoint = 0.0.</p>
+        </div>
+
+        <div class="card">
+            <h2>The External Tools: RTK and Caveman</h2>
+            <p>Your server's compression is <strong>server-side, transparent to clients</strong>. But the broader ecosystem has client-side tools too:</p>
+
+            <div class="comparison">
+                <div class="comparison-item">
+                    <h4>RTK (Rust Token Killer)</h4>
+                    <p>A CLI proxy that intercepts <strong>Bash tool call output</strong> before it reaches the LLM. Uses structural deduplication and delta compression.</p>
+                    <span class="tag tag-fast">Fast</span>
+                    <span class="tag tag-free">Free</span>
+                    <p style="margin-top:0.5rem; font-size:0.9rem;">Claimed 60–90% savings on command output. But: only covers Bash calls, not Read/Grep/Glob. Silent compression can drop critical context.</p>
+                </div>
+                <div class="comparison-item">
+                    <h4>Caveman</h4>
+                    <p>A prompt skill that forces the LLM to output in <strong>minimal-token style</strong>. Strips hedging, filler, verbose phrasing.</p>
+                    <span class="tag tag-fast">Fast</span>
+                    <span class="tag tag-free">Free</span>
+                    <p style="margin-top:0.5rem; font-size:0.9rem;">Cuts ~45–65% of <strong>output</strong> tokens. Code blocks pass through untouched. Outbound compression only.</p>
+                </div>
+            </div>
+
+            <p><strong>Key difference from your server:</strong> RTK and Caveman are client-side tools. Your compression is server-side — every client benefits automatically, no setup needed.</p>
+        </div>
+
+        <div class="card">
+            <h2>Token Savings (Your Server)</h2>
+            <table>
+                <tr><th>Scenario</th><th>Before</th><th>After</th><th>Savings</th></tr>
+                <tr>
+                    <td>20 messages, 5 empty</td>
+                    <td>20 msgs</td>
+                    <td>15 msgs</td>
+                    <td class="savings">25%</td>
+                </tr>
+                <tr>
+                    <td>50 msgs with duplicates</td>
+                    <td>50 msgs</td>
+                    <td>30 msgs</td>
+                    <td class="savings">40%</td>
+                </tr>
+                <tr>
+                    <td>Tool output (5000 chars)</td>
+                    <td>5000 chars</td>
+                    <td>2000 chars</td>
+                    <td class="savings">60%</td>
+                </tr>
+                <tr>
+                    <td>Long session, irrelevant history</td>
+                    <td>100 msgs</td>
+                    <td>20 msgs</td>
+                    <td class="savings">80%</td>
+                </tr>
+            </table>
+            <p style="font-size:0.9rem; color:#94a3b8;">Actual savings depend on message content. The pipeline logs per-request: <code>[compress] 12 messages → 7 (42% reduction)</code></p>
+        </div>
+
+        <div class="card">
+            <h2>When Compression Hurts</h2>
+            <p>Compression is not free. Every stage can drop information the model needs:</p>
+            <ul>
+                <li><strong>Dedup</strong> might remove two similar-but-different error messages that together reveal a pattern</li>
+                <li><strong>Truncation</strong> cuts the middle of a stack trace — the model might need the middle frames</li>
+                <li><strong>Relevance</strong> uses keywords, not meaning — "error handling" and "exception management" look unrelated to keyword matching</li>
+            </ul>
+            <p>The safety net: <code>COMPRESS_MIN_KEEP</code> always keeps the last N messages, and system messages are never touched. Set <code>COMPRESS_ENABLED=false</code> to disable entirely.</p>
+        </div>
+
+        <div class="card">
+            <h2>The Architecture</h2>
+            <pre>Request arrives at /v1/chat/completions
+    ↓
+trim_messages()     ← sliding window (keep system + last N)
+    ↓
+compress_messages() ← 4-stage pipeline (new)
+    ↓
+Router forwards to provider
+    ↓
+Response returned</pre>
+            <p>Both stages are configurable, both can be disabled, both run transparently.</p>
+        </div>
+
+        <div class="card">
+            <h2>Your Turn</h2>
+            <p>Test the compression pipeline with verbose input:</p>
+            <pre># Start server
+python app.py
+
+# Send a request with lots of irrelevant messages
+curl http://localhost:8000/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{
+    "messages": [
+      {"role":"system","content":"you are a coder"},
+      {"role":"user","content":""},
+      {"role":"assistant","content":"error in module x"},
+      {"role":"assistant","content":"error in module x"},
+      {"role":"user","content":"fix the login bug"},
+      {"role":"assistant","content":"the database timeout issue"}
+    ]
+  }'
+
+# Check logs for compression ratio</pre>
+            <p>Try toggling <code>COMPRESS_ENABLED=false</code> and compare.</p>
+        </div>
+
+        <div class="card">
+            <h2>Reference</h2>
+            <ul>
+                <li><a href="../reference/token-reduction.html">Token Reduction Reference</a> — sliding window algorithm</li>
+                <li><a href="../docs/superpowers/specs/2026-07-13-token-compression-design.md">Design Spec</a> — the compression pipeline spec</li>
+                <li><a href="../server/prompt.py">server/prompt.py</a> — implementation</li>
+                <li><a href="../learning-records/0003-token-reduction.md">Learning Record 0003</a> — sliding window insights</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Ask follow-up questions to your agent — e.g. "how would I add embedding-based relevance scoring?"</p>
+        </div>
+    </div>
+</body>
+</html>
