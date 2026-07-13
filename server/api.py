@@ -17,7 +17,7 @@ from copilot.providers.opencode_zen_provider import OpencodeZenProvider
 
 from .config import config
 from .openai_format import new_id, sse_event, stream_chunk
-from .prompt import trim_messages
+from .prompt import trim_messages, compress_messages
 from .ratelimit import TokenBucket
 from .router import Router
 from .schemas import ChatCompletionRequest
@@ -149,6 +149,19 @@ def chat_completions(req: ChatCompletionRequest):
     #print("Received chat request:", messages)
     max_msgs = config.get("MAX_MESSAGES") or 25
     messages = trim_messages(messages, max_messages=max_msgs)
+    if config.get("COMPRESS_ENABLED"):
+        before = len(messages)
+        messages = compress_messages(
+            messages,
+            max_chars=config.get("COMPRESS_MAX_CHARS"),
+            relevance_threshold=config.get("COMPRESS_RELEVANCE_THRESHOLD"),
+            min_keep=config.get("COMPRESS_MIN_KEEP"),
+            dedup_threshold=config.get("COMPRESS_DEDUP_THRESHOLD"),
+        )
+        after = len(messages)
+        if before != after:
+            log.info("[compress] %d messages → %d (%d%% reduction)",
+                     before, after, round((1 - after / before) * 100) if before else 0)
     tools = [t.model_dump(exclude_none=True) for t in req.tools] if req.tools else None
     tool_choice = req.tool_choice
 
