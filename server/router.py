@@ -5,6 +5,8 @@ import logging
 import time as _time
 from typing import Any
 
+import httpx
+
 from copilot.driver import ProviderError, ResourceExhausted
 from copilot.providers.base import AbstractProvider
 
@@ -133,7 +135,7 @@ class Router:
                     messages, tools=tools, tool_choice=tool_choice,
                     conversation_id=conversation_id,
                 )
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
                 log.warning("WebSocket transport failed: %s; falling back to providers", exc)
 
         tried: set[str] = set()
@@ -158,7 +160,7 @@ class Router:
                     u = result["usage"]
                     self._token_tracker.record_usage(provider.label, u.get("prompt_tokens", 0), u.get("completion_tokens", 0))
                 return result
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
                 log.warning("Provider %s failed: %s; trying next", chosen, exc)
                 self._score_keeper.record_error(chosen)
                 self._health_watcher.record_failure(chosen, str(exc))
@@ -188,7 +190,7 @@ class Router:
                     conversation_id=conversation_id,
                 )
                 return
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
                 log.warning("WebSocket transport stream failed: %s; falling back to providers", exc)
                 yield from self._error_sse("copilot", f"error: transport failed: {exc}")
                 return
@@ -214,7 +216,7 @@ class Router:
                 self._score_keeper.record_success(chosen, elapsed)
                 self._health_watcher.record_success(chosen)
                 return
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
                 log.warning("Provider %s stream failed: %s; trying next", chosen, exc)
                 self._score_keeper.record_error(chosen)
                 self._health_watcher.record_failure(chosen, str(exc))
