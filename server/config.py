@@ -22,7 +22,7 @@ class ConfigManager:
             "GOOGLE_BASE_URL": "https://generativelanguage.googleapis.com/v1beta/openai",
             "NVIDIA_BASE_URL": "https://integrate.api.nvidia.com/v1",
             "OPENCODE_ZEN_BASE_URL": "https://api.opencode.ai/zen/v1",
-            "WEBSOCKET_URL": "wss://xuyi.ftp.sh/ws",
+            "WEBSOCKET_URL": "",
             "WEBSOCKET_MODELS": "copilot",
             "WEBSOCKET_TIMEOUT": 60,
             "MODEL_NAME": "copilot",
@@ -46,12 +46,11 @@ class ConfigManager:
         try:
             with open(self.config_path, "r") as f:
                 file_config = json.load(f)
-                self.DEFAULTS.update({"GOOGLE_API_KEY": file_config.get("google").get("key")})
-                self.DEFAULTS.update({"OPENAI_API_KEY": file_config.get("openai").get("key")})
-                self.DEFAULTS.update({"NVIDIA_API_KEY": file_config.get("nvidia").get("key")})
-                self.DEFAULTS.update({"OPENROUTER_API_KEY": file_config.get("openrouter").get("key")})
-                self.DEFAULTS.update({"OPENCODE_ZEN_API_KEY": file_config.get("opencode").get("key")})
-                return self.DEFAULTS
+                final.update({"GOOGLE_API_KEY": file_config.get("google").get("key")})
+                final.update({"OPENAI_API_KEY": file_config.get("openai").get("key")})
+                final.update({"NVIDIA_API_KEY": file_config.get("nvidia").get("key")})
+                final.update({"OPENROUTER_API_KEY": file_config.get("openrouter").get("key")})
+                final.update({"OPENCODE_ZEN_API_KEY": file_config.get("opencode").get("key")})
                 final.update({k: v for k, v in file_config.items() if k in self.DEFAULTS})
         except (FileNotFoundError, json.JSONDecodeError):
             pass
