@@ -46,7 +46,7 @@ class WebSocketTransport:
         self._write_lock = threading.Lock()
         self._state_lock = threading.Lock()
         self._closed = False
-        log.debug(
+        log.info(
             "WebSocketTransport initialized: url=%s, models=%s, timeout=%s",
             self._url,
             self._models,
@@ -72,13 +72,13 @@ class WebSocketTransport:
                 raise ProviderError("WEBSOCKET_URL is not configured")
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
-            log.debug("WebSocket connecting to %s", self._url)
+            log.info("WebSocket connecting to %s", self._url)
         try:
             ws = websocket.create_connection(self._url, timeout=self._timeout)
         except Exception as exc:
             log.warning("WebSocket connection failed: %s", exc)
             raise ProviderError(f"WebSocket connection failed: {exc}") from exc
-        log.debug("WebSocket connected to %s", self._url)
+        log.info("WebSocket connected to %s", self._url)
         with self._state_lock:
             if self._closed or self._ws is not None:
                 try:
@@ -87,14 +87,14 @@ class WebSocketTransport:
                     pass
                 if self._closed:
                     raise ProviderError("WebSocket transport is closed")
-                log.debug("WebSocket connection superseded by an existing one; closing duplicate")
+                log.info("WebSocket connection superseded by an existing one; closing duplicate")
                 return self._ws
             self._ws = ws
             self._reader = threading.Thread(
                 target=self._read_loop, args=(ws,), name="ws-transport-reader", daemon=True
             )
             self._reader.start()
-            log.debug("WebSocket reader thread started")
+            log.info("WebSocket reader thread started")
             return ws
 
     def _read_loop(self, ws):
@@ -118,11 +118,11 @@ class WebSocketTransport:
                 request_id = frame.get("id")
                 if not isinstance(request_id, str):
                     continue
-                log.debug("WebSocket frame received: id=%s, type=%s", request_id, frame.get("type"))
+                log.info("WebSocket frame received: id=%s, type=%s", request_id, frame.get("type"))
                 with self._state_lock:
                     target = self._pending.get(request_id)
                 if target is not None:
-                    log.debug("WebSocket frame dispatched to request queue: id=%s", request_id)
+                    log.info("WebSocket frame dispatched to request queue: id=%s", request_id)
                     target.put(frame)
         except Exception as exc:
             reason = f"WebSocket reader failed: {exc}"
@@ -137,7 +137,7 @@ class WebSocketTransport:
                 self._reader = None
             pending = list(self._pending.values())
             self._pending.clear()
-        log.debug(
+        log.info(
             "WebSocket connection dropped: reason=%s, pending_requests=%d", reason, len(pending)
         )
         for target in pending:
@@ -169,7 +169,7 @@ class WebSocketTransport:
         with self._state_lock:
             self._pending[request_id] = target
         try:
-            log.debug(
+            log.info(
                 "WebSocket request dispatched: id=%s, type=%s, model=%s",
                 request_id,
                 frame_type,
@@ -190,7 +190,7 @@ class WebSocketTransport:
     def _forget(self, request_id: str):
         with self._state_lock:
             self._pending.pop(request_id, None)
-        log.debug("WebSocket request cleaned up: id=%s", request_id)
+        log.info("WebSocket request cleaned up: id=%s", request_id)
 
     def _cancel(self, request_id: str):
         try:
@@ -233,7 +233,7 @@ class WebSocketTransport:
                 raise self._error(frame)
             if frame.get("type") != "result" or not isinstance(frame.get("data"), dict):
                 raise ProviderError("Unexpected WebSocket reply for chat request")
-            log.debug(
+            log.info(
                 "WebSocket chat request completed: id=%s, choices=%d",
                 request_id,
                 len(frame["data"].get("choices", [])),
@@ -290,7 +290,7 @@ class WebSocketTransport:
                         raise self._error(frame)
                 else:
                     raise ProviderError(f"Unexpected WebSocket stream frame: {kind!r}")
-            log.debug(
+            log.info(
                 "WebSocket stream request completed: id=%s, chunks=%d",
                 request_id,
                 chunk_count,
@@ -299,11 +299,11 @@ class WebSocketTransport:
         finally:
             self._forget(request_id)
             if not finished:
-                log.debug("WebSocket stream cancelled early: id=%s", request_id)
+                log.info("WebSocket stream cancelled early: id=%s", request_id)
                 self._cancel(request_id)
 
     def close(self):
-        log.debug("WebSocket transport closing")
+        log.info("WebSocket transport closing")
         with self._state_lock:
             self._closed = True
         ws = self._ws
