@@ -7,9 +7,9 @@ import threading
 import pytest
 import websocket
 
+from server.router import Router
 from copilot.driver import ResourceExhausted
 from copilot.providers import websocket_provider as wsp
-from server.router import Router
 
 _MESSAGES = [{"role": "user", "content": "hello"}]
 
