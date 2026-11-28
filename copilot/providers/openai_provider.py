@@ -42,9 +42,16 @@ class OpenAIProvider(AbstractProvider):
             for name in names
         ]
 
-    def _build_body(self, messages: list[dict[str, Any]], tools=None, tool_choice=None, stream=False) -> dict:
+    def _build_body(
+        self,
+        messages: list[dict[str, Any]],
+        tools=None,
+        tool_choice=None,
+        stream=False,
+        model: str | None = None,
+    ) -> dict:
         body: dict[str, Any] = {
-            "model": self.default_model,
+            "model": model or self.default_model,
             "messages": messages,
             "stream": stream,
         }
@@ -57,15 +64,16 @@ class OpenAIProvider(AbstractProvider):
     def chat(
         self,
         messages: list[dict[str, Any]],
-        model: str,
+        model: str | None = None,
         tools: list[dict[str, Any]] | None = None,
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ) -> dict:
+        model = model or self.default_model
         resp = self._client.post(
             f"{self._base_url}/v1/chat/completions",
             headers=self._headers(),
-            json=self._build_body(messages, tools, tool_choice),
+            json=self._build_body(messages, tools, tool_choice, model=model),
         )
         self._handle_status(resp)
         return resp.json()
@@ -73,16 +81,17 @@ class OpenAIProvider(AbstractProvider):
     def stream(
         self,
         messages: list[dict[str, Any]],
-        model: str,
+        model: str | None = None,
         tools: list[dict[str, Any]] | None = None,
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ):
+        model = model or self.default_model
         with self._client.stream(
             "POST",
             f"{self._base_url}/v1/chat/completions",
             headers=self._headers(),
-            json=self._build_body(messages, tools, tool_choice, stream=True),
+            json=self._build_body(messages, tools, tool_choice, stream=True, model=model),
         ) as resp:
             self._handle_status(resp)
             for line in resp.iter_lines():
