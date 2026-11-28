@@ -13,5 +13,8 @@
   },
   "opencode": {
     "copilot": "big-pickle"
+  },
+  "websocket": {
+    "copilot": "copilot"
   }
 }

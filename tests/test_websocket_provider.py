@@ -324,3 +324,42 @@ def test_cancel_after_close_does_not_reconnect(ws_env):
     p.close()
     gen.close()
     assert len(ws_env["created"]) == 1
+
+
+def test_router_chat_and_stream(ws_env, provider):
+    def handler(fake, frame):
+        if frame["type"] == "chat":
+            fake.inbound.put(json.dumps(result_frame(frame)))
+        elif frame["type"] == "stream":
+            fake.inbound.put(json.dumps(chunk_frame(frame, "hi")))
+            fake.inbound.put(json.dumps({"id": frame["id"], "type": "done"}))
+
+    ws_env["handler"] = handler
+    router = Router.from_priority_list([provider])
+    assert router.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
+    frames = list(router.stream(_MESSAGES))
+    assert sse_payload(frames[0])["choices"][0]["delta"]["content"] == "hi"
+    assert frames[-1] == "data: [DONE]\n\n"
+
+
+def test_build_router_registers_websocket(monkeypatch, ws_env):
+    import server.api as api
+
+    class Unavailable:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def is_available(self):
+            return False
+
+    for attr in (
+        "CopilotProvider", "OllamaProvider", "OpenAIProvider", "OpenRouterProvider",
+        "GoogleProvider", "NvidiaProvider", "OpencodeZenProvider",
+    ):
+        monkeypatch.setattr(api, attr, Unavailable)
+    monkeypatch.setattr(
+        api.config, "get",
+        lambda key, *a: "websocket" if key == "PROVIDER_PRIORITY" else None,
+    )
+    router = api.build_router()
+    assert any(p.label == "WebSocket" for p in router._providers.values())

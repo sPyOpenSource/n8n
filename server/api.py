@@ -14,6 +14,7 @@ from copilot.providers.openrouter_provider import OpenRouterProvider
 from copilot.providers.google_provider import GoogleProvider
 from copilot.providers.nvidia_provider import NvidiaProvider
 from copilot.providers.opencode_zen_provider import OpencodeZenProvider
+from copilot.providers.websocket_provider import WebSocketProvider
 
 from .config import config
 from .openai_format import new_id, sse_event, stream_chunk
@@ -38,6 +39,7 @@ def build_router() -> Router:
         "google": lambda: GoogleProvider(),
         "nvidia": lambda: NvidiaProvider(),
         "opencode_zen": lambda: OpencodeZenProvider(),
+        "websocket": lambda: WebSocketProvider(),
     }
 
     providers = []

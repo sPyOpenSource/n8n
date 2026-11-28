@@ -25,6 +25,7 @@ You sign in once in a browser with your Microsoft **or Google** account; your se
 - [Run with Docker (optional)](#run-with-docker-optional)
 - [Usage 1: In Python (no server)](#usage-1-in-python-no-server)
 - [Usage 2: As an OpenAI-compatible server](#usage-2-as-an-openai-compatible-server)
+- [WebSocket provider (push/pull)](#websocket-provider-pushpull)
 - [Command line](#command-line)
 - [Concurrency & stress test](#concurrency--stress-test)
 - [Rate limiting](#rate-limiting)
@@ -188,6 +189,27 @@ curl http://localhost:8000/v1/chat/completions \
 > Change the address with env vars: `HOST=0.0.0.0 PORT=8080 python app.py`, or run `uvicorn server.api:app --host 0.0.0.0 --port 8080`.
 
 👉 More: [examples/04_server_http.py](examples/04_server_http.py), [05_server_stream.py](examples/05_server_stream.py), [06_server_openai_sdk.py](examples/06_server_openai_sdk.py)
+
+---
+
+## WebSocket provider (push/pull)
+
+The local server can route chat requests to an external server over a single persistent WebSocket connection. Set:
+
+| Env var | Default | Meaning |
+| --- | --- | --- |
+| `WEBSOCKET_URL` | empty | `ws://` or `wss://` endpoint; empty disables the provider |
+| `WEBSOCKET_API_KEY` | empty | Optional Bearer token sent on connect |
+| `WEBSOCKET_MODELS` | `copilot` | Comma-separated model IDs |
+| `WEBSOCKET_TIMEOUT` | `60` | Connect/receive timeout in seconds |
+
+Enable it with `PROVIDER_PRIORITY=websocket,...` and a `websocket` entry in `config/models.json`. `POST /v1/chat/completions` then works unchanged, including `"stream": true`.
+
+All frames are JSON and carry a request `id`, so concurrent calls share one socket:
+
+- Client → server: `{"id": "...", "type": "chat"|"stream", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": false}}`. Cancellation: `{"id": "...", "type": "cancel"}`.
+- Server → client: `{"id": "...", "type": "result", "data": <chat.completion>}` for `chat`; `{"id": "...", "type": "chunk", "data": <chat.completion.chunk>}` frames followed by `{"id": "...", "type": "done"}` for `stream`.
+- Errors: `{"id": "...", "type": "error", "error": {"message": "...", "type": "...", "code": "..."}}`. Rate-limit codes trigger router failover.
 
 ---
 
