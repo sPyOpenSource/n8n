@@ -20,6 +20,9 @@ Code is split by concern:
 """
 
 import os
+import logging
+
+logging.basicConfig(level=logging.INFO, format="%(name)s: %(message)s")
 
 from .api import app as _api
 
