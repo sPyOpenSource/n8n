@@ -7,6 +7,7 @@ import threading
 import pytest
 import websocket
 
+# Import server first: copilot.providers -> server.config would otherwise be circular.
 from server.router import Router
 from copilot.driver import ResourceExhausted
 from copilot.providers import websocket_provider as wsp
@@ -292,3 +293,34 @@ def test_reconnect_after_reader_failure(ws_env, provider):
     ws_env["handler"] = lambda fake, frame: fake.inbound.put(json.dumps(result_frame(frame)))
     assert provider.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
     assert len(ws_env["created"]) == 2
+
+
+def test_malformed_frame_is_ignored(ws_env, provider):
+    def handler(fake, frame):
+        fake.inbound.put("not json")
+        fake.inbound.put(json.dumps(result_frame(frame)))
+
+    ws_env["handler"] = handler
+    assert provider.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
+
+
+def test_chat_after_close_does_not_reconnect(ws_env):
+    p = wsp.WebSocketProvider()
+    p.close()
+    with pytest.raises(wsp.ProviderError, match="closed"):
+        p.chat(_MESSAGES)
+    assert ws_env["created"] == []
+
+
+def test_cancel_after_close_does_not_reconnect(ws_env):
+    def handler(fake, frame):
+        if frame["type"] == "stream":
+            fake.inbound.put(json.dumps(chunk_frame(frame, "partial")))
+
+    ws_env["handler"] = handler
+    p = wsp.WebSocketProvider()
+    gen = p.stream(_MESSAGES)
+    assert sse_payload(next(gen))["choices"][0]["delta"]["content"] == "partial"
+    p.close()
+    gen.close()
+    assert len(ws_env["created"]) == 1

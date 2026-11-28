@@ -46,9 +46,10 @@ class WebSocketProvider(AbstractProvider):
         self._pending: dict[str, queue.Queue] = {}
         self._write_lock = threading.Lock()
         self._state_lock = threading.Lock()
+        self._closed = False
 
     def is_available(self) -> bool:
-        return bool(self._url)
+        return bool(self._url) and not self._closed
 
     def list_models(self) -> list[dict]:
         return [
@@ -58,6 +59,8 @@ class WebSocketProvider(AbstractProvider):
 
     def _connect(self):
         with self._state_lock:
+            if self._closed:
+                raise ProviderError("WebSocket provider is closed")
             if self._ws is not None:
                 return self._ws
             if not self.is_available():
@@ -65,10 +68,19 @@ class WebSocketProvider(AbstractProvider):
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
             headers = [f"Authorization: Bearer {self._api_key}"] if self._api_key else None
-            try:
-                ws = websocket.create_connection(self._url, header=headers, timeout=self._timeout)
-            except Exception as exc:
-                raise ProviderError(f"WebSocket connection failed: {exc}") from exc
+        try:
+            ws = websocket.create_connection(self._url, header=headers, timeout=self._timeout)
+        except Exception as exc:
+            raise ProviderError(f"WebSocket connection failed: {exc}") from exc
+        with self._state_lock:
+            if self._closed or self._ws is not None:
+                try:
+                    ws.close()
+                except Exception:
+                    pass
+                if self._closed:
+                    raise ProviderError("WebSocket provider is closed")
+                return self._ws
             self._ws = ws
             self._reader = threading.Thread(
                 target=self._read_loop, args=(ws,), name="ws-provider-reader", daemon=True
@@ -120,14 +132,21 @@ class WebSocketProvider(AbstractProvider):
         except Exception:
             pass
 
-    def _send(self, frame: dict):
-        ws = self._connect()
+    def _send(self, frame: dict, *, connect: bool = True):
+        if connect:
+            ws = self._connect()
+        else:
+            with self._state_lock:
+                ws = self._ws
+            if ws is None:
+                return
         try:
             with self._write_lock:
                 ws.send(json.dumps(frame))
         except Exception as exc:
             self._drop_connection(ws, f"WebSocket send failed: {exc}")
-            raise ProviderError(f"WebSocket send failed: {exc}") from exc
+            if connect:
+                raise ProviderError(f"WebSocket send failed: {exc}") from exc
 
     def _start(self, frame_type: str, request: dict, conversation_id):
         request_id = uuid.uuid4().hex
@@ -153,7 +172,7 @@ class WebSocketProvider(AbstractProvider):
 
     def _cancel(self, request_id: str):
         try:
-            self._send({"id": request_id, "type": "cancel"})
+            self._send({"id": request_id, "type": "cancel"}, connect=False)
         except ProviderError:
             pass
 
@@ -249,6 +268,8 @@ class WebSocketProvider(AbstractProvider):
                 self._cancel(request_id)
 
     def close(self):
+        with self._state_lock:
+            self._closed = True
         ws = self._ws
         if ws is not None:
             self._drop_connection(ws, "WebSocket provider closed")
