@@ -151,8 +151,11 @@ class Router:
     @staticmethod
     def _format_hybrid_results(results: list) -> str:
         """Format hybrid search results as plain text for an assistant reply."""
+        results = results or []
+        if not results:
+            return "Hybrid search: no results found."
         lines = ["Hybrid search results:"]
-        for index, result in enumerate(results or [], start=1):
+        for index, result in enumerate(results, start=1):
             if isinstance(result, dict):
                 title = result.get("title", "")
                 url = result.get("url", "")
