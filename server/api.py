@@ -3,7 +3,7 @@
 import logging
 import json
 
-from fastapi import FastAPI, Body
+from fastapi import FastAPI, Body, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
 
 from copilot.driver import ClearanceRequired
@@ -222,6 +222,481 @@ def chat_completions(req: ChatCompletionRequest):
             content={"error": {"message": str(exc), "type": "upstream_error"}},
         )
     return result
+
+
+@app.websocket("/v1/chat/completions")
+async def websocket_chat(websocket: WebSocket):
+    """WebSocket endpoint for chat completions using the push/pull protocol.
+
+    Client → server frames:
+        {"id": "<uuid>", "type": "chat"|"stream", "conversation_id": null|str,
+         "request": {"model": "...", "messages": [...], "tools": null,
+                     "tool_choice": null, "stream": bool}}
+        {"id": "<uuid>", "type": "cancel"}
+
+    Server → client frames (all carry the request id):
+        {"id": "...", "type": "result", "data": <chat.completion>}
+        {"id": "...", "type": "chunk", "data": <chat.completion.chunk>}
+        {"id": "...", "type": "done"}
+        {"id": "...", "type": "error", "error": {"message": "...", "type": "...", "code": "..."}}
+    """
+    import asyncio
+
+    await websocket.accept()
+    loop = asyncio.get_event_loop()
+
+    def _run_chat(messages, tools, tool_choice, conversation_id):
+        return router.chat(
+            messages,
+            tools=tools,
+            tool_choice=tool_choice,
+            conversation_id=conversation_id,
+        )
+
+    def _run_stream(messages, tools, tool_choice, conversation_id):
+        return list(router.stream(
+            messages,
+            tools=tools,
+            tool_choice=tool_choice,
+            conversation_id=conversation_id,
+        ))
+
+    try:
+        while True:
+            raw = await websocket.receive_text()
+            try:
+                frame = json.loads(raw)
+            except json.JSONDecodeError:
+                await websocket.send_text(json.dumps({
+                    "id": None,
+                    "type": "error",
+                    "error": {"message": "Invalid JSON", "type": "invalid_request"},
+                }))
+                continue
+
+            request_id = frame.get("id")
+            frame_type = frame.get("type")
+            conversation_id = frame.get("conversation_id")
+            request = frame.get("request", {}) or {}
+
+            if frame_type == "cancel":
+                # Best-effort cancel: the transport layer handles cancellation
+                # when the client closes the WebSocket. No server-side state
+                # to clean up for a single-request socket.
+                continue
+
+            if frame_type not in ("chat", "stream"):
+                await websocket.send_text(json.dumps({
+                    "id": request_id,
+                    "type": "error",
+                    "error": {
+                        "message": f"Unknown frame type: {frame_type!r}",
+                        "type": "invalid_request",
+                    },
+                }))
+                continue
+
+            messages = request.get("messages", [])
+            tools = request.get("tools")
+            tool_choice = request.get("tool_choice")
+
+            try:
+                if frame_type == "chat":
+                    result = await loop.run_in_executor(
+                        None, _run_chat, messages, tools, tool_choice, conversation_id
+                    )
+                    await websocket.send_text(json.dumps({
+                        "id": request_id,
+                        "type": "result",
+                        "data": result,
+                    }))
+                else:  # stream
+                    sse_lines = await loop.run_in_executor(
+                        None, _run_stream, messages, tools, tool_choice, conversation_id
+                    )
+                    for line in sse_lines:
+                        line = line.strip()
+                        if not line or not line.startswith("data: "):
+                            continue
+                        data_str = line[6:]
+                        if data_str == "[DONE]":
+                            await websocket.send_text(json.dumps({
+                                "id": request_id,
+                                "type": "done",
+                            }))
+                            break
+                        try:
+                            chunk = json.loads(data_str)
+                        except json.JSONDecodeError:
+                            continue
+                        await websocket.send_text(json.dumps({
+                            "id": request_id,
+                            "type": "chunk",
+                            "data": chunk,
+                        }))
+            except Exception as exc:
+                log.warning("WebSocket chat error: %s", exc)
+                await websocket.send_text(json.dumps({
+                    "id": request_id,
+                    "type": "error",
+                    "error": {"message": str(exc), "type": "upstream_error"},
+                }))
+    except WebSocketDisconnect:
+        pass
+
+
+@app.get("/chat", response_class=HTMLResponse)
+def chat_ui():
+    """Serve the WebSocket chat web interface."""
+    return """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copilot WebSocket Chat</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: #1e293b;
+            border-bottom: 1px solid #334155;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        h1 { font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; }
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+        }
+        .status-indicator {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ef4444;
+        }
+        .status-indicator.connected { background: #22c55e; }
+        .status-indicator.connecting { background: #eab308; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+        main {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .message {
+            max-width: 70%;
+            padding: 0.75rem 1rem;
+            border-radius: 0.75rem;
+            line-height: 1.5;
+            font-size: 0.95rem;
+            animation: fadeIn 0.2s ease;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+        .message.user {
+            align-self: flex-end;
+            background: #3b82f6;
+            color: white;
+            border-bottom-right-radius: 0.25rem;
+        }
+        .message.assistant {
+            align-self: flex-start;
+            background: #334155;
+            color: #f1f5f9;
+            border-bottom-left-radius: 0.25rem;
+        }
+        .message.error {
+            align-self: flex-start;
+            background: #7f1d1d;
+            color: #fecaca;
+        }
+        .message.system {
+            align-self: center;
+            background: transparent;
+            color: #64748b;
+            font-size: 0.8rem;
+            padding: 0.5rem;
+            max-width: 100%;
+            text-align: center;
+        }
+        .streaming::after {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: currentColor;
+            border-radius: 50%;
+            margin-left: 4px;
+            animation: blink 0.8s infinite;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+        .empty-state {
+            align-self: center;
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+        footer {
+            background: #1e293b;
+            border-top: 1px solid #334155;
+            padding: 1rem 1.5rem;
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+        #input {
+            flex: 1;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 0.5rem;
+            color: #f8fafc;
+            padding: 0.625rem 0.875rem;
+            font-size: 0.95rem;
+            resize: none;
+            font-family: inherit;
+        }
+        #input:focus { outline: none; border-color: #3b82f6; }
+        button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.625rem 1.25rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        button:hover { background: #2563eb; }
+        button:disabled { background: #475569; cursor: not-allowed; }
+        .conversation-id {
+            font-size: 0.75rem;
+            color: #64748b;
+            font-family: monospace;
+            margin-top: 0.25rem;
+        }
+        .typing {
+            font-style: italic;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Copilot WebSocket Chat</h1>
+        <div class="status" id="status">
+            <span class="status-indicator connecting" id="statusDot"></span>
+            <span id="statusText">Connecting...</span>
+        </div>
+    </header>
+    <main id="messages">
+        <div class="message system empty-state">Start a conversation by typing a message below.</div>
+    </main>
+    <footer>
+        <textarea id="input" rows="1" placeholder="Type a message..." oninput="this.style.height = 'auto'; this.style.height = this.scrollHeight + 'px';"></textarea>
+        <button id="sendBtn">Send</button>
+    </footer>
+    <script>
+        (function() {
+            const messagesEl = document.getElementById('messages');
+            const inputEl = document.getElementById('input');
+            const sendBtn = document.getElementById('sendBtn');
+            const statusDot = document.getElementById('statusDot');
+            const statusText = document.getElementById('statusText');
+
+            let ws = null;
+            let conversationId = null;
+            let currentAssistantMsg = null;
+            let currentAssistantContent = '';
+            let pendingRequests = new Map();
+
+            function wsUrl() {
+                const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+                const host = window.location.host;
+                return protocol + '//' + host + '/v1/chat/completions';
+            }
+
+            function connect() {
+                setStatus('connecting', 'Connecting...');
+                ws = new WebSocket(wsUrl());
+                ws.onopen = () => {
+                    setStatus('connected', 'Connected');
+                    // Clear empty state
+                    const empty = messagesEl.querySelector('.empty-state');
+                    if (empty) empty.remove();
+                };
+                ws.onclose = () => {
+                    setStatus(undefined, 'Disconnected');
+                    ws = null;
+                    // Reconnect after 2 seconds
+                    setTimeout(connect, 2000);
+                };
+                ws.onerror = () => {
+                    setStatus(undefined, 'Connection error');
+                };
+                ws.onmessage = (event) => {
+                    try {
+                        const frame = JSON.parse(event.data);
+                        handleFrame(frame);
+                    } catch (e) {
+                        console.error('Invalid frame:', e);
+                    }
+                };
+            }
+
+            function setStatus(kind, text) {
+                statusText.textContent = text;
+                if (kind === 'connected') {
+                    statusDot.className = 'status-indicator connected';
+                } else if (kind === 'connecting') {
+                    statusDot.className = 'status-indicator connecting';
+                } else {
+                    statusDot.className = 'status-indicator';
+                }
+            }
+
+            function escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            function addUserMessage(text) {
+                const div = document.createElement('div');
+                div.className = 'message user';
+                div.textContent = text;
+                messagesEl.appendChild(div);
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+            }
+
+            function startAssistantMessage() {
+                currentAssistantMsg = document.createElement('div');
+                currentAssistantMsg.className = 'message assistant streaming';
+                currentAssistantContent = '';
+                messagesEl.appendChild(currentAssistantMsg);
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+            }
+
+            function appendAssistantText(text) {
+                if (!currentAssistantMsg) {
+                    startAssistantMessage();
+                }
+                currentAssistantContent += text;
+                currentAssistantMsg.textContent = currentAssistantContent;
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+            }
+
+            function finishAssistantMessage(id) {
+                if (currentAssistantMsg) {
+                    currentAssistantMsg.className = currentAssistantMsg.className.replace(' streaming', '');
+                    if (id) {
+                        const cidDiv = document.createElement('div');
+                        cidDiv.className = 'conversation-id';
+                        cidDiv.textContent = id;
+                        currentAssistantMsg.appendChild(cidDiv);
+                    }
+                    currentAssistantMsg = null;
+                    currentAssistantContent = '';
+                }
+            }
+
+            function showError(message) {
+                const div = document.createElement('div');
+                div.className = 'message error';
+                div.textContent = 'Error: ' + escapeHtml(message);
+                messagesEl.appendChild(div);
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+            }
+
+            function handleFrame(frame) {
+                const id = frame.id;
+                const type = frame.type;
+
+                if (type === 'result') {
+                    if (pendingRequests.has(id)) {
+                        pendingRequests.delete(id);
+                    }
+                    if (frame.data && frame.data.choices && frame.data.choices[0]) {
+                        const content = frame.data.choices[0].message?.content || '';
+                        appendAssistantText(content);
+                    }
+                    if (frame.conversation_id) {
+                        conversationId = frame.conversation_id;
+                    }
+                    finishAssistantMessage(frame.conversation_id);
+                } else if (type === 'chunk') {
+                    if (frame.data && frame.data.choices && frame.data.choices[0]) {
+                        const delta = frame.data.choices[0].delta || {};
+                        if (delta.content) {
+                            appendAssistantText(delta.content);
+                        }
+                    }
+                } else if (type === 'done') {
+                    finishAssistantMessage(conversationId);
+                } else if (type === 'error') {
+                    finishAssistantMessage();
+                    showError(frame.error?.message || 'Unknown error');
+                    if (pendingRequests.has(id)) {
+                        pendingRequests.delete(id);
+                    }
+                }
+            }
+
+            function sendMessage() {
+                const text = inputEl.value.trim();
+                if (!text || !ws || ws.readyState !== WebSocket.OPEN) return;
+
+                inputEl.value = '';
+                inputEl.style.height = 'auto';
+                sendBtn.disabled = true;
+
+                addUserMessage(text);
+
+                const requestId = crypto.randomUUID?.() || Math.random().toString(36).substr(2, 9);
+                const frame = {
+                    id: requestId,
+                    type: 'stream',
+                    conversation_id: conversationId,
+                    request: {
+                        model: 'copilot',
+                        messages: [{ role: 'user', content: text }],
+                        tools: null,
+                        tool_choice: null,
+                        stream: true,
+                    },
+                };
+                pendingRequests.set(requestId, true);
+                ws.send(JSON.stringify(frame));
+            }
+
+            sendBtn.addEventListener('click', sendMessage);
+
+            inputEl.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    sendMessage();
+                }
+            });
+
+            connect();
+        })();
+    </script>
+</body>
+</html>
+"""
 
 
 @app.get("/version")
