@@ -33,6 +33,9 @@ class ConfigManager:
             "COMPRESS_RELEVANCE_THRESHOLD": 0.1,
             "COMPRESS_MIN_KEEP": 5,
             "COMPRESS_DEDUP_THRESHOLD": 0.9,
+            "HYBRID_SEARCH_ENABLED": False,
+            "HYBRID_SEARCH_BACKEND": "sqlite",
+            "HYBRID_SEARCH_DB_PATH": "search.db",
         }
         
         # Initial load

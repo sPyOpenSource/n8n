@@ -134,17 +134,19 @@ class Router:
         return ""
 
     def _run_hybrid_search_sync(self, query: str) -> list:
-        """Run the async ``hybrid_search.search()`` from this sync context."""
+        """Run the async ``hybrid_search.search()`` from this sync context.
+
+        Uses ``asyncio.run`` which creates a fresh event loop on the current
+        thread. This is safe from both plain sync threads and executor threads
+        (the only contexts where :meth:`chat` / :meth:`stream` are invoked) and
+        avoids the deadlock that ``run_coroutine_threadsafe(...).result()``
+        would cause if called from within a running event loop on the same
+        thread.
+        """
         if self._hybrid_search is None:
             return []
         coro = self._hybrid_search.search(query)
-        try:
-            loop = asyncio.get_running_loop()
-        except RuntimeError:
-            # No running loop: typical sync context -> asyncio.run is safe.
-            return asyncio.run(coro)
-        # A loop is already running (e.g. async caller): schedule on it.
-        return asyncio.run_coroutine_threadsafe(coro, loop).result()
+        return asyncio.run(coro)
 
     @staticmethod
     def _format_hybrid_results(results: list) -> str:
@@ -178,6 +180,8 @@ class Router:
 
         try:
             query = self._extract_user_query(messages)
+            if not query:
+                return self._503_stub("no user message to search for")
             results = self._run_hybrid_search_sync(query)
             text = self._format_hybrid_results(results)
             return completion_response(
@@ -197,6 +201,11 @@ class Router:
 
         try:
             query = self._extract_user_query(messages)
+            if not query:
+                yield from self._error_sse(
+                    "hybrid-search", "error: no user message to search for"
+                )
+                return
             results = self._run_hybrid_search_sync(query)
             text = self._format_hybrid_results(results)
             cid = new_id()
@@ -206,6 +215,7 @@ class Router:
         except Exception as exc:  # noqa: BLE001 - never crash on a fallback path
             log.warning("Hybrid search stream fallback failed: %s", exc)
             yield from self._error_sse("hybrid-search", f"error: hybrid search unavailable: {exc}")
+            yield "data: [DONE]\n\n"
 
     def chat(
         self,

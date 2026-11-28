@@ -2,6 +2,7 @@
 
 import logging
 import json
+import asyncio
 
 from fastapi import FastAPI, Body, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
@@ -23,6 +24,11 @@ from .ratelimit import TokenBucket
 from .router import Router
 from .schemas import ChatCompletionRequest
 from .token_tracker import TokenTracker
+
+try:
+    from hybrid_search import create_hybrid_search
+except ImportError:
+    create_hybrid_search = None
 
 app = FastAPI(title="Copilot OpenAI-compatible API", version="1.0.0")
 
@@ -77,8 +83,29 @@ def build_router() -> Router:
             log.info("WebSocket transport: not available (skipping)")
             websocket_transport = None
 
+    # Hybrid search fallback (used when all providers are unavailable).
+    hybrid_search = None
+    if create_hybrid_search is not None and config.get("HYBRID_SEARCH_ENABLED"):
+        try:
+            hybrid_search = asyncio.run(
+                create_hybrid_search(
+                    backend=config.get("HYBRID_SEARCH_BACKEND"),
+                    db_path=config.get("HYBRID_SEARCH_DB_PATH"),
+                )
+            )
+            log.info(
+                "Hybrid search fallback: available (backend=%s)",
+                config.get("HYBRID_SEARCH_BACKEND"),
+            )
+        except Exception as exc:
+            log.warning("Hybrid search failed to initialize: %s; skipping", exc)
+            hybrid_search = None
+
     return Router.from_priority_list(
-        providers, token_tracker=token_tracker, websocket_transport=websocket_transport
+        providers,
+        token_tracker=token_tracker,
+        websocket_transport=websocket_transport,
+        hybrid_search=hybrid_search,
     )
 
 
