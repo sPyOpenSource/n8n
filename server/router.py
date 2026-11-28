@@ -1,5 +1,6 @@
 """Router — dispatches requests across a provider pool with failover."""
 
+import asyncio
 import json as _json
 import logging
 import time as _time
@@ -69,6 +70,7 @@ class Router:
         health_watcher: HealthWatcher,
         token_tracker: Any = None,
         websocket_transport: Any = None,
+        hybrid_search: Any = None,
     ):
         self._providers = providers
         self._score_keeper = score_keeper
@@ -76,6 +78,7 @@ class Router:
         self._health_watcher = health_watcher
         self._token_tracker = token_tracker
         self._websocket_transport = websocket_transport
+        self._hybrid_search = hybrid_search
 
     @classmethod
     def from_priority_list(
@@ -83,6 +86,7 @@ class Router:
         providers: list[AbstractProvider],
         token_tracker: Any = None,
         websocket_transport: Any = None,
+        hybrid_search: Any = None,
     ) -> "Router":
         """Build a legacy-style router from a simple provider list.
 
@@ -102,6 +106,7 @@ class Router:
             health_watcher=hw,
             token_tracker=token_tracker,
             websocket_transport=websocket_transport,
+            hybrid_search=hybrid_search,
         )
 
     def _available_candidates(self, exclude: set[str]) -> dict[str, AbstractProvider]:
@@ -119,6 +124,88 @@ class Router:
         if self._websocket_transport is not None and self._websocket_transport.is_available():
             models.extend(self._websocket_transport.list_models())
         return models
+
+    def _extract_user_query(self, messages: list[dict[str, Any]]) -> str:
+        """Return the content of the last user message, or ``""`` if none."""
+        for message in reversed(messages or []):
+            if isinstance(message, dict) and message.get("role") == "user":
+                content = message.get("content") or ""
+                return content if isinstance(content, str) else str(content)
+        return ""
+
+    def _run_hybrid_search_sync(self, query: str) -> list:
+        """Run the async ``hybrid_search.search()`` from this sync context."""
+        if self._hybrid_search is None:
+            return []
+        coro = self._hybrid_search.search(query)
+        try:
+            loop = asyncio.get_running_loop()
+        except RuntimeError:
+            # No running loop: typical sync context -> asyncio.run is safe.
+            return asyncio.run(coro)
+        # A loop is already running (e.g. async caller): schedule on it.
+        return asyncio.run_coroutine_threadsafe(coro, loop).result()
+
+    @staticmethod
+    def _format_hybrid_results(results: list) -> str:
+        """Format hybrid search results as plain text for an assistant reply."""
+        lines = ["Hybrid search results:"]
+        for index, result in enumerate(results or [], start=1):
+            if isinstance(result, dict):
+                title = result.get("title", "")
+                url = result.get("url", "")
+                snippet = result.get("snippet", "")
+                source = result.get("source", "web")
+            else:
+                title = getattr(result, "title", "")
+                url = getattr(result, "url", "")
+                snippet = getattr(result, "snippet", "")
+                source = getattr(result, "source", "web")
+            lines.append(f"{index}. [{source}] {title}")
+            if url:
+                lines.append(f"   URL: {url}")
+            if snippet:
+                lines.append(f"   Snippet: {snippet}")
+        return "\n".join(lines)
+
+    def _hybrid_search_chat(
+        self,
+        messages: list[dict[str, Any]],
+        conversation_id: str | None = None,
+    ) -> dict:
+        """Build a chat completion from hybrid search results (all-provider outage fallback)."""
+        from .openai_format import completion_response
+
+        try:
+            query = self._extract_user_query(messages)
+            results = self._run_hybrid_search_sync(query)
+            text = self._format_hybrid_results(results)
+            return completion_response(
+                text, model="hybrid-search", conversation_id=conversation_id
+            )
+        except Exception as exc:  # noqa: BLE001 - never crash on a fallback path
+            log.warning("Hybrid search chat fallback failed: %s", exc)
+            return self._503_stub("hybrid search unavailable")
+
+    def _hybrid_search_stream(
+        self,
+        messages: list[dict[str, Any]],
+        conversation_id: str | None = None,
+    ):
+        """Yield SSE chunks with hybrid search results, then [DONE] (all-provider outage fallback)."""
+        from .openai_format import sse_event, stream_chunk, new_id
+
+        try:
+            query = self._extract_user_query(messages)
+            results = self._run_hybrid_search_sync(query)
+            text = self._format_hybrid_results(results)
+            cid = new_id()
+            created = int(_time.time())
+            yield sse_event(stream_chunk(cid, created, "hybrid-search", {"content": text}))
+            yield "data: [DONE]\n\n"
+        except Exception as exc:  # noqa: BLE001 - never crash on a fallback path
+            log.warning("Hybrid search stream fallback failed: %s", exc)
+            yield from self._error_sse("hybrid-search", f"error: hybrid search unavailable: {exc}")
 
     def chat(
         self,
@@ -142,11 +229,15 @@ class Router:
         while True:
             candidates = self._available_candidates(tried)
             if not candidates:
+                if self._hybrid_search is not None:
+                    return self._hybrid_search_chat(messages, conversation_id)
                 return self._503_stub("all providers unavailable")
 
             signals = {name: self._score_keeper.scores(name) for name in candidates}
             chosen = self._selector.select(signals, exclude=tried)
             if chosen is None:
+                if self._hybrid_search is not None:
+                    return self._hybrid_search_chat(messages, conversation_id)
                 return self._503_stub("all providers unavailable")
 
             provider = self._providers[chosen]
@@ -199,13 +290,19 @@ class Router:
         while True:
             candidates = self._available_candidates(tried)
             if not candidates:
-                yield from self._error_sse("copilot", "error: all providers unavailable")
+                if self._hybrid_search is not None:
+                    yield from self._hybrid_search_stream(messages, conversation_id)
+                else:
+                    yield from self._error_sse("copilot", "error: all providers unavailable")
                 return
 
             signals = {name: self._score_keeper.scores(name) for name in candidates}
             chosen = self._selector.select(signals, exclude=tried)
             if chosen is None:
-                yield from self._error_sse("copilot", "error: all providers unavailable")
+                if self._hybrid_search is not None:
+                    yield from self._hybrid_search_stream(messages, conversation_id)
+                else:
+                    yield from self._error_sse("copilot", "error: all providers unavailable")
                 return
 
             provider = self._providers[chosen]
