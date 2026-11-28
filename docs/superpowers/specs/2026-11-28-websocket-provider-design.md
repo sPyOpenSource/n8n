@@ -1,25 +1,25 @@
-# Design Spec: WebSocket Provider (Persistent Push/Pull)
+# Design Spec: WebSocket Transport (Router-Level Push/Pull)
 
 Date: 2026-11-28
 Status: Approved
 
 ## Goal
 
-Add a generic WebSocket-backed provider that connects to an external server over one persistent, bidirectional connection. The existing OpenAI-compatible `POST /v1/chat/completions` endpoint must serve requests through this provider (individually or in a failover chain) without changing its public API.
+Add a WebSocket transport that the router owns as its connection to an external server. All `POST /v1/chat/completions` requests flow through the persistent WebSocket connection, with the provider pool as fallback on transport failure. The public HTTP API is unchanged.
 
 ## Scope
 
-- **Target:** a new provider in `copilot/providers/`, registered in the server router.
-- **Architecture:** persistent duplex socket; client pushes requests with unique IDs, server pushes responses with the same IDs; concurrent requests are correlated by ID.
-- **Constraints:** no change to HTTP routes, schemas, or other providers; no live external server needed for tests.
+- **Target:** a new transport in `copilot/providers/websocket_transport.py`, owned by the router (not registered as a provider).
+- **Architecture:** persistent duplex socket; router pushes requests with unique IDs, server pushes responses with the same IDs; concurrent requests are correlated by ID.
+- **Constraints:** no change to HTTP routes, schemas, or other providers; the transport is not a provider in the pool; no live external server needed for tests.
 
 ## Architecture
 
-### Provider
+### Transport
 
-`copilot/providers/websocket_provider.py` defines `WebSocketProvider(AbstractProvider)`:
+`copilot/providers/websocket_transport.py` defines `WebSocketTransport`:
 
-- `label = "WebSocket"`, `default_model = "copilot"`, `supports_stream = True`, `needs_auth = False`.
+- NOT an `AbstractProvider`. Standalone class with `label = "WebSocket"`, `default_model = "copilot"`, `needs_auth = False`.
 - Implements `is_available()`, `list_models()`, `chat()`, `stream()`, and `close()`.
 - Uses the synchronous `websocket-client` library (`websocket.create_connection`), matching the existing synchronous provider interface.
 
@@ -31,17 +31,17 @@ Add a generic WebSocket-backed provider that connects to an external server over
 - Malformed JSON frames are logged and ignored; they do not tear down the connection. On transport-level read failure, connection loss, or reader-thread exit: fail every pending request with `ProviderError`, clear the map, drop the connection. The next call reconnects from scratch.
 - `close()` sends a close handshake, stops the reader thread, fails pending requests, and clears the connection. It is used by tests and can be called on shutdown; no process-level hook is required for v1.
 
-### Request flow
+### Request flow (router → transport)
 
-1. Caller invokes `chat()` or `stream()` with OpenAI messages, tools, tool choice, and optional conversation ID.
-2. Provider generates a UUID request ID, registers a `queue.Queue` under that ID, then pushes one request frame.
+1. `Router.chat()`/`Router.stream()` checks if `websocket_transport` is available. If so, routes through the transport; otherwise falls back to the provider pool.
+2. Transport generates a UUID request ID, registers a `queue.Queue` under that ID, then pushes one request frame.
 3. `chat()` waits for exactly one `result` or `error` frame with its ID, returns the completion dict, and unregisters the queue.
 4. `stream()` yields one SSE event (`data: {...}\n\n`, via `server.openai_format.sse_event`) per `chunk` frame, then `data: [DONE]\n\n` on the `done` frame. It unregisters its queue in a `finally` block; early consumer exit sends a `cancel` frame so the external server can stop producing.
 5. Any unmatched IDs, malformed frames, or frames of unexpected type are ignored by the reader, while errors with a known ID are surfaced only to that request.
 
 ### Wire protocol
 
-Outbound frames (client → external server):
+Outbound frames (router → external server):
 
 ```json
 {"id": "<uuid>", "type": "chat", "conversation_id": null,
@@ -51,7 +51,7 @@ Outbound frames (client → external server):
 
 `stream` requests use `"type": "stream"` and `"stream": true`. Cancellation is `{"id": "<uuid>", "type": "cancel"}`.
 
-Inbound frames (external server → client), all carrying the request `id`:
+Inbound frames (external server → router), all carrying the request `id`:
 
 | Frame | Meaning |
 |-------|---------|
@@ -64,20 +64,19 @@ Inbound frames (external server → client), all carrying the request `id`:
 
 - Server error frames raise `ProviderError`; error type/code containing `rate_limit`/`429` raises `ResourceExhausted`.
 - Connection failures, timeouts, malformed replies, and lost connections raise `ProviderError`.
-- Both are exceptions the router already catches, so failover to other providers continues to work unchanged.
-- Streaming errors that occur after chunks have been yielded are emitted as an SSE chunk with `finish_reason: "error"` and then `[DONE]`, matching existing provider behaviour.
+- When the transport fails, the router falls back to the provider pool. When both fail, the router returns its normal 503 stub / SSE error.
 
 ## Configuration
 
 | Key | Default | Type | Meaning |
 |-----|---------|------|---------|
 | `WEBSOCKET_URL` | `""` | str | `ws://` or `wss://` endpoint; empty means unavailable |
-| `WEBSOCKET_MODELS` | `copilot` | str | Comma-separated model IDs exposed by the provider |
+| `WEBSOCKET_MODELS` | `copilot` | str | Comma-separated model IDs exposed by the transport |
 | `WEBSOCKET_TIMEOUT` | `60` | int | Connection/receive timeout in seconds |
 
-Values are read from `os.environ` first with `config.get()` fallback, matching other providers; `WEBSOCKET_TIMEOUT` is converted to `float` at read time because env values are strings. Only `ws://` and `wss://` schemes are accepted. The provider is skipped by `build_router()` when no URL is configured.
+Values are read from `os.environ` first with `config.get()` fallback; `WEBSOCKET_TIMEOUT` is converted to `float` at read time because env values are strings. Only `ws://` and `wss://` schemes are accepted. The transport is skipped by `build_router()` when no URL is configured.
 
-To enable: add `websocket` to `PROVIDER_PRIORITY` and add a `websocket` entry to `config/models.json` for model mapping.
+To enable: set `WEBSOCKET_URL` (env or config). No `PROVIDER_PRIORITY` change and no `config/models.json` entry needed — the transport is not a provider.
 
 ## Integration
 
@@ -85,26 +84,29 @@ To enable: add `websocket` to `PROVIDER_PRIORITY` and add a `websocket` entry to
 
 | File | Purpose |
 |------|---------|
-| `copilot/providers/websocket_provider.py` | Provider, connection manager, reader thread, protocol handling |
-| `tests/test_websocket_provider.py` | Unit tests with an injected fake connection |
+| `copilot/providers/websocket_transport.py` | Transport, connection manager, reader thread, protocol handling |
+| `tests/test_websocket_transport.py` | Unit tests with an injected fake connection |
+| `examples/07_websocket_mock_server.py` | Mock external server speaking the push/pull protocol |
+| `examples/08_websocket_end_to_end.py` | End-to-end demo: mock server + router routing through transport |
 
 ### Files changed
 
 | File | Change |
 |------|--------|
-| `requirements.txt` | Add `websocket-client>=1.7` |
-| `server/config.py` | Add the four `WEBSOCKET_*` keys to `DEFAULTS` |
-| `server/api.py` | Register `websocket` in the provider registry |
-| `config/models.json` | Add provider entry for model mapping |
-| `README.md` | Document setup, env vars, and wire protocol |
+| `requirements.txt` | Add `websocket-client>=1.7`, `websockets>=12.0` (mock server) |
+| `server/config.py` | Add `WEBSOCKET_URL`, `WEBSOCKET_MODELS`, `WEBSOCKET_TIMEOUT` to `DEFAULTS` |
+| `server/router.py` | Accept `websocket_transport` param; route chat/stream through it when available |
+| `server/api.py` | Create `WebSocketTransport` when `WEBSOCKET_URL` configured; pass to router |
+| `config/models.json` | Removed `websocket` provider entry (no longer a provider) |
+| `README.md` | Document transport setup, env vars, and wire protocol |
 
 ### Files unchanged
 
-`server/router.py`, `server/schemas.py`, `server/openai_format.py`, HTTP routes, other providers, and `copilot/client.py`.
+`server/schemas.py`, `server/openai_format.py`, HTTP routes, other providers, `copilot/client.py`, `copilot/providers/websocket_provider.py` (deleted).
 
 ## Testing
 
-`tests/test_websocket_provider.py` patches `websocket.create_connection` with a fake in-memory peer exposing `send()`, `recv()`, and context-manager methods. Tests cover:
+`tests/test_websocket_transport.py` patches `websocket.create_connection` with a fake in-memory peer exposing `send()`, `recv()`, and context-manager methods. Tests cover:
 
 - Availability with and without `WEBSOCKET_URL`; model listing from `WEBSOCKET_MODELS`.
 - `chat()` returns the completion from a `result` frame.
@@ -113,11 +115,12 @@ To enable: add `websocket` to `PROVIDER_PRIORITY` and add a `websocket` entry to
 - Early stream exit sends a `cancel` frame and unregisters the queue.
 - Error frames map to `ProviderError`/`ResourceExhausted`; connection failures map to `ProviderError`.
 - Reader-thread failure fails pending requests and a later call reconnects.
+- Router routes chat/stream through transport when available; falls back to providers when transport is `None`.
 
-Verification: `python -m pytest tests/test_websocket_provider.py` plus the full existing suite to confirm no regressions.
+Verification: `python -m pytest tests/test_websocket_transport.py` plus the full existing suite to confirm no regressions.
 
 ## Trade-offs
 
-- **Pros:** one socket for all requests, low per-request overhead, natural push/pull streaming, request correlation supports concurrency, fits the existing router and endpoint unchanged.
+- **Pros:** one socket for all requests, low per-request overhead, natural push/pull streaming, request correlation supports concurrency, router fallback to providers on transport failure, HTTP API unchanged.
 - **Cons:** stateful connection and reader thread add lifecycle complexity; requires the external server to implement this specific JSON envelope protocol; cancellation is best-effort because it depends on the server honouring `cancel` frames.
-- **Deferred:** automatic reconnection retries within a single request, binary frames, authentication beyond a static Bearer token, explicit multi-socket pooling.
+- **Deferred:** automatic reconnection retries within a single request, binary frames, authentication beyond a static Bearer token, explicit multi-socket pooling, WebSocket server endpoint on the local API.

@@ -1,4 +1,10 @@
-"""WebSocket provider — persistent bidirectional push/pull protocol."""
+"""WebSocket transport — persistent bidirectional push/pull protocol.
+
+This is the router's transport, not an AbstractProvider. It owns one
+persistent WebSocket connection to an external server and carries chat/stream
+requests with UUID request-ID correlation so concurrent requests share the
+socket without mixing responses.
+"""
 
 import json
 import logging
@@ -14,12 +20,10 @@ import websocket
 from copilot.driver import ProviderError, ResourceExhausted
 from server.config import config
 
-from .base import AbstractProvider
-
 log = logging.getLogger(__name__)
 
 
-class WebSocketProvider(AbstractProvider):
+class WebSocketTransport:
     """Provider backed by one persistent WebSocket connection.
 
     Requests carry UUIDs. A reader thread dispatches pushed frames to the
@@ -28,14 +32,10 @@ class WebSocketProvider(AbstractProvider):
     """
 
     label = "WebSocket"
-    url = ""
-    working = True
-    supports_stream = True
     default_model = "copilot"
     needs_auth = False
 
     def __init__(self):
-        super().__init__()
         self._url = str(os.environ.get("WEBSOCKET_URL") or config.get("WEBSOCKET_URL") or "").strip()
         self._timeout = float(os.environ.get("WEBSOCKET_TIMEOUT") or config.get("WEBSOCKET_TIMEOUT") or 60)
         models = os.environ.get("WEBSOCKET_MODELS") or config.get("WEBSOCKET_MODELS") or "copilot"
@@ -47,7 +47,7 @@ class WebSocketProvider(AbstractProvider):
         self._state_lock = threading.Lock()
         self._closed = False
         log.debug(
-            "WebSocketProvider initialized: url=%s, models=%s, timeout=%s",
+            "WebSocketTransport initialized: url=%s, models=%s, timeout=%s",
             self._url,
             self._models,
             self._timeout,
@@ -65,7 +65,7 @@ class WebSocketProvider(AbstractProvider):
     def _connect(self):
         with self._state_lock:
             if self._closed:
-                raise ProviderError("WebSocket provider is closed")
+                raise ProviderError("WebSocket transport is closed")
             if self._ws is not None:
                 return self._ws
             if not self.is_available():
@@ -86,12 +86,12 @@ class WebSocketProvider(AbstractProvider):
                 except Exception:
                     pass
                 if self._closed:
-                    raise ProviderError("WebSocket provider is closed")
+                    raise ProviderError("WebSocket transport is closed")
                 log.debug("WebSocket connection superseded by an existing one; closing duplicate")
                 return self._ws
             self._ws = ws
             self._reader = threading.Thread(
-                target=self._read_loop, args=(ws,), name="ws-provider-reader", daemon=True
+                target=self._read_loop, args=(ws,), name="ws-transport-reader", daemon=True
             )
             self._reader.start()
             log.debug("WebSocket reader thread started")
@@ -303,9 +303,9 @@ class WebSocketProvider(AbstractProvider):
                 self._cancel(request_id)
 
     def close(self):
-        log.debug("WebSocket provider closing")
+        log.debug("WebSocket transport closing")
         with self._state_lock:
             self._closed = True
         ws = self._ws
         if ws is not None:
-            self._drop_connection(ws, "WebSocket provider closed")
+            self._drop_connection(ws, "WebSocket transport closed")

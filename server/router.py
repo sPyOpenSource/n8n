@@ -52,6 +52,11 @@ class Router:
     *Legacy.* When ``model_config`` is empty, falls back to a simple
     priority-ordered dispatch (like the old ``Router``). Create it with
     ``Router.from_priority_list(providers, token_tracker=...)``.
+
+    When ``websocket_transport`` is provided and available, chat and stream
+    requests are routed through the WebSocket transport instead of the
+    provider pool; the provider pool is used as a fallback when the
+    transport is unavailable or fails.
     """
 
     def __init__(
@@ -61,15 +66,22 @@ class Router:
         selector: ProviderSelector,
         health_watcher: HealthWatcher,
         token_tracker: Any = None,
+        websocket_transport: Any = None,
     ):
         self._providers = providers
         self._score_keeper = score_keeper
         self._selector = selector
         self._health_watcher = health_watcher
         self._token_tracker = token_tracker
+        self._websocket_transport = websocket_transport
 
     @classmethod
-    def from_priority_list(cls, providers: list[AbstractProvider], token_tracker: Any = None) -> "Router":
+    def from_priority_list(
+        cls,
+        providers: list[AbstractProvider],
+        token_tracker: Any = None,
+        websocket_transport: Any = None,
+    ) -> "Router":
         """Build a legacy-style router from a simple provider list.
 
         Internally creates empty scoring/health/select/config plumbing.
@@ -87,6 +99,7 @@ class Router:
             selector=sel,
             health_watcher=hw,
             token_tracker=token_tracker,
+            websocket_transport=websocket_transport,
         )
 
     def _available_candidates(self, exclude: set[str]) -> dict[str, AbstractProvider]:
@@ -100,7 +113,10 @@ class Router:
         return candidates
 
     def list_models(self) -> list[dict]:
-        return []
+        models = []
+        if self._websocket_transport is not None and self._websocket_transport.is_available():
+            models.extend(self._websocket_transport.list_models())
+        return models
 
     def chat(
         self,
@@ -109,6 +125,17 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ) -> dict:
+        # Route through WebSocket transport when available (router transport),
+        # falling back to the provider pool on failure.
+        if self._websocket_transport is not None and self._websocket_transport.is_available():
+            try:
+                return self._websocket_transport.chat(
+                    messages, tools=tools, tool_choice=tool_choice,
+                    conversation_id=conversation_id,
+                )
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+                log.warning("WebSocket transport failed: %s; falling back to providers", exc)
+
         tried: set[str] = set()
         while True:
             candidates = self._available_candidates(tried)
@@ -152,17 +179,31 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ):
+        # Route through WebSocket transport when available (router transport),
+        # falling back to the provider pool on failure.
+        if self._websocket_transport is not None and self._websocket_transport.is_available():
+            try:
+                yield from self._websocket_transport.stream(
+                    messages, tools=tools, tool_choice=tool_choice,
+                    conversation_id=conversation_id,
+                )
+                return
+            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError) as exc:
+                log.warning("WebSocket transport stream failed: %s; falling back to providers", exc)
+                yield from self._error_sse("copilot", f"error: transport failed: {exc}")
+                return
+
         tried: set[str] = set()
         while True:
             candidates = self._available_candidates(tried)
             if not candidates:
-                yield from self._error_sse(candidates.default_model, "error: all providers unavailable")
+                yield from self._error_sse("copilot", "error: all providers unavailable")
                 return
 
             signals = {name: self._score_keeper.scores(name) for name in candidates}
             chosen = self._selector.select(signals, exclude=tried)
             if chosen is None:
-                yield from self._error_sse(candidates.default_model, "error: all providers unavailable")
+                yield from self._error_sse("copilot", "error: all providers unavailable")
                 return
 
             provider = self._providers[chosen]

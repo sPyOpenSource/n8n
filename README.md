@@ -25,7 +25,7 @@ You sign in once in a browser with your Microsoft **or Google** account; your se
 - [Run with Docker (optional)](#run-with-docker-optional)
 - [Usage 1: In Python (no server)](#usage-1-in-python-no-server)
 - [Usage 2: As an OpenAI-compatible server](#usage-2-as-an-openai-compatible-server)
-- [WebSocket provider (push/pull)](#websocket-provider-pushpull)
+- [WebSocket transport (push/pull)](#websocket-transport-pushpull)
 - [Command line](#command-line)
 - [Concurrency & stress test](#concurrency--stress-test)
 - [Rate limiting](#rate-limiting)
@@ -192,17 +192,19 @@ curl http://localhost:8000/v1/chat/completions \
 
 ---
 
-## WebSocket provider (push/pull)
+## WebSocket transport (push/pull)
 
-The local server can route chat requests to an external server over a single persistent WebSocket connection. Set:
+The local server can route chat requests to an external server over a single persistent WebSocket connection. The WebSocket connection is owned by the router as its transport (not as one provider among many), so all `POST /v1/chat/completions` requests flow through it, with the provider pool as fallback on failure.
+
+Set:
 
 | Env var | Default | Meaning |
 | --- | --- | --- |
-| `WEBSOCKET_URL` | empty | `ws://` or `wss://` endpoint; empty disables the provider |
+| `WEBSOCKET_URL` | empty | `ws://` or `wss://` endpoint; empty disables the transport |
 | `WEBSOCKET_MODELS` | `copilot` | Comma-separated model IDs |
 | `WEBSOCKET_TIMEOUT` | `60` | Connect/receive timeout in seconds |
 
-Enable it by adding `websocket` to `PROVIDER_PRIORITY` in `server/config.py`'s `DEFAULTS`, plus a `websocket` entry in `config/models.json`. `POST /v1/chat/completions` then works unchanged, including `"stream": true`.
+`POST /v1/chat/completions` then works unchanged, including `"stream": true`.
 
 All frames are JSON and carry a request `id`, so concurrent calls share one socket:
 

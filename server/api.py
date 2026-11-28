@@ -14,7 +14,7 @@ from copilot.providers.openrouter_provider import OpenRouterProvider
 from copilot.providers.google_provider import GoogleProvider
 from copilot.providers.nvidia_provider import NvidiaProvider
 from copilot.providers.opencode_zen_provider import OpencodeZenProvider
-from copilot.providers.websocket_provider import WebSocketProvider
+from copilot.providers.websocket_transport import WebSocketTransport
 
 from .config import config
 from .openai_format import new_id, sse_event, stream_chunk
@@ -30,7 +30,13 @@ log = logging.getLogger(__name__)
 
 
 def build_router() -> Router:
-    """Instantiate providers from config and return a Router."""
+    """Instantiate providers from config and return a Router.
+
+    When WEBSOCKET_URL is configured, a WebSocketTransport is created as the
+    router's transport: all chat/stream requests route through the persistent
+    WebSocket connection to an external server, with the provider pool as
+    fallback on transport failure.
+    """
     registry = {
         "copilot": lambda: CopilotProvider(interactive_clear=False, headless_clear=False),
         "ollama": lambda: OllamaProvider(),
@@ -39,7 +45,6 @@ def build_router() -> Router:
         "google": lambda: GoogleProvider(),
         "nvidia": lambda: NvidiaProvider(),
         "opencode_zen": lambda: OpencodeZenProvider(),
-        "websocket": lambda: WebSocketProvider(),
     }
 
     providers = []
@@ -58,7 +63,23 @@ def build_router() -> Router:
                 log.info("Provider %s: not available (skipping)", p.label)
         except Exception as exc:
             log.warning("Provider %s failed to initialize: %s; skipping", name, exc)
-    return Router.from_priority_list(providers, token_tracker=token_tracker)
+
+    # WebSocket transport as router transport (not a provider in the pool).
+    websocket_transport = None
+    if config.get("WEBSOCKET_URL"):
+        websocket_transport = WebSocketTransport()
+        if websocket_transport.is_available():
+            log.info(
+                "WebSocket transport: available (%d models)",
+                len(websocket_transport.list_models()),
+            )
+        else:
+            log.info("WebSocket transport: not available (skipping)")
+            websocket_transport = None
+
+    return Router.from_priority_list(
+        providers, token_tracker=token_tracker, websocket_transport=websocket_transport
+    )
 
 
 # Global state

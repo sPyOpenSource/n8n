@@ -1,4 +1,4 @@
-"""Tests for WebSocketProvider (persistent push/pull protocol)."""
+"""Tests for WebSocketTransport (persistent push/pull protocol)."""
 
 import json
 import queue
@@ -9,8 +9,8 @@ import websocket
 
 # Import server first: copilot.providers -> server.config would otherwise be circular.
 from server.router import Router
-from copilot.driver import ResourceExhausted
-from copilot.providers import websocket_provider as wsp
+from copilot.driver import ProviderError, ResourceExhausted
+from copilot.providers import websocket_transport as wt
 
 _MESSAGES = [{"role": "user", "content": "hello"}]
 
@@ -58,15 +58,15 @@ def ws_env(monkeypatch):
         return fake
 
     monkeypatch.setenv("WEBSOCKET_URL", "ws://example.test/ws")
-    monkeypatch.setattr(wsp.websocket, "create_connection", factory)
+    monkeypatch.setattr(wt.websocket, "create_connection", factory)
     return state
 
 
 @pytest.fixture
-def provider(ws_env):
-    p = wsp.WebSocketProvider()
-    yield p
-    p.close()
+def transport(ws_env):
+    t = wt.WebSocketTransport()
+    yield t
+    t.close()
 
 
 def result_frame(frame, content="hi"):
@@ -107,33 +107,33 @@ def sse_payload(text):
 
 def test_is_available_without_url(monkeypatch):
     monkeypatch.delenv("WEBSOCKET_URL", raising=False)
-    monkeypatch.setattr(wsp.config, "get", lambda key, *a: None)
-    assert wsp.WebSocketProvider().is_available() is False
+    monkeypatch.setattr(wt.config, "get", lambda key, *a: None)
+    assert wt.WebSocketTransport().is_available() is False
 
 
 def test_is_available_with_url(monkeypatch):
     monkeypatch.setenv("WEBSOCKET_URL", "ws://example.test/ws")
-    assert wsp.WebSocketProvider().is_available() is True
+    assert wt.WebSocketTransport().is_available() is True
 
 
 def test_list_models_default(monkeypatch):
     monkeypatch.setenv("WEBSOCKET_URL", "ws://example.test/ws")
     monkeypatch.delenv("WEBSOCKET_MODELS", raising=False)
-    monkeypatch.setattr(wsp.config, "get", lambda key, *a: None)
-    ids = [m["id"] for m in wsp.WebSocketProvider().list_models()]
+    monkeypatch.setattr(wt.config, "get", lambda key, *a: None)
+    ids = [m["id"] for m in wt.WebSocketTransport().list_models()]
     assert ids == ["copilot"]
 
 
 def test_list_models_custom(monkeypatch):
     monkeypatch.setenv("WEBSOCKET_URL", "ws://example.test/ws")
     monkeypatch.setenv("WEBSOCKET_MODELS", "a, b")
-    ids = [m["id"] for m in wsp.WebSocketProvider().list_models()]
+    ids = [m["id"] for m in wt.WebSocketTransport().list_models()]
     assert ids == ["a", "b"]
 
 
-def test_chat_returns_result(ws_env, provider):
+def test_chat_returns_result(ws_env, transport):
     ws_env["handler"] = lambda fake, frame: fake.inbound.put(json.dumps(result_frame(frame)))
-    result = provider.chat(_MESSAGES)
+    result = transport.chat(_MESSAGES)
     assert result["choices"][0]["message"]["content"] == "hi"
     sent = ws_env["created"][0].sent
     assert sent[0]["type"] == "chat"
@@ -142,7 +142,7 @@ def test_chat_returns_result(ws_env, provider):
     assert len(ws_env["created"]) == 1  # connection is reused
 
 
-def test_concurrent_requests_correlate_by_id(ws_env, provider):
+def test_concurrent_requests_correlate_by_id(ws_env, transport):
     seen = []
     lock = threading.Lock()
 
@@ -161,7 +161,7 @@ def test_concurrent_requests_correlate_by_id(ws_env, provider):
     outputs = {}
 
     def run(n):
-        outputs[n] = provider.chat(
+        outputs[n] = transport.chat(
             [{"role": "user", "content": f"msg-{n}"}]
         )["choices"][0]["message"]["content"]
 
@@ -174,18 +174,18 @@ def test_concurrent_requests_correlate_by_id(ws_env, provider):
     assert outputs == {1: "msg-1", 2: "msg-2"}
 
 
-def test_chat_error_frame_maps_to_provider_error(ws_env, provider):
+def test_chat_error_frame_maps_to_provider_error(ws_env, transport):
     def handler(fake, frame):
         fake.inbound.put(json.dumps({
             "id": frame["id"], "type": "error", "error": {"message": "boom"}
         }))
 
     ws_env["handler"] = handler
-    with pytest.raises(wsp.ProviderError, match="boom"):
-        provider.chat(_MESSAGES)
+    with pytest.raises(ProviderError, match="boom"):
+        transport.chat(_MESSAGES)
 
 
-def test_rate_limit_error_maps_to_resource_exhausted(ws_env, provider):
+def test_rate_limit_error_maps_to_resource_exhausted(ws_env, transport):
     def handler(fake, frame):
         fake.inbound.put(json.dumps({
             "id": frame["id"], "type": "error",
@@ -194,41 +194,41 @@ def test_rate_limit_error_maps_to_resource_exhausted(ws_env, provider):
 
     ws_env["handler"] = handler
     with pytest.raises(ResourceExhausted, match="slow down"):
-        provider.chat(_MESSAGES)
+        transport.chat(_MESSAGES)
 
 
-def test_connection_failure_maps_to_provider_error(monkeypatch, provider):
+def test_connection_failure_maps_to_provider_error(monkeypatch, transport):
     def refuse(*args, **kwargs):
         raise ConnectionError("refused")
 
-    monkeypatch.setattr(wsp.websocket, "create_connection", refuse)
-    with pytest.raises(wsp.ProviderError, match="refused"):
-        provider.chat(_MESSAGES)
+    monkeypatch.setattr(wt.websocket, "create_connection", refuse)
+    with pytest.raises(ProviderError, match="refused"):
+        transport.chat(_MESSAGES)
 
 
 def test_invalid_url_scheme(monkeypatch):
     monkeypatch.setenv("WEBSOCKET_URL", "http://example.test")
-    monkeypatch.setattr(wsp.config, "get", lambda key, *a: None)
-    p = wsp.WebSocketProvider()
-    with pytest.raises(wsp.ProviderError, match="Invalid WEBSOCKET_URL scheme"):
-        p.chat(_MESSAGES)
+    monkeypatch.setattr(wt.config, "get", lambda key, *a: None)
+    t = wt.WebSocketTransport()
+    with pytest.raises(ProviderError, match="Invalid WEBSOCKET_URL scheme"):
+        t.chat(_MESSAGES)
 
 
 def test_chat_timeout_maps_to_provider_error(monkeypatch):
     monkeypatch.setenv("WEBSOCKET_URL", "ws://example.test/ws")
     monkeypatch.setenv("WEBSOCKET_TIMEOUT", "0.2")
-    monkeypatch.setattr(wsp.config, "get", lambda key, *a: None)
+    monkeypatch.setattr(wt.config, "get", lambda key, *a: None)
     fake = FakeWebSocket()
-    monkeypatch.setattr(wsp.websocket, "create_connection", lambda *a, **k: fake)
-    p = wsp.WebSocketProvider()
+    monkeypatch.setattr(wt.websocket, "create_connection", lambda *a, **k: fake)
+    t = wt.WebSocketTransport()
     try:
-        with pytest.raises(wsp.ProviderError, match="timed out"):
-            p.chat(_MESSAGES)
+        with pytest.raises(ProviderError, match="timed out"):
+            t.chat(_MESSAGES)
     finally:
-        p.close()
+        t.close()
 
 
-def test_stream_chunks_then_done(ws_env, provider):
+def test_stream_chunks_then_done(ws_env, transport):
     def handler(fake, frame):
         if frame["type"] != "stream":
             return
@@ -237,7 +237,7 @@ def test_stream_chunks_then_done(ws_env, provider):
         fake.inbound.put(json.dumps({"id": frame["id"], "type": "done"}))
 
     ws_env["handler"] = handler
-    frames = list(provider.stream(_MESSAGES))
+    frames = list(transport.stream(_MESSAGES))
     assert len(frames) == 3
     assert sse_payload(frames[0])["choices"][0]["delta"]["content"] == "hel"
     assert sse_payload(frames[1])["choices"][0]["delta"]["content"] == "lo"
@@ -245,18 +245,18 @@ def test_stream_chunks_then_done(ws_env, provider):
     assert ws_env["created"][0].sent[0]["request"]["stream"] is True
 
 
-def test_stream_error_before_chunks_raises(ws_env, provider):
+def test_stream_error_before_chunks_raises(ws_env, transport):
     def handler(fake, frame):
         fake.inbound.put(json.dumps({
             "id": frame["id"], "type": "error", "error": {"message": "boom"}
         }))
 
     ws_env["handler"] = handler
-    with pytest.raises(wsp.ProviderError, match="boom"):
-        list(provider.stream(_MESSAGES))
+    with pytest.raises(ProviderError, match="boom"):
+        list(transport.stream(_MESSAGES))
 
 
-def test_stream_error_after_chunks_emits_error_chunk(ws_env, provider):
+def test_stream_error_after_chunks_emits_error_chunk(ws_env, transport):
     def handler(fake, frame):
         fake.inbound.put(json.dumps(chunk_frame(frame, "partial")))
         fake.inbound.put(json.dumps({
@@ -264,7 +264,7 @@ def test_stream_error_after_chunks_emits_error_chunk(ws_env, provider):
         }))
 
     ws_env["handler"] = handler
-    frames = list(provider.stream(_MESSAGES))
+    frames = list(transport.stream(_MESSAGES))
     assert sse_payload(frames[0])["choices"][0]["delta"]["content"] == "partial"
     error_chunk = sse_payload(frames[1])
     assert error_chunk["choices"][0]["finish_reason"] == "error"
@@ -272,13 +272,13 @@ def test_stream_error_after_chunks_emits_error_chunk(ws_env, provider):
     assert frames[2] == "data: [DONE]\n\n"
 
 
-def test_stream_cancel_on_early_exit(ws_env, provider):
+def test_stream_cancel_on_early_exit(ws_env, transport):
     def handler(fake, frame):
         if frame["type"] == "stream":
             fake.inbound.put(json.dumps(chunk_frame(frame, "partial")))
 
     ws_env["handler"] = handler
-    gen = provider.stream(_MESSAGES)
+    gen = transport.stream(_MESSAGES)
     assert sse_payload(next(gen))["choices"][0]["delta"]["content"] == "partial"
     gen.close()
     sent = ws_env["created"][0].sent
@@ -286,29 +286,29 @@ def test_stream_cancel_on_early_exit(ws_env, provider):
     assert sent[-1]["id"] == sent[0]["id"]
 
 
-def test_reconnect_after_reader_failure(ws_env, provider):
+def test_reconnect_after_reader_failure(ws_env, transport):
     ws_env["fail_first_recv"] = 1
-    with pytest.raises(wsp.ProviderError, match="socket died"):
-        provider.chat(_MESSAGES)
+    with pytest.raises(ProviderError, match="socket died"):
+        transport.chat(_MESSAGES)
     ws_env["handler"] = lambda fake, frame: fake.inbound.put(json.dumps(result_frame(frame)))
-    assert provider.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
+    assert transport.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
     assert len(ws_env["created"]) == 2
 
 
-def test_malformed_frame_is_ignored(ws_env, provider):
+def test_malformed_frame_is_ignored(ws_env, transport):
     def handler(fake, frame):
         fake.inbound.put("not json")
         fake.inbound.put(json.dumps(result_frame(frame)))
 
     ws_env["handler"] = handler
-    assert provider.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
+    assert transport.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
 
 
 def test_chat_after_close_does_not_reconnect(ws_env):
-    p = wsp.WebSocketProvider()
-    p.close()
-    with pytest.raises(wsp.ProviderError, match="closed"):
-        p.chat(_MESSAGES)
+    t = wt.WebSocketTransport()
+    t.close()
+    with pytest.raises(ProviderError, match="closed"):
+        t.chat(_MESSAGES)
     assert ws_env["created"] == []
 
 
@@ -318,15 +318,16 @@ def test_cancel_after_close_does_not_reconnect(ws_env):
             fake.inbound.put(json.dumps(chunk_frame(frame, "partial")))
 
     ws_env["handler"] = handler
-    p = wsp.WebSocketProvider()
-    gen = p.stream(_MESSAGES)
+    t = wt.WebSocketTransport()
+    gen = t.stream(_MESSAGES)
     assert sse_payload(next(gen))["choices"][0]["delta"]["content"] == "partial"
-    p.close()
+    t.close()
     gen.close()
     assert len(ws_env["created"]) == 1
 
 
-def test_router_chat_and_stream(ws_env, provider):
+def test_router_routes_through_transport(ws_env, transport):
+    """Router chat/stream go through the transport when available."""
     def handler(fake, frame):
         if frame["type"] == "chat":
             fake.inbound.put(json.dumps(result_frame(frame)))
@@ -335,31 +336,45 @@ def test_router_chat_and_stream(ws_env, provider):
             fake.inbound.put(json.dumps({"id": frame["id"], "type": "done"}))
 
     ws_env["handler"] = handler
-    router = Router.from_priority_list([provider])
+    router = Router.from_priority_list([], websocket_transport=transport)
     assert router.chat(_MESSAGES)["choices"][0]["message"]["content"] == "hi"
     frames = list(router.stream(_MESSAGES))
     assert sse_payload(frames[0])["choices"][0]["delta"]["content"] == "hi"
     assert frames[-1] == "data: [DONE]\n\n"
 
 
-def test_build_router_registers_websocket(monkeypatch, ws_env):
-    import server.api as api
+def test_router_falls_back_to_providers_when_transport_unavailable():
+    """Router falls back to providers when transport is not available."""
+    class FakeProvider:
+        label = "fake"
+        url = "http://fake"
+        working = True
+        supports_stream = True
+        default_model = "fake-model"
+        needs_auth = False
 
-    class Unavailable:
-        def __init__(self, *args, **kwargs):
-            pass
+        def __init__(self):
+            self._lock = __import__("threading").Lock()
 
         def is_available(self):
-            return False
+            return True
 
-    for attr in (
-        "CopilotProvider", "OllamaProvider", "OpenAIProvider", "OpenRouterProvider",
-        "GoogleProvider", "NvidiaProvider", "OpencodeZenProvider",
-    ):
-        monkeypatch.setattr(api, attr, Unavailable)
-    monkeypatch.setattr(
-        api.config, "get",
-        lambda key, *a: "websocket" if key == "PROVIDER_PRIORITY" else None,
-    )
-    router = api.build_router()
-    assert any(p.label == "WebSocket" for p in router._providers.values())
+        def list_models(self):
+            return [{"id": "fake-model", "object": "model", "created": 0, "owned_by": "fake"}]
+
+        def chat(self, messages, tools=None, tool_choice=None, conversation_id=None):
+            return {"id": "chatcmpl-fake", "model": "fake-model", "choices": [{"message": {"content": "provider-reply"}}]}
+
+        def stream(self, messages, tools=None, tool_choice=None, conversation_id=None):
+            from server.openai_format import new_id, sse_event, stream_chunk
+            cid = new_id()
+            created = int(__import__("time").time())
+            yield sse_event(stream_chunk(cid, created, "fake-model", {"content": "provider-stream"}))
+            yield "data: [DONE]\n\n"
+
+    router = Router.from_priority_list([FakeProvider()], websocket_transport=None)
+    result = router.chat(_MESSAGES)
+    assert result["choices"][0]["message"]["content"] == "provider-reply"
+    frames = list(router.stream(_MESSAGES))
+    assert sse_payload(frames[0])["choices"][0]["delta"]["content"] == "provider-stream"
+    assert frames[-1] == "data: [DONE]\n\n"
