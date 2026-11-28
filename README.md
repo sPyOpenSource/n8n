@@ -203,7 +203,7 @@ The local server can route chat requests to an external server over a single per
 | `WEBSOCKET_MODELS` | `copilot` | Comma-separated model IDs |
 | `WEBSOCKET_TIMEOUT` | `60` | Connect/receive timeout in seconds |
 
-Enable it with `PROVIDER_PRIORITY=websocket,...` and a `websocket` entry in `config/models.json`. `POST /v1/chat/completions` then works unchanged, including `"stream": true`.
+Enable it by adding `websocket` to `PROVIDER_PRIORITY` in `server/config.py`'s `DEFAULTS`, plus a `websocket` entry in `config/models.json`. `POST /v1/chat/completions` then works unchanged, including `"stream": true`.
 
 All frames are JSON and carry a request `id`, so concurrent calls share one socket:
 
