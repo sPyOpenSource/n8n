@@ -19,14 +19,13 @@ Add a generic WebSocket-backed provider that connects to an external server over
 
 `copilot/providers/websocket_provider.py` defines `WebSocketProvider(AbstractProvider)`:
 
-- `label = "WebSocket"`, `default_model = "copilot"`, `supports_stream = True`, `needs_auth = False` (the API key is optional).
+- `label = "WebSocket"`, `default_model = "copilot"`, `supports_stream = True`, `needs_auth = False`.
 - Implements `is_available()`, `list_models()`, `chat()`, `stream()`, and `close()`.
 - Uses the synchronous `websocket-client` library (`websocket.create_connection`), matching the existing synchronous provider interface.
 
 ### Connection lifecycle
 
 - The connection is established lazily on first `chat()`/`stream()` call, with `WEBSOCKET_TIMEOUT` as the connection and per-frame receive timeout.
-- Optional `Authorization: Bearer <WEBSOCKET_API_KEY>` header is sent on connect when a key is configured.
 - A single daemon reader thread receives frames, decodes JSON, and dispatches each frame to the pending request queue keyed by the frame's `id`.
 - All socket writes are serialized with a lock (`websocket-client` does not support concurrent sends). The pending-request map is also lock-protected.
 - Malformed JSON frames are logged and ignored; they do not tear down the connection. On transport-level read failure, connection loss, or reader-thread exit: fail every pending request with `ProviderError`, clear the map, drop the connection. The next call reconnects from scratch.
@@ -73,7 +72,6 @@ Inbound frames (external server → client), all carrying the request `id`:
 | Key | Default | Type | Meaning |
 |-----|---------|------|---------|
 | `WEBSOCKET_URL` | `""` | str | `ws://` or `wss://` endpoint; empty means unavailable |
-| `WEBSOCKET_API_KEY` | `""` | str | Optional Bearer token sent on connect |
 | `WEBSOCKET_MODELS` | `copilot` | str | Comma-separated model IDs exposed by the provider |
 | `WEBSOCKET_TIMEOUT` | `60` | int | Connection/receive timeout in seconds |
 

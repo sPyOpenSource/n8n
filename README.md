@@ -199,7 +199,6 @@ The local server can route chat requests to an external server over a single per
 | Env var | Default | Meaning |
 | --- | --- | --- |
 | `WEBSOCKET_URL` | empty | `ws://` or `wss://` endpoint; empty disables the provider |
-| `WEBSOCKET_API_KEY` | empty | Optional Bearer token sent on connect |
 | `WEBSOCKET_MODELS` | `copilot` | Comma-separated model IDs |
 | `WEBSOCKET_TIMEOUT` | `60` | Connect/receive timeout in seconds |
 

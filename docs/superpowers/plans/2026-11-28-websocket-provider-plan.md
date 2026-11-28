@@ -30,7 +30,7 @@
 
 **Interfaces:**
 - Consumes: `AbstractProvider` (`copilot/providers/base.py`), `ProviderError` / `ResourceExhausted` (`copilot/driver.py`), `sse_event` / `stream_chunk` / `new_id` (`server/openai_format.py`), `config` (`server/config.py`).
-- Produces: `WebSocketProvider()` with `is_available() -> bool`, `list_models() -> list[dict]`, `chat(messages, model=None, tools=None, tool_choice=None, conversation_id=None) -> dict`, `stream(...) -> Generator[str, None, None]`, `close() -> None`; attributes `_url`, `_api_key`, `_timeout`, `_models`, `_ws`, `_reader`, `_pending`, `_write_lock`, `_state_lock`.
+- Produces: `WebSocketProvider()` with `is_available() -> bool`, `list_models() -> list[dict]`, `chat(messages, model=None, tools=None, tool_choice=None, conversation_id=None) -> dict`, `stream(...) -> Generator[str, None, None]`, `close() -> None`; attributes `_url`, `_timeout`, `_models`, `_ws`, `_reader`, `_pending`, `_write_lock`, `_state_lock`.
 
 - [ ] **Step 1: Add the dependency and prepare the test environment**
 
@@ -362,7 +362,6 @@ Insert these keys into `server/config.py`, inside `ConfigManager.DEFAULTS` immed
 
 ```python
             "WEBSOCKET_URL": "",
-            "WEBSOCKET_API_KEY": "",
             "WEBSOCKET_MODELS": "copilot",
             "WEBSOCKET_TIMEOUT": 60,
 ```
@@ -409,7 +408,6 @@ class WebSocketProvider(AbstractProvider):
     def __init__(self):
         super().__init__()
         self._url = str(os.environ.get("WEBSOCKET_URL") or config.get("WEBSOCKET_URL") or "").strip()
-        self._api_key = str(os.environ.get("WEBSOCKET_API_KEY") or config.get("WEBSOCKET_API_KEY") or "").strip()
         self._timeout = float(os.environ.get("WEBSOCKET_TIMEOUT") or config.get("WEBSOCKET_TIMEOUT") or 60)
         models = os.environ.get("WEBSOCKET_MODELS") or config.get("WEBSOCKET_MODELS") or "copilot"
         self._models = [name.strip() for name in str(models).split(",") if name.strip()]
@@ -436,7 +434,7 @@ class WebSocketProvider(AbstractProvider):
                 raise ProviderError("WEBSOCKET_URL is not configured")
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
-            headers = [f"Authorization: Bearer {self._api_key}"] if self._api_key else None
+            log.debug("WebSocket connecting to %s", self._url)
             try:
                 ws = websocket.create_connection(self._url, header=headers, timeout=self._timeout)
             except Exception as exc:
@@ -735,7 +733,6 @@ The local server can route chat requests to an external server over a single per
 | Env var | Default | Meaning |
 | --- | --- | --- |
 | `WEBSOCKET_URL` | empty | `ws://` or `wss://` endpoint; empty disables the provider |
-| `WEBSOCKET_API_KEY` | empty | Optional Bearer token sent on connect |
 | `WEBSOCKET_MODELS` | `copilot` | Comma-separated model IDs |
 | `WEBSOCKET_TIMEOUT` | `60` | Connect/receive timeout in seconds |
 
@@ -743,7 +740,9 @@ Enable it with `PROVIDER_PRIORITY=websocket,...` and a `websocket` entry in `con
 
 All frames are JSON and carry a request `id`, so concurrent calls share one socket:
 
-- Client → server: `{"id": "...", "type": "chat"|"stream", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": false}}`. Cancellation: `{"id": "...", "type": "cancel"}`.
+- Client → server (chat): `{"id": "...", "type": "chat", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": false}}`.
+- Client → server (stream): `{"id": "...", "type": "stream", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": true}}`.
+- Cancellation: `{"id": "...", "type": "cancel"}`.
 - Server → client: `{"id": "...", "type": "result", "data": <chat.completion>}` for `chat`; `{"id": "...", "type": "chunk", "data": <chat.completion.chunk>}` frames followed by `{"id": "...", "type": "done"}` for `stream`.
 - Errors: `{"id": "...", "type": "error", "error": {"message": "...", "type": "...", "code": "..."}}`. Rate-limit codes trigger router failover.
 ```

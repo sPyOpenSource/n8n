@@ -37,7 +37,6 @@ class WebSocketProvider(AbstractProvider):
     def __init__(self):
         super().__init__()
         self._url = str(os.environ.get("WEBSOCKET_URL") or config.get("WEBSOCKET_URL") or "").strip()
-        self._api_key = str(os.environ.get("WEBSOCKET_API_KEY") or config.get("WEBSOCKET_API_KEY") or "").strip()
         self._timeout = float(os.environ.get("WEBSOCKET_TIMEOUT") or config.get("WEBSOCKET_TIMEOUT") or 60)
         models = os.environ.get("WEBSOCKET_MODELS") or config.get("WEBSOCKET_MODELS") or "copilot"
         self._models = [name.strip() for name in str(models).split(",") if name.strip()]
@@ -73,10 +72,9 @@ class WebSocketProvider(AbstractProvider):
                 raise ProviderError("WEBSOCKET_URL is not configured")
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
-            headers = [f"Authorization: Bearer {self._api_key}"] if self._api_key else None
             log.debug("WebSocket connecting to %s", self._url)
         try:
-            ws = websocket.create_connection(self._url, header=headers, timeout=self._timeout)
+            ws = websocket.create_connection(self._url, timeout=self._timeout)
         except Exception as exc:
             log.warning("WebSocket connection failed: %s", exc)
             raise ProviderError(f"WebSocket connection failed: {exc}") from exc
