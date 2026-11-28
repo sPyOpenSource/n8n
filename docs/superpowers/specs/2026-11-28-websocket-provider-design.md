@@ -70,7 +70,7 @@ Inbound frames (external server → router), all carrying the request `id`:
 
 | Key | Default | Type | Meaning |
 |-----|---------|------|---------|
-| `WEBSOCKET_URL` | `""` | str | `ws://` or `wss://` endpoint; empty means unavailable |
+| `WEBSOCKET_URL` | `""` | str | `ws://` or `wss://` endpoint; empty disables the transport (opt-in) |
 | `WEBSOCKET_MODELS` | `copilot` | str | Comma-separated model IDs exposed by the transport |
 | `WEBSOCKET_TIMEOUT` | `60` | int | Connection/receive timeout in seconds |
 

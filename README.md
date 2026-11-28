@@ -26,6 +26,7 @@ You sign in once in a browser with your Microsoft **or Google** account; your se
 - [Usage 1: In Python (no server)](#usage-1-in-python-no-server)
 - [Usage 2: As an OpenAI-compatible server](#usage-2-as-an-openai-compatible-server)
 - [WebSocket transport (push/pull)](#websocket-transport-pushpull)
+- [Chat web interface](#chat-web-interface)
 - [Command line](#command-line)
 - [Concurrency & stress test](#concurrency--stress-test)
 - [Rate limiting](#rate-limiting)
@@ -213,6 +214,12 @@ All frames are JSON and carry a request `id`, so concurrent calls share one sock
 - Cancellation: `{"id": "...", "type": "cancel"}`.
 - Server → client: `{"id": "...", "type": "result", "data": <chat.completion>}` for `chat`; `{"id": "...", "type": "chunk", "data": <chat.completion.chunk>}` frames followed by `{"id": "...", "type": "done"}` for `stream`.
 - Errors: `{"id": "...", "type": "error", "error": {"message": "...", "type": "...", "code": "..."}}`. Rate-limit codes trigger router failover.
+
+## Chat web interface
+
+Open `http://localhost:8000/chat` in your browser for a chat UI that connects to the local API over WebSocket. It streams responses token-by-token and maintains conversation context via `conversation_id`.
+
+By default the server uses its HTTP providers (OpenAI, OpenRouter, Google, NVIDIA, etc.) — no WebSocket configuration needed. To route through an external WebSocket server instead, set `WEBSOCKET_URL=ws://your-server/ws` (and optionally `WEBSOCKET_MODELS`, `WEBSOCKET_TIMEOUT`) before starting the server.
 
 ---
 
