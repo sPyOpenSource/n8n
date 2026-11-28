@@ -5,6 +5,7 @@ the configured ``hybrid_search`` instance instead of returning a 503 stub.
 """
 
 import asyncio
+from unittest.mock import patch
 
 import pytest
 
@@ -66,8 +67,12 @@ class MockHybridSearch:
             raise self.error
         return list(self.results)
 
+    async def close(self):
+        pass
 
-def _make_router(providers=(), hybrid_search=None):
+
+def _make_router(providers=(), hybrid_search_backend="sqlite",
+                 hybrid_search_db_path=":memory:"):
     from server.score_keeper import ScoreKeeper
     from server.selector import ProviderSelector
     from server.health_watcher import HealthWatcher
@@ -77,28 +82,37 @@ def _make_router(providers=(), hybrid_search=None):
         score_keeper=ScoreKeeper(),
         selector=ProviderSelector(),
         health_watcher=HealthWatcher(),
-        hybrid_search=hybrid_search,
+        hybrid_search_backend=hybrid_search_backend,
+        hybrid_search_db_path=hybrid_search_db_path,
     )
 
 
 _MESSAGES = [{"role": "user", "content": "hello world"}]
 
 
-# --- Test 1: no hybrid_search -> 503 stub preserved -----------------------
+def _mock_create_hybrid_search(mock_hs):
+    """Patch ``hybrid_search.create_hybrid_search`` to return ``mock_hs``."""
+    async def factory(backend="sqlite", db_path=":memory:"):
+        return mock_hs
+    return patch("server.router.create_hybrid_search", factory)
+
+
+# --- Test 1: no hybrid_search_backend -> 503 stub preserved -----------------
 
 def test_no_hybrid_search_returns_503_when_no_providers():
-    r = _make_router(providers=(), hybrid_search=None)
+    r = _make_router(providers=(), hybrid_search_backend=None)
     result = r.chat(_MESSAGES)
     assert "error" in result
     assert result["error"]["code"] == "provider_outage"
 
 
-# --- Test 2: hybrid_search used for chat when no providers -----------------
+# --- Test 2: hybrid_search used for chat when no providers ------------------
 
 def test_hybrid_search_chat_fallback_when_no_providers():
     hybrid = MockHybridSearch()
-    r = _make_router(providers=(), hybrid_search=hybrid)
-    result = r.chat(_MESSAGES)
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        result = r.chat(_MESSAGES)
 
     assert "error" not in result
     choices = result["choices"]
@@ -111,12 +125,13 @@ def test_hybrid_search_chat_fallback_when_no_providers():
     assert result["model"] == "hybrid-search"
 
 
-# --- Test 3: hybrid_search used for stream when no providers ---------------
+# --- Test 3: hybrid_search used for stream when no providers ----------------
 
 def test_hybrid_search_stream_fallback_when_no_providers():
     hybrid = MockHybridSearch()
-    r = _make_router(providers=(), hybrid_search=hybrid)
-    chunks = list(r.stream(_MESSAGES))
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        chunks = list(r.stream(_MESSAGES))
 
     assert chunks[-1] == "data: [DONE]\n\n"
     body = "".join(chunks)
@@ -125,13 +140,14 @@ def test_hybrid_search_stream_fallback_when_no_providers():
     assert "web" in body
 
 
-# --- Test 4: providers fail -> hybrid_search used as fallback --------------
+# --- Test 4: providers fail -> hybrid_search used as fallback ---------------
 
 def test_providers_fail_then_hybrid_search_chat_fallback():
     hybrid = MockHybridSearch()
     failing = FakeProvider(available=True, chat_side_effect=ConnectionError("down"))
-    r = _make_router(providers=(failing,), hybrid_search=hybrid)
-    result = r.chat(_MESSAGES)
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=(failing,))
+        result = r.chat(_MESSAGES)
 
     assert "error" not in result
     content = result["choices"][0]["message"]["content"]
@@ -141,26 +157,28 @@ def test_providers_fail_then_hybrid_search_chat_fallback():
 def test_providers_fail_then_hybrid_search_stream_fallback():
     hybrid = MockHybridSearch()
     failing = FakeProvider(available=True, stream_side_effect=ConnectionError("down"))
-    r = _make_router(providers=(failing,), hybrid_search=hybrid)
-    chunks = list(r.stream(_MESSAGES))
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=(failing,))
+        chunks = list(r.stream(_MESSAGES))
 
     assert chunks[-1] == "data: [DONE]\n\n"
     body = "".join(chunks)
     assert "Result" in body
 
 
-# --- Test 5: extract user query (last user message) ------------------------
+# --- Test 5: extract user query (last user message) -------------------------
 
 def test_extracts_last_user_message_as_query():
     hybrid = MockHybridSearch()
-    r = _make_router(providers=(), hybrid_search=hybrid)
-    messages = [
-        {"role": "system", "content": "system prompt"},
-        {"role": "user", "content": "first question"},
-        {"role": "assistant", "content": "first answer"},
-        {"role": "user", "content": "last user question"},
-    ]
-    r.chat(messages)
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        messages = [
+            {"role": "system", "content": "system prompt"},
+            {"role": "user", "content": "first question"},
+            {"role": "assistant", "content": "first answer"},
+            {"role": "user", "content": "last user question"},
+        ]
+        r.chat(messages)
     assert hybrid.calls[-1][0] == "last user question"
 
 
@@ -168,17 +186,40 @@ def test_extracts_last_user_message_as_query():
 
 def test_hybrid_search_error_returns_503_stub_chat():
     hybrid = MockHybridSearch(error=RuntimeError("index down"))
-    r = _make_router(providers=(), hybrid_search=hybrid)
-    result = r.chat(_MESSAGES)
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        result = r.chat(_MESSAGES)
     assert "error" in result
     assert result["error"]["code"] == "provider_outage"
 
 
 def test_hybrid_search_error_streams_error_then_done():
     hybrid = MockHybridSearch(error=RuntimeError("index down"))
-    r = _make_router(providers=(), hybrid_search=hybrid)
-    chunks = list(r.stream(_MESSAGES))  # must not raise
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        chunks = list(r.stream(_MESSAGES))  # must not raise
 
     assert chunks[-1] == "data: [DONE]\n\n"
     body = "".join(chunks)
     assert "[DONE]" in body
+
+
+# --- Test 7: empty user message short-circuits to 503 ----------------------
+
+def test_empty_user_message_returns_503_chat():
+    hybrid = MockHybridSearch()
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        result = r.chat([{"role": "system", "content": "system only"}])
+    assert "error" in result
+    assert result["error"]["code"] == "provider_outage"
+    assert hybrid.calls == []  # no search performed
+
+
+def test_empty_user_message_returns_503_stream():
+    hybrid = MockHybridSearch()
+    with _mock_create_hybrid_search(hybrid):
+        r = _make_router(providers=())
+        chunks = list(r.stream([{"role": "system", "content": "system only"}]))
+    assert chunks[-1] == "data: [DONE]\n\n"
+    assert hybrid.calls == []  # no search performed

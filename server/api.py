@@ -84,28 +84,22 @@ def build_router() -> Router:
             websocket_transport = None
 
     # Hybrid search fallback (used when all providers are unavailable).
-    hybrid_search = None
+    hybrid_search_backend = None
+    hybrid_search_db_path = None
     if create_hybrid_search is not None and config.get("HYBRID_SEARCH_ENABLED"):
-        try:
-            hybrid_search = asyncio.run(
-                create_hybrid_search(
-                    backend=config.get("HYBRID_SEARCH_BACKEND"),
-                    db_path=config.get("HYBRID_SEARCH_DB_PATH"),
-                )
-            )
-            log.info(
-                "Hybrid search fallback: available (backend=%s)",
-                config.get("HYBRID_SEARCH_BACKEND"),
-            )
-        except Exception as exc:
-            log.warning("Hybrid search failed to initialize: %s; skipping", exc)
-            hybrid_search = None
+        hybrid_search_backend = config.get("HYBRID_SEARCH_BACKEND")
+        hybrid_search_db_path = config.get("HYBRID_SEARCH_DB_PATH")
+        log.info(
+            "Hybrid search fallback: available (backend=%s)",
+            hybrid_search_backend,
+        )
 
     return Router.from_priority_list(
         providers,
         token_tracker=token_tracker,
         websocket_transport=websocket_transport,
-        hybrid_search=hybrid_search,
+        hybrid_search_backend=hybrid_search_backend,
+        hybrid_search_db_path=hybrid_search_db_path,
     )
 
 

@@ -14,7 +14,7 @@ class GoogleProvider(AbstractProvider):
     url = "https://generativelanguage.googleapis.com"
     working = True
     supports_stream = True
-    default_model = "gemma-4-31b-it"
+    default_model = "gemma-4-31b-it:free"
     needs_auth = True
 
     def __init__(self, base_url: str | None = None):

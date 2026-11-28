@@ -15,7 +15,7 @@ class OpenAIProvider(AbstractProvider):
     url = "https://api.openai.com"
     working = True
     supports_stream = True
-    default_model = "gpt-4o"
+    default_model = "gpt-4o:free"
     needs_auth = True
 
     def __init__(self, base_url: str | None = None):

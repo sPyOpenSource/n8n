@@ -15,6 +15,11 @@ from .health_watcher import HealthWatcher
 from .score_keeper import ScoreKeeper
 from .selector import ProviderSelector
 
+try:
+    from hybrid_search import create_hybrid_search
+except ImportError:
+    create_hybrid_search = None
+
 log = logging.getLogger(__name__)
 
 
@@ -70,7 +75,8 @@ class Router:
         health_watcher: HealthWatcher,
         token_tracker: Any = None,
         websocket_transport: Any = None,
-        hybrid_search: Any = None,
+        hybrid_search_backend: str | None = None,
+        hybrid_search_db_path: str | None = None,
     ):
         self._providers = providers
         self._score_keeper = score_keeper
@@ -78,7 +84,8 @@ class Router:
         self._health_watcher = health_watcher
         self._token_tracker = token_tracker
         self._websocket_transport = websocket_transport
-        self._hybrid_search = hybrid_search
+        self._hybrid_search_backend = hybrid_search_backend
+        self._hybrid_search_db_path = hybrid_search_db_path
 
     @classmethod
     def from_priority_list(
@@ -86,7 +93,8 @@ class Router:
         providers: list[AbstractProvider],
         token_tracker: Any = None,
         websocket_transport: Any = None,
-        hybrid_search: Any = None,
+        hybrid_search_backend: str | None = None,
+        hybrid_search_db_path: str | None = None,
     ) -> "Router":
         """Build a legacy-style router from a simple provider list.
 
@@ -106,7 +114,8 @@ class Router:
             health_watcher=hw,
             token_tracker=token_tracker,
             websocket_transport=websocket_transport,
-            hybrid_search=hybrid_search,
+            hybrid_search_backend=hybrid_search_backend,
+            hybrid_search_db_path=hybrid_search_db_path,
         )
 
     def _available_candidates(self, exclude: set[str]) -> dict[str, AbstractProvider]:
@@ -136,17 +145,32 @@ class Router:
     def _run_hybrid_search_sync(self, query: str) -> list:
         """Run the async ``hybrid_search.search()`` from this sync context.
 
+        Creates a fresh :class:`hybrid_search.HybridSearch` instance for each
+        call so its ``httpx.AsyncClient`` is bound to the same event loop that
+        runs the search. This avoids the ``Event loop is closed`` error that
+        occurs when a long-lived client created in one ``asyncio.run()`` call is
+        reused in a subsequent one.
+
         Uses ``asyncio.run`` which creates a fresh event loop on the current
         thread. This is safe from both plain sync threads and executor threads
-        (the only contexts where :meth:`chat` / :meth:`stream` are invoked) and
-        avoids the deadlock that ``run_coroutine_threadsafe(...).result()``
-        would cause if called from within a running event loop on the same
-        thread.
+        (the only contexts where :meth:`chat` / :meth:`stream` are invoked).
         """
-        if self._hybrid_search is None:
+        if create_hybrid_search is None:
             return []
-        coro = self._hybrid_search.search(query)
-        return asyncio.run(coro)
+        if not self._hybrid_search_backend:
+            return []
+
+        async def _run():
+            hs = await create_hybrid_search(
+                backend=self._hybrid_search_backend,
+                db_path=self._hybrid_search_db_path,
+            )
+            try:
+                return await hs.search(query)
+            finally:
+                await hs.close()
+
+        return asyncio.run(_run())
 
     @staticmethod
     def _format_hybrid_results(results: list) -> str:
@@ -242,14 +266,14 @@ class Router:
         while True:
             candidates = self._available_candidates(tried)
             if not candidates:
-                if self._hybrid_search is not None:
+                if self._hybrid_search_backend is not None:
                     return self._hybrid_search_chat(messages, conversation_id)
                 return self._503_stub("all providers unavailable")
 
             signals = {name: self._score_keeper.scores(name) for name in candidates}
             chosen = self._selector.select(signals, exclude=tried)
             if chosen is None:
-                if self._hybrid_search is not None:
+                if self._hybrid_search_backend is not None:
                     return self._hybrid_search_chat(messages, conversation_id)
                 return self._503_stub("all providers unavailable")
 
@@ -303,7 +327,7 @@ class Router:
         while True:
             candidates = self._available_candidates(tried)
             if not candidates:
-                if self._hybrid_search is not None:
+                if self._hybrid_search_backend is not None:
                     yield from self._hybrid_search_stream(messages, conversation_id)
                 else:
                     yield from self._error_sse("copilot", "error: all providers unavailable")
@@ -312,7 +336,7 @@ class Router:
             signals = {name: self._score_keeper.scores(name) for name in candidates}
             chosen = self._selector.select(signals, exclude=tried)
             if chosen is None:
-                if self._hybrid_search is not None:
+                if self._hybrid_search_backend is not None:
                     yield from self._hybrid_search_stream(messages, conversation_id)
                 else:
                     yield from self._error_sse("copilot", "error: all providers unavailable")

@@ -16,7 +16,7 @@ class NvidiaProvider(AbstractProvider):
     url = "https://integrate.api.nvidia.com"
     working = True
     supports_stream = True
-    default_model = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+    default_model = "nvidia/nemotron-3.5-super-vl-120b-a12b:free"
     needs_auth = True
 
     def __init__(self, base_url: str | None = None):
