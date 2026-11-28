@@ -207,7 +207,9 @@ Enable it with `PROVIDER_PRIORITY=websocket,...` and a `websocket` entry in `con
 
 All frames are JSON and carry a request `id`, so concurrent calls share one socket:
 
-- Client → server: `{"id": "...", "type": "chat"|"stream", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": false}}`. Cancellation: `{"id": "...", "type": "cancel"}`.
+- Client → server (chat): `{"id": "...", "type": "chat", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": false}}`.
+- Client → server (stream): `{"id": "...", "type": "stream", "conversation_id": null, "request": {"model": "copilot", "messages": [...], "tools": null, "tool_choice": null, "stream": true}}`.
+- Cancellation: `{"id": "...", "type": "cancel"}`.
 - Server → client: `{"id": "...", "type": "result", "data": <chat.completion>}` for `chat`; `{"id": "...", "type": "chunk", "data": <chat.completion.chunk>}` frames followed by `{"id": "...", "type": "done"}` for `stream`.
 - Errors: `{"id": "...", "type": "error", "error": {"message": "...", "type": "...", "code": "..."}}`. Rate-limit codes trigger router failover.
 
