@@ -16,7 +16,7 @@ class OpenRouterProvider(AbstractProvider):
     url = "https://openrouter.ai"
     working = True
     supports_stream = True
-    default_model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+    default_model = "nvidia/nemotron-3.5-super-vl-20261015:free"
     needs_auth = True
 
     def __init__(self, base_url: str | None = None):
