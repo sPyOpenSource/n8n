@@ -47,6 +47,12 @@ class WebSocketProvider(AbstractProvider):
         self._write_lock = threading.Lock()
         self._state_lock = threading.Lock()
         self._closed = False
+        log.debug(
+            "WebSocketProvider initialized: url=%s, models=%s, timeout=%s",
+            self._url,
+            self._models,
+            self._timeout,
+        )
 
     def is_available(self) -> bool:
         return bool(self._url) and not self._closed
@@ -68,10 +74,13 @@ class WebSocketProvider(AbstractProvider):
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
             headers = [f"Authorization: Bearer {self._api_key}"] if self._api_key else None
+            log.debug("WebSocket connecting to %s", self._url)
         try:
             ws = websocket.create_connection(self._url, header=headers, timeout=self._timeout)
         except Exception as exc:
+            log.warning("WebSocket connection failed: %s", exc)
             raise ProviderError(f"WebSocket connection failed: {exc}") from exc
+        log.debug("WebSocket connected to %s", self._url)
         with self._state_lock:
             if self._closed or self._ws is not None:
                 try:
@@ -80,12 +89,14 @@ class WebSocketProvider(AbstractProvider):
                     pass
                 if self._closed:
                     raise ProviderError("WebSocket provider is closed")
+                log.debug("WebSocket connection superseded by an existing one; closing duplicate")
                 return self._ws
             self._ws = ws
             self._reader = threading.Thread(
                 target=self._read_loop, args=(ws,), name="ws-provider-reader", daemon=True
             )
             self._reader.start()
+            log.debug("WebSocket reader thread started")
             return ws
 
     def _read_loop(self, ws):
@@ -109,12 +120,15 @@ class WebSocketProvider(AbstractProvider):
                 request_id = frame.get("id")
                 if not isinstance(request_id, str):
                     continue
+                log.debug("WebSocket frame received: id=%s, type=%s", request_id, frame.get("type"))
                 with self._state_lock:
                     target = self._pending.get(request_id)
                 if target is not None:
+                    log.debug("WebSocket frame dispatched to request queue: id=%s", request_id)
                     target.put(frame)
         except Exception as exc:
             reason = f"WebSocket reader failed: {exc}"
+            log.warning("WebSocket reader failed: %s", exc)
         finally:
             self._drop_connection(ws, reason)
 
@@ -125,6 +139,9 @@ class WebSocketProvider(AbstractProvider):
                 self._reader = None
             pending = list(self._pending.values())
             self._pending.clear()
+        log.debug(
+            "WebSocket connection dropped: reason=%s, pending_requests=%d", reason, len(pending)
+        )
         for target in pending:
             target.put({"type": "error", "error": {"message": reason, "type": "connection_error"}})
         try:
@@ -154,6 +171,12 @@ class WebSocketProvider(AbstractProvider):
         with self._state_lock:
             self._pending[request_id] = target
         try:
+            log.debug(
+                "WebSocket request dispatched: id=%s, type=%s, model=%s",
+                request_id,
+                frame_type,
+                request.get("model"),
+            )
             self._send({
                 "id": request_id,
                 "type": frame_type,
@@ -169,6 +192,7 @@ class WebSocketProvider(AbstractProvider):
     def _forget(self, request_id: str):
         with self._state_lock:
             self._pending.pop(request_id, None)
+        log.debug("WebSocket request cleaned up: id=%s", request_id)
 
     def _cancel(self, request_id: str):
         try:
@@ -211,6 +235,11 @@ class WebSocketProvider(AbstractProvider):
                 raise self._error(frame)
             if frame.get("type") != "result" or not isinstance(frame.get("data"), dict):
                 raise ProviderError("Unexpected WebSocket reply for chat request")
+            log.debug(
+                "WebSocket chat request completed: id=%s, choices=%d",
+                request_id,
+                len(frame["data"].get("choices", [])),
+            )
             return frame["data"]
         finally:
             self._forget(request_id)
@@ -236,6 +265,7 @@ class WebSocketProvider(AbstractProvider):
         request_id, target = self._start("stream", request, conversation_id)
         finished = False
         emitted = False
+        chunk_count = 0
         try:
             while not finished:
                 try:
@@ -245,6 +275,7 @@ class WebSocketProvider(AbstractProvider):
                 kind = frame.get("type")
                 if kind == "chunk" and isinstance(frame.get("data"), dict):
                     emitted = True
+                    chunk_count += 1
                     yield sse_event(frame["data"])
                 elif kind == "done":
                     finished = True
@@ -261,13 +292,20 @@ class WebSocketProvider(AbstractProvider):
                         raise self._error(frame)
                 else:
                     raise ProviderError(f"Unexpected WebSocket stream frame: {kind!r}")
+            log.debug(
+                "WebSocket stream request completed: id=%s, chunks=%d",
+                request_id,
+                chunk_count,
+            )
             yield "data: [DONE]\n\n"
         finally:
             self._forget(request_id)
             if not finished:
+                log.debug("WebSocket stream cancelled early: id=%s", request_id)
                 self._cancel(request_id)
 
     def close(self):
+        log.debug("WebSocket provider closing")
         with self._state_lock:
             self._closed = True
         ws = self._ws
