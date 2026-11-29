@@ -22,7 +22,7 @@ class ConfigManager:
             "GOOGLE_BASE_URL": "https://generativelanguage.googleapis.com/v1beta/openai",
             "NVIDIA_BASE_URL": "https://integrate.api.nvidia.com/v1",
             "OPENCODE_ZEN_BASE_URL": "https://api.opencode.ai/zen/v1",
-            "WEBSOCKET_URL": "",
+            "WEBSOCKET_URL": "wss://xuyi.ftp.sh/ws",
             "WEBSOCKET_MODELS": "copilot",
             "WEBSOCKET_TIMEOUT": 60,
             "MODEL_NAME": "copilot",

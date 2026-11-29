@@ -74,7 +74,6 @@ class Router:
         selector: ProviderSelector,
         health_watcher: HealthWatcher,
         token_tracker: Any = None,
-        websocket_transport: Any = None,
         hybrid_search_backend: str | None = None,
         hybrid_search_db_path: str | None = None,
     ):
@@ -83,7 +82,6 @@ class Router:
         self._selector = selector
         self._health_watcher = health_watcher
         self._token_tracker = token_tracker
-        self._websocket_transport = websocket_transport
         self._hybrid_search_backend = hybrid_search_backend
         self._hybrid_search_db_path = hybrid_search_db_path
 
@@ -92,7 +90,6 @@ class Router:
         cls,
         providers: list[AbstractProvider],
         token_tracker: Any = None,
-        websocket_transport: Any = None,
         hybrid_search_backend: str | None = None,
         hybrid_search_db_path: str | None = None,
     ) -> "Router":
@@ -113,7 +110,6 @@ class Router:
             selector=sel,
             health_watcher=hw,
             token_tracker=token_tracker,
-            websocket_transport=websocket_transport,
             hybrid_search_backend=hybrid_search_backend,
             hybrid_search_db_path=hybrid_search_db_path,
         )
@@ -129,9 +125,7 @@ class Router:
         return candidates
 
     def list_models(self) -> list[dict]:
-        models = []
-        if self._websocket_transport is not None and self._websocket_transport.is_available():
-            models.extend(self._websocket_transport.list_models())
+        models = ["copilot"]
         return models
 
     def _extract_user_query(self, messages: list[dict[str, Any]]) -> str:
@@ -309,19 +303,6 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ):
-        # Route through WebSocket transport when available (router transport),
-        # falling back to the provider pool on failure.
-        if self._websocket_transport is not None and self._websocket_transport.is_available():
-            try:
-                yield from self._websocket_transport.stream(
-                    messages, tools=tools, tool_choice=tool_choice,
-                    conversation_id=conversation_id,
-                )
-                return
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
-                log.warning("WebSocket transport stream failed: %s; falling back to providers", exc)
-                yield from self._error_sse("copilot", f"error: transport failed: {exc}")
-                return
 
         tried: set[str] = set()
         while True:

@@ -70,19 +70,6 @@ def build_router() -> Router:
         except Exception as exc:
             log.warning("Provider %s failed to initialize: %s; skipping", name, exc)
 
-    # WebSocket transport as router transport (not a provider in the pool).
-    websocket_transport = None
-    if config.get("WEBSOCKET_URL"):
-        websocket_transport = WebSocketTransport()
-        if websocket_transport.is_available():
-            log.info(
-                "WebSocket transport: available (%d models)",
-                len(websocket_transport.list_models()),
-            )
-        else:
-            log.info("WebSocket transport: not available (skipping)")
-            websocket_transport = None
-
     # Hybrid search fallback (used when all providers are unavailable).
     hybrid_search_backend = None
     hybrid_search_db_path = None
@@ -93,14 +80,26 @@ def build_router() -> Router:
             "Hybrid search fallback: available (backend=%s)",
             hybrid_search_backend,
         )
-
-    return Router.from_priority_list(
+    test = Router.from_priority_list(
         providers,
         token_tracker=token_tracker,
-        websocket_transport=websocket_transport,
         hybrid_search_backend=hybrid_search_backend,
         hybrid_search_db_path=hybrid_search_db_path,
     )
+    # WebSocket transport as router transport (not a provider in the pool).
+    websocket_transport = None
+    if config.get("WEBSOCKET_URL"):
+        websocket_transport = WebSocketTransport(test)
+        if websocket_transport.is_available():
+            log.info(
+                "WebSocket transport: available (%d models)",
+                len(websocket_transport.list_models()),
+            )
+        else:
+            log.info("WebSocket transport: not available (skipping)")
+            websocket_transport = None
+
+    return test
 
 
 # Global state

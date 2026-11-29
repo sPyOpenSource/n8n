@@ -35,7 +35,7 @@ class WebSocketTransport:
     default_model = "copilot"
     needs_auth = False
 
-    def __init__(self):
+    def __init__(self, router=None):
         self._url = str(os.environ.get("WEBSOCKET_URL") or config.get("WEBSOCKET_URL") or "").strip()
         self._timeout = float(os.environ.get("WEBSOCKET_TIMEOUT") or config.get("WEBSOCKET_TIMEOUT") or 60)
         models = os.environ.get("WEBSOCKET_MODELS") or config.get("WEBSOCKET_MODELS") or "copilot"
@@ -46,6 +46,7 @@ class WebSocketTransport:
         self._write_lock = threading.Lock()
         self._state_lock = threading.Lock()
         self._closed = False
+        self.router = router
         log.info(
             "WebSocketTransport initialized: url=%s, models=%s, timeout=%s",
             self._url,
@@ -54,6 +55,9 @@ class WebSocketTransport:
         )
 
     def is_available(self) -> bool:
+        if(bool(self._url) and not self._closed):
+            self._connect()
+            self._send({"models": self._models, "type": "llm"});
         return bool(self._url) and not self._closed
 
     def list_models(self) -> list[dict]:
@@ -68,8 +72,6 @@ class WebSocketTransport:
                 raise ProviderError("WebSocket transport is closed")
             if self._ws is not None:
                 return self._ws
-            if not self.is_available():
-                raise ProviderError("WEBSOCKET_URL is not configured")
             if not self._url.startswith(("ws://", "wss://")):
                 raise ProviderError(f"Invalid WEBSOCKET_URL scheme: {self._url!r}")
             log.info("WebSocket connecting to %s", self._url)
@@ -175,11 +177,12 @@ class WebSocketTransport:
                 frame_type,
                 request.get("model"),
             )
+            result = self.router.chat(request.get("messages"))
             self._send({
                 "id": request_id,
-                "type": frame_type,
+                "type": "result",
                 "conversation_id": conversation_id,
-                "request": request,
+                "data": result
             })
         except Exception:
             with self._state_lock:
@@ -206,101 +209,6 @@ class WebSocketTransport:
         if "429" in code or "rate_limit" in code:
             return ResourceExhausted(message)
         return ProviderError(message)
-
-    def chat(
-        self,
-        messages,
-        model=None,
-        tools=None,
-        tool_choice=None,
-        conversation_id=None,
-    ) -> dict:
-        model = model or self.default_model
-        request = {
-            "model": model,
-            "messages": messages,
-            "tools": tools,
-            "tool_choice": tool_choice,
-            "stream": False,
-        }
-        request_id, target = self._start("chat", request, conversation_id)
-        try:
-            try:
-                frame = target.get(timeout=self._timeout)
-            except queue.Empty as exc:
-                raise ProviderError("WebSocket chat request timed out") from exc
-            if frame.get("type") == "error":
-                raise self._error(frame)
-            if frame.get("type") != "result" or not isinstance(frame.get("data"), dict):
-                raise ProviderError("Unexpected WebSocket reply for chat request")
-            log.info(
-                "WebSocket chat request completed: id=%s, choices=%d",
-                request_id,
-                len(frame["data"].get("choices", [])),
-            )
-            return frame["data"]
-        finally:
-            self._forget(request_id)
-
-    def stream(
-        self,
-        messages,
-        model=None,
-        tools=None,
-        tool_choice=None,
-        conversation_id=None,
-    ) -> Generator[str, None, None]:
-        from server.openai_format import new_id, sse_event, stream_chunk
-
-        model = model or self.default_model
-        request = {
-            "model": model,
-            "messages": messages,
-            "tools": tools,
-            "tool_choice": tool_choice,
-            "stream": True,
-        }
-        request_id, target = self._start("stream", request, conversation_id)
-        finished = False
-        emitted = False
-        chunk_count = 0
-        try:
-            while not finished:
-                try:
-                    frame = target.get(timeout=self._timeout)
-                except queue.Empty as exc:
-                    raise ProviderError("WebSocket stream request timed out") from exc
-                kind = frame.get("type")
-                if kind == "chunk" and isinstance(frame.get("data"), dict):
-                    emitted = True
-                    chunk_count += 1
-                    yield sse_event(frame["data"])
-                elif kind == "done":
-                    finished = True
-                elif kind == "error":
-                    if emitted:
-                        error = frame.get("error") if isinstance(frame.get("error"), dict) else {}
-                        message = str(error.get("message") or "WebSocket stream failed")
-                        finished = True
-                        yield sse_event(stream_chunk(
-                            new_id(), int(time.time()), model,
-                            {"content": f"\n[error: {message}]"}, finish="error"
-                        ))
-                    else:
-                        raise self._error(frame)
-                else:
-                    raise ProviderError(f"Unexpected WebSocket stream frame: {kind!r}")
-            log.info(
-                "WebSocket stream request completed: id=%s, chunks=%d",
-                request_id,
-                chunk_count,
-            )
-            yield "data: [DONE]\n\n"
-        finally:
-            self._forget(request_id)
-            if not finished:
-                log.info("WebSocket stream cancelled early: id=%s", request_id)
-                self._cancel(request_id)
 
     def close(self):
         log.info("WebSocket transport closing")
