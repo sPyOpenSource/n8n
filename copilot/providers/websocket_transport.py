@@ -112,6 +112,8 @@ class WebSocketTransport:
                     break
                 try:
                     frame = json.loads(raw)
+                    result = self.router.chat(raw)
+                    self._send({"type": "ack", "data": result}, connect=False)
                 except (TypeError, ValueError):
                     log.warning("Ignoring malformed WebSocket frame")
                     continue
@@ -177,7 +179,7 @@ class WebSocketTransport:
                 frame_type,
                 request.get("model"),
             )
-            result = self.router.chat(request.get("messages"))
+            result = self.router.chat(frame_type)
             self._send({
                 "id": request_id,
                 "type": "result",

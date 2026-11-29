@@ -245,17 +245,6 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ) -> dict:
-        # Route through WebSocket transport when available (router transport),
-        # falling back to the provider pool on failure.
-        if self._websocket_transport is not None and self._websocket_transport.is_available():
-            try:
-                return self._websocket_transport.chat(
-                    messages, tools=tools, tool_choice=tool_choice,
-                    conversation_id=conversation_id,
-                )
-            except (ConnectionError, TimeoutError, ResourceExhausted, ProviderError, httpx.HTTPStatusError) as exc:
-                log.warning("WebSocket transport failed: %s; falling back to providers", exc)
-
         tried: set[str] = set()
         while True:
             candidates = self._available_candidates(tried)
