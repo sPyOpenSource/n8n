@@ -35,7 +35,7 @@ class WebSocketTransport:
     default_model = "copilot"
     needs_auth = False
 
-    def __init__(self, router=None):
+    def __init__(self):
         self._url = str(os.environ.get("WEBSOCKET_URL") or config.get("WEBSOCKET_URL") or "").strip()
         self._timeout = float(os.environ.get("WEBSOCKET_TIMEOUT") or config.get("WEBSOCKET_TIMEOUT") or 60)
         models = os.environ.get("WEBSOCKET_MODELS") or config.get("WEBSOCKET_MODELS") or "copilot"
@@ -46,7 +46,6 @@ class WebSocketTransport:
         self._write_lock = threading.Lock()
         self._state_lock = threading.Lock()
         self._closed = False
-        self.router = router
         log.info(
             "WebSocketTransport initialized: url=%s, models=%s, timeout=%s",
             self._url,
@@ -55,9 +54,10 @@ class WebSocketTransport:
         )
 
     def is_available(self) -> bool:
-        if(bool(self._url) and not self._closed):
-            self._connect()
-            self._send({"models": self._models, "type": "llm"});
+        """Return True if a WebSocket URL is configured and not closed.
+
+        Does not attempt to connect — connection is lazy on first request.
+        """
         return bool(self._url) and not self._closed
 
     def list_models(self) -> list[dict]:
@@ -67,6 +67,7 @@ class WebSocketTransport:
         ]
 
     def _connect(self):
+        """Establish a WebSocket connection (lazy, idempotent)."""
         with self._state_lock:
             if self._closed:
                 raise ProviderError("WebSocket transport is closed")
@@ -100,20 +101,19 @@ class WebSocketTransport:
             return ws
 
     def _read_loop(self, ws):
+        """Reader thread: dispatch pushed frames to pending request queues."""
         reason = "WebSocket reader stopped"
         try:
             while True:
                 try:
                     raw = ws.recv()
                 except websocket.WebSocketTimeoutException:
-                    continue  # idle socket: the per-request queue has its own timeout
+                    continue  # idle socket: per-request queue has its own timeout
                 if raw is None or raw == "":
                     reason = "WebSocket connection closed"
                     break
                 try:
                     frame = json.loads(raw)
-                    result = self.router.chat(raw)
-                    self._send({"type": "ack", "data": result}, connect=False)
                 except (TypeError, ValueError):
                     log.warning("Ignoring malformed WebSocket frame")
                     continue
@@ -135,6 +135,7 @@ class WebSocketTransport:
             self._drop_connection(ws, reason)
 
     def _drop_connection(self, ws, reason: str):
+        """Drop the connection and fail all pending requests."""
         with self._state_lock:
             if self._ws is ws:
                 self._ws = None
@@ -152,6 +153,7 @@ class WebSocketTransport:
             pass
 
     def _send(self, frame: dict, *, connect: bool = True):
+        """Send a frame over the WebSocket, optionally connecting first."""
         if connect:
             ws = self._connect()
         else:
@@ -167,44 +169,135 @@ class WebSocketTransport:
             if connect:
                 raise ProviderError(f"WebSocket send failed: {exc}") from exc
 
-    def _start(self, frame_type: str, request: dict, conversation_id):
+    def chat(
+        self,
+        messages,
+        model=None,
+        tools=None,
+        tool_choice=None,
+        conversation_id=None,
+    ) -> dict:
+        """Send a chat request over the WebSocket and return the completion dict."""
         request_id = uuid.uuid4().hex
         target: queue.Queue = queue.Queue()
         with self._state_lock:
             self._pending[request_id] = target
         try:
             log.info(
-                "WebSocket request dispatched: id=%s, type=%s, model=%s",
+                "WebSocket request dispatched: id=%s, type=chat, model=%s",
                 request_id,
-                frame_type,
-                request.get("model"),
+                model or self.default_model,
             )
-            result = self.router.chat(frame_type)
             self._send({
                 "id": request_id,
-                "type": "result",
+                "type": "chat",
                 "conversation_id": conversation_id,
-                "data": result
+                "request": {
+                    "model": model or self.default_model,
+                    "messages": messages,
+                    "tools": tools,
+                    "tool_choice": tool_choice,
+                    "stream": False,
+                },
             })
         except Exception:
             with self._state_lock:
                 self._pending.pop(request_id, None)
             raise
-        return request_id, target
 
-    def _forget(self, request_id: str):
-        with self._state_lock:
-            self._pending.pop(request_id, None)
-        log.info("WebSocket request cleaned up: id=%s", request_id)
-
-    def _cancel(self, request_id: str):
         try:
-            self._send({"id": request_id, "type": "cancel"}, connect=False)
-        except ProviderError:
-            pass
+            try:
+                frame = target.get(timeout=self._timeout)
+            except queue.Empty as exc:
+                raise ProviderError("WebSocket chat request timed out") from exc
+            if frame.get("type") == "error":
+                raise self._error(frame)
+            if frame.get("type") != "result" or not isinstance(frame.get("data"), dict):
+                raise ProviderError("Unexpected WebSocket reply for chat request")
+            return frame["data"]
+        finally:
+            with self._state_lock:
+                self._pending.pop(request_id, None)
 
-    @staticmethod
-    def _error(frame: dict):
+    def stream(
+        self,
+        messages,
+        model=None,
+        tools=None,
+        tool_choice=None,
+        conversation_id=None,
+    ) -> Generator[str, None, None]:
+        """Stream chat response over WebSocket, yielding SSE-formatted chunks."""
+        from server.openai_format import new_id, sse_event, stream_chunk
+
+        request_id = uuid.uuid4().hex
+        target: queue.Queue = queue.Queue()
+        with self._state_lock:
+            self._pending[request_id] = target
+        try:
+            log.info(
+                "WebSocket request dispatched: id=%s, type=stream, model=%s",
+                request_id,
+                model or self.default_model,
+            )
+            self._send({
+                "id": request_id,
+                "type": "stream",
+                "conversation_id": conversation_id,
+                "request": {
+                    "model": model or self.default_model,
+                    "messages": messages,
+                    "tools": tools,
+                    "tool_choice": tool_choice,
+                    "stream": True,
+                },
+            })
+        except Exception:
+            with self._state_lock:
+                self._pending.pop(request_id, None)
+            raise
+
+        finished = False
+        emitted = False
+        try:
+            while not finished:
+                try:
+                    frame = target.get(timeout=self._timeout)
+                except queue.Empty as exc:
+                    raise ProviderError("WebSocket stream request timed out") from exc
+                kind = frame.get("type")
+                if kind == "chunk" and isinstance(frame.get("data"), dict):
+                    emitted = True
+                    yield sse_event(frame["data"])
+                elif kind == "done":
+                    finished = True
+                elif kind == "error":
+                    error = frame.get("error") if isinstance(frame.get("error"), dict) else {}
+                    message = str(error.get("message") or "WebSocket stream failed")
+                    if emitted:
+                        yield sse_event(stream_chunk(
+                            new_id(), int(time.time()), model or self.default_model,
+                            {"content": f"\n[error: {message}]"}, finish="error"
+                        ))
+                        finished = True
+                    else:
+                        raise self._error(frame)
+                else:
+                    raise ProviderError(f"Unexpected WebSocket stream frame: {kind!r}")
+            yield "data: [DONE]\n\n"
+        except GeneratorExit:
+            # Consumer exited early - send cancel frame
+            try:
+                self._send({"id": request_id, "type": "cancel"}, connect=False)
+            except ProviderError:
+                pass
+            raise
+        finally:
+            with self._state_lock:
+                self._pending.pop(request_id, None)
+
+    def _error(self, frame: dict):
+        """Convert a WebSocket error frame to a provider exception."""
         error = frame.get("error") if isinstance(frame.get("error"), dict) else {}
         message = str(error.get("message") or "WebSocket request failed")
         code = str(error.get("code") or error.get("type") or "").lower()
@@ -213,6 +306,7 @@ class WebSocketTransport:
         return ProviderError(message)
 
     def close(self):
+        """Close the WebSocket connection and fail all pending requests."""
         log.info("WebSocket transport closing")
         with self._state_lock:
             self._closed = True

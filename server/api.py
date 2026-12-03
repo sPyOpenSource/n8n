@@ -80,16 +80,10 @@ def build_router() -> Router:
             "Hybrid search fallback: available (backend=%s)",
             hybrid_search_backend,
         )
-    test = Router.from_priority_list(
-        providers,
-        token_tracker=token_tracker,
-        hybrid_search_backend=hybrid_search_backend,
-        hybrid_search_db_path=hybrid_search_db_path,
-    )
     # WebSocket transport as router transport (not a provider in the pool).
     websocket_transport = None
     if config.get("WEBSOCKET_URL"):
-        websocket_transport = WebSocketTransport(test)
+        websocket_transport = WebSocketTransport()
         if websocket_transport.is_available():
             log.info(
                 "WebSocket transport: available (%d models)",
@@ -99,7 +93,13 @@ def build_router() -> Router:
             log.info("WebSocket transport: not available (skipping)")
             websocket_transport = None
 
-    return test
+    return Router.from_priority_list(
+        providers,
+        token_tracker=token_tracker,
+        hybrid_search_backend=hybrid_search_backend,
+        hybrid_search_db_path=hybrid_search_db_path,
+        websocket_transport=websocket_transport,
+    )
 
 
 # Global state
