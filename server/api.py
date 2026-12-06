@@ -80,10 +80,16 @@ def build_router() -> Router:
             "Hybrid search fallback: available (backend=%s)",
             hybrid_search_backend,
         )
+    test = Router.from_priority_list(
+        providers,
+        token_tracker=token_tracker,
+        hybrid_search_backend=hybrid_search_backend,
+        hybrid_search_db_path=hybrid_search_db_path,
+    )
     # WebSocket transport as router transport (not a provider in the pool).
     websocket_transport = None
     if config.get("WEBSOCKET_URL"):
-        websocket_transport = WebSocketTransport()
+        websocket_transport = WebSocketTransport(test)
         if websocket_transport.is_available():
             log.info(
                 "WebSocket transport: available (%d models)",
@@ -93,13 +99,7 @@ def build_router() -> Router:
             log.info("WebSocket transport: not available (skipping)")
             websocket_transport = None
 
-    return Router.from_priority_list(
-        providers,
-        token_tracker=token_tracker,
-        hybrid_search_backend=hybrid_search_backend,
-        hybrid_search_db_path=hybrid_search_db_path,
-        websocket_transport=websocket_transport,
-    )
+    return test
 
 
 # Global state
@@ -1095,3 +1095,56 @@ def set_model_config(cfg: dict = Body(...)):
 def get_token_usage():
     """Return token usage stats per provider."""
     return token_tracker.get_stats()
+
+
+# --------------------------------------------------------------------------- coding agent integration
+
+try:
+    from coding_agent.web import create_agent_app as _create_agent_app
+    from coding_agent.agent import CodingAgent
+    from coding_agent.config import AgentConfig
+
+    # Mount the coding-agent web UI + session API under /agent.
+    # The agent consumes this very API (base_url defaults to http://localhost:8000).
+    _agent_app = _create_agent_app()
+    app.mount("/agent", _agent_app)
+
+    _agent_sessions: dict[str, CodingAgent] = {}
+
+
+    @app.post("/v1/agent/run")
+    def agent_run(req: dict):
+        """Trigger the coding agent to consume this API and solve a task.
+
+        Body: { "message": "<task>", "session_id": "<optional existing id>" }
+
+        Streams back REACT events (text deltas, tool results, finish) as SSE.
+        The CodingAgent calls POST /v1/chat/completions on this same server,
+        executes tool results locally, and feeds them back — a closed loop.
+        """
+        import json as _json
+
+        message = req.get("message", "")
+        session_id = req.get("session_id")
+
+        if session_id and session_id in _agent_sessions:
+            agent = _agent_sessions[session_id]
+        else:
+            agent = CodingAgent(config=AgentConfig())
+            session_id = agent.conversation_id or f"agent-{len(_agent_sessions)}"
+            _agent_sessions[session_id] = agent
+
+        def event_stream():
+            for ev in agent.stream_events(message):
+                yield f"data: {_json.dumps(ev)}\n\n"
+
+        return StreamingResponse(
+            event_stream(),
+            media_type="text/event-stream",
+            headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
+        )
+
+except ImportError:
+    # coding_agent is optional; the core API works without it.
+    pass
+

@@ -15,4 +15,3 @@ config.json
 test.py
 main.py
 CLAUDE.mdsearch.db
-.DS_Store

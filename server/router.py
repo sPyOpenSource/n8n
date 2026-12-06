@@ -76,7 +76,6 @@ class Router:
         token_tracker: Any = None,
         hybrid_search_backend: str | None = None,
         hybrid_search_db_path: str | None = None,
-        websocket_transport: Any = None,
     ):
         self._providers = providers
         self._score_keeper = score_keeper
@@ -85,7 +84,6 @@ class Router:
         self._token_tracker = token_tracker
         self._hybrid_search_backend = hybrid_search_backend
         self._hybrid_search_db_path = hybrid_search_db_path
-        self._websocket_transport = websocket_transport
 
     @classmethod
     def from_priority_list(
@@ -94,7 +92,6 @@ class Router:
         token_tracker: Any = None,
         hybrid_search_backend: str | None = None,
         hybrid_search_db_path: str | None = None,
-        websocket_transport: Any = None,
     ) -> "Router":
         """Build a legacy-style router from a simple provider list.
 
@@ -115,7 +112,6 @@ class Router:
             token_tracker=token_tracker,
             hybrid_search_backend=hybrid_search_backend,
             hybrid_search_db_path=hybrid_search_db_path,
-            websocket_transport=websocket_transport,
         )
 
     def _available_candidates(self, exclude: set[str]) -> dict[str, AbstractProvider]:
@@ -249,19 +245,6 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ) -> dict:
-        # WebSocket transport first; provider pool is the fallback.
-        if self._websocket_transport is not None:
-            try:
-                return self._websocket_transport.chat(
-                    messages,
-                    model=None,
-                    tools=tools,
-                    tool_choice=tool_choice,
-                    conversation_id=conversation_id,
-                )
-            except (ConnectionError, TimeoutError, ProviderError, ResourceExhausted, httpx.HTTPStatusError) as exc:
-                log.warning("WebSocket transport chat failed: %s; falling through to provider pool", exc)
-
         tried: set[str] = set()
         while True:
             candidates = self._available_candidates(tried)
@@ -309,20 +292,6 @@ class Router:
         tool_choice: str | dict[str, Any] | None = None,
         conversation_id: str | None = None,
     ):
-
-        # WebSocket transport first; provider pool is the fallback.
-        if self._websocket_transport is not None:
-            try:
-                yield from self._websocket_transport.stream(
-                    messages,
-                    model=None,
-                    tools=tools,
-                    tool_choice=tool_choice,
-                    conversation_id=conversation_id,
-                )
-                return
-            except (ConnectionError, TimeoutError, ProviderError, ResourceExhausted, httpx.HTTPStatusError) as exc:
-                log.warning("WebSocket transport stream failed: %s; falling through to provider pool", exc)
 
         tried: set[str] = set()
         while True:
