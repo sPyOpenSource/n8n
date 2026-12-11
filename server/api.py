@@ -1113,7 +1113,7 @@ try:
 
 
     @app.post("/v1/agent/run")
-    def agent_run(req: dict):
+    async def agent_run(req: dict):
         """Trigger the coding agent to consume this API and solve a task.
 
         Body: { "message": "<task>", "session_id": "<optional existing id>" }
@@ -1121,8 +1121,15 @@ try:
         Streams back REACT events (text deltas, tool results, finish) as SSE.
         The CodingAgent calls POST /v1/chat/completions on this same server,
         executes tool results locally, and feeds them back — a closed loop.
+
+        Runs the blocking agent loop in a producer thread so the async endpoint
+        doesn't hold a uvicorn worker thread while waiting on upstream HTTP —
+        avoiding threadpool deadlock when the agent calls itself.
         """
+        import asyncio
         import json as _json
+        import queue
+        import threading
 
         message = req.get("message", "")
         session_id = req.get("session_id")
@@ -1134,8 +1141,24 @@ try:
             session_id = agent.conversation_id or f"agent-{len(_agent_sessions)}"
             _agent_sessions[session_id] = agent
 
-        def event_stream():
-            for ev in agent.stream_events(message):
+        q: "queue.Queue[dict | None]" = queue.Queue()
+
+        def producer():
+            """Run the blocking agent loop in a thread, pushing events to q."""
+            try:
+                for ev in agent.stream_events(message):
+                    q.put(ev)
+            finally:
+                q.put(None)  # sentinel: stream complete
+
+        thread = threading.Thread(target=producer, daemon=True)
+        thread.start()
+
+        async def event_stream():
+            while True:
+                ev = await asyncio.to_thread(q.get)
+                if ev is None:
+                    break
                 yield f"data: {_json.dumps(ev)}\n\n"
 
         return StreamingResponse(

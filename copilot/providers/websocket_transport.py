@@ -55,9 +55,14 @@ class WebSocketTransport:
         )
 
     def is_available(self) -> bool:
-        if(bool(self._url) and not self._closed):
+        if not (bool(self._url) and not self._closed):
+            return False
+        try:
             self._connect()
-            self._send({"models": self._models, "type": "llm"});
+            self._send({"models": self._models, "type": "llm"})
+        except Exception as exc:  # noqa: BLE001 — connection failures should not crash the server
+            log.warning("WebSocket transport not available: %s", exc)
+            return False
         return bool(self._url) and not self._closed
 
     def list_models(self) -> list[dict]:

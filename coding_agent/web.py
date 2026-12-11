@@ -457,7 +457,7 @@ _HTML = """<!DOCTYPE html>
 
             async function loadSessions() {
                 try {
-                    const res = await fetch('/agents');
+                    const res = await fetch('agents');
                     const data = await res.json();
                     sessionSelect.innerHTML = '';
                     data.sessions.forEach(s => {
@@ -478,7 +478,11 @@ _HTML = """<!DOCTYPE html>
 
             async function createSession() {
                 try {
-                    const res = await fetch('/agents', { method: 'POST', body: JSON.stringify({}) });
+                    const res = await fetch('agents', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({}),
+                    });
                     const data = await res.json();
                     sessionId = data.session_id;
                     await loadSessions();
@@ -518,7 +522,7 @@ _HTML = """<!DOCTYPE html>
                 addUserMessage(text);
 
                 try {
-                    const res = await fetch('/agents/' + sessionId + '/chat', {
+                    const res = await fetch('agents/' + sessionId + '/chat', {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify({ message: text, session_id: sessionId }),
