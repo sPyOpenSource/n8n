@@ -11,6 +11,7 @@ from dataclasses import dataclass
 
 import mlx.core as mx
 import mlx.nn as nn
+import mlx.optimizers as optim
 from mlx.utils import tree_flatten, tree_map
 
 from prepare import MAX_SEQ_LEN, TIME_BUDGET, evaluate_bpb, make_dataloader
@@ -28,13 +29,7 @@ class GPTConfig:
 
 
 def norm(x):
-    return x * mx.rsqrt(mx.mean(x * x, axis=-1, keepdims=True) + 1e-5)
-
-
-def create_causal_mask(seq_len, dtype=mx.bfloat16):
-    indices = mx.arange(seq_len)
-    mask = indices[:, None] >= indices[None, :]
-    return mx.where(mask, mx.array(0.0, dtype=dtype), mx.array(float("-inf"), dtype=dtype))
+    return mx.fast.rms_norm(x, None, 1e-5)
 
 
 def get_peak_memory_mb():
@@ -52,7 +47,7 @@ class CausalSelfAttention(nn.Module):
         self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=False)
         self.rope = nn.RoPE(self.head_dim, traditional=True, base=10000)
 
-    def __call__(self, x, mask):
+    def __call__(self, x):
         B, T, C = x.shape
         qkv = self.c_attn(x).reshape(B, T, 3, self.n_head, self.head_dim)
         q, k, v = (
@@ -63,7 +58,7 @@ class CausalSelfAttention(nn.Module):
         q = self.rope(q.transpose(0, 2, 1, 3))
         k = self.rope(k.transpose(0, 2, 1, 3))
         v = v.transpose(0, 2, 1, 3)
-        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=1.0, mask=mask)
+        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=1.0, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
         return self.c_proj(y)
 
@@ -86,8 +81,8 @@ class Block(nn.Module):
         self.attn = CausalSelfAttention(config)
         self.mlp = MLP(config)
 
-    def __call__(self, x, mask):
-        x = x + self.attn(norm(x), mask)
+    def __call__(self, x):
+        x = x + self.attn(norm(x))
         x = x + self.mlp(norm(x))
         return x
 
@@ -99,29 +94,21 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
-        self._mask_cache = {}
 
     def init_weights(self):
         vocab_size, n_embd = self.config.vocab_size, self.config.n_embd
         scale = 0.02
-        self.wte.weight = (mx.random.normal(self.wte.weight.shape) * scale).astype(mx.bfloat16)
+        self.wte.weight = (mx.random.normal(self.wte.weight.shape) * scale)
         for block in self.blocks:
-            block.attn.c_attn.weight = mx.random.uniform(-scale, scale, block.attn.c_attn.weight.shape).astype(mx.bfloat16)
-            block.attn.c_proj.weight = mx.zeros_like(block.attn.c_proj.weight).astype(mx.bfloat16)
-            block.mlp.c_fc.weight = mx.random.uniform(-scale, scale, block.mlp.c_fc.weight.shape).astype(mx.bfloat16)
-            block.mlp.c_proj.weight = mx.zeros_like(block.mlp.c_proj.weight).astype(mx.bfloat16)
-
-    def _get_mask(self, seq_len):
-        if seq_len not in self._mask_cache:
-            self._mask_cache[seq_len] = create_causal_mask(seq_len)
-        return self._mask_cache[seq_len]
+            block.attn.c_attn.weight = mx.random.uniform(-scale, scale, block.attn.c_attn.weight.shape)
+            block.attn.c_proj.weight = mx.zeros_like(block.attn.c_proj.weight)
+            block.mlp.c_fc.weight = mx.random.uniform(-scale, scale, block.mlp.c_fc.weight.shape)
+            block.mlp.c_proj.weight = mx.zeros_like(block.mlp.c_proj.weight)
 
     def __call__(self, idx, targets=None, reduction="mean"):
-        _, seq_len = idx.shape
-        mask = self._get_mask(seq_len)
         x = self.wte(idx)
         for block in self.blocks:
-            x = block(x, mask)
+            x = block(x)
         x = norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
@@ -139,105 +126,23 @@ class GPT(nn.Module):
         return mx.sum(ce) / denom
 
 
-class AdamW:
-    def __init__(self, model, learning_rate, weight_decay, betas):
-        self.param_config = {}
-        self.adam_state = {}
-        flat_params = tree_flatten(model.parameters())
-        for path, param in flat_params:
-            is_weight = param.ndim >= 2
-            self.param_config[path] = {
-                "lr": learning_rate,
-                "betas": betas,
-                "eps": 1e-8,
-                "weight_decay": weight_decay if is_weight else 0.0,
-            }
-        self.initial_lrs = {path: config["lr"] for path, config in self.param_config.items()}
-
-    def _set_path_value(self, model, path, value):
-        parts = path.split(".")
-        obj = model
-        for part in parts[:-1]:
-            if isinstance(obj, list):
-                obj = obj[int(part)]
-            elif isinstance(obj, dict):
-                obj = obj[part]
-            else:
-                obj = getattr(obj, part)
-        last = parts[-1]
-        if isinstance(obj, dict):
-            obj[last] = value
-        else:
-            setattr(obj, last, value)
-
-    def _step(self, path, grad, param, config):
-        grad_f32 = grad.astype(mx.float32)
-        param_f32 = param.astype(mx.float32)
-        lr = config["lr"]
-        beta1, beta2 = config["betas"]
-        eps = config["eps"]
-        weight_decay = config["weight_decay"]
-
-        if path not in self.adam_state:
-            self.adam_state[path] = {
-                "m": mx.zeros_like(grad_f32),
-                "v": mx.zeros_like(grad_f32),
-                "t": 0,
-            }
-
-        state = self.adam_state[path]
-        state["t"] += 1
-        state["m"] = beta1 * state["m"] + (1 - beta1) * grad_f32
-        state["v"] = beta2 * state["v"] + (1 - beta2) * (grad_f32 * grad_f32)
-
-        bias1 = 1 - beta1 ** state["t"]
-        bias2 = 1 - beta2 ** state["t"]
-        denom = mx.sqrt(state["v"] / bias2) + eps
-        step_size = lr / bias1
-
-        param_f32 = param_f32 * (1 - lr * weight_decay)
-        param_f32 = param_f32 - step_size * (state["m"] / denom)
-        return param_f32.astype(param.dtype)
-
-    def update(self, model, grads):
-        flat_grads = dict(tree_flatten(grads))
-        flat_params = dict(tree_flatten(model.parameters()))
-        for path, grad in flat_grads.items():
-            if path not in self.param_config:
-                continue
-            config = self.param_config[path]
-            param = flat_params[path]
-            new_param = self._step(path, grad, param, config)
-            self._set_path_value(model, path, new_param)
-
-    def set_lr_multiplier(self, multiplier):
-        for path, config in self.param_config.items():
-            config["lr"] = self.initial_lrs[path] * multiplier
-
-    @property
-    def state(self):
-        arrays = []
-        for state in self.adam_state.values():
-            arrays.extend([state["m"], state["v"]])
-        return arrays
-
-
 # ---------------------------------------------------------------------------
 # Hyperparameters
 # ---------------------------------------------------------------------------
 
-LEARNING_RATE = 3e-4
+LEARNING_RATE = 1e-3
 WEIGHT_DECAY = 0.1
 BETAS = (0.9, 0.95)
-WARMUP_RATIO = 0.1
+WARMUP_RATIO = 0.05
 WARMDOWN_RATIO = 0.6
-FINAL_LR_FRAC = 0.1
+FINAL_LR_FRAC = 0.05
 
 N_LAYER = 6
 N_HEAD = 4
 N_EMBD = 256
-DEVICE_BATCH_SIZE = 32
-TOTAL_BATCH_SIZE = 2**15
+BATCH_SIZE = 16
+COMPUTE_DTYPE = mx.float16  # M1 has no native bfloat16; master weights stay float32
+LOSS_SCALE = 1024.0  # keeps small float16 gradients from underflowing
 FINAL_EVAL_BATCH_SIZE = 64
 STARTUP_EXCLUDE_STEPS = 1
 
@@ -254,7 +159,7 @@ def get_lr_multiplier(progress):
 t_start = time.time()
 mx.random.seed(42)
 
-train_loader = make_dataloader(DEVICE_BATCH_SIZE, MAX_SEQ_LEN, "train")
+train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
 x, y, epoch = next(train_loader)
 t_data = time.time()
 print(f"Data loaded in {t_data - t_start:.1f}s")
@@ -272,22 +177,34 @@ model.init_weights()
 mx.eval(model.parameters())
 num_params = sum(param.size for _, param in tree_flatten(model.parameters()))
 
-tokens_per_fwdbwd = DEVICE_BATCH_SIZE * MAX_SEQ_LEN
-assert TOTAL_BATCH_SIZE % tokens_per_fwdbwd == 0
-grad_accum_steps = TOTAL_BATCH_SIZE // tokens_per_fwdbwd
-
-optimizer = AdamW(
-    model,
-    learning_rate=LEARNING_RATE,
-    weight_decay=WEIGHT_DECAY,
+tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
+optimizer = optim.AdamW(
+    learning_rate=0.0,
     betas=BETAS,
+    weight_decay=WEIGHT_DECAY,
+    bias_correction=True,
 )
+optimizer.init(model.trainable_parameters())
 
-loss_grad_fn = nn.value_and_grad(model, lambda model, inputs, targets: model(inputs, targets=targets))
+
+def loss_fn(params, inputs, targets):
+    model.update(tree_map(lambda p: p.astype(COMPUTE_DTYPE), params))
+    return model(inputs, targets=targets) * LOSS_SCALE
+
+
+def train_step(inputs, targets):
+    params = model.trainable_parameters()
+    loss, grads = mx.value_and_grad(loss_fn)(params, inputs, targets)
+    grads = tree_map(lambda g: g / LOSS_SCALE, grads)
+    model.update(optimizer.apply_gradients(grads, params))
+    return loss / LOSS_SCALE
+
+
+state = [model.state, optimizer.state]
+train_step = mx.compile(train_step, inputs=state, outputs=state)
 
 print(f"Time budget: {TIME_BUDGET}s")
-print(f"Gradient accumulation steps: {grad_accum_steps}")
-print(f"Vocab size: 256 (byte-level)")
+print("Vocab size: 256 (byte-level)")
 
 smooth_train_loss = 0.0
 total_training_time = 0.0
@@ -296,33 +213,18 @@ t_compiled = None
 
 while True:
     t0 = time.time()
-    accum_grads = None
-    train_loss = None
-
-    for _ in range(grad_accum_steps):
-        loss, grads = loss_grad_fn(model, x, y)
-        mx.eval(loss, grads)
-        if t_compiled is None:
-            t_compiled = time.time()
-            print(f"Model compiled in {t_compiled - t_data:.1f}s")
-        train_loss = loss
-        if accum_grads is None:
-            accum_grads = grads
-        else:
-            accum_grads = tree_map(lambda lhs, rhs: lhs + rhs, accum_grads, grads)
-        x, y, epoch = next(train_loader)
-
-    if grad_accum_steps > 1:
-        accum_grads = tree_map(lambda grad: grad * (1.0 / grad_accum_steps), accum_grads)
-
     progress = min(total_training_time / TIME_BUDGET, 1.0)
     lrm = get_lr_multiplier(progress)
-    optimizer.set_lr_multiplier(lrm)
-    optimizer.update(model, accum_grads)
-    mx.eval(model.parameters(), *optimizer.state)
+    optimizer.learning_rate = LEARNING_RATE * lrm
+    train_loss = train_step(x, y)
+    mx.eval(train_loss, state)
+    if t_compiled is None:
+        t_compiled = time.time()
+        print(f"Model compiled in {t_compiled - t_data:.1f}s")
+    x, y, epoch = next(train_loader)
 
     train_loss_f = float(train_loss.item())
-    if train_loss_f > 100:
+    if not train_loss_f < 100:  # also catches NaN
         print("FAIL")
         raise SystemExit(1)
 
@@ -334,7 +236,7 @@ while True:
     smooth_train_loss = ema_beta * smooth_train_loss + (1 - ema_beta) * train_loss_f
     debiased_smooth_loss = smooth_train_loss / (1 - ema_beta ** (step + 1))
     pct_done = 100 * progress
-    tok_per_sec = int(TOTAL_BATCH_SIZE / dt) if dt > 0 else 0
+    tok_per_sec = int(tokens_per_step / dt) if dt > 0 else 0
     remaining = max(0.0, TIME_BUDGET - total_training_time)
 
     print(
@@ -360,7 +262,7 @@ print()
 t_train = time.time()
 print(f"Training completed in {t_train - t_compiled:.1f}s")
 
-total_tokens = step * TOTAL_BATCH_SIZE
+total_tokens = step * tokens_per_step
 print("Starting final eval...")
 print(f"Final eval batch size: {FINAL_EVAL_BATCH_SIZE}")
 val_bpb = evaluate_bpb(model, FINAL_EVAL_BATCH_SIZE)
