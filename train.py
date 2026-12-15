@@ -131,6 +131,7 @@ class GPT(nn.Module):
 # ---------------------------------------------------------------------------
 
 LEARNING_RATE = 1e-3
+MUON_LR = 2e-2
 WEIGHT_DECAY = 0.1
 BETAS = (0.9, 0.95)
 WARMUP_RATIO = 0.05
@@ -178,12 +179,9 @@ mx.eval(model.parameters())
 num_params = sum(param.size for _, param in tree_flatten(model.parameters()))
 
 tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
-optimizer = optim.AdamW(
-    learning_rate=0.0,
-    betas=BETAS,
-    weight_decay=WEIGHT_DECAY,
-    bias_correction=True,
-)
+muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
+adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
+optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
 optimizer.init(model.trainable_parameters())
 
 
@@ -215,7 +213,8 @@ while True:
     t0 = time.time()
     progress = min(total_training_time / TIME_BUDGET, 1.0)
     lrm = get_lr_multiplier(progress)
-    optimizer.learning_rate = LEARNING_RATE * lrm
+    muon.learning_rate = MUON_LR * lrm
+    adamw.learning_rate = LEARNING_RATE * lrm
     train_loss = train_step(x, y)
     mx.eval(train_loss, state)
     if t_compiled is None:
