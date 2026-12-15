@@ -55,8 +55,8 @@ class CausalSelfAttention(nn.Module):
             qkv[:, :, 1, :, :],
             qkv[:, :, 2, :, :],
         )
-        q = self.rope(q.transpose(0, 2, 1, 3))
-        k = self.rope(k.transpose(0, 2, 1, 3))
+        q = norm(self.rope(q.transpose(0, 2, 1, 3)))
+        k = norm(self.rope(k.transpose(0, 2, 1, 3)))
         v = v.transpose(0, 2, 1, 3)
         y = mx.fast.scaled_dot_product_attention(q, k, v, scale=self.head_dim**-0.5, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
@@ -138,10 +138,10 @@ WARMUP_RATIO = 0.05
 WARMDOWN_RATIO = 0.6
 FINAL_LR_FRAC = 0.05
 
-N_LAYER = 6
+N_LAYER = 4
 N_HEAD = 4
 N_EMBD = 256
-BATCH_SIZE = 16
+BATCH_SIZE = 8
 COMPUTE_DTYPE = mx.float16  # M1 has no native bfloat16; master weights stay float32
 LOSS_SCALE = 1024.0  # keeps small float16 gradients from underflowing
 FINAL_EVAL_BATCH_SIZE = 64
