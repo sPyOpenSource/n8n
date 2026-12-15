@@ -7,3 +7,9 @@ e69355e	1.189512	1.4	keep	float16 compute, compiled step, batch 16 no accum, lr 
 -	1.173486	1.4	discard	QK norm + 1/sqrt(head_dim)
 -	1.319886	1.3	discard	Muon lr 2e-2 on blocks (unscaled attention)
 -	1.170767	1.4	discard	batch 8 (unscaled attention; beat 1.1895 parent, retest)
+034fa38	1.109513	1.3	keep	Muon lr 2e-2 on blocks, AdamW 1e-3 on embedding/head
+-	1.140306	1.4	discard	batch 8 (beat 1.1648 parent, lost to Muon)
+-	1.186271	1.4	discard	lr 2e-3
+-	1.148764	1.4	discard	batch 8 + lr 2e-3
+-	1.119788	1.3	discard	batch 8 + 4 layers (beat 1.1648 parent, lost to Muon)
+-	1.232269	1.4	discard	remove tanh logit cap
