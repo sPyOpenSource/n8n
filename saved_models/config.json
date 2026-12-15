@@ -4,7 +4,7 @@
   "n_layer": 6,
   "n_head": 4,
   "n_embd": 256,
-  "val_bpb": 1.930606095095983,
-  "num_steps": 201,
-  "total_tokens_M": 6.586368
+  "val_bpb": 1.1895122074440931,
+  "num_steps": 1086,
+  "total_tokens_M": 8.896512
 }
