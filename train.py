@@ -58,7 +58,7 @@ class CausalSelfAttention(nn.Module):
         q = self.rope(q.transpose(0, 2, 1, 3))
         k = self.rope(k.transpose(0, 2, 1, 3))
         v = v.transpose(0, 2, 1, 3)
-        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=1.0, mask="causal")
+        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=self.head_dim**-0.5, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
         return self.c_proj(y)
 
