@@ -29,7 +29,11 @@ import {
   Sparkles,
   Bot,
   GitBranch,
-  Network
+  Network,
+  Binary,
+  Database,
+  Puzzle,
+  Sliders
 } from 'lucide-react';
 
 interface CanvasProps {
@@ -413,6 +417,12 @@ export default function Canvas({
       case 'aiFilter': return <Settings className="w-5 h-5 text-purple-400" />;
       case 'transformRouter': return <GitBranch className="w-5 h-5 text-indigo-400" />;
       case 'openSwarm': return <Network className="w-5 h-5 text-teal-400" />;
+      case 'hermesAgent': return <Flame className="w-5 h-5 text-amber-500 animate-pulse" />;
+      case 'opencodeAgent': return <Binary className="w-5 h-5 text-emerald-400 animate-pulse" />;
+      case 'customAgent': return <Bot className="w-5 h-5 text-violet-400 animate-pulse" />;
+      case 'mcpClient': return <Puzzle className="w-5 h-5 text-pink-400" />;
+      case 'ragEngine': return <Database className="w-5 h-5 text-cyan-400 animate-pulse" />;
+      case 'modelTraining': return <Sliders className="w-5 h-5 text-orange-400 animate-pulse" />;
       case 'jsCode': return <Code className="w-5 h-5 text-amber-400" />;
       case 'customFetch': return <CloudDrizzle className="w-5 h-5 text-orange-400" />;
       case 'outputLog': return <BookOpen className="w-5 h-5 text-slate-300" />;
@@ -659,6 +669,15 @@ export default function Canvas({
             if (node.type === 'aiFilter') summaryText = node.config.condition ? `Evaluate: ${node.config.condition.slice(0, 20)}...` : "Verify True / False Path";
             if (node.type === 'transformRouter') summaryText = `Route to A/B/C (${node.config.routingMode === 'ai' ? 'AI' : 'Rules'})`;
             if (node.type === 'openSwarm') summaryText = `Multi-Agent Swarm (${node.config.swarmMaxTurns || 3} Turns)`;
+            if (node.type === 'hermesAgent') summaryText = `Hermes (${node.config.hermesPersona || 'reasoning'} Agent)`;
+            if (node.type === 'opencodeAgent') summaryText = `OpenCode (${node.config.opencodeLanguage || 'javascript'} compiler)`;
+            if (node.type === 'customAgent') {
+              const skills = node.config.customAgentSkills || [];
+              summaryText = `Agent: ${node.config.customAgentModel?.replace('gemini-', '') || 'flash'} (${skills.length} tools)`;
+            }
+            if (node.type === 'mcpClient') summaryText = `MCP: ${node.config.mcpMethod === 'callTool' ? 'Tool (' + (node.config.mcpToolName || 'unnamed') + ')' : node.config.mcpMethod}`;
+            if (node.type === 'ragEngine') summaryText = `RAG: ${node.config.ragSourceType || 'text'} (${node.config.ragVectorSearchMetric || 'cosine'})`;
+            if (node.type === 'modelTraining') summaryText = `FT: ${node.config.trainingBaseModel?.replace('gemini-', '') || 'flash'} (${node.config.trainingEpochs ?? 4} Epochs)`;
             if (node.type === 'jsCode') summaryText = "Format & map JSON records";
             if (node.type === 'customFetch') summaryText = `Get live ${node.config.source || 'news'} data`;
             if (node.type === 'outputLog') summaryText = "Save workflow executions logs";
