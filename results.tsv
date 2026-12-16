@@ -25,3 +25,5 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 -	1.029542	1.3	discard	batch 16
 -	1.029122	1.4	discard	Muon lr 1e-2, width 320, 5 heads
 -	0.998464	1.3	discard	Muon lr 1e-2, AdamW lr 2e-3 (within noise of best)
+-	0.938481	1.3	keep	f149392 config with seed 43: noise check (seed 42 gave 0.996192); its weights are in saved_models/
+-	0.983641	1.3	discard	AdamW lr 2e-3 (within noise of 0.996192)
