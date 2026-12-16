@@ -1,2 +1,29 @@
 commit	val_bpb	memory_gb	status	description
 8701b04	1.592583	3.8	keep	baseline nanoGPT on TinyStories (6L,384E,6H)
+de2da89	1.930606	1.9	keep	byte-level baseline (6L,256E,4H), from existing Oct 19 run.log
+e69355e	1.189512	1.4	keep	float16 compute, compiled step, batch 16 no accum, lr 1e-3
+0b73459	1.164802	1.4	keep	attention scale 1/sqrt(head_dim)
+-	1.636673	1.4	discard	lr 3e-3 (unscaled attention)
+-	1.173486	1.4	discard	QK norm + 1/sqrt(head_dim)
+-	1.319886	1.3	discard	Muon lr 2e-2 on blocks (unscaled attention)
+-	1.170767	1.4	discard	batch 8 (unscaled attention; beat 1.1895 parent, retest)
+034fa38	1.109513	1.3	keep	Muon lr 2e-2 on blocks, AdamW 1e-3 on embedding/head
+-	1.140306	1.4	discard	batch 8 (beat 1.1648 parent, lost to Muon)
+-	1.186271	1.4	discard	lr 2e-3
+-	1.148764	1.4	discard	batch 8 + lr 2e-3
+-	1.119788	1.3	discard	batch 8 + 4 layers (beat 1.1648 parent, lost to Muon)
+-	1.232269	1.4	discard	remove tanh logit cap
+aad4d0c	1.034530	1.3	keep	Muon + QK norm, 4 layers, batch 8
+-	1.157549	1.3	discard	Muon + batch 8
+-	1.099494	1.3	discard	Muon + 4 layers (beat 1.1095 parent)
+-	1.145720	1.3	discard	Muon + batch 8, 4 layers
+-	1.289295	1.3	discard	Muon lr 4e-2, batch 8, 4 layers
+-	1.054229	1.3	discard	Muon lr 1e-2, batch 8, 4 layers (beat 1.1095 parent)
+f149392	0.996192	1.3	keep	Muon lr 5e-3
+-	1.020512	1.3	discard	parent config (1.034530) with seed 43: noise check
+-	1.005444	1.3	discard	Muon lr 1e-2
+-	1.029542	1.3	discard	batch 16
+-	1.029122	1.4	discard	Muon lr 1e-2, width 320, 5 heads
+-	0.998464	1.3	discard	Muon lr 1e-2, AdamW lr 2e-3 (within noise of best)
+-	0.938481	1.3	keep	f149392 config with seed 43: noise check (seed 42 gave 0.996192); its weights are in saved_models/
+-	0.983641	1.3	discard	AdamW lr 2e-3 (within noise of 0.996192)

@@ -35,13 +35,7 @@ class GPTConfig:
 
 
 def norm(x):
-    return x * mx.rsqrt(mx.mean(x * x, axis=-1, keepdims=True) + 1e-5)
-
-
-def create_causal_mask(seq_len, dtype=mx.bfloat16):
-    indices = mx.arange(seq_len)
-    mask = indices[:, None] >= indices[None, :]
-    return mx.where(mask, mx.array(0.0, dtype=dtype), mx.array(float("-inf"), dtype=dtype))
+    return mx.fast.rms_norm(x, None, 1e-5)
 
 
 class CausalSelfAttention(nn.Module):
@@ -55,14 +49,14 @@ class CausalSelfAttention(nn.Module):
         self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=False)
         self.rope = nn.RoPE(self.head_dim, traditional=True, base=10000)
 
-    def __call__(self, x, mask):
+    def __call__(self, x):
         B, T, C = x.shape
         qkv = self.c_attn(x).reshape(B, T, 3, self.n_head, self.head_dim)
         q, k, v = qkv[:, :, 0, :, :], qkv[:, :, 1, :, :], qkv[:, :, 2, :, :]
-        q = self.rope(q.transpose(0, 2, 1, 3))
-        k = self.rope(k.transpose(0, 2, 1, 3))
+        q = norm(self.rope(q.transpose(0, 2, 1, 3)))
+        k = norm(self.rope(k.transpose(0, 2, 1, 3)))
         v = v.transpose(0, 2, 1, 3)
-        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=1.0, mask=mask)
+        y = mx.fast.scaled_dot_product_attention(q, k, v, scale=self.head_dim**-0.5, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
         return self.c_proj(y)
 
@@ -85,8 +79,8 @@ class Block(nn.Module):
         self.attn = CausalSelfAttention(config)
         self.mlp = MLP(config)
 
-    def __call__(self, x, mask):
-        x = x + self.attn(norm(x), mask)
+    def __call__(self, x):
+        x = x + self.attn(norm(x))
         x = x + self.mlp(norm(x))
         return x
 
@@ -98,19 +92,11 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
-        self._mask_cache = {}
-
-    def _get_mask(self, seq_len):
-        if seq_len not in self._mask_cache:
-            self._mask_cache[seq_len] = create_causal_mask(seq_len)
-        return self._mask_cache[seq_len]
 
     def __call__(self, idx, targets=None, reduction="mean"):
-        _, seq_len = idx.shape
-        mask = self._get_mask(seq_len)
         x = self.wte(idx)
         for block in self.blocks:
-            x = block(x, mask)
+            x = block(x)
         x = norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
@@ -208,15 +194,14 @@ def test_generation(model, config, num_stories=5, max_len=120):
     mx.random.seed(123)
 
     for i in range(num_stories):
-        # Start with a BOS-like seed (byte 0 or space)
-        idx = mx.array([[0]])  # byte 0 as start
-        generated = []
+        # Byte 0 never occurs in the training data, so start from a real opening
+        generated = list(b"Once upon a time")
+        idx = mx.array([generated])
 
         for _ in range(max_len):
             logits = model(idx[:, -config.block_size:])
             next_logits = logits[0, -1, :] / 1.0  # temperature 1.0
-            probs = mx.softmax(next_logits)
-            next_byte = mx.random.categorical(probs).item()
+            next_byte = mx.random.categorical(next_logits).item()  # expects logits, not probs
             generated.append(next_byte)
             idx = mx.concatenate([idx, mx.array([[next_byte]])], axis=1)
 
