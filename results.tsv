@@ -27,3 +27,17 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 -	0.998464	1.3	discard	Muon lr 1e-2, AdamW lr 2e-3 (within noise of best)
 -	0.938481	1.3	keep	f149392 config with seed 43: noise check (seed 42 gave 0.996192); its weights are in saved_models/
 -	0.983641	1.3	discard	AdamW lr 2e-3 (within noise of 0.996192)
+-	0.962610	1.3	discard	control re-run of f149392 config, mean of seeds 42/43 (0.986794, 0.938426)
+50707ed	0.952297	1.3	keep	Muon lr 3e-3, mean of seeds 42/43 (0.946515, 0.958079); within noise but lower seed spread
+-	0.981200	1.3	discard	drop Markov+synthetic shards from training, mean of 2 seeds (1.010360, 0.952040)
+-	0.985346	1.3	discard	warmdown 0.8, final lr 0, mean of 2 seeds (0.999906, 0.970786)
+-	0.978390	1.3	discard	5 layers, mean of 2 seeds (1.001673, 0.955108)
+-	1.007413	1.3	discard	batch 4, mean of 2 seeds (1.025757, 0.989069)
+-	0.993966	2.1	discard	8 heads, mean of 2 seeds (0.988908, 0.999024)
+-	0.958069	1.3	discard	MLP 3x, mean of 2 seeds (0.974737, 0.941402)
+-	0.981912	1.3	discard	3 layers, mean of 2 seeds (0.977921, 0.985902)
+62d9d00	0.938350	1.5	keep	learned x0 skip into each block, mean of 2 seeds (0.927172, 0.949528)
+-	0.952473	1.4	discard	MLP 3x on x0 skip, mean of 2 seeds (0.956440, 0.948505)
+-	0.973676	1.5	discard	AdamW lr 2e-3 on x0 skip, mean of 2 seeds (0.977386, 0.969966)
+-	0.952010	1.5	discard	weight decay 0 on x0 skip, mean of 2 seeds (0.931047, 0.972973)
+-	0.986415	1.5	discard	5 layers on x0 skip, mean of 2 seeds (1.012908, 0.959923)
