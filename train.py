@@ -93,6 +93,7 @@ class GPT(nn.Module):
         self.config = config
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
+        self.x0_scale = mx.zeros((config.n_layer,))
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
 
     def init_weights(self):
@@ -106,9 +107,9 @@ class GPT(nn.Module):
             block.mlp.c_proj.weight = mx.zeros_like(block.mlp.c_proj.weight)
 
     def __call__(self, idx, targets=None, reduction="mean"):
-        x = self.wte(idx)
-        for block in self.blocks:
-            x = block(x)
+        x = x0 = self.wte(idx)
+        for i, block in enumerate(self.blocks):
+            x = block(x + self.x0_scale[i] * x0)
         x = norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
