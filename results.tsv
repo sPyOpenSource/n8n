@@ -37,3 +37,7 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 -	0.958069	1.3	discard	MLP 3x, mean of 2 seeds (0.974737, 0.941402)
 -	0.981912	1.3	discard	3 layers, mean of 2 seeds (0.977921, 0.985902)
 62d9d00	0.938350	1.5	keep	learned x0 skip into each block, mean of 2 seeds (0.927172, 0.949528)
+-	0.952473	1.4	discard	MLP 3x on x0 skip, mean of 2 seeds (0.956440, 0.948505)
+-	0.973676	1.5	discard	AdamW lr 2e-3 on x0 skip, mean of 2 seeds (0.977386, 0.969966)
+-	0.952010	1.5	discard	weight decay 0 on x0 skip, mean of 2 seeds (0.931047, 0.972973)
+-	0.986415	1.5	discard	5 layers on x0 skip, mean of 2 seeds (1.012908, 0.959923)
