@@ -56,6 +56,11 @@ Problems are generated on the fly. Nothing is written to ~/.cache/autoresearch,
 because train.py trains on every parquet file found there.
 
 Usage: uv run cot_arith.py [--task add|mul] [--budget SECONDS] [--mode answer|steps|labels|tool|all]
+
+Trying a trained model on your own problems (one mode):
+
+  uv run cot_arith.py --task mul --mode tool --train-max-digits 6 --save saved_models/arith_mul_tool.safetensors
+  uv run cot_arith.py --task mul --mode tool --load saved_models/arith_mul_tool.safetensors --ask 1234*5678 99*7
 """
 
 import argparse
@@ -63,6 +68,7 @@ import random
 import re
 import shlex
 import subprocess
+import sys
 import time
 from dataclasses import dataclass
 
@@ -388,6 +394,37 @@ def generate_with_tool(model, prompts, expected):
     return outputs
 
 
+def generate_until(model, context, stop, limit):
+    """Greedy continuation of one byte string until `stop` appears or `limit` bytes are written."""
+    written = b""
+    while stop not in written and len(written) < limit:
+        written += generate(model, [context + written], 1)[0]
+    return written
+
+
+def ask(model, question, mode, task):
+    """Answers one question like '347*26'; returns the full transcript."""
+    a, b = (int(n) for n in re.split(r"[*+x]", question.replace(" ", "")))
+    task = "add" if "+" in question else "mul"  # the question's operator wins over --task
+    prompt = make_example(a, b, mode, task)[0].encode()
+    if mode != "tool":
+        return _answer(model, prompt)
+    written = generate_until(model, prompt, b"</cmd>\n", 60)
+    text = written.decode("utf-8", "replace")
+    if text.startswith("<cmd>") and text.endswith("</cmd>\n"):
+        command = text[len("<cmd>"):-len("</cmd>\n")]
+        written += f"<out>{run_tool(command)}</out>\n".encode()
+        written += _answer(model, prompt + written, prompt_shown=False)
+    return (prompt + written).decode("utf-8", "replace")
+
+
+def _answer(model, context, prompt_shown=True):
+    """Continues until the model finishes its 'A: ...' line."""
+    written = generate_until(model, context, b"A: ", 600)
+    written += generate_until(model, context + written, b"\n", 20)
+    return (context + written).decode("utf-8", "replace") if prompt_shown else written
+
+
 def evaluate(model, mode, task, seed=1234):
     rng = random.Random(seed)
     label_rng = random.Random(seed + 1)  # separate, so every mode is scored on the same problems
@@ -422,14 +459,37 @@ if __name__ == "__main__":
     parser.add_argument("--budget", type=float, default=300, help="training seconds per model")
     parser.add_argument("--train-max-digits", type=int, help="longest training numbers (default: 5 add, 3 mul)")
     parser.add_argument("--mode", choices=["answer", "steps", "labels", "tool", "all"], default="all")
+    parser.add_argument("--save", help="save the trained weights here (one mode only)")
+    parser.add_argument("--load", help="load weights from here instead of training (one mode only)")
+    parser.add_argument("--ask", nargs="+", metavar="PROBLEM", help="problems to try, like 347*26 (one mode only)")
     args = parser.parse_args()
 
     all_modes = ["answer", "steps", "labels", "tool"] if args.task == "add" else ["answer", "steps", "tool"]
     modes = all_modes if args.mode == "all" else [args.mode]
+    if (args.save or args.load or args.ask) and len(modes) != 1:
+        parser.error("--save, --load and --ask need a single --mode")
     max_digits = args.train_max_digits or TRAIN_MAX_DIGITS[args.task]
+
+    if args.load or args.ask:
+        if args.load:
+            model = GPT(GPTConfig())
+            model.load_weights(args.load)
+            mx.eval(model.parameters())
+        else:
+            model = train(modes[0], args.budget, args.task, max_digits)
+        if args.save:
+            model.save_weights(args.save)
+            print(f"saved {args.save}")
+        for question in args.ask or []:
+            print(ask(model, question, modes[0], args.task).rstrip() + "\n")
+        sys.exit(0)
+
     results = {}
     for mode in modes:
         model = train(mode, args.budget, args.task, max_digits)
+        if args.save:
+            model.save_weights(args.save)
+            print(f"saved {args.save}")
         results[mode] = evaluate(model, mode, args.task)
 
     print(f"\n{args.task}: answer accuracy (greedy, {EVAL_PER_LENGTH} problems per size; trained on 1-{max_digits} digits)")
