@@ -1,8 +1,10 @@
-"""
+r"""
 Chain-of-thought experiment: does writing out the steps help a tiny byte-level
-model learn multi-digit addition?
+model learn multi-digit addition and multiplication?
 
-Trains two models with the same architecture and the same time budget:
+Trains one model per format, with the same architecture and the same time budget.
+
+Addition (--task add):
 
   answer:  Q: 4827+3596=
            A: 8423
@@ -11,19 +13,56 @@ Trains two models with the same architecture and the same time budget:
            <think>7+6=13, 2+9+1=12, 8+5+1=14, 4+3+1=8</think>
            A: 8423
 
+  labels:  Q: e4d8c2b7+e3d5c9b6=
+           <think>b:7+6=13, c:2+9+1=12, d:8+5+1=14, e:4+3+1=8</think>
+           A: e8d4c2b3
+
 Each step adds one column, right to left, including the carry from the previous
-column. Training uses numbers with 1 to TRAIN_MAX_DIGITS digits; evaluation also
-tries longer numbers to see whether the procedure generalizes.
+column. In "labels" every digit carries a letter naming its column, so the model
+can find the digits for a step by matching letters instead of counting positions.
+The first letter is random per problem, so every letter is seen in training even
+though training numbers are short (the "index hints" of Zhou et al., 2023).
+Training uses numbers with 1 to 5 digits; evaluation also tries longer numbers
+to see whether the procedure generalizes.
+
+Multiplication (--task mul), long multiplication as done by hand:
+
+  answer:  Q: 347*26=
+           A: 9022
+
+  steps:   Q: 347*26=
+           <think>347*6: 7*6=42, 4*6+4=28, 3*6+2=20 = 2082. 347*2: 7*2=14, 4*2+1=9,
+           3*2=6 = 694, shift 6940. 2082+6940=9022</think>
+           A: 9022
+
+Each digit of the second number multiplies the first number digit by digit with
+carries; the partial products are shifted and added. Training and evaluation use
+1 to 3 digit numbers.
+
+Tool use (--mode tool, either task): the model writes a command, a runner
+executes it and pastes the output back, and the model copies the answer:
+
+  tool:    Q: 347*26=
+           <cmd>expr 347 \* 26</cmd>
+           <out>9022</out>
+           A: 9022
+
+The model is never trained on the <out> line: the runner supplies it. The runner
+never uses a shell. It runs only "expr A + B" or "expr A \* B" with whole numbers
+of up to 9 digits, and refuses anything else. Multiplication with tools is also
+tested on 4 to 6 digit numbers, longer than any seen in training.
 
 Problems are generated on the fly. Nothing is written to ~/.cache/autoresearch,
 because train.py trains on every parquet file found there.
 
-Usage: uv run cot_arith.py [--budget SECONDS] [--mode answer|steps|both]
+Usage: uv run cot_arith.py [--task add|mul] [--budget SECONDS] [--mode answer|steps|labels|tool|all]
 """
 
 import argparse
 import random
 import re
+import shlex
+import subprocess
 import time
 from dataclasses import dataclass
 
@@ -41,9 +80,14 @@ BETAS = (0.9, 0.95)
 WARMUP_RATIO, WARMDOWN_RATIO, FINAL_LR_FRAC = 0.05, 0.6, 0.05
 COMPUTE_DTYPE = mx.float16
 LOSS_SCALE = 1024.0
-TRAIN_MAX_DIGITS = 5
-EVAL_DIGITS = range(1, 8)
+TRAIN_MAX_DIGITS = {"add": 5, "mul": 3}
+EVAL_GROUPS = {  # (digits of first number, digits of second number)
+    "add": [(d, d) for d in range(1, 8)],
+    "mul": [(1, 1), (2, 1), (2, 2), (3, 1), (3, 2), (3, 3)],
+}
+TOOL_EXTRA_GROUPS = {"add": [], "mul": [(4, 4), (5, 5), (6, 6)]}  # copying should not need training on them
 EVAL_PER_LENGTH = 200
+LABELS = "abcdefghijklmnopqrstuvwxyz"
 
 
 # ---------------------------------------------------------------------------
@@ -56,7 +100,13 @@ def random_number(rng, digits):
     return rng.randrange(10 ** (digits - 1), 10 ** digits)
 
 
-def steps_text(a, b):
+def labeled(n, start):
+    """4827 with start 1 -> "e4d8c2b7": each digit preceded by its column letter."""
+    digits = str(n)[::-1]
+    return "".join(LABELS[start + i] + ch for i, ch in reversed(list(enumerate(digits))))
+
+
+def steps_text(a, b, start=None):
     """Column-by-column addition, least significant digit first."""
     da, db = str(a)[::-1], str(b)[::-1]
     carry, parts = 0, []
@@ -64,19 +114,54 @@ def steps_text(a, b):
         x = int(da[i]) if i < len(da) else 0
         y = int(db[i]) if i < len(db) else 0
         s = x + y + carry
-        parts.append(f"{x}+{y}+{carry}={s}" if carry else f"{x}+{y}={s}")
+        label = "" if start is None else f"{LABELS[start + i]}:"
+        parts.append(f"{label}{x}+{y}+{carry}={s}" if carry else f"{label}{x}+{y}={s}")
         carry = s // 10
     return ", ".join(parts)
 
 
-def make_example(a, b, mode):
-    """Returns (prompt, completion). The model is only trained on the completion."""
+def mul_steps(a, b):
+    """Long multiplication: one partial product per digit of b, then a running sum."""
+    parts, partials = [], []
+    for shift, y in enumerate(int(ch) for ch in reversed(str(b))):
+        carry, digit_steps = 0, []
+        for x in (int(ch) for ch in reversed(str(a))):
+            p = x * y + carry
+            digit_steps.append(f"{x}*{y}+{carry}={p}" if carry else f"{x}*{y}={p}")
+            carry = p // 10
+        partial = a * y
+        text = f"{a}*{y}: {', '.join(digit_steps)} = {partial}"
+        if shift:
+            text += f", shift {partial * 10 ** shift}"
+        parts.append(text)
+        partials.append(partial * 10 ** shift)
+    total = partials[0]
+    for partial in partials[1:]:
+        parts.append(f"{total}+{partial}={total + partial}")
+        total += partial
+    return ". ".join(parts)
+
+
+def make_example(a, b, mode, task="add", start=0):
+    """Returns (prompt, completion). The model is only trained on the completion,
+    minus any <out> line, which comes from the tool."""
+    if mode == "tool":
+        op, shell_op = ("*", "\\*") if task == "mul" else ("+", "+")
+        result = a * b if task == "mul" else a + b
+        return f"Q: {a}{op}{b}=\n", f"<cmd>expr {a} {shell_op} {b}</cmd>\n<out>{result}</out>\nA: {result}\n"
+    if task == "mul":
+        assert mode in ("answer", "steps"), "multiplication has no labels format"
+        think = f"<think>{mul_steps(a, b)}</think>\n" if mode == "steps" else ""
+        return f"Q: {a}*{b}=\n", f"{think}A: {a * b}\n"
+    if mode == "labels":
+        prompt = f"Q: {labeled(a, start)}+{labeled(b, start)}=\n"
+        return prompt, f"<think>{steps_text(a, b, start)}</think>\nA: {labeled(a + b, start)}\n"
     prompt = f"Q: {a}+{b}=\n"
     think = f"<think>{steps_text(a, b)}</think>\n" if mode == "steps" else ""
     return prompt, f"{think}A: {a + b}\n"
 
 
-def batches(mode, seed):
+def batches(mode, seed, task, max_digits):
     """Rows of whole examples packed end to end; prompt bytes and padding are not trained on."""
     rng = random.Random(seed)
     row_len = SEQ_LEN + 1
@@ -85,13 +170,17 @@ def batches(mode, seed):
         for _ in range(BATCH_SIZE):
             row, mask = [], []
             while True:
-                a = random_number(rng, rng.randint(1, TRAIN_MAX_DIGITS))
-                b = random_number(rng, rng.randint(1, TRAIN_MAX_DIGITS))
-                prompt, completion = (s.encode() for s in make_example(a, b, mode))
+                a = random_number(rng, rng.randint(1, max_digits))
+                b = random_number(rng, rng.randint(1, max_digits))
+                start = rng.randrange(len(LABELS) - max_digits)  # leaves room for a final carry
+                prompt, completion = (s.encode() for s in make_example(a, b, mode, task, start))
                 if len(row) + len(prompt) + len(completion) > row_len:
                     break
                 row.extend(prompt + completion)
-                mask.extend([False] * len(prompt) + [True] * len(completion))
+                trained = [True] * len(completion)
+                for tool_output in re.finditer(rb"<out>.*?</out>\n", completion):
+                    trained[tool_output.start():tool_output.end()] = [False] * len(tool_output.group())
+                mask.extend([False] * len(prompt) + trained)
             pad = row_len - len(row)
             rows.append(row + [10] * pad)
             masks.append(mask + [False] * pad)
@@ -200,7 +289,7 @@ def lr_multiplier(progress):
     return cooldown + (1 - cooldown) * FINAL_LR_FRAC
 
 
-def train(mode, budget, seed=42):
+def train(mode, budget, task, max_digits, seed=42):
     mx.random.seed(seed)
     model = GPT(GPTConfig())
     model.init_weights()
@@ -225,7 +314,7 @@ def train(mode, budget, seed=42):
     state = [model.state, optimizer.state]
     train_step = mx.compile(train_step, inputs=state, outputs=state)
 
-    loader = batches(mode, seed)
+    loader = batches(mode, seed, task, max_digits)
     elapsed, step, smooth = 0.0, 0, 0.0
     while elapsed < budget:
         t0 = time.time()
@@ -250,50 +339,106 @@ def train(mode, budget, seed=42):
 # Evaluation: greedy decoding, exact match on the final answer
 # ---------------------------------------------------------------------------
 
-def evaluate(model, mode, seed=1234):
+def run_tool(command):
+    """Runs `expr A + B` or `expr A \\* B` without a shell; refuses anything else."""
+    try:
+        args = shlex.split(command)
+    except ValueError:
+        return "error: cannot parse command"
+    number = re.compile(r"[0-9]{1,9}")
+    if not (len(args) == 4 and args[0] == "expr" and args[2] in ("+", "*")
+            and number.fullmatch(args[1]) and number.fullmatch(args[3])):
+        return "error: only 'expr A + B' or 'expr A \\* B' is allowed"
+    result = subprocess.run(args, capture_output=True, text=True, timeout=5)
+    return (result.stdout or result.stderr).strip()
+
+
+def generate(model, contexts, max_new):
+    """Greedy continuation of equal-length byte strings; returns the new bytes."""
+    x = mx.array([list(context) for context in contexts], dtype=mx.int32)
+    for _ in range(max_new):
+        next_byte = mx.argmax(model(x[:, -SEQ_LEN:])[:, -1, :], axis=-1).astype(mx.int32)
+        x = mx.concatenate([x, next_byte[:, None]], axis=1)
+        mx.eval(x)
+    return [bytes(row[len(contexts[0]):]) for row in x.tolist()]
+
+
+def generate_with_tool(model, prompts, expected):
+    """The model writes a command; the runner executes it and pastes the output back; the model answers."""
+    command_len = max(e.index("</cmd>\n") for e in expected) + len("</cmd>\n") + 4
+    outputs, contexts = [], []
+    for prompt, written in zip(prompts, generate(model, prompts, command_len)):
+        text = written.decode("utf-8", "replace")
+        end = text.find("</cmd>\n")
+        if not text.startswith("<cmd>") or end < 0:  # no command written: score what it wrote
+            outputs.append(text)
+            contexts.append(None)
+            continue
+        tool_text = text[:end + len("</cmd>\n")] + f"<out>{run_tool(text[len('<cmd>'):end])}</out>\n"
+        outputs.append(tool_text)
+        contexts.append(prompt + tool_text.encode())
+    answer_len = max(len(e) - e.index("</out>\n") for e in expected) + 4
+    by_length = {}
+    for i, context in enumerate(contexts):
+        if context is not None:
+            by_length.setdefault(len(context), []).append(i)
+    for rows in by_length.values():  # tool outputs differ in length, so decode each length separately
+        for i, answer in zip(rows, generate(model, [contexts[i] for i in rows], answer_len)):
+            outputs[i] += answer.decode("utf-8", "replace")
+    return outputs
+
+
+def evaluate(model, mode, task, seed=1234):
     rng = random.Random(seed)
+    label_rng = random.Random(seed + 1)  # separate, so every mode is scored on the same problems
     accuracy, samples = {}, {}
-    for d in EVAL_DIGITS:
-        pairs = [(random_number(rng, d), random_number(rng, d)) for _ in range(EVAL_PER_LENGTH)]
-        prompts = [make_example(a, b, mode)[0].encode() for a, b in pairs]
-        expected = [make_example(a, b, mode)[1] for a, b in pairs]
-        max_new = d + 8 + ((d + 1) * 11 + 20 if mode == "steps" else 0)
-        x = mx.array([list(p) for p in prompts], dtype=mx.int32)  # all prompts for one d have equal length
-        for _ in range(max_new):
-            next_byte = mx.argmax(model(x[:, -SEQ_LEN:])[:, -1, :], axis=-1).astype(mx.int32)
-            x = mx.concatenate([x, next_byte[:, None]], axis=1)
-            mx.eval(x)
-        outputs = [bytes(row[len(prompts[0]):]).decode("utf-8", "replace") for row in x.tolist()]
+    for da, db in EVAL_GROUPS[task] + (TOOL_EXTRA_GROUPS[task] if mode == "tool" else []):
+        group = f"{da}" if task == "add" else f"{da}x{db}"
+        pairs = [(random_number(rng, da), random_number(rng, db)) for _ in range(EVAL_PER_LENGTH)]
+        starts = [label_rng.randrange(len(LABELS) - max(da, db)) for _ in pairs]
+        examples = [make_example(a, b, mode, task, start) for (a, b), start in zip(pairs, starts)]
+        prompts = [prompt.encode() for prompt, _ in examples]  # equal length within a group
+        expected = [completion for _, completion in examples]
+        if mode == "tool":
+            outputs = generate_with_tool(model, prompts, expected)
+        else:
+            max_new = max(len(completion) for completion in expected) + 8
+            outputs = [out.decode("utf-8", "replace") for out in generate(model, prompts, max_new)]
         correct = 0
         for (a, b), out in zip(pairs, outputs):
-            match = re.search(r"A: (\d+)\n", out)
-            correct += bool(match) and int(match.group(1)) == a + b
-        accuracy[d] = correct / len(pairs)
+            match = re.search(r"A: ([a-z0-9]+)\n", out)
+            digits = "".join(ch for ch in match.group(1) if ch.isdigit()) if match else ""
+            correct += digits != "" and int(digits) == (a * b if task == "mul" else a + b)
+        accuracy[group] = correct / len(pairs)
         exact = sum(out.startswith(exp) for out, exp in zip(outputs, expected)) / len(pairs)
-        first = re.search(r"A: \d*\n", outputs[0])  # show the first sample up to its answer
-        samples[d] = (prompts[0].decode() + (outputs[0][:first.end()] if first else outputs[0]), exact)
+        first = re.search(r"A: [a-z0-9]*\n", outputs[0])  # show the first sample up to its answer
+        samples[group] = (prompts[0].decode() + (outputs[0][:first.end()] if first else outputs[0]), exact)
     return accuracy, samples
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--task", choices=["add", "mul"], default="add")
     parser.add_argument("--budget", type=float, default=300, help="training seconds per model")
-    parser.add_argument("--mode", choices=["answer", "steps", "both"], default="both")
+    parser.add_argument("--train-max-digits", type=int, help="longest training numbers (default: 5 add, 3 mul)")
+    parser.add_argument("--mode", choices=["answer", "steps", "labels", "tool", "all"], default="all")
     args = parser.parse_args()
 
-    modes = ["answer", "steps"] if args.mode == "both" else [args.mode]
+    all_modes = ["answer", "steps", "labels", "tool"] if args.task == "add" else ["answer", "steps", "tool"]
+    modes = all_modes if args.mode == "all" else [args.mode]
+    max_digits = args.train_max_digits or TRAIN_MAX_DIGITS[args.task]
     results = {}
     for mode in modes:
-        model = train(mode, args.budget)
-        results[mode] = evaluate(model, mode)
+        model = train(mode, args.budget, args.task, max_digits)
+        results[mode] = evaluate(model, mode, args.task)
 
-    print(f"\nAnswer accuracy (greedy, {EVAL_PER_LENGTH} problems per length; trained on 1-{TRAIN_MAX_DIGITS} digits)")
+    print(f"\n{args.task}: answer accuracy (greedy, {EVAL_PER_LENGTH} problems per size; trained on 1-{max_digits} digits)")
     print("digits  " + "  ".join(f"{m:>7}" for m in modes))
-    for d in EVAL_DIGITS:
-        flag = "" if d <= TRAIN_MAX_DIGITS else "  (longer than training)"
-        print(f"{d:>6}  " + "  ".join(f"{results[m][0][d]:>7.1%}" for m in modes) + flag)
+    for group in dict.fromkeys(g for m in modes for g in results[m][0]):
+        flag = "  (longer than training)" if int(group.split("x")[0]) > max_digits else ""
+        cells = (f"{results[m][0][group]:>7.1%}" if group in results[m][0] else f"{'-':>7}" for m in modes)
+        print(f"{group:>6}  " + "  ".join(cells) + flag)
     for mode in modes:
-        print(f"\n--- {mode}: sample outputs (first problem per length; full-output exact match rate) ---")
-        for d in EVAL_DIGITS:
-            text, exact = results[mode][1][d]
-            print(f"[{d} digits, exact {exact:.0%}]\n{text.strip()}")
+        print(f"\n--- {mode}: sample outputs (first problem per size; full-output exact match rate) ---")
+        for group, (text, exact) in results[mode][1].items():
+            print(f"[{group} digits, exact {exact:.0%}]\n{text.strip()}")
