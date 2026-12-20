@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+c5c96a2	1.010236	1.5	discard	Weight decay 0.0575 (worse than 0.055)
 2dffc44	0.948339	1.5	discard	Weight decay 0.0525 (worse than 0.055)
 4d38e4b	0.936417	1.5	keep	Weight decay 0.055 (beats 0.06's 0.937412)
 ebbc580	0.950755	1.5	discard	Muon lr 3.15e-3 (worse than 3.1e-3)
