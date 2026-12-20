@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+99eeaaf	0.947168	1.5	discard	Weight decay 0.04 (worse than 0.05)
 a5652a5	0.968099	1.5	discard	Warmdown ratio 0.7 (worse than 0.6)
 61abff7	0.988784	1.4	discard	3 layers (worse than 4)
 a13981f	0.956431	1.5	discard	Batch size 7 (worse than 8)
