@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+093e884	0.000000	0.0	crash	6 heads (256 not divisible by 6)
 c703691	0.952785	1.5	discard	Warmdown ratio 0.5 (worse than 0.6)
 8fbafbb	0.973262	1.5	discard	Batch size 10 (worse than 8)
 faca272	1.014880	1.5	discard	Muon lr 3.5e-3 (worse than 3e-3)
