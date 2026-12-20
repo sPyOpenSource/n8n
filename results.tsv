@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+8fbafbb	0.973262	1.5	discard	Batch size 10 (worse than 8)
 faca272	1.014880	1.5	discard	Muon lr 3.5e-3 (worse than 3e-3)
 fe5c6ad	0.992170	1.5	discard	Weight decay 0.03 (worse than 0.05)
 80e11e4	0.939354	1.5	keep	Weight decay 0.05 (beats baseline 0.958312)
