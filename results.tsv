@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+899ca08	0.952816	1.5	discard	Muon lr 3.05e-3 (worse than 3.1e-3)
 920e018	0.950089	1.5	discard	Warmdown ratio 0.65 (worse than 0.6)
 735b3e2	0.940085	1.5	discard	Final lr fraction 0.07 (worse than 0.05)
 89aa75b	0.973824	1.5	discard	Muon momentum 0.97 (worse than 0.95)
