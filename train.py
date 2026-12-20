@@ -132,7 +132,7 @@ class GPT(nn.Module):
 # Hyperparameters
 # ---------------------------------------------------------------------------
 
-LEARNING_RATE = 1e-3
+LEARNING_RATE = 1.05e-3
 MUON_LR = 3.1e-3
 WEIGHT_DECAY = 0.055
 BETAS = (0.9, 0.95)
