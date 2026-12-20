@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+80e11e4	0.939354	1.5	keep	Weight decay 0.05 (beats baseline 0.958312)
 2e63178	1.021808	1.5	discard	Batch size 6 (worse than baseline)
 45be909	1.018377	1.5	discard	Muon lr 4e-3 (worse than baseline)
 b151984	1.063464	1.4	discard	SiLU activation in MLP (worse than baseline)
