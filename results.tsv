@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+a5652a5	0.968099	1.5	discard	Warmdown ratio 0.7 (worse than 0.6)
 61abff7	0.988784	1.4	discard	3 layers (worse than 4)
 a13981f	0.956431	1.5	discard	Batch size 7 (worse than 8)
 0a98985	0.967930	1.5	discard	AdamW betas (0.9, 0.99) (worse than 0.95)
