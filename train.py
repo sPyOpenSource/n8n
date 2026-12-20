@@ -133,7 +133,7 @@ class GPT(nn.Module):
 # ---------------------------------------------------------------------------
 
 LEARNING_RATE = 1e-3
-MUON_LR = 3.1e-3
+MUON_LR = 3.05e-3
 WEIGHT_DECAY = 0.06
 BETAS = (0.9, 0.95)
 WARMUP_RATIO = 0.05
