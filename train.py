@@ -71,7 +71,7 @@ class MLP(nn.Module):
 
     def __call__(self, x):
         x = self.c_fc(x)
-        x = mx.maximum(x, 0) ** 2
+        x = x * mx.sigmoid(x)  # SiLU / Swish
         return self.c_proj(x)
 
 
@@ -285,13 +285,14 @@ print(f"n_layer:          {N_LAYER}")
 print(f"n_embd:           {N_EMBD}")
 
 # Save model
-import pickle
 import json
+
+from safetensors.numpy import save_file
 
 os.makedirs("saved_models", exist_ok=True)
 params = dict(tree_flatten(model.parameters()))
-with open("saved_models/model.pkl", "wb") as f:
-    pickle.dump(params, f)
+params_np = {k: np.array(v) for k, v in params.items()}
+save_file(params_np, "saved_models/model.safetensors")
 config_dict = {
     "block_size": config.block_size,
     "vocab_size": config.vocab_size,
