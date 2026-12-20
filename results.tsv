@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+c5e4a9f	1.003922	1.5	discard	Warmup ratio 0.03 (worse than 0.05)
 48b74bc	0.981633	1.5	discard	5 layers (worse than 4)
 54298b6	0.984231	1.5	discard	Final lr fraction 0.02 (worse than 0.05)
 78946b8	0.960381	1.5	discard	Muon momentum 0.9 (worse than 0.95)
