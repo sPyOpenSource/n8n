@@ -141,7 +141,7 @@ WARMDOWN_RATIO = 0.6
 FINAL_LR_FRAC = 0.05
 
 N_LAYER = 4
-N_HEAD = 4
+N_HEAD = 6
 N_EMBD = 256
 BATCH_SIZE = 8
 COMPUTE_DTYPE = mx.float16  # M1 has no native bfloat16; master weights stay float32
