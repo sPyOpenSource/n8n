@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+b151984	1.063464	1.4	discard	SiLU activation in MLP (worse than baseline)
 8701b04	1.592583	3.8	keep	baseline nanoGPT on TinyStories (6L,384E,6H)
 de2da89	1.930606	1.9	keep	byte-level baseline (6L,256E,4H), from existing Oct 19 run.log
 e69355e	1.189512	1.4	keep	float16 compute, compiled step, batch 16 no accum, lr 1e-3

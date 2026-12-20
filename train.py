@@ -12,6 +12,7 @@ from dataclasses import dataclass
 import mlx.core as mx
 import mlx.nn as nn
 import mlx.optimizers as optim
+import numpy as np
 from mlx.utils import tree_flatten, tree_map
 
 from prepare import MAX_SEQ_LEN, TIME_BUDGET, evaluate_bpb, make_dataloader
@@ -71,7 +72,7 @@ class MLP(nn.Module):
 
     def __call__(self, x):
         x = self.c_fc(x)
-        x = x * mx.sigmoid(x)  # SiLU / Swish
+        x = mx.maximum(x, 0) ** 2
         return self.c_proj(x)
 
 
