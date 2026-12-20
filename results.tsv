@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+2d4e3f9	1.026943	1.5	discard	Warmdown ratio 0.58 (worse than 0.6)
 62d5412	1.023162	1.5	discard	AdamW lr 1.05e-3 (worse than 1e-3)
 c5c96a2	1.010236	1.5	discard	Weight decay 0.0575 (worse than 0.055)
 2dffc44	0.948339	1.5	discard	Weight decay 0.0525 (worse than 0.055)
