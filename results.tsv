@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+54298b6	0.984231	1.5	discard	Final lr fraction 0.02 (worse than 0.05)
 78946b8	0.960381	1.5	discard	Muon momentum 0.9 (worse than 0.95)
 39c908f	0.947351	1.5	discard	AdamW lr 1.5e-3 (worse than 1e-3)
 093e884	0.000000	0.0	crash	6 heads (256 not divisible by 6)
