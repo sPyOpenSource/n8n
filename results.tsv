@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
+2e63178	1.021808	1.5	discard	Batch size 6 (worse than baseline)
 45be909	1.018377	1.5	discard	Muon lr 4e-3 (worse than baseline)
 b151984	1.063464	1.4	discard	SiLU activation in MLP (worse than baseline)
 8701b04	1.592583	3.8	keep	baseline nanoGPT on TinyStories (6L,384E,6H)
