@@ -161,7 +161,7 @@ def get_lr_multiplier(progress):
 
 def main():
     t_start = time.time()
-    mx.random.seed(42)
+    mx.random.seed(int(os.environ.get("SEED", "42")))
 
     train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
     x, y, epoch = next(train_loader)
