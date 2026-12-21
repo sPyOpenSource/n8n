@@ -12,6 +12,7 @@ from dataclasses import dataclass
 import mlx.core as mx
 import mlx.nn as nn
 import mlx.optimizers as optim
+import numpy as np
 from mlx.utils import tree_flatten, tree_map
 
 from prepare import MAX_SEQ_LEN, TIME_BUDGET, evaluate_bpb, make_dataloader
@@ -132,8 +133,8 @@ class GPT(nn.Module):
 # ---------------------------------------------------------------------------
 
 LEARNING_RATE = 1e-3
-MUON_LR = 3e-3
-WEIGHT_DECAY = 0.1
+MUON_LR = 3.1e-3
+WEIGHT_DECAY = 0.055
 BETAS = (0.9, 0.95)
 WARMUP_RATIO = 0.05
 WARMDOWN_RATIO = 0.6
@@ -158,150 +159,153 @@ def get_lr_multiplier(progress):
     return cooldown * 1.0 + (1 - cooldown) * FINAL_LR_FRAC
 
 
-t_start = time.time()
-mx.random.seed(42)
+def main():
+    t_start = time.time()
+    mx.random.seed(42)
 
-train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
-x, y, epoch = next(train_loader)
-t_data = time.time()
-print(f"Data loaded in {t_data - t_start:.1f}s")
-
-config = GPTConfig(
-    block_size=MAX_SEQ_LEN,
-    vocab_size=256,
-    n_layer=N_LAYER,
-    n_head=N_HEAD,
-    n_embd=N_EMBD,
-)
-
-model = GPT(config)
-model.init_weights()
-mx.eval(model.parameters())
-num_params = sum(param.size for _, param in tree_flatten(model.parameters()))
-
-tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
-muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
-adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
-optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
-optimizer.init(model.trainable_parameters())
-
-
-def loss_fn(params, inputs, targets):
-    model.update(tree_map(lambda p: p.astype(COMPUTE_DTYPE), params))
-    return model(inputs, targets=targets) * LOSS_SCALE
-
-
-def train_step(inputs, targets):
-    params = model.trainable_parameters()
-    loss, grads = mx.value_and_grad(loss_fn)(params, inputs, targets)
-    grads = tree_map(lambda g: g / LOSS_SCALE, grads)
-    model.update(optimizer.apply_gradients(grads, params))
-    return loss / LOSS_SCALE
-
-
-state = [model.state, optimizer.state]
-train_step = mx.compile(train_step, inputs=state, outputs=state)
-
-print(f"Time budget: {TIME_BUDGET}s")
-print("Vocab size: 256 (byte-level)")
-
-smooth_train_loss = 0.0
-total_training_time = 0.0
-step = 0
-t_compiled = None
-
-while True:
-    t0 = time.time()
-    progress = min(total_training_time / TIME_BUDGET, 1.0)
-    lrm = get_lr_multiplier(progress)
-    muon.learning_rate = MUON_LR * lrm
-    adamw.learning_rate = LEARNING_RATE * lrm
-    train_loss = train_step(x, y)
-    mx.eval(train_loss, state)
-    if t_compiled is None:
-        t_compiled = time.time()
-        print(f"Model compiled in {t_compiled - t_data:.1f}s")
+    train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
     x, y, epoch = next(train_loader)
+    t_data = time.time()
+    print(f"Data loaded in {t_data - t_start:.1f}s")
 
-    train_loss_f = float(train_loss.item())
-    if not train_loss_f < 100:  # also catches NaN
-        print("FAIL")
-        raise SystemExit(1)
-
-    dt = time.time() - t0
-    if step >= STARTUP_EXCLUDE_STEPS:
-        total_training_time += dt
-
-    ema_beta = 0.9
-    smooth_train_loss = ema_beta * smooth_train_loss + (1 - ema_beta) * train_loss_f
-    debiased_smooth_loss = smooth_train_loss / (1 - ema_beta ** (step + 1))
-    pct_done = 100 * progress
-    tok_per_sec = int(tokens_per_step / dt) if dt > 0 else 0
-    remaining = max(0.0, TIME_BUDGET - total_training_time)
-
-    print(
-        f"\rstep {step:05d} ({pct_done:.1f}%) | loss: {debiased_smooth_loss:.6f} | "
-        f"lrm: {lrm:.2f} | dt: {dt*1000:.0f}ms | tok/sec: {tok_per_sec:,} | "
-        f"epoch: {epoch} | remaining: {remaining:.0f}s    ",
-        end="",
-        flush=True,
+    config = GPTConfig(
+        block_size=MAX_SEQ_LEN,
+        vocab_size=256,
+        n_layer=N_LAYER,
+        n_head=N_HEAD,
+        n_embd=N_EMBD,
     )
 
-    if step == 0:
-        gc.collect()
-        gc.freeze()
-        gc.disable()
-    elif (step + 1) % 5000 == 0:
-        gc.collect()
+    model = GPT(config)
+    model.init_weights()
+    mx.eval(model.parameters())
+    num_params = sum(param.size for _, param in tree_flatten(model.parameters()))
 
-    step += 1
-    if step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
-        break
+    tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
+    muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
+    adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
+    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
+    optimizer.init(model.trainable_parameters())
 
-print()
-t_train = time.time()
-print(f"Training completed in {t_train - t_compiled:.1f}s")
+    def loss_fn(params, inputs, targets):
+        model.update(tree_map(lambda p: p.astype(COMPUTE_DTYPE), params))
+        return model(inputs, targets=targets) * LOSS_SCALE
 
-total_tokens = step * tokens_per_step
-print("Starting final eval...")
-print(f"Final eval batch size: {FINAL_EVAL_BATCH_SIZE}")
-val_bpb = evaluate_bpb(model, FINAL_EVAL_BATCH_SIZE)
-t_eval = time.time()
-print(f"Final eval completed in {t_eval - t_train:.1f}s")
+    def train_step(inputs, targets):
+        params = model.trainable_parameters()
+        loss, grads = mx.value_and_grad(loss_fn)(params, inputs, targets)
+        grads = tree_map(lambda g: g / LOSS_SCALE, grads)
+        model.update(optimizer.apply_gradients(grads, params))
+        return loss / LOSS_SCALE
 
-steady_state_mfu = 0.0
-peak_vram_mb = get_peak_memory_mb()
+    state = [model.state, optimizer.state]
+    compiled_train_step = mx.compile(train_step, inputs=state, outputs=state)
 
-print("---")
-print(f"val_bpb:          {val_bpb:.6f}")
-print(f"training_seconds: {total_training_time:.1f}")
-print(f"total_seconds:    {t_eval - t_start:.1f}")
-print(f"peak_vram_mb:     {peak_vram_mb:.1f}")
-print(f"mfu_percent:      {steady_state_mfu:.2f}")
-print(f"total_tokens_M:   {total_tokens / 1e6:.1f}")
-print(f"num_steps:        {step}")
-print(f"num_params_M:     {num_params / 1e6:.1f}")
-print(f"n_layer:          {N_LAYER}")
-print(f"n_embd:           {N_EMBD}")
+    print(f"Time budget: {TIME_BUDGET}s")
+    print("Vocab size: 256 (byte-level)")
 
-# Save model
-import pickle
-import json
+    smooth_train_loss = 0.0
+    total_training_time = 0.0
+    step = 0
+    t_compiled = None
 
-os.makedirs("saved_models", exist_ok=True)
-params = dict(tree_flatten(model.parameters()))
-with open("saved_models/model.pkl", "wb") as f:
-    pickle.dump(params, f)
-config_dict = {
-    "block_size": config.block_size,
-    "vocab_size": config.vocab_size,
-    "n_layer": config.n_layer,
-    "n_head": config.n_head,
-    "n_embd": config.n_embd,
-    "val_bpb": val_bpb,
-    "num_steps": step,
-    "total_tokens_M": total_tokens / 1e6,
-}
-with open("saved_models/config.json", "w") as f:
-    json.dump(config_dict, f, indent=2)
-print(f"Model saved to saved_models/ (val_bpb={val_bpb:.6f})")
+    while True:
+        t0 = time.time()
+        progress = min(total_training_time / TIME_BUDGET, 1.0)
+        lrm = get_lr_multiplier(progress)
+        muon.learning_rate = MUON_LR * lrm
+        adamw.learning_rate = LEARNING_RATE * lrm
+        train_loss = compiled_train_step(x, y)
+        mx.eval(train_loss, state)
+        if t_compiled is None:
+            t_compiled = time.time()
+            print(f"Model compiled in {t_compiled - t_data:.1f}s")
+        x, y, epoch = next(train_loader)
+
+        train_loss_f = float(train_loss.item())
+        if not train_loss_f < 100:  # also catches NaN
+            print("FAIL")
+            raise SystemExit(1)
+
+        dt = time.time() - t0
+        if step >= STARTUP_EXCLUDE_STEPS:
+            total_training_time += dt
+
+        ema_beta = 0.9
+        smooth_train_loss = ema_beta * smooth_train_loss + (1 - ema_beta) * train_loss_f
+        debiased_smooth_loss = smooth_train_loss / (1 - ema_beta ** (step + 1))
+        pct_done = 100 * progress
+        tok_per_sec = int(tokens_per_step / dt) if dt > 0 else 0
+        remaining = max(0.0, TIME_BUDGET - total_training_time)
+
+        print(
+            f"\rstep {step:05d} ({pct_done:.1f}%) | loss: {debiased_smooth_loss:.6f} | "
+            f"lrm: {lrm:.2f} | dt: {dt*1000:.0f}ms | tok/sec: {tok_per_sec:,} | "
+            f"epoch: {epoch} | remaining: {remaining:.0f}s    ",
+            end="",
+            flush=True,
+        )
+
+        if step == 0:
+            gc.collect()
+            gc.freeze()
+            gc.disable()
+        elif (step + 1) % 5000 == 0:
+            gc.collect()
+
+        step += 1
+        if step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
+            break
+
+    print()
+    t_train = time.time()
+    print(f"Training completed in {t_train - t_compiled:.1f}s")
+
+    total_tokens = step * tokens_per_step
+    print("Starting final eval...")
+    print(f"Final eval batch size: {FINAL_EVAL_BATCH_SIZE}")
+    val_bpb = evaluate_bpb(model, FINAL_EVAL_BATCH_SIZE)
+    t_eval = time.time()
+    print(f"Final eval completed in {t_eval - t_train:.1f}s")
+
+    steady_state_mfu = 0.0
+    peak_vram_mb = get_peak_memory_mb()
+
+    print("---")
+    print(f"val_bpb:          {val_bpb:.6f}")
+    print(f"training_seconds: {total_training_time:.1f}")
+    print(f"total_seconds:    {t_eval - t_start:.1f}")
+    print(f"peak_vram_mb:     {peak_vram_mb:.1f}")
+    print(f"mfu_percent:      {steady_state_mfu:.2f}")
+    print(f"total_tokens_M:   {total_tokens / 1e6:.1f}")
+    print(f"num_steps:        {step}")
+    print(f"num_params_M:     {num_params / 1e6:.1f}")
+    print(f"n_layer:          {N_LAYER}")
+    print(f"n_embd:           {N_EMBD}")
+
+    # Save model
+    import json
+
+    from safetensors.numpy import save_file
+
+    os.makedirs("saved_models", exist_ok=True)
+    params = dict(tree_flatten(model.parameters()))
+    params_np = {k: np.array(v) for k, v in params.items()}
+    save_file(params_np, "saved_models/model.safetensors")
+    config_dict = {
+        "block_size": config.block_size,
+        "vocab_size": config.vocab_size,
+        "n_layer": config.n_layer,
+        "n_head": config.n_head,
+        "n_embd": config.n_embd,
+        "val_bpb": val_bpb,
+        "num_steps": step,
+        "total_tokens_M": total_tokens / 1e6,
+    }
+    with open("saved_models/config.json", "w") as f:
+        json.dump(config_dict, f, indent=2)
+    print(f"Model saved to saved_models/ (val_bpb={val_bpb:.6f})")
+
+
+if __name__ == "__main__":
+    main()
