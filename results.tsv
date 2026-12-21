@@ -87,3 +87,5 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 -	0.970892	1.5	discard	zero-init lm_head, mean of 3 seeds (0.929289, 0.964514, 1.018873); only seed 43 better
 -	0.967440	1.5	discard	AdamW lr 5e-3 for wte, no wd, mean of 2 seeds (0.939476, 0.995403) vs baseline 0.959407
 -	0.988225	1.5	discard	U-net skips (layers 0,1 -> 3,2, learned scales), mean of 2 seeds (0.949066, 1.027384); ~12% fewer steps
+-	0.932781	1.5	discard	noise test: seed 42 timed re-run (first run 0.923917 at 2476 steps; this one 2362 steps)
+-	0.941619	1.5	discard	noise test: seed 42 FIXED_STEPS=2400 twice (0.940688, 0.942549): same-seed reruns differ by 0.002

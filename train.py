@@ -148,6 +148,7 @@ COMPUTE_DTYPE = mx.float16  # M1 has no native bfloat16; master weights stay flo
 LOSS_SCALE = 1024.0  # keeps small float16 gradients from underflowing
 FINAL_EVAL_BATCH_SIZE = 64
 STARTUP_EXCLUDE_STEPS = 1
+FIXED_STEPS = int(os.environ.get("FIXED_STEPS", "0"))  # for noise tests: train this many steps instead of TIME_BUDGET
 
 
 def get_lr_multiplier(progress):
@@ -211,7 +212,10 @@ def main():
 
     while True:
         t0 = time.time()
-        progress = min(total_training_time / TIME_BUDGET, 1.0)
+        if FIXED_STEPS:
+            progress = min(step / FIXED_STEPS, 1.0)
+        else:
+            progress = min(total_training_time / TIME_BUDGET, 1.0)
         lrm = get_lr_multiplier(progress)
         muon.learning_rate = MUON_LR * lrm
         adamw.learning_rate = LEARNING_RATE * lrm
@@ -236,7 +240,7 @@ def main():
         debiased_smooth_loss = smooth_train_loss / (1 - ema_beta ** (step + 1))
         pct_done = 100 * progress
         tok_per_sec = int(tokens_per_step / dt) if dt > 0 else 0
-        remaining = max(0.0, TIME_BUDGET - total_training_time)
+        remaining = max(0.0, TIME_BUDGET - total_training_time) if not FIXED_STEPS else FIXED_STEPS - step
 
         print(
             f"\rstep {step:05d} ({pct_done:.1f}%) | loss: {debiased_smooth_loss:.6f} | "
@@ -254,7 +258,10 @@ def main():
             gc.collect()
 
         step += 1
-        if step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
+        if FIXED_STEPS:
+            if step >= FIXED_STEPS:
+                break
+        elif step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
             break
 
     print()
