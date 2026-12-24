@@ -91,13 +91,12 @@ class CausalSelfAttention(nn.Module):
 class MLP(nn.Module):
     def __init__(self, config):
         super().__init__()
-        hidden = ((8 * config.n_embd // 3 + 63) // 64) * 64
-        self.c_fc = nn.Linear(config.n_embd, hidden, bias=False)
-        self.c_gate = nn.Linear(config.n_embd, hidden, bias=False)
-        self.c_proj = nn.Linear(hidden, config.n_embd, bias=False)
+        self.c_fc = nn.Linear(config.n_embd, 4 * config.n_embd, bias=False)
+        self.c_proj = nn.Linear(4 * config.n_embd, config.n_embd, bias=False)
 
     def __call__(self, x):
-        x = nn.silu(self.c_gate(x)) * self.c_fc(x)
+        x = self.c_fc(x)
+        x = mx.maximum(x, 0) ** 2
         return self.c_proj(x)
 
 
@@ -133,7 +132,6 @@ class GPT(nn.Module):
             block.attn.c_attn.weight = mx.random.uniform(-scale, scale, block.attn.c_attn.weight.shape)
             block.attn.c_proj.weight = mx.zeros_like(block.attn.c_proj.weight)
             block.mlp.c_fc.weight = mx.random.uniform(-scale, scale, block.mlp.c_fc.weight.shape)
-            block.mlp.c_gate.weight = mx.random.uniform(-scale, scale, block.mlp.c_gate.weight.shape)
             block.mlp.c_proj.weight = mx.zeros_like(block.mlp.c_proj.weight)
 
     def __call__(self, idx, targets=None, reduction="mean"):
