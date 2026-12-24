@@ -89,3 +89,4 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 -	0.988225	1.5	discard	U-net skips (layers 0,1 -> 3,2, learned scales), mean of 2 seeds (0.949066, 1.027384); ~12% fewer steps
 -	0.932781	1.5	discard	noise test: seed 42 timed re-run (first run 0.923917 at 2476 steps; this one 2362 steps)
 -	0.941619	1.5	discard	noise test: seed 42 FIXED_STEPS=2400 twice (0.940688, 0.942549): same-seed reruns differ by 0.002
+a83d778	0.964938	1.5	discard	learnable RMSNorm gains on seed 42 (vs baseline ~0.924-0.933)
