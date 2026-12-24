@@ -102,3 +102,4 @@ c366957	0.937234	1.5	keep	prefetch training batches on background thread, timed 
 209f876	0.971900	1.5	discard	learnable gains on q/k RMSNorm fixed 2400 steps seed 42 (vs 0.937408)
 3947656	0.991081	1.2	discard	SwiGLU MLP 8/3 expansion fixed 2400 steps seed 42 (vs 0.937408)
 2461dec	0.987468	1.5	discard	RoPE base 1000 fixed 2400 steps seed 42 (vs 0.937408)
+203b716	1.003681	1.5	discard	Muon NS 3 steps fixed 2400 seed 42: 3.6% faster but quality much worse (vs 0.937408)
