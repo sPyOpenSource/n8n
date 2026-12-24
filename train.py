@@ -8,6 +8,8 @@ import math
 import os
 import time
 from dataclasses import dataclass
+from queue import Queue
+from threading import Thread
 
 import mlx.core as mx
 import mlx.nn as nn
@@ -35,6 +37,28 @@ def norm(x):
 
 def get_peak_memory_mb():
     return mx.get_peak_memory() / 1024 / 1024
+
+
+def prefetch_loader(loader, depth=2):
+    """Load the next batches on a background thread to overlap CPU work with GPU eval."""
+    queue = Queue(maxsize=depth)
+
+    def worker():
+        try:
+            for batch in loader:
+                queue.put(batch)
+        except Exception as exc:
+            queue.put(exc)
+
+    Thread(target=worker, daemon=True).start()
+    return queue
+
+
+def next_batch(queue):
+    batch = queue.get()
+    if isinstance(batch, Exception):
+        raise batch
+    return batch
 
 
 class CausalSelfAttention(nn.Module):
@@ -79,12 +103,14 @@ class MLP(nn.Module):
 class Block(nn.Module):
     def __init__(self, config):
         super().__init__()
+        self.attn_norm = nn.RMSNorm(config.n_embd)
+        self.mlp_norm = nn.RMSNorm(config.n_embd)
         self.attn = CausalSelfAttention(config)
         self.mlp = MLP(config)
 
     def __call__(self, x):
-        x = x + self.attn(norm(x))
-        x = x + self.mlp(norm(x))
+        x = x + self.attn(self.attn_norm(x))
+        x = x + self.mlp(self.mlp_norm(x))
         return x
 
 
@@ -95,6 +121,7 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.x0_scale = mx.zeros((config.n_layer,))
+        self.final_norm = nn.RMSNorm(config.n_embd)
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
 
     def init_weights(self):
@@ -111,7 +138,7 @@ class GPT(nn.Module):
         x = x0 = self.wte(idx)
         for i, block in enumerate(self.blocks):
             x = block(x + self.x0_scale[i] * x0)
-        x = norm(x)
+        x = self.final_norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
 
@@ -148,6 +175,7 @@ COMPUTE_DTYPE = mx.float16  # M1 has no native bfloat16; master weights stay flo
 LOSS_SCALE = 1024.0  # keeps small float16 gradients from underflowing
 FINAL_EVAL_BATCH_SIZE = 64
 STARTUP_EXCLUDE_STEPS = 1
+FIXED_STEPS = int(os.environ.get("FIXED_STEPS", "0"))  # for noise tests: train this many steps instead of TIME_BUDGET
 
 
 def get_lr_multiplier(progress):
@@ -156,15 +184,15 @@ def get_lr_multiplier(progress):
     if progress < 1.0 - WARMDOWN_RATIO:
         return 1.0
     cooldown = (1.0 - progress) / WARMDOWN_RATIO
-    return cooldown * 1.0 + (1 - cooldown) * FINAL_LR_FRAC
+    return FINAL_LR_FRAC + (1.0 - FINAL_LR_FRAC) * 0.5 * (1.0 + math.cos(math.pi * (1.0 - cooldown)))
 
 
 def main():
     t_start = time.time()
-    mx.random.seed(42)
+    mx.random.seed(int(os.environ.get("SEED", "42")))
 
-    train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
-    x, y, epoch = next(train_loader)
+    batch_queue = prefetch_loader(make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train"))
+    x, y, epoch = next_batch(batch_queue)
     t_data = time.time()
     print(f"Data loaded in {t_data - t_start:.1f}s")
 
@@ -184,7 +212,7 @@ def main():
     tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
     muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
     adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
-    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
+    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, value: path.startswith("blocks") and value.ndim == 2])
     optimizer.init(model.trainable_parameters())
 
     def loss_fn(params, inputs, targets):
@@ -211,7 +239,10 @@ def main():
 
     while True:
         t0 = time.time()
-        progress = min(total_training_time / TIME_BUDGET, 1.0)
+        if FIXED_STEPS:
+            progress = min(step / FIXED_STEPS, 1.0)
+        else:
+            progress = min(total_training_time / TIME_BUDGET, 1.0)
         lrm = get_lr_multiplier(progress)
         muon.learning_rate = MUON_LR * lrm
         adamw.learning_rate = LEARNING_RATE * lrm
@@ -220,7 +251,7 @@ def main():
         if t_compiled is None:
             t_compiled = time.time()
             print(f"Model compiled in {t_compiled - t_data:.1f}s")
-        x, y, epoch = next(train_loader)
+        x, y, epoch = next_batch(batch_queue)
 
         train_loss_f = float(train_loss.item())
         if not train_loss_f < 100:  # also catches NaN
@@ -236,7 +267,7 @@ def main():
         debiased_smooth_loss = smooth_train_loss / (1 - ema_beta ** (step + 1))
         pct_done = 100 * progress
         tok_per_sec = int(tokens_per_step / dt) if dt > 0 else 0
-        remaining = max(0.0, TIME_BUDGET - total_training_time)
+        remaining = max(0.0, TIME_BUDGET - total_training_time) if not FIXED_STEPS else FIXED_STEPS - step
 
         print(
             f"\rstep {step:05d} ({pct_done:.1f}%) | loss: {debiased_smooth_loss:.6f} | "
@@ -254,7 +285,10 @@ def main():
             gc.collect()
 
         step += 1
-        if step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
+        if FIXED_STEPS:
+            if step >= FIXED_STEPS:
+                break
+        elif step >= STARTUP_EXCLUDE_STEPS and total_training_time >= TIME_BUDGET:
             break
 
     print()
