@@ -95,3 +95,4 @@ a83d778	0.964938	1.5	discard	learnable RMSNorm gains on seed 42 (vs baseline ~0.
 7374308	1.305758	1.5	discard	Muon weight decay 0.01 on blocks, seed 42 (vs baseline ~0.924-0.933)
 661f3ae	1.011767	1.5	discard	weight EMA 0.99 for final eval, seed 42 (vs baseline ~0.924-0.933)
 177bbb0	0.977897	1.4	discard	embedding dim 192, seed 42 (vs baseline ~0.924-0.933)
+3a01d0a	0.996409	1.5	discard	tied embeddings fixed 2400 steps, seed 42 (vs baseline fixed-2400 0.941619)
