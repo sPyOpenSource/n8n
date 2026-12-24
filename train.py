@@ -48,7 +48,7 @@ class CausalSelfAttention(nn.Module):
         self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=False)
         self.rope = nn.RoPE(self.head_dim, traditional=True, base=10000)
 
-    def __call__(self, x):
+    def __call__(self, x, v0=None, v_lam=None):
         B, T, C = x.shape
         qkv = self.c_attn(x).reshape(B, T, 3, self.n_head, self.head_dim)
         q, k, v = (
@@ -59,9 +59,11 @@ class CausalSelfAttention(nn.Module):
         q = norm(self.rope(q.transpose(0, 2, 1, 3)))
         k = norm(self.rope(k.transpose(0, 2, 1, 3)))
         v = v.transpose(0, 2, 1, 3)
+        if v0 is not None:
+            v = (1.0 - v_lam) * v + v_lam * v0
         y = mx.fast.scaled_dot_product_attention(q, k, v, scale=self.head_dim**-0.5, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
-        return self.c_proj(y)
+        return self.c_proj(y), v
 
 
 class MLP(nn.Module):
@@ -82,10 +84,10 @@ class Block(nn.Module):
         self.attn = CausalSelfAttention(config)
         self.mlp = MLP(config)
 
-    def __call__(self, x):
-        x = x + self.attn(norm(x))
+    def __call__(self, x, v0=None, v_lam=None):
+        x, v = self.attn(norm(x), v0, v_lam)
         x = x + self.mlp(norm(x))
-        return x
+        return x, v
 
 
 class GPT(nn.Module):
@@ -95,6 +97,7 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.x0_scale = mx.zeros((config.n_layer,))
+        self.v_lambda = mx.full((config.n_layer - 1,), 0.5)
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
 
     def init_weights(self):
@@ -109,8 +112,12 @@ class GPT(nn.Module):
 
     def __call__(self, idx, targets=None, reduction="mean"):
         x = x0 = self.wte(idx)
+        v0 = None
         for i, block in enumerate(self.blocks):
-            x = block(x + self.x0_scale[i] * x0)
+            v_lam = self.v_lambda[i - 1] if i > 0 else None
+            x, v = block(x + self.x0_scale[i] * x0, v0, v_lam)
+            if i == 0:
+                v0 = v
         x = norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
@@ -185,7 +192,7 @@ def main():
     tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
     muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
     adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
-    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
+    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, value: path.startswith("blocks") and value.ndim == 2])
     optimizer.init(model.trainable_parameters())
 
     def loss_fn(params, inputs, targets):
