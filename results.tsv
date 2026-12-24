@@ -105,3 +105,4 @@ c366957	0.937234	1.5	keep	prefetch training batches on background thread, timed 
 203b716	1.003681	1.5	discard	Muon NS 3 steps fixed 2400 seed 42: 3.6% faster but quality much worse (vs 0.937408)
 13fac28	0.955477	1.5	discard	Muon NS 7 steps fixed 2400 seed 42: slower and worse (vs 0.937408)
 42ec85c	0.937000	1.5	discard	logit softcap 30 vs 15 fixed 2400 seed 42 (0.937000 vs 0.937408, within noise)
+bfe8c48	0.929777	1.5	keep	cosine LR cooldown, timed seed 42 2573 steps (fixed 2400: 0.935543 vs linear 0.937408)
