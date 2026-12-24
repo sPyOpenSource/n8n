@@ -31,6 +31,10 @@ class GPTConfig:
     n_embd: int = 384
 
 
+def norm(x):
+    return mx.fast.rms_norm(x, None, 1e-5)
+
+
 def get_peak_memory_mb():
     return mx.get_peak_memory() / 1024 / 1024
 
@@ -66,8 +70,6 @@ class CausalSelfAttention(nn.Module):
         self.head_dim = config.n_embd // config.n_head
         self.c_attn = nn.Linear(config.n_embd, 3 * config.n_embd, bias=False)
         self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=False)
-        self.q_norm = nn.RMSNorm(self.head_dim)
-        self.k_norm = nn.RMSNorm(self.head_dim)
         self.rope = nn.RoPE(self.head_dim, traditional=True, base=10000)
 
     def __call__(self, x):
@@ -78,8 +80,8 @@ class CausalSelfAttention(nn.Module):
             qkv[:, :, 1, :, :],
             qkv[:, :, 2, :, :],
         )
-        q = self.q_norm(self.rope(q.transpose(0, 2, 1, 3)))
-        k = self.k_norm(self.rope(k.transpose(0, 2, 1, 3)))
+        q = norm(self.rope(q.transpose(0, 2, 1, 3)))
+        k = norm(self.rope(k.transpose(0, 2, 1, 3)))
         v = v.transpose(0, 2, 1, 3)
         y = mx.fast.scaled_dot_product_attention(q, k, v, scale=self.head_dim**-0.5, mask="causal")
         y = y.transpose(0, 2, 1, 3).reshape(B, T, C)
