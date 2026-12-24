@@ -8,6 +8,8 @@ import math
 import os
 import time
 from dataclasses import dataclass
+from queue import Queue
+from threading import Thread
 
 import mlx.core as mx
 import mlx.nn as nn
@@ -35,6 +37,28 @@ def norm(x):
 
 def get_peak_memory_mb():
     return mx.get_peak_memory() / 1024 / 1024
+
+
+def prefetch_loader(loader, depth=2):
+    """Load the next batches on a background thread to overlap CPU work with GPU eval."""
+    queue = Queue(maxsize=depth)
+
+    def worker():
+        try:
+            for batch in loader:
+                queue.put(batch)
+        except Exception as exc:
+            queue.put(exc)
+
+    Thread(target=worker, daemon=True).start()
+    return queue
+
+
+def next_batch(queue):
+    batch = queue.get()
+    if isinstance(batch, Exception):
+        raise batch
+    return batch
 
 
 class CausalSelfAttention(nn.Module):
@@ -167,8 +191,8 @@ def main():
     t_start = time.time()
     mx.random.seed(int(os.environ.get("SEED", "42")))
 
-    train_loader = make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train")
-    x, y, epoch = next(train_loader)
+    batch_queue = prefetch_loader(make_dataloader(BATCH_SIZE, MAX_SEQ_LEN, "train"))
+    x, y, epoch = next_batch(batch_queue)
     t_data = time.time()
     print(f"Data loaded in {t_data - t_start:.1f}s")
 
@@ -227,7 +251,7 @@ def main():
         if t_compiled is None:
             t_compiled = time.time()
             print(f"Model compiled in {t_compiled - t_data:.1f}s")
-        x, y, epoch = next(train_loader)
+        x, y, epoch = next_batch(batch_queue)
 
         train_loss_f = float(train_loss.item())
         if not train_loss_f < 100:  # also catches NaN
