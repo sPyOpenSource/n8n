@@ -120,7 +120,6 @@ class GPT(nn.Module):
         self.config = config
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
-        self.resid_lambda = mx.ones((config.n_layer,))
         self.x0_scale = mx.zeros((config.n_layer,))
         self.final_norm = nn.RMSNorm(config.n_embd)
         self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
@@ -138,7 +137,7 @@ class GPT(nn.Module):
     def __call__(self, idx, targets=None, reduction="mean"):
         x = x0 = self.wte(idx)
         for i, block in enumerate(self.blocks):
-            x = block(self.resid_lambda[i] * x + self.x0_scale[i] * x0)
+            x = block(x + self.x0_scale[i] * x0)
         x = self.final_norm(x)
         logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)

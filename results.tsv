@@ -98,3 +98,4 @@ a83d778	0.964938	1.5	discard	learnable RMSNorm gains timed seed42 (retested fixe
 3a01d0a	0.996409	1.5	discard	tied embeddings fixed 2400 steps, seed 42 (vs baseline fixed-2400 0.941619)
 84af655	0.937408	1.5	keep	learnable RMSNorm gains, seed 42 fixed 2400 steps (baseline 0.947455 same session; timed 0.964938 vs baseline 0.976297)
 c366957	0.937234	1.5	keep	prefetch training batches on background thread, timed seed 42: 2564 steps vs 2209/2264 before (prefetch bench ~6% faster)
+146b98a	0.937676	1.5	discard	learnable residual lambdas per block fixed 2400 steps seed 42 (vs 0.937408 without)
