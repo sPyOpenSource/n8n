@@ -92,3 +92,4 @@ f149392	0.996192	1.3	keep	Muon lr 5e-3
 a83d778	0.964938	1.5	discard	learnable RMSNorm gains on seed 42 (vs baseline ~0.924-0.933)
 5a0cf23	1.019277	1.4	discard	value residual from first layer, seed 42 (vs baseline ~0.924-0.933)
 647c367	1.019338	1.5	discard	tied input embedding and lm_head, seed 42 (vs baseline ~0.924-0.933)
+7374308	1.305758	1.5	discard	Muon weight decay 0.01 on blocks, seed 42 (vs baseline ~0.924-0.933)
