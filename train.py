@@ -95,6 +95,7 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.x0_scale = mx.zeros((config.n_layer,))
+        self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
 
     def init_weights(self):
         vocab_size, n_embd = self.config.vocab_size, self.config.n_embd
@@ -111,7 +112,7 @@ class GPT(nn.Module):
         for i, block in enumerate(self.blocks):
             x = block(x + self.x0_scale[i] * x0)
         x = norm(x)
-        logits = (x @ mx.transpose(self.wte.weight)).astype(mx.float32)
+        logits = self.lm_head(x).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
 
         if targets is None:
