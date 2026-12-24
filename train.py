@@ -79,14 +79,12 @@ class MLP(nn.Module):
 class Block(nn.Module):
     def __init__(self, config):
         super().__init__()
-        self.attn_norm = nn.RMSNorm(config.n_embd)
-        self.mlp_norm = nn.RMSNorm(config.n_embd)
         self.attn = CausalSelfAttention(config)
         self.mlp = MLP(config)
 
     def __call__(self, x):
-        x = x + self.attn(self.attn_norm(x))
-        x = x + self.mlp(self.mlp_norm(x))
+        x = x + self.attn(norm(x))
+        x = x + self.mlp(norm(x))
         return x
 
 
@@ -97,8 +95,6 @@ class GPT(nn.Module):
         self.wte = nn.Embedding(config.vocab_size, config.n_embd)
         self.blocks = [Block(config) for _ in range(config.n_layer)]
         self.x0_scale = mx.zeros((config.n_layer,))
-        self.final_norm = nn.RMSNorm(config.n_embd)
-        self.lm_head = nn.Linear(config.n_embd, config.vocab_size, bias=False)
 
     def init_weights(self):
         vocab_size, n_embd = self.config.vocab_size, self.config.n_embd
@@ -114,8 +110,8 @@ class GPT(nn.Module):
         x = x0 = self.wte(idx)
         for i, block in enumerate(self.blocks):
             x = block(x + self.x0_scale[i] * x0)
-        x = self.final_norm(x)
-        logits = self.lm_head(x).astype(mx.float32)
+        x = norm(x)
+        logits = (x @ mx.transpose(self.wte.weight)).astype(mx.float32)
         logits = 15.0 * mx.tanh(logits / 15.0)
 
         if targets is None:
@@ -188,7 +184,7 @@ def main():
     tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
     muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
     adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
-    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, value: path.startswith("blocks") and value.ndim == 2])
+    optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
     optimizer.init(model.trainable_parameters())
 
     def loss_fn(params, inputs, targets):
