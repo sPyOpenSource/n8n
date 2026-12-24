@@ -70,7 +70,7 @@ class CausalSelfAttention(nn.Module):
         self.head_dim = config.n_embd // config.n_head
         self.c_attn = nn.Linear(config.n_embd, 3 * config.n_embd, bias=False)
         self.c_proj = nn.Linear(config.n_embd, config.n_embd, bias=False)
-        self.rope = nn.RoPE(self.head_dim, traditional=True, base=1000)
+        self.rope = nn.RoPE(self.head_dim, traditional=True, base=10000)
 
     def __call__(self, x):
         B, T, C = x.shape
