@@ -13,7 +13,7 @@ import mlx.core as mx
 import mlx.nn as nn
 import mlx.optimizers as optim
 import numpy as np
-from mlx.utils import tree_flatten, tree_map, tree_unflatten
+from mlx.utils import tree_flatten, tree_map
 
 from prepare import MAX_SEQ_LEN, TIME_BUDGET, evaluate_bpb, make_dataloader
 
@@ -88,18 +88,6 @@ class Block(nn.Module):
         return x
 
 
-class EMA(nn.Module):
-    def __init__(self, params):
-        super().__init__()
-        clean = tree_unflatten(tree_flatten(params))
-        self.shadow = tree_map(lambda p: p.astype(mx.float32), clean)
-
-    def update(self, params):
-        self.shadow = tree_map(
-            lambda e, p: EMA_DECAY * e + (1.0 - EMA_DECAY) * p, self.shadow, params
-        )
-
-
 class GPT(nn.Module):
     def __init__(self, config):
         super().__init__()
@@ -161,7 +149,6 @@ LOSS_SCALE = 1024.0  # keeps small float16 gradients from underflowing
 FINAL_EVAL_BATCH_SIZE = 64
 STARTUP_EXCLUDE_STEPS = 1
 FIXED_STEPS = int(os.environ.get("FIXED_STEPS", "0"))  # for noise tests: train this many steps instead of TIME_BUDGET
-EMA_DECAY = 0.99
 
 
 def get_lr_multiplier(progress):
@@ -200,7 +187,6 @@ def main():
     adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
     optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
     optimizer.init(model.trainable_parameters())
-    ema = EMA(model.trainable_parameters())
 
     def loss_fn(params, inputs, targets):
         model.update(tree_map(lambda p: p.astype(COMPUTE_DTYPE), params))
@@ -210,12 +196,10 @@ def main():
         params = model.trainable_parameters()
         loss, grads = mx.value_and_grad(loss_fn)(params, inputs, targets)
         grads = tree_map(lambda g: g / LOSS_SCALE, grads)
-        params = optimizer.apply_gradients(grads, params)
-        model.update(params)
-        ema.update(params)
+        model.update(optimizer.apply_gradients(grads, params))
         return loss / LOSS_SCALE
 
-    state = [model.state, optimizer.state, ema.state]
+    state = [model.state, optimizer.state]
     compiled_train_step = mx.compile(train_step, inputs=state, outputs=state)
 
     print(f"Time budget: {TIME_BUDGET}s")
@@ -287,7 +271,6 @@ def main():
     total_tokens = step * tokens_per_step
     print("Starting final eval...")
     print(f"Final eval batch size: {FINAL_EVAL_BATCH_SIZE}")
-    model.update(ema.shadow)
     val_bpb = evaluate_bpb(model, FINAL_EVAL_BATCH_SIZE)
     t_eval = time.time()
     print(f"Final eval completed in {t_eval - t_train:.1f}s")
