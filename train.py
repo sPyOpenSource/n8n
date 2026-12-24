@@ -183,7 +183,7 @@ def main():
     num_params = sum(param.size for _, param in tree_flatten(model.parameters()))
 
     tokens_per_step = BATCH_SIZE * MAX_SEQ_LEN
-    muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.0)
+    muon = optim.Muon(learning_rate=0.0, momentum=0.95, weight_decay=0.01)
     adamw = optim.AdamW(learning_rate=0.0, betas=BETAS, weight_decay=WEIGHT_DECAY, bias_correction=True)
     optimizer = optim.MultiOptimizer([muon, adamw], [lambda path, _: path.startswith("blocks")])
     optimizer.init(model.trainable_parameters())
