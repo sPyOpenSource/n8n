@@ -85,7 +85,7 @@ public class G2PConverter {
      */
     public G2PConverter(InputStream g2pModelUrl) throws IOException {
         try {
-            g2pmodel = ImmutableFst.loadModel(new FileInputStream(new File("/Users/xuyi/Downloads/en_us_nostress/model.fst.ser")));
+            g2pmodel = ImmutableFst.loadModel(new FileInputStream(new File("/Users/xuyi/Source/Python/autoresearch-mlx/sphinx/en_us_nostress/model.fst.ser")));
         } catch (Exception e) {
             throw new IOException("Failed to load the model from " + g2pModelUrl, e);
         }
