@@ -1,7 +1,6 @@
 package edu.cmu.sphinx.demo;
 
 import edu.cmu.sphinx.api.Configuration;
-import edu.cmu.sphinx.api.Context;
 import edu.cmu.sphinx.api.LiveSpeechRecognizer;
 import edu.cmu.sphinx.api.SpeechResult;
 
@@ -9,7 +8,6 @@ import edu.cmu.sphinx.demo.aligner.AlignerDemo;
 import edu.cmu.sphinx.demo.dialog.DialogDemo;
 import edu.cmu.sphinx.demo.speakerid.SpeakerIdentificationDemo;
 import edu.cmu.sphinx.demo.transcriber.TranscriberDemo;
-import edu.cmu.sphinx.recognizer.Recognizer;
 import edu.cmu.sphinx.result.WordResult;
 
 import java.io.IOException;
@@ -19,7 +17,7 @@ import java.util.TreeMap;
 
 public class DemoRunner {
     // Necessary
-	private LiveSpeechRecognizer recognizer;
+    private LiveSpeechRecognizer recognizer;
         
     public DemoRunner(){
         Configuration configuration = new Configuration();
@@ -93,23 +91,20 @@ public class DemoRunner {
                         if (speechResult == null){
                                 //logger.log(Level.INFO, "I can't understand what you said.\n");
                         } else {
-
                                 //Get the hypothesis
                                 speechRecognitionResult = speechResult.getWords();
 
                                 //You said?
                                 System.out.print("\nYou said: ");
                                 for(WordResult r:speechRecognitionResult)
-                                     System.out.print(r.getWord()+" ");
+                                     System.out.print(r.getWord() + " ");
 
                                 //Call the appropriate method 
                                 //makeDecision(speechRecognitionResult, speechResult.getWords());
-
                         }
                     /*} else {
                             //logger.log(Level.INFO, "Ingoring Speech Recognition Results...");
                     }*/
-
                 }
             } catch (Exception ex) {
                     //logger.log(Level.WARNING, null, ex);
