@@ -244,7 +244,7 @@
     <property name="dictionaryPath" value=""/>
     <property name="fillerPath" value=""/>
     <property name="unitManager" value="unitManager"/>
-    <property name="g2pModelPath" value="/Users/xuyi/Downloads/en_us_nostress/model.fst.ser"/>
+    <property name="g2pModelPath" value="/Users/xuyi/Source/Python/autoresearch-mlx/sphinx/en_us_nostress/model.fst.ser"/>
   </component>
 
   <component name="acousticModel"
