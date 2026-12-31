@@ -25,7 +25,6 @@ public class DemoRunner {
         // Load model from the jar
         configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
         configuration.setDictionaryPath("/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict");
-        configuration.setAcousticModelPath("/edu/cmu/sphinx/models/en-us/en-us");
         configuration.setLanguageModelPath("/edu/cmu/sphinx/models/en-us/en-us.lm.bin");
         //====================================================================================
         //=====================READ THIS!!!===============================================
