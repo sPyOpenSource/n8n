@@ -1,0 +1,5368 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 34,
+      "functions": [
+        {
+          "name": "AudioContinuityTester",
+          "startLine": 18,
+          "endLine": 20,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 22,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "isAudioStreamContinuous",
+          "startLine": 32,
+          "endLine": 45,
+          "params": [
+            "input"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AudioContinuityTester",
+          "startLine": 14,
+          "endLine": 46,
+          "methods": [
+            "AudioContinuityTester",
+            "getData",
+            "isAudioStreamContinuous"
+          ],
+          "properties": [
+            "lastSampleNum"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioContinuityTester",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "AudioContinuityTester",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AudioContinuityTester",
+          "callee": "initLogger",
+          "lineNumber": 19
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 24
+        },
+        {
+          "caller": "getData",
+          "callee": "isAudioStreamContinuous",
+          "lineNumber": 26
+        },
+        {
+          "caller": "isAudioStreamContinuous",
+          "callee": "d.getFirstSampleNumber",
+          "lineNumber": 35
+        },
+        {
+          "caller": "isAudioStreamContinuous",
+          "callee": "d.getFirstSampleNumber",
+          "lineNumber": 39
+        },
+        {
+          "caller": "isAudioStreamContinuous",
+          "callee": "d.getValues",
+          "lineNumber": 39
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "Utterance",
+          "startLine": 39,
+          "endLine": 43,
+          "params": [
+            "name",
+            "format"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 51,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getAudioFormat",
+          "startLine": 61,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "add",
+          "startLine": 71,
+          "endLine": 75,
+          "params": [
+            "audio"
+          ]
+        },
+        {
+          "name": "getAudio",
+          "startLine": 83,
+          "endLine": 85,
+          "params": []
+        },
+        {
+          "name": "getAudioTime",
+          "startLine": 93,
+          "endLine": 97,
+          "params": []
+        },
+        {
+          "name": "save",
+          "startLine": 107,
+          "endLine": 114,
+          "params": [
+            "fileName",
+            "fileFormat"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Utterance",
+          "startLine": 26,
+          "endLine": 115,
+          "methods": [
+            "Utterance",
+            "getName",
+            "getAudioFormat",
+            "add",
+            "getAudio",
+            "getAudioTime",
+            "save"
+          ],
+          "properties": [
+            "name",
+            "audioBuffer",
+            "audioFormat"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Utterance",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getAudioFormat",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "getAudio",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "getAudioTime",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "save",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "Utterance",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Utterance",
+          "callee": "new ByteArrayOutputStream",
+          "lineNumber": 42
+        },
+        {
+          "caller": "add",
+          "callee": "audioBuffer.write",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getAudio",
+          "callee": "audioBuffer.toByteArray",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getAudioTime",
+          "callee": "audioBuffer.size",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getAudioTime",
+          "callee": "audioFormat.getSampleRate",
+          "lineNumber": 95
+        },
+        {
+          "caller": "getAudioTime",
+          "callee": "audioFormat.getSampleSizeInBits",
+          "lineNumber": 96
+        },
+        {
+          "caller": "save",
+          "callee": "new File",
+          "lineNumber": 109
+        },
+        {
+          "caller": "save",
+          "callee": "getAudio",
+          "lineNumber": 110
+        },
+        {
+          "caller": "save",
+          "callee": "new AudioInputStream",
+          "lineNumber": 111
+        },
+        {
+          "caller": "save",
+          "callee": "new ByteArrayInputStream",
+          "lineNumber": 112
+        },
+        {
+          "caller": "save",
+          "callee": "getAudioFormat",
+          "lineNumber": 112
+        },
+        {
+          "caller": "save",
+          "callee": "AudioSystem.write",
+          "lineNumber": 113
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "VUMeterMonitor",
+          "startLine": 24,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 40,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "getVuMeterDialog",
+          "startLine": 54,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 62,
+          "endLine": 77,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VUMeterMonitor",
+          "startLine": 18,
+          "endLine": 79,
+          "methods": [
+            "VUMeterMonitor",
+            "getData",
+            "getVuMeterDialog",
+            "main"
+          ],
+          "properties": [
+            "vumeter",
+            "vuMeterPanel",
+            "vuMeterDialog"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "VUMeterMonitor",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getVuMeterDialog",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "VUMeterMonitor",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "new VUMeter",
+          "lineNumber": 25
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "new VUMeterPanel",
+          "lineNumber": 27
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterPanel.setVu",
+          "lineNumber": 28
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterPanel.start",
+          "lineNumber": 29
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "new JDialog",
+          "lineNumber": 31
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.setBounds",
+          "lineNumber": 32
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.getContentPane().setLayout",
+          "lineNumber": 34
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.getContentPane",
+          "lineNumber": 34
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "new BorderLayout",
+          "lineNumber": 34
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.getContentPane().add",
+          "lineNumber": 35
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.getContentPane",
+          "lineNumber": 35
+        },
+        {
+          "caller": "VUMeterMonitor",
+          "callee": "vuMeterDialog.setVisible",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getData",
+          "callee": "vuMeterPanel.setVisible",
+          "lineNumber": 46
+        },
+        {
+          "caller": "getData",
+          "callee": "FrontEndUtils.getFrontEndProcessor",
+          "lineNumber": 46
+        },
+        {
+          "caller": "getData",
+          "callee": "vumeter.calculateVULevels",
+          "lineNumber": 49
+        },
+        {
+          "caller": "main",
+          "callee": "new Microphone",
+          "lineNumber": 63
+        },
+        {
+          "caller": "main",
+          "callee": "mic.initialize",
+          "lineNumber": 67
+        },
+        {
+          "caller": "main",
+          "callee": "mic.startRecording",
+          "lineNumber": 68
+        },
+        {
+          "caller": "main",
+          "callee": "new VUMeterMonitor",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "monitor.getVuMeterDialog().setModal",
+          "lineNumber": 71
+        },
+        {
+          "caller": "main",
+          "callee": "monitor.getVuMeterDialog",
+          "lineNumber": 71
+        },
+        {
+          "caller": "main",
+          "callee": "monitor.setPredecessor",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "monitor.getData",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 100,
+      "functions": [
+        {
+          "name": "setVu",
+          "startLine": 23,
+          "endLine": 25,
+          "params": [
+            "vu"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 33,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "stop",
+          "startLine": 40,
+          "endLine": 50,
+          "params": []
+        },
+        {
+          "name": "paintComponent",
+          "startLine": 73,
+          "endLine": 80,
+          "params": [
+            "g"
+          ]
+        },
+        {
+          "name": "getVu",
+          "startLine": 89,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "paintVUMeter",
+          "startLine": 94,
+          "endLine": 116,
+          "params": [
+            "g"
+          ]
+        },
+        {
+          "name": "setLevelColor",
+          "startLine": 119,
+          "endLine": 128,
+          "params": [
+            "i",
+            "g"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VUMeterPanel",
+          "startLine": 20,
+          "endLine": 129,
+          "methods": [
+            "setVu",
+            "start",
+            "stop",
+            "paintComponent",
+            "getVu",
+            "paintVUMeter",
+            "setLevelColor"
+          ],
+          "properties": [
+            "vu",
+            "quit",
+            "thread",
+            "numberOfLights",
+            "greenLevel",
+            "yellowLevel",
+            "redLevel"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "setVu",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "start",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "stop",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "paintComponent",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "getVu",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "VUMeterPanel",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "start",
+          "callee": "new VUMeterPanelThread",
+          "lineNumber": 35
+        },
+        {
+          "caller": "start",
+          "callee": "thread.start",
+          "lineNumber": 36
+        },
+        {
+          "caller": "stop",
+          "callee": "thread.join",
+          "lineNumber": 45
+        },
+        {
+          "caller": "run",
+          "callee": "repaint",
+          "lineNumber": 58
+        },
+        {
+          "caller": "run",
+          "callee": "Thread.sleep",
+          "lineNumber": 60
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "super.paintComponent",
+          "lineNumber": 75
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "paintVUMeter",
+          "lineNumber": 78
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "vu.getRmsDB",
+          "lineNumber": 95
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "vu.getMaxDB",
+          "lineNumber": 95
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "vu.getPeakDB",
+          "lineNumber": 96
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "vu.getMaxDB",
+          "lineNumber": 96
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "getSize",
+          "lineNumber": 101
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "g.setColor",
+          "lineNumber": 105
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "g.fillRect",
+          "lineNumber": 106
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "setLevelColor",
+          "lineNumber": 109
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "g.fillRect",
+          "lineNumber": 110
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "setLevelColor",
+          "lineNumber": 113
+        },
+        {
+          "caller": "paintVUMeter",
+          "callee": "g.fillRect",
+          "lineNumber": 114
+        },
+        {
+          "caller": "setLevelColor",
+          "callee": "g.setColor",
+          "lineNumber": 121
+        },
+        {
+          "caller": "setLevelColor",
+          "callee": "g.setColor",
+          "lineNumber": 123
+        },
+        {
+          "caller": "setLevelColor",
+          "callee": "g.setColor",
+          "lineNumber": 125
+        },
+        {
+          "caller": "setLevelColor",
+          "callee": "g.setColor",
+          "lineNumber": 127
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Export.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "Export",
+          "startLine": 29,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 45,
+          "endLine": 59,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Export",
+          "startLine": 25,
+          "endLine": 61,
+          "methods": [
+            "Export",
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "Export",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 47
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 48
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 50
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "Fst.loadModel",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "Convert.export",
+          "lineNumber": 58
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 148,
+      "nonEmptyLines": 134,
+      "functions": [
+        {
+          "name": "ImmutableState",
+          "startLine": 31,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "ImmutableState",
+          "startLine": 39,
+          "endLine": 43,
+          "params": [
+            "numArcs"
+          ]
+        },
+        {
+          "name": "arcSort",
+          "startLine": 50,
+          "endLine": 53,
+          "params": [
+            "cmp"
+          ]
+        },
+        {
+          "name": "addArc",
+          "startLine": 60,
+          "endLine": 64,
+          "params": [
+            "arc"
+          ]
+        },
+        {
+          "name": "setArc",
+          "startLine": 72,
+          "endLine": 75,
+          "params": [
+            "index",
+            "arc"
+          ]
+        },
+        {
+          "name": "deleteArc",
+          "startLine": 82,
+          "endLine": 86,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "setArcs",
+          "startLine": 93,
+          "endLine": 95,
+          "params": [
+            "arcs"
+          ]
+        },
+        {
+          "name": "getNumArcs",
+          "startLine": 102,
+          "endLine": 105,
+          "params": []
+        },
+        {
+          "name": "getArc",
+          "startLine": 112,
+          "endLine": 115,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "hashCode",
+          "startLine": 122,
+          "endLine": 128,
+          "params": []
+        },
+        {
+          "name": "equals",
+          "startLine": 135,
+          "endLine": 147,
+          "params": [
+            "obj"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ImmutableState",
+          "startLine": 17,
+          "endLine": 148,
+          "methods": [
+            "ImmutableState",
+            "ImmutableState",
+            "arcSort",
+            "addArc",
+            "setArc",
+            "deleteArc",
+            "setArcs",
+            "getNumArcs",
+            "getArc",
+            "hashCode",
+            "equals"
+          ],
+          "properties": [
+            "arcs"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "arcSort",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "addArc",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "setArc",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "deleteArc",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "setArcs",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "getNumArcs",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "getArc",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "hashCode",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "equals",
+          "line": 135,
+          "isDefault": false
+        },
+        {
+          "name": "ImmutableState",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "arcSort",
+          "callee": "Arrays.sort",
+          "lineNumber": 52
+        },
+        {
+          "caller": "addArc",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 62
+        },
+        {
+          "caller": "deleteArc",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 84
+        },
+        {
+          "caller": "equals",
+          "callee": "getClass",
+          "lineNumber": 139
+        },
+        {
+          "caller": "equals",
+          "callee": "obj.getClass",
+          "lineNumber": 139
+        },
+        {
+          "caller": "equals",
+          "callee": "Arrays.equals",
+          "lineNumber": 142
+        },
+        {
+          "caller": "equals",
+          "callee": "super.equals",
+          "lineNumber": 144
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "plus",
+          "startLine": 39,
+          "endLine": 50,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "times",
+          "startLine": 59,
+          "endLine": 66,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "divide",
+          "startLine": 75,
+          "endLine": 88,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "zero",
+          "startLine": 95,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "one",
+          "startLine": 105,
+          "endLine": 108,
+          "params": []
+        },
+        {
+          "name": "isMember",
+          "startLine": 117,
+          "endLine": 121,
+          "params": [
+            "w"
+          ]
+        },
+        {
+          "name": "reverse",
+          "startLine": 128,
+          "endLine": 133,
+          "params": [
+            "w1"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LogSemiring",
+          "startLine": 22,
+          "endLine": 135,
+          "methods": [
+            "plus",
+            "times",
+            "divide",
+            "zero",
+            "one",
+            "isMember",
+            "reverse"
+          ],
+          "properties": [
+            "serialVersionUID",
+            "zero",
+            "one"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "plus",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "times",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "divide",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "zero",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "one",
+          "line": 105,
+          "isDefault": false
+        },
+        {
+          "name": "isMember",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "reverse",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "LogSemiring",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "plus",
+          "callee": "isMember",
+          "lineNumber": 41
+        },
+        {
+          "caller": "plus",
+          "callee": "isMember",
+          "lineNumber": 41
+        },
+        {
+          "caller": "plus",
+          "callee": "Math.log",
+          "lineNumber": 49
+        },
+        {
+          "caller": "plus",
+          "callee": "Math.exp",
+          "lineNumber": 49
+        },
+        {
+          "caller": "plus",
+          "callee": "Math.exp",
+          "lineNumber": 49
+        },
+        {
+          "caller": "times",
+          "callee": "isMember",
+          "lineNumber": 61
+        },
+        {
+          "caller": "times",
+          "callee": "isMember",
+          "lineNumber": 61
+        },
+        {
+          "caller": "divide",
+          "callee": "isMember",
+          "lineNumber": 77
+        },
+        {
+          "caller": "divide",
+          "callee": "isMember",
+          "lineNumber": 77
+        },
+        {
+          "caller": "isMember",
+          "callee": "Float.isNaN",
+          "lineNumber": 119
+        },
+        {
+          "caller": "reverse",
+          "callee": "System.out.println",
+          "lineNumber": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 120,
+      "nonEmptyLines": 106,
+      "functions": [
+        {
+          "name": "plus",
+          "startLine": 37,
+          "endLine": 44,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "times",
+          "startLine": 53,
+          "endLine": 60,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "divide",
+          "startLine": 69,
+          "endLine": 73,
+          "params": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "name": "zero",
+          "startLine": 80,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "one",
+          "startLine": 90,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "isMember",
+          "startLine": 102,
+          "endLine": 106,
+          "params": [
+            "w"
+          ]
+        },
+        {
+          "name": "reverse",
+          "startLine": 113,
+          "endLine": 118,
+          "params": [
+            "w1"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ProbabilitySemiring",
+          "startLine": 21,
+          "endLine": 120,
+          "methods": [
+            "plus",
+            "times",
+            "divide",
+            "zero",
+            "one",
+            "isMember",
+            "reverse"
+          ],
+          "properties": [
+            "serialVersionUID",
+            "zero",
+            "one"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "plus",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "times",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "divide",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "zero",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "one",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "isMember",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "reverse",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "ProbabilitySemiring",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "plus",
+          "callee": "isMember",
+          "lineNumber": 39
+        },
+        {
+          "caller": "plus",
+          "callee": "isMember",
+          "lineNumber": 39
+        },
+        {
+          "caller": "times",
+          "callee": "isMember",
+          "lineNumber": 55
+        },
+        {
+          "caller": "times",
+          "callee": "isMember",
+          "lineNumber": 55
+        },
+        {
+          "caller": "isMember",
+          "callee": "Float.isNaN",
+          "lineNumber": 104
+        },
+        {
+          "caller": "reverse",
+          "callee": "System.out.println",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 14,
+      "functions": [
+        {
+          "name": "JSGFGrammarException",
+          "startLine": 13,
+          "endLine": 15,
+          "params": [
+            "message"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFGrammarException",
+          "startLine": 10,
+          "endLine": 16,
+          "methods": [
+            "JSGFGrammarException"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFGrammarException",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFGrammarException",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 578,
+      "nonEmptyLines": 490,
+      "functions": [
+        {
+          "name": "hexval",
+          "startLine": 15,
+          "endLine": 60,
+          "params": [
+            "c"
+          ]
+        },
+        {
+          "name": "setTabSize",
+          "startLine": 84,
+          "endLine": 84,
+          "params": [
+            "i"
+          ]
+        },
+        {
+          "name": "getTabSize",
+          "startLine": 85,
+          "endLine": 85,
+          "params": [
+            "i"
+          ]
+        },
+        {
+          "name": "ExpandBuff",
+          "startLine": 87,
+          "endLine": 132,
+          "params": [
+            "wrapAround"
+          ]
+        },
+        {
+          "name": "FillBuff",
+          "startLine": 134,
+          "endLine": 164,
+          "params": []
+        },
+        {
+          "name": "ReadByte",
+          "startLine": 166,
+          "endLine": 172,
+          "params": []
+        },
+        {
+          "name": "BeginToken",
+          "startLine": 174,
+          "endLine": 191,
+          "params": []
+        },
+        {
+          "name": "AdjustBuffSize",
+          "startLine": 193,
+          "endLine": 211,
+          "params": []
+        },
+        {
+          "name": "UpdateLineColumn",
+          "startLine": 213,
+          "endLine": 251,
+          "params": [
+            "c"
+          ]
+        },
+        {
+          "name": "readChar",
+          "startLine": 253,
+          "endLine": 344,
+          "params": []
+        },
+        {
+          "name": "getColumn",
+          "startLine": 346,
+          "endLine": 349,
+          "params": []
+        },
+        {
+          "name": "getLine",
+          "startLine": 351,
+          "endLine": 354,
+          "params": []
+        },
+        {
+          "name": "getEndColumn",
+          "startLine": 356,
+          "endLine": 358,
+          "params": []
+        },
+        {
+          "name": "getEndLine",
+          "startLine": 360,
+          "endLine": 362,
+          "params": []
+        },
+        {
+          "name": "getBeginColumn",
+          "startLine": 364,
+          "endLine": 366,
+          "params": []
+        },
+        {
+          "name": "getBeginLine",
+          "startLine": 368,
+          "endLine": 370,
+          "params": []
+        },
+        {
+          "name": "backup",
+          "startLine": 372,
+          "endLine": 377,
+          "params": [
+            "amount"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 379,
+          "endLine": 391,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 393,
+          "endLine": 397,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 399,
+          "endLine": 402,
+          "params": [
+            "dstream"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 404,
+          "endLine": 422,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 424,
+          "endLine": 428,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 430,
+          "endLine": 433,
+          "params": [
+            "dstream"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 435,
+          "endLine": 439,
+          "params": [
+            "dstream",
+            "encoding",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 441,
+          "endLine": 445,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 447,
+          "endLine": 451,
+          "params": [
+            "dstream",
+            "encoding",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 453,
+          "endLine": 457,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 459,
+          "endLine": 462,
+          "params": [
+            "dstream",
+            "encoding"
+          ]
+        },
+        {
+          "name": "JavaCharStream",
+          "startLine": 464,
+          "endLine": 467,
+          "params": [
+            "dstream"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 469,
+          "endLine": 473,
+          "params": [
+            "dstream",
+            "encoding",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 475,
+          "endLine": 479,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn",
+            "buffersize"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 480,
+          "endLine": 484,
+          "params": [
+            "dstream",
+            "encoding",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 485,
+          "endLine": 489,
+          "params": [
+            "dstream",
+            "startline",
+            "startcolumn"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 490,
+          "endLine": 493,
+          "params": [
+            "dstream",
+            "encoding"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 495,
+          "endLine": 498,
+          "params": [
+            "dstream"
+          ]
+        },
+        {
+          "name": "GetImage",
+          "startLine": 500,
+          "endLine": 507,
+          "params": []
+        },
+        {
+          "name": "GetSuffix",
+          "startLine": 509,
+          "endLine": 523,
+          "params": [
+            "len"
+          ]
+        },
+        {
+          "name": "Done",
+          "startLine": 525,
+          "endLine": 531,
+          "params": []
+        },
+        {
+          "name": "adjustBeginLineColumn",
+          "startLine": 533,
+          "endLine": 575,
+          "params": [
+            "newLine",
+            "newCol"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JavaCharStream",
+          "startLine": 9,
+          "endLine": 577,
+          "methods": [
+            "hexval",
+            "setTabSize",
+            "getTabSize",
+            "ExpandBuff",
+            "FillBuff",
+            "ReadByte",
+            "BeginToken",
+            "AdjustBuffSize",
+            "UpdateLineColumn",
+            "readChar",
+            "getColumn",
+            "getLine",
+            "getEndColumn",
+            "getEndLine",
+            "getBeginColumn",
+            "getBeginLine",
+            "backup",
+            "JavaCharStream",
+            "JavaCharStream",
+            "JavaCharStream",
+            "ReInit",
+            "ReInit",
+            "ReInit",
+            "JavaCharStream",
+            "JavaCharStream",
+            "JavaCharStream",
+            "JavaCharStream",
+            "JavaCharStream",
+            "JavaCharStream",
+            "ReInit",
+            "ReInit",
+            "ReInit",
+            "ReInit",
+            "ReInit",
+            "ReInit",
+            "GetImage",
+            "GetSuffix",
+            "Done",
+            "adjustBeginLineColumn"
+          ],
+          "properties": [
+            "staticFlag",
+            "bufpos",
+            "bufsize",
+            "available",
+            "tokenBegin",
+            "bufline",
+            "bufcolumn",
+            "column",
+            "line",
+            "prevCharIsCR",
+            "prevCharIsLF",
+            "inputStream",
+            "nextCharBuf",
+            "buffer",
+            "maxNextCharInd",
+            "nextCharInd",
+            "inBuf",
+            "tabSize"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "staticFlag",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "bufpos",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "BeginToken",
+          "line": 174,
+          "isDefault": false
+        },
+        {
+          "name": "readChar",
+          "line": 253,
+          "isDefault": false
+        },
+        {
+          "name": "getColumn",
+          "line": 346,
+          "isDefault": false
+        },
+        {
+          "name": "getLine",
+          "line": 351,
+          "isDefault": false
+        },
+        {
+          "name": "getEndColumn",
+          "line": 356,
+          "isDefault": false
+        },
+        {
+          "name": "getEndLine",
+          "line": 360,
+          "isDefault": false
+        },
+        {
+          "name": "getBeginColumn",
+          "line": 364,
+          "isDefault": false
+        },
+        {
+          "name": "getBeginLine",
+          "line": 368,
+          "isDefault": false
+        },
+        {
+          "name": "backup",
+          "line": 372,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 379,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 393,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 399,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 404,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 424,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 430,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 435,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 441,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 447,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 453,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 459,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 464,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 469,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 475,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 480,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 485,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 490,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 495,
+          "isDefault": false
+        },
+        {
+          "name": "GetImage",
+          "line": 500,
+          "isDefault": false
+        },
+        {
+          "name": "GetSuffix",
+          "line": 509,
+          "isDefault": false
+        },
+        {
+          "name": "Done",
+          "line": 525,
+          "isDefault": false
+        },
+        {
+          "name": "adjustBeginLineColumn",
+          "line": 533,
+          "isDefault": false
+        },
+        {
+          "name": "JavaCharStream",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "hexval",
+          "callee": "new java.io.IOException",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "System.arraycopy",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "new Error",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ExpandBuff",
+          "callee": "t.getMessage",
+          "lineNumber": 127
+        },
+        {
+          "caller": "FillBuff",
+          "callee": "inputStream.read",
+          "lineNumber": 141
+        },
+        {
+          "caller": "FillBuff",
+          "callee": "inputStream.close",
+          "lineNumber": 144
+        },
+        {
+          "caller": "FillBuff",
+          "callee": "new java.io.IOException",
+          "lineNumber": 145
+        },
+        {
+          "caller": "FillBuff",
+          "callee": "backup",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ReadByte",
+          "callee": "FillBuff",
+          "lineNumber": 169
+        },
+        {
+          "caller": "BeginToken",
+          "callee": "readChar",
+          "lineNumber": 190
+        },
+        {
+          "caller": "AdjustBuffSize",
+          "callee": "ExpandBuff",
+          "lineNumber": 203
+        },
+        {
+          "caller": "AdjustBuffSize",
+          "callee": "ExpandBuff",
+          "lineNumber": 208
+        },
+        {
+          "caller": "readChar",
+          "callee": "AdjustBuffSize",
+          "lineNumber": 268
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 270
+        },
+        {
+          "caller": "readChar",
+          "callee": "UpdateLineColumn",
+          "lineNumber": 272
+        },
+        {
+          "caller": "readChar",
+          "callee": "AdjustBuffSize",
+          "lineNumber": 279
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 283
+        },
+        {
+          "caller": "readChar",
+          "callee": "UpdateLineColumn",
+          "lineNumber": 285
+        },
+        {
+          "caller": "readChar",
+          "callee": "backup",
+          "lineNumber": 295
+        },
+        {
+          "caller": "readChar",
+          "callee": "backup",
+          "lineNumber": 303
+        },
+        {
+          "caller": "readChar",
+          "callee": "UpdateLineColumn",
+          "lineNumber": 308
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 315
+        },
+        {
+          "caller": "readChar",
+          "callee": "hexval",
+          "lineNumber": 318
+        },
+        {
+          "caller": "readChar",
+          "callee": "hexval",
+          "lineNumber": 319
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 319
+        },
+        {
+          "caller": "readChar",
+          "callee": "hexval",
+          "lineNumber": 320
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 320
+        },
+        {
+          "caller": "readChar",
+          "callee": "hexval",
+          "lineNumber": 321
+        },
+        {
+          "caller": "readChar",
+          "callee": "ReadByte",
+          "lineNumber": 321
+        },
+        {
+          "caller": "readChar",
+          "callee": "new Error",
+          "lineNumber": 327
+        },
+        {
+          "caller": "readChar",
+          "callee": "backup",
+          "lineNumber": 335
+        },
+        {
+          "caller": "readChar",
+          "callee": "UpdateLineColumn",
+          "lineNumber": 341
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 427
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 432
+        },
+        {
+          "caller": "JavaCharStream",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 438
+        },
+        {
+          "caller": "JavaCharStream",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 438
+        },
+        {
+          "caller": "JavaCharStream",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 444
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 472
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 472
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 472
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 478
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new java.io.InputStreamReader",
+          "lineNumber": 478
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 483
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 488
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 492
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 497
+        },
+        {
+          "caller": "GetImage",
+          "callee": "new String",
+          "lineNumber": 503
+        },
+        {
+          "caller": "GetImage",
+          "callee": "new String",
+          "lineNumber": 505
+        },
+        {
+          "caller": "GetImage",
+          "callee": "new String",
+          "lineNumber": 506
+        },
+        {
+          "caller": "GetSuffix",
+          "callee": "System.arraycopy",
+          "lineNumber": 514
+        },
+        {
+          "caller": "GetSuffix",
+          "callee": "System.arraycopy",
+          "lineNumber": 517
+        },
+        {
+          "caller": "GetSuffix",
+          "callee": "System.arraycopy",
+          "lineNumber": 519
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 34,
+        "functionCount": 39,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 100,
+      "nonEmptyLines": 94,
+      "classes": [
+        {
+          "name": "JSGFParserConstants",
+          "startLine": 9,
+          "endLine": 100,
+          "methods": [],
+          "properties": [
+            "EOF",
+            "SINGLE_LINE_COMMENT",
+            "FORMAL_COMMENT",
+            "MULTI_LINE_COMMENT",
+            "GRAMMAR",
+            "IMPORT",
+            "PUBLIC",
+            "INTEGER_LITERAL",
+            "DECIMAL_LITERAL",
+            "FLOATING_POINT_LITERAL",
+            "EXPONENT",
+            "CHARACTER_LITERAL",
+            "STRING_LITERAL",
+            "TAG",
+            "IDENTIFIER",
+            "LETTER",
+            "DIGIT",
+            "DEFAULT",
+            "IN_SINGLE_LINE_COMMENT",
+            "IN_FORMAL_COMMENT",
+            "IN_MULTI_LINE_COMMENT",
+            "tokenImage"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFParserConstants",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 136,
+      "nonEmptyLines": 123,
+      "functions": [
+        {
+          "name": "ParseException",
+          "startLine": 19,
+          "endLine": 28,
+          "params": [
+            "currentTokenVal",
+            "expectedTokenSequencesVal",
+            "tokenImageVal"
+          ]
+        },
+        {
+          "name": "ParseException",
+          "startLine": 30,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "ParseException",
+          "startLine": 34,
+          "endLine": 36,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "initialise",
+          "startLine": 45,
+          "endLine": 86,
+          "params": [
+            "currentToken",
+            "expectedTokenSequences",
+            "tokenImage"
+          ]
+        },
+        {
+          "name": "add_escapes",
+          "startLine": 90,
+          "endLine": 133,
+          "params": [
+            "str"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ParseException",
+          "startLine": 14,
+          "endLine": 135,
+          "methods": [
+            "ParseException",
+            "ParseException",
+            "ParseException",
+            "initialise",
+            "add_escapes"
+          ],
+          "properties": [
+            "serialVersionUID",
+            "currentToken",
+            "expectedTokenSequences",
+            "tokenImage",
+            "eol"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ParseException",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "ParseException",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ParseException",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "currentToken",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "expectedTokenSequences",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "tokenImage",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "ParseException",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ParseException",
+          "callee": "initialise",
+          "lineNumber": 24
+        },
+        {
+          "caller": "initialise",
+          "callee": "System.getProperty",
+          "lineNumber": 48
+        },
+        {
+          "caller": "initialise",
+          "callee": "new StringBuffer",
+          "lineNumber": 49
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.append(tokenImage[expectedTokenSequences[i][j]]).append",
+          "lineNumber": 56
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.append",
+          "lineNumber": 56
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.append",
+          "lineNumber": 59
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.append(eol).append",
+          "lineNumber": 61
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.append",
+          "lineNumber": 61
+        },
+        {
+          "caller": "initialise",
+          "callee": "add_escapes",
+          "lineNumber": 73
+        },
+        {
+          "caller": "initialise",
+          "callee": "expected.toString",
+          "lineNumber": 84
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "new StringBuffer",
+          "lineNumber": 91
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "str.length",
+          "lineNumber": 93
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "str.charAt",
+          "lineNumber": 94
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 99
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 102
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 105
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 108
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 111
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 114
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 117
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 120
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "str.charAt",
+          "lineNumber": 123
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "Integer.toString",
+          "lineNumber": 124
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 125
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "s.substring",
+          "lineNumber": 125
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "s.length",
+          "lineNumber": 125
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "s.length",
+          "lineNumber": 125
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.append",
+          "lineNumber": 127
+        },
+        {
+          "caller": "add_escapes",
+          "callee": "retval.toString",
+          "lineNumber": 132
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 108,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "getValue",
+          "startLine": 72,
+          "endLine": 74,
+          "params": []
+        },
+        {
+          "name": "Token",
+          "startLine": 76,
+          "endLine": 76,
+          "params": []
+        },
+        {
+          "name": "Token",
+          "startLine": 78,
+          "endLine": 81,
+          "params": [
+            "kind"
+          ]
+        },
+        {
+          "name": "Token",
+          "startLine": 83,
+          "endLine": 87,
+          "params": [
+            "kind",
+            "image"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 89,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "newToken",
+          "startLine": 94,
+          "endLine": 100,
+          "params": [
+            "ofKind",
+            "image"
+          ]
+        },
+        {
+          "name": "newToken",
+          "startLine": 102,
+          "endLine": 105,
+          "params": [
+            "ofKind"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Token",
+          "startLine": 9,
+          "endLine": 107,
+          "methods": [
+            "getValue",
+            "Token",
+            "Token",
+            "Token",
+            "toString",
+            "newToken",
+            "newToken"
+          ],
+          "properties": [
+            "serialVersionUID",
+            "kind",
+            "beginLine",
+            "beginColumn",
+            "endLine",
+            "endColumn",
+            "image",
+            "next",
+            "specialToken"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "kind",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "beginLine",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "beginColumn",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "endLine",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "endColumn",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "image",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "next",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "specialToken",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "getValue",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "newToken",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "newToken",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newToken",
+          "callee": "new Token",
+          "lineNumber": 98
+        },
+        {
+          "caller": "newToken",
+          "callee": "newToken",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 16,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 120,
+      "nonEmptyLines": 106,
+      "functions": [
+        {
+          "name": "addEscapes",
+          "startLine": 51,
+          "endLine": 94,
+          "params": [
+            "str"
+          ]
+        },
+        {
+          "name": "LexicalError",
+          "startLine": 96,
+          "endLine": 102,
+          "params": [
+            "EOFSeen",
+            "lexState",
+            "errorLine",
+            "errorColumn",
+            "errorAfter",
+            "curChar"
+          ]
+        },
+        {
+          "name": "getMessage",
+          "startLine": 104,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "TokenMgrError",
+          "startLine": 108,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "TokenMgrError",
+          "startLine": 111,
+          "endLine": 114,
+          "params": [
+            "message",
+            "reason"
+          ]
+        },
+        {
+          "name": "TokenMgrError",
+          "startLine": 116,
+          "endLine": 118,
+          "params": [
+            "EOFSeen",
+            "lexState",
+            "errorLine",
+            "errorColumn",
+            "errorAfter",
+            "curChar",
+            "reason"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TokenMgrError",
+          "startLine": 6,
+          "endLine": 119,
+          "methods": [
+            "addEscapes",
+            "LexicalError",
+            "getMessage",
+            "TokenMgrError",
+            "TokenMgrError",
+            "TokenMgrError"
+          ],
+          "properties": [
+            "serialVersionUID",
+            "LEXICAL_ERROR",
+            "STATIC_LEXER_ERROR",
+            "INVALID_LEXICAL_STATE",
+            "LOOP_DETECTED",
+            "errorCode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getMessage",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "TokenMgrError",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "TokenMgrError",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "TokenMgrError",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "TokenMgrError",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addEscapes",
+          "callee": "new StringBuffer",
+          "lineNumber": 52
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "str.length",
+          "lineNumber": 54
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "str.charAt",
+          "lineNumber": 55
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 60
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 63
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 66
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 69
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 72
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 75
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 78
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 81
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "str.charAt",
+          "lineNumber": 84
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "Integer.toString",
+          "lineNumber": 85
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 86
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "s.substring",
+          "lineNumber": 86
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "s.length",
+          "lineNumber": 86
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "s.length",
+          "lineNumber": 86
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.append",
+          "lineNumber": 88
+        },
+        {
+          "caller": "addEscapes",
+          "callee": "retval.toString",
+          "lineNumber": 93
+        },
+        {
+          "caller": "LexicalError",
+          "callee": "addEscapes",
+          "lineNumber": 100
+        },
+        {
+          "caller": "LexicalError",
+          "callee": "String.valueOf",
+          "lineNumber": 100
+        },
+        {
+          "caller": "LexicalError",
+          "callee": "addEscapes",
+          "lineNumber": 101
+        },
+        {
+          "caller": "getMessage",
+          "callee": "super.getMessage",
+          "lineNumber": 105
+        },
+        {
+          "caller": "TokenMgrError",
+          "callee": "LexicalError",
+          "lineNumber": 117
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 77,
+      "functions": [
+        {
+          "name": "Lab",
+          "startLine": 22,
+          "endLine": 23,
+          "params": []
+        },
+        {
+          "name": "Lab",
+          "startLine": 25,
+          "endLine": 27,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "Lab",
+          "startLine": 29,
+          "endLine": 32,
+          "params": [
+            "s",
+            "n"
+          ]
+        },
+        {
+          "name": "Lab",
+          "startLine": 35,
+          "endLine": 40,
+          "params": [
+            "ref"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 42,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "getState",
+          "startLine": 46,
+          "endLine": 48,
+          "params": []
+        },
+        {
+          "name": "getStart",
+          "startLine": 50,
+          "endLine": 52,
+          "params": []
+        },
+        {
+          "name": "getEnd",
+          "startLine": 54,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "setName",
+          "startLine": 58,
+          "endLine": 60,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "setStateIdx",
+          "startLine": 62,
+          "endLine": 64,
+          "params": [
+            "i"
+          ]
+        },
+        {
+          "name": "setDeb",
+          "startLine": 66,
+          "endLine": 68,
+          "params": [
+            "i"
+          ]
+        },
+        {
+          "name": "setFin",
+          "startLine": 70,
+          "endLine": 72,
+          "params": [
+            "i"
+          ]
+        },
+        {
+          "name": "isEqual",
+          "startLine": 74,
+          "endLine": 80,
+          "params": [
+            "l"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 82,
+          "endLine": 91,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Lab",
+          "startLine": 17,
+          "endLine": 92,
+          "methods": [
+            "Lab",
+            "Lab",
+            "Lab",
+            "Lab",
+            "getName",
+            "getState",
+            "getStart",
+            "getEnd",
+            "setName",
+            "setStateIdx",
+            "setDeb",
+            "setFin",
+            "isEqual",
+            "toString"
+          ],
+          "properties": [
+            "nameHMM",
+            "numState",
+            "start",
+            "end"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Lab",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "Lab",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "Lab",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "Lab",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "getState",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "getStart",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "getEnd",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "setName",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "setStateIdx",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "setDeb",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "setFin",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "isEqual",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "Lab",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Lab",
+          "callee": "setName",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Lab",
+          "callee": "setName",
+          "lineNumber": 30
+        },
+        {
+          "caller": "Lab",
+          "callee": "setStateIdx",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Lab",
+          "callee": "setDeb",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Lab",
+          "callee": "ref.getStart",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Lab",
+          "callee": "setFin",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Lab",
+          "callee": "ref.getEnd",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Lab",
+          "callee": "setName",
+          "lineNumber": 38
+        },
+        {
+          "caller": "Lab",
+          "callee": "ref.getName",
+          "lineNumber": 38
+        },
+        {
+          "caller": "Lab",
+          "callee": "setStateIdx",
+          "lineNumber": 39
+        },
+        {
+          "caller": "Lab",
+          "callee": "ref.getState",
+          "lineNumber": 39
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getState",
+          "lineNumber": 75
+        },
+        {
+          "caller": "isEqual",
+          "callee": "getState",
+          "lineNumber": 75
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getName().equals",
+          "lineNumber": 76
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getName",
+          "lineNumber": 76
+        },
+        {
+          "caller": "isEqual",
+          "callee": "getName",
+          "lineNumber": 76
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getState",
+          "lineNumber": 76
+        },
+        {
+          "caller": "isEqual",
+          "callee": "getState",
+          "lineNumber": 76
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getName().equals",
+          "lineNumber": 78
+        },
+        {
+          "caller": "isEqual",
+          "callee": "l.getName",
+          "lineNumber": 78
+        },
+        {
+          "caller": "isEqual",
+          "callee": "getName",
+          "lineNumber": 78
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 15,
+        "functionCount": 14,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 354,
+      "nonEmptyLines": 342,
+      "functions": [
+        {
+          "name": "NamesConversion",
+          "startLine": 34,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "addInConv",
+          "startLine": 37,
+          "endLine": 47,
+          "params": [
+            "item",
+            "conv"
+          ]
+        },
+        {
+          "name": "buildPhoneConversion",
+          "startLine": 49,
+          "endLine": 71,
+          "params": [
+            "MMFfile"
+          ]
+        },
+        {
+          "name": "buildWordConversion",
+          "startLine": 72,
+          "endLine": 89,
+          "params": [
+            "lexFile"
+          ]
+        },
+        {
+          "name": "split3ph",
+          "startLine": 91,
+          "endLine": 102,
+          "params": [
+            "nom"
+          ]
+        },
+        {
+          "name": "conv3ph",
+          "startLine": 104,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "conv1ph",
+          "startLine": 119,
+          "endLine": 121,
+          "params": [
+            "p"
+          ]
+        },
+        {
+          "name": "convertMMF",
+          "startLine": 123,
+          "endLine": 147,
+          "params": [
+            "MMFfile"
+          ]
+        },
+        {
+          "name": "convertWordGrammar",
+          "startLine": 149,
+          "endLine": 268,
+          "params": [
+            "gramFile"
+          ]
+        },
+        {
+          "name": "convertLexicon",
+          "startLine": 270,
+          "endLine": 305,
+          "params": [
+            "lexFile"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 308,
+          "endLine": 353,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NamesConversion",
+          "startLine": 29,
+          "endLine": 354,
+          "methods": [
+            "NamesConversion",
+            "addInConv",
+            "buildPhoneConversion",
+            "buildWordConversion",
+            "split3ph",
+            "conv3ph",
+            "conv1ph",
+            "convertMMF",
+            "convertWordGrammar",
+            "convertLexicon",
+            "main"
+          ],
+          "properties": [
+            "phoneConv",
+            "wordConv",
+            "left",
+            "base",
+            "right"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NamesConversion",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 308,
+          "isDefault": false
+        },
+        {
+          "name": "NamesConversion",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addInConv",
+          "callee": "conv.containsKey",
+          "lineNumber": 38
+        },
+        {
+          "caller": "addInConv",
+          "callee": "item.toUpperCase",
+          "lineNumber": 40
+        },
+        {
+          "caller": "addInConv",
+          "callee": "conv.containsValue",
+          "lineNumber": 41
+        },
+        {
+          "caller": "addInConv",
+          "callee": "conv.put",
+          "lineNumber": 45
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "new BufferedReader",
+          "lineNumber": 51
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "new FileReader",
+          "lineNumber": 51
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "bf.readLine",
+          "lineNumber": 54
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "s.indexOf",
+          "lineNumber": 56
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "s.indexOf",
+          "lineNumber": 58
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "s.lastIndexOf",
+          "lineNumber": 59
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "s.substring",
+          "lineNumber": 60
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "split3ph",
+          "lineNumber": 61
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "addInConv",
+          "lineNumber": 62
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "addInConv",
+          "lineNumber": 63
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "addInConv",
+          "lineNumber": 64
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "bf.close",
+          "lineNumber": 67
+        },
+        {
+          "caller": "buildPhoneConversion",
+          "callee": "e.printStackTrace",
+          "lineNumber": 69
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "new BufferedReader",
+          "lineNumber": 74
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "new FileReader",
+          "lineNumber": 74
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "bf.readLine",
+          "lineNumber": 77
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "new StringTokenizer",
+          "lineNumber": 79
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 80
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "st.nextToken",
+          "lineNumber": 81
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "addInConv",
+          "lineNumber": 82
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "bf.close",
+          "lineNumber": 85
+        },
+        {
+          "caller": "buildWordConversion",
+          "callee": "e.printStackTrace",
+          "lineNumber": 87
+        },
+        {
+          "caller": "split3ph",
+          "callee": "nom.indexOf",
+          "lineNumber": 92
+        },
+        {
+          "caller": "split3ph",
+          "callee": "nom.substring",
+          "lineNumber": 94
+        },
+        {
+          "caller": "split3ph",
+          "callee": "nom.substring",
+          "lineNumber": 96
+        },
+        {
+          "caller": "split3ph",
+          "callee": "s.indexOf",
+          "lineNumber": 97
+        },
+        {
+          "caller": "split3ph",
+          "callee": "s.substring",
+          "lineNumber": 99
+        },
+        {
+          "caller": "split3ph",
+          "callee": "s.length",
+          "lineNumber": 100
+        },
+        {
+          "caller": "split3ph",
+          "callee": "s.substring",
+          "lineNumber": 101
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "conv1ph",
+          "lineNumber": 107
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "conv1ph",
+          "lineNumber": 109
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "conv1ph",
+          "lineNumber": 111
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "rep.equals",
+          "lineNumber": 113
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "System.err.println",
+          "lineNumber": 114
+        },
+        {
+          "caller": "conv3ph",
+          "callee": "System.exit",
+          "lineNumber": 115
+        },
+        {
+          "caller": "conv1ph",
+          "callee": "phoneConv.get",
+          "lineNumber": 120
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "new BufferedReader",
+          "lineNumber": 125
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "new FileReader",
+          "lineNumber": 125
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "new PrintWriter",
+          "lineNumber": 126
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "new FileWriter",
+          "lineNumber": 126
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "bf.readLine",
+          "lineNumber": 129
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "s.indexOf",
+          "lineNumber": 131
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "s.indexOf",
+          "lineNumber": 133
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "s.lastIndexOf",
+          "lineNumber": 134
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "s.substring",
+          "lineNumber": 135
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "split3ph",
+          "lineNumber": 136
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "conv3ph",
+          "lineNumber": 137
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "pf.println",
+          "lineNumber": 138
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "pf.println",
+          "lineNumber": 140
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "pf.close",
+          "lineNumber": 142
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "bf.close",
+          "lineNumber": 143
+        },
+        {
+          "caller": "convertMMF",
+          "callee": "e.printStackTrace",
+          "lineNumber": 145
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new BufferedReader",
+          "lineNumber": 151
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new FileReader",
+          "lineNumber": 151
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new PrintWriter",
+          "lineNumber": 152
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new FileWriter",
+          "lineNumber": 152
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.readLine",
+          "lineNumber": 156
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 157
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 157
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 158
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 159
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.readLine",
+          "lineNumber": 164
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 165
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 165
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 166
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 167
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.readLine",
+          "lineNumber": 173
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 174
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 174
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 175
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 177
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 179
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 180
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new StringTokenizer",
+          "lineNumber": 181
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 182
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 183
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 183
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 184
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 185
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 186
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "System.err.println",
+          "lineNumber": 190
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "addInConv",
+          "lineNumber": 191
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 192
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 194
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 195
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 196
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 196
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 198
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.readLine",
+          "lineNumber": 203
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 204
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 204
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 205
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 207
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 209
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 210
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new StringTokenizer",
+          "lineNumber": 211
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 212
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 213
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 213
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 214
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 215
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 216
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 218
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 219
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 220
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 221
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 223
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 224
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 225
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 225
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 228
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.readLine",
+          "lineNumber": 233
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 234
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 234
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "s.indexOf",
+          "lineNumber": 235
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 236
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "new StringTokenizer",
+          "lineNumber": 237
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 238
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 239
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 239
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 240
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 241
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 242
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 244
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 245
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 246
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 247
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 249
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 250
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 251
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "wordConv.get",
+          "lineNumber": 252
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 254
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 255
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.print",
+          "lineNumber": 256
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "st.nextToken",
+          "lineNumber": 256
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.println",
+          "lineNumber": 260
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "pf.close",
+          "lineNumber": 263
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "bf.close",
+          "lineNumber": 264
+        },
+        {
+          "caller": "convertWordGrammar",
+          "callee": "e.printStackTrace",
+          "lineNumber": 266
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "new BufferedReader",
+          "lineNumber": 272
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "new FileReader",
+          "lineNumber": 272
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "new PrintWriter",
+          "lineNumber": 273
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "new FileWriter",
+          "lineNumber": 273
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "bf.readLine",
+          "lineNumber": 276
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "new StringTokenizer",
+          "lineNumber": 278
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 279
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.nextToken",
+          "lineNumber": 280
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "wordConv.get",
+          "lineNumber": 281
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "pf.print",
+          "lineNumber": 283
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 284
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.nextToken",
+          "lineNumber": 285
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "ph.charAt",
+          "lineNumber": 287
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "ph.endsWith",
+          "lineNumber": 289
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.nextToken",
+          "lineNumber": 290
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "st.nextToken",
+          "lineNumber": 292
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "split3ph",
+          "lineNumber": 294
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "conv3ph",
+          "lineNumber": 295
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "pf.print",
+          "lineNumber": 296
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "pf.println",
+          "lineNumber": 298
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "pf.close",
+          "lineNumber": 300
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "bf.close",
+          "lineNumber": 301
+        },
+        {
+          "caller": "convertLexicon",
+          "callee": "e.printStackTrace",
+          "lineNumber": 303
+        },
+        {
+          "caller": "main",
+          "callee": "new NamesConversion",
+          "lineNumber": 335
+        },
+        {
+          "caller": "main",
+          "callee": "nc.buildPhoneConversion",
+          "lineNumber": 336
+        },
+        {
+          "caller": "main",
+          "callee": "nc.buildWordConversion",
+          "lineNumber": 337
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 338
+        },
+        {
+          "caller": "main",
+          "callee": "nc.convertMMF",
+          "lineNumber": 339
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 341
+        },
+        {
+          "caller": "main",
+          "callee": "nc.convertLexicon",
+          "lineNumber": 342
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 345
+        },
+        {
+          "caller": "main",
+          "callee": "nc.convertLexicon",
+          "lineNumber": 346
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 349
+        },
+        {
+          "caller": "main",
+          "callee": "nc.convertWordGrammar",
+          "lineNumber": 350
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "EventMapWithKey",
+          "startLine": 16,
+          "endLine": 18,
+          "params": [
+            "key"
+          ]
+        },
+        {
+          "name": "getKeyValue",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "pdfClass",
+            "context"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EventMapWithKey",
+          "startLine": 7,
+          "endLine": 34,
+          "methods": [
+            "EventMapWithKey",
+            "getKeyValue"
+          ],
+          "properties": [
+            "key"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EventMapWithKey",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "MixtureComponentSetScores",
+          "startLine": 23,
+          "endLine": 27,
+          "params": [
+            "numStreams",
+            "gauNum",
+            "frameStartSample"
+          ]
+        },
+        {
+          "name": "setScore",
+          "startLine": 29,
+          "endLine": 31,
+          "params": [
+            "featStream",
+            "gauIdx",
+            "score"
+          ]
+        },
+        {
+          "name": "setGauId",
+          "startLine": 33,
+          "endLine": 35,
+          "params": [
+            "featStream",
+            "gauIdx",
+            "id"
+          ]
+        },
+        {
+          "name": "getScore",
+          "startLine": 37,
+          "endLine": 39,
+          "params": [
+            "featStream",
+            "gauIdx"
+          ]
+        },
+        {
+          "name": "getGauId",
+          "startLine": 41,
+          "endLine": 43,
+          "params": [
+            "featStream",
+            "gauIdx"
+          ]
+        },
+        {
+          "name": "getFrameStartSample",
+          "startLine": 45,
+          "endLine": 47,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "MixtureComponentSetScores",
+          "startLine": 17,
+          "endLine": 50,
+          "methods": [
+            "MixtureComponentSetScores",
+            "setScore",
+            "setGauId",
+            "getScore",
+            "getGauId",
+            "getFrameStartSample"
+          ],
+          "properties": [
+            "scores",
+            "ids",
+            "frameStartSample"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MixtureComponentSetScores",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "setScore",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "setGauId",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "getScore",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "getGauId",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getFrameStartSample",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "MixtureComponentSetScores",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 35,
+      "functions": [
+        {
+          "name": "BranchState",
+          "startLine": 16,
+          "endLine": 19,
+          "params": [
+            "leftContext",
+            "rightContext",
+            "nodeID"
+          ]
+        },
+        {
+          "name": "getTypeLabel",
+          "startLine": 28,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "getOrder",
+          "startLine": 39,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BranchState",
+          "startLine": 6,
+          "endLine": 43,
+          "methods": [
+            "BranchState",
+            "getTypeLabel",
+            "getOrder"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BranchState",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "getTypeLabel",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "getOrder",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "BranchState",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 22,
+      "classes": [
+        {
+          "name": "SentenceHMMStateVisitor",
+          "startLine": 17,
+          "endLine": 26,
+          "methods": [
+            "visit"
+          ],
+          "properties": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "compare",
+          "startLine": 28,
+          "endLine": 35,
+          "params": [
+            "o1",
+            "o2"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PathComparator",
+          "startLine": 22,
+          "endLine": 37,
+          "methods": [
+            "compare"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "compare",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PathComparator",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "compare",
+          "callee": "o1.getCost",
+          "lineNumber": 29
+        },
+        {
+          "caller": "compare",
+          "callee": "o2.getCost",
+          "lineNumber": 29
+        },
+        {
+          "caller": "compare",
+          "callee": "o1.getCost",
+          "lineNumber": 31
+        },
+        {
+          "caller": "compare",
+          "callee": "o2.getCost",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 27,
+      "functions": [
+        {
+          "name": "ClassProbability",
+          "startLine": 20,
+          "endLine": 23,
+          "params": [
+            "className",
+            "logProbability"
+          ]
+        },
+        {
+          "name": "getClassName",
+          "startLine": 25,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "getLogProbability",
+          "startLine": 29,
+          "endLine": 31,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClassProbability",
+          "startLine": 11,
+          "endLine": 32,
+          "methods": [
+            "ClassProbability",
+            "getClassName",
+            "getLogProbability"
+          ],
+          "properties": [
+            "className",
+            "logProbability"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ClassProbability",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "getClassName",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "getLogProbability",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 17,
+      "classes": [
+        {
+          "name": "GrammarInterface",
+          "startLine": 17,
+          "endLine": 23,
+          "methods": [
+            "getInitialNode",
+            "getGrammarNodes"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "GrammarInterface",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "BinaryStreamLoader",
+          "startLine": 32,
+          "endLine": 46,
+          "params": [
+            "location",
+            "format",
+            "applyLanguageWeightAndWip",
+            "languageWeight",
+            "wip",
+            "unigramWeight"
+          ]
+        },
+        {
+          "name": "loadModelData",
+          "startLine": 54,
+          "endLine": 64,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "loadBuffer",
+          "startLine": 66,
+          "endLine": 71,
+          "params": [
+            "position",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BinaryStreamLoader",
+          "startLine": 28,
+          "endLine": 73,
+          "methods": [
+            "BinaryStreamLoader",
+            "loadModelData",
+            "loadBuffer"
+          ],
+          "properties": [
+            "modelData"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BinaryStreamLoader",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "loadBuffer",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "BinaryStreamLoader",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BinaryStreamLoader",
+          "callee": "loadModelLayout",
+          "lineNumber": 42
+        },
+        {
+          "caller": "BinaryStreamLoader",
+          "callee": "loadModelData",
+          "lineNumber": 45
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "new DataInputStream",
+          "lineNumber": 55
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "new BufferedInputStream",
+          "lineNumber": 55
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "new ByteArrayOutputStream",
+          "lineNumber": 56
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "dataStream.read",
+          "lineNumber": 59
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "bytes.write",
+          "lineNumber": 61
+        },
+        {
+          "caller": "loadModelData",
+          "callee": "bytes.toByteArray",
+          "lineNumber": 63
+        },
+        {
+          "caller": "loadBuffer",
+          "callee": "System.arraycopy",
+          "lineNumber": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 333,
+      "nonEmptyLines": 278,
+      "functions": [
+        {
+          "name": "NGramBuffer",
+          "startLine": 45,
+          "endLine": 53,
+          "params": [
+            "buffer",
+            "numberNGrams",
+            "bigEndian",
+            "is32bits",
+            "n",
+            "firstNGramEntry"
+          ]
+        },
+        {
+          "name": "getBuffer",
+          "startLine": 61,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "getFirstNGramEntry",
+          "startLine": 70,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "getSize",
+          "startLine": 80,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "getNumberNGrams",
+          "startLine": 90,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "getPosition",
+          "startLine": 100,
+          "endLine": 102,
+          "params": []
+        },
+        {
+          "name": "getN",
+          "startLine": 105,
+          "endLine": 107,
+          "params": []
+        },
+        {
+          "name": "setPosition",
+          "startLine": 115,
+          "endLine": 117,
+          "params": [
+            "position"
+          ]
+        },
+        {
+          "name": "getWordID",
+          "startLine": 126,
+          "endLine": 130,
+          "params": [
+            "nthFollower"
+          ]
+        },
+        {
+          "name": "isBigEndian",
+          "startLine": 138,
+          "endLine": 140,
+          "params": []
+        },
+        {
+          "name": "is32bits",
+          "startLine": 148,
+          "endLine": 150,
+          "params": []
+        },
+        {
+          "name": "readBytesAsInt",
+          "startLine": 157,
+          "endLine": 194,
+          "params": []
+        },
+        {
+          "name": "getUsed",
+          "startLine": 202,
+          "endLine": 204,
+          "params": []
+        },
+        {
+          "name": "setUsed",
+          "startLine": 212,
+          "endLine": 214,
+          "params": [
+            "used"
+          ]
+        },
+        {
+          "name": "findProbabilityID",
+          "startLine": 223,
+          "endLine": 241,
+          "params": [
+            "nthWordID"
+          ]
+        },
+        {
+          "name": "getProbabilityID",
+          "startLine": 250,
+          "endLine": 257,
+          "params": [
+            "nthFollower"
+          ]
+        },
+        {
+          "name": "findNGram",
+          "startLine": 266,
+          "endLine": 285,
+          "params": [
+            "nthWordID"
+          ]
+        },
+        {
+          "name": "findNGramIndex",
+          "startLine": 293,
+          "endLine": 310,
+          "params": [
+            "nthWordID"
+          ]
+        },
+        {
+          "name": "getNGramProbability",
+          "startLine": 319,
+          "endLine": 332,
+          "params": [
+            "nthFollower"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NGramBuffer",
+          "startLine": 24,
+          "endLine": 333,
+          "methods": [
+            "NGramBuffer",
+            "getBuffer",
+            "getFirstNGramEntry",
+            "getSize",
+            "getNumberNGrams",
+            "getPosition",
+            "getN",
+            "setPosition",
+            "getWordID",
+            "isBigEndian",
+            "is32bits",
+            "readBytesAsInt",
+            "getUsed",
+            "setUsed",
+            "findProbabilityID",
+            "getProbabilityID",
+            "findNGram",
+            "findNGramIndex",
+            "getNGramProbability"
+          ],
+          "properties": [
+            "buffer",
+            "numberNGrams",
+            "position",
+            "bigEndian",
+            "is32bits",
+            "n",
+            "used",
+            "firstNGramEntry"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NGramBuffer",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "getBuffer",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "getFirstNGramEntry",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "getSize",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "getNumberNGrams",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "getWordID",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "isBigEndian",
+          "line": 138,
+          "isDefault": false
+        },
+        {
+          "name": "is32bits",
+          "line": 148,
+          "isDefault": false
+        },
+        {
+          "name": "readBytesAsInt",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "getUsed",
+          "line": 202,
+          "isDefault": false
+        },
+        {
+          "name": "setUsed",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "findProbabilityID",
+          "line": 223,
+          "isDefault": false
+        },
+        {
+          "name": "getProbabilityID",
+          "line": 250,
+          "isDefault": false
+        },
+        {
+          "name": "findNGram",
+          "line": 266,
+          "isDefault": false
+        },
+        {
+          "name": "findNGramIndex",
+          "line": 293,
+          "isDefault": false
+        },
+        {
+          "name": "getNGramProbability",
+          "line": 319,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getWordID",
+          "callee": "setPosition",
+          "lineNumber": 128
+        },
+        {
+          "caller": "getWordID",
+          "callee": "readBytesAsInt",
+          "lineNumber": 129
+        },
+        {
+          "caller": "findProbabilityID",
+          "callee": "getNumberNGrams",
+          "lineNumber": 224
+        },
+        {
+          "caller": "findProbabilityID",
+          "callee": "getWordID",
+          "lineNumber": 230
+        },
+        {
+          "caller": "findProbabilityID",
+          "callee": "getProbabilityID",
+          "lineNumber": 236
+        },
+        {
+          "caller": "getProbabilityID",
+          "callee": "setPosition",
+          "lineNumber": 254
+        },
+        {
+          "caller": "getProbabilityID",
+          "callee": "readBytesAsInt",
+          "lineNumber": 256
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getNumberNGrams",
+          "lineNumber": 268
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getWordID",
+          "lineNumber": 273
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getNGramProbability",
+          "lineNumber": 279
+        },
+        {
+          "caller": "findNGramIndex",
+          "callee": "getNumberNGrams",
+          "lineNumber": 295
+        },
+        {
+          "caller": "findNGramIndex",
+          "callee": "getWordID",
+          "lineNumber": 299
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "setPosition",
+          "lineNumber": 324
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 326
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 327
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 328
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 329
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "new NGramProbability",
+          "lineNumber": 331
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 16,
+        "functionCount": 19,
+        "classCount": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1299 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Utterance.java",
+      "type": "file",
+      "name": "Utterance.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Utterance.java",
+      "summary": "Interface representing a trainer utterance that holds and iterates over transcripts.",
+      "tags": [
+        "interface",
+        "trainer",
+        "utterance",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Utterance.java:Utterance",
+      "type": "class",
+      "name": "Utterance",
+      "filePath": "src/edu/cmu/sphinx/trainer/Utterance.java",
+      "lineRange": [
+        18,
+        43
+      ],
+      "summary": "Contract for trainer utterances exposing transcript iteration.",
+      "tags": [
+        "interface",
+        "trainer",
+        "utterance",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/Cache.java",
+      "type": "file",
+      "name": "Cache.java",
+      "filePath": "src/edu/cmu/sphinx/util/Cache.java",
+      "summary": "Simple unsynchronized cache mapping keys to objects while tracking hits and misses.",
+      "tags": [
+        "utility",
+        "cache",
+        "data-structure"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/Cache.java:Cache",
+      "type": "class",
+      "name": "Cache",
+      "filePath": "src/edu/cmu/sphinx/util/Cache.java",
+      "lineRange": [
+        17,
+        62
+      ],
+      "summary": "HashMap-backed cache with hit/miss counters and object values.",
+      "tags": [
+        "utility",
+        "cache",
+        "data-structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "type": "file",
+      "name": "ExtendedStreamTokenizer.java",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "summary": "Stream tokenizer extension providing typed getters, string/comment skipping, unget, and line tracking for text model files.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:ExtendedStreamTokenizer",
+      "type": "class",
+      "name": "ExtendedStreamTokenizer",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        21,
+        354
+      ],
+      "summary": "Tokenizer over a Reader with typed primitive parsing and pushback support.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:ExtendedStreamTokenizer",
+      "type": "function",
+      "name": "ExtendedStreamTokenizer",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        91,
+        100
+      ],
+      "summary": "Constructs a tokenizer for a file path or stream with specified whitespace and comment settings.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getString",
+      "type": "function",
+      "name": "getString",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        142,
+        162
+      ],
+      "summary": "Reads and returns the next whitespace-delimited string token.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getInt",
+      "type": "function",
+      "name": "getInt",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        248,
+        258
+      ],
+      "summary": "Parses and returns the next token as an integer.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getDouble",
+      "type": "function",
+      "name": "getDouble",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        269,
+        283
+      ],
+      "summary": "Parses and returns the next token as a double.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getFloat",
+      "type": "function",
+      "name": "getFloat",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        320,
+        336
+      ],
+      "summary": "Parses and returns the next token as a float with optional expected-value check.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:skipwhite",
+      "type": "function",
+      "name": "skipwhite",
+      "filePath": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "lineRange": [
+        344,
+        353
+      ],
+      "summary": "Skips whitespace and comment characters in the input stream.",
+      "tags": [
+        "utility",
+        "tokenizer",
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "file",
+      "name": "LogMath.java",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "summary": "Singleton log-math utility for adding/subtracting probabilities in the log domain with optional lookup tables and base conversion.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/LogMath.java:LogMath",
+      "type": "class",
+      "name": "LogMath",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        20,
+        362
+      ],
+      "summary": "Log-domain arithmetic helper supporting configurable log base and table-accelerated addition.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:LogMath",
+      "type": "function",
+      "name": "LogMath",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        35,
+        95
+      ],
+      "summary": "Initializes the log math singleton with optional lookup table generation.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:getLogMath",
+      "type": "function",
+      "name": "getLogMath",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        97,
+        106
+      ],
+      "summary": "Returns the shared LogMath singleton instance.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "function",
+      "name": "addAsLinear",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        148,
+        162
+      ],
+      "summary": "Adds two log-domain values representing a sum of linear probabilities.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:addTableActualComputation",
+      "type": "function",
+      "name": "addTableActualComputation",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        176,
+        185
+      ],
+      "summary": "Performs the exact log-domain addition computation without lookup tables.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:addTable",
+      "type": "function",
+      "name": "addTable",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        199,
+        210
+      ],
+      "summary": "Looks up a precomputed log-domain addition result from the table.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:subtractAsLinear",
+      "type": "function",
+      "name": "subtractAsLinear",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        226,
+        237
+      ],
+      "summary": "Subtracts one log-domain value from another as linear probabilities.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/LogMath.java:logToLog",
+      "type": "function",
+      "name": "logToLog",
+      "filePath": "src/edu/cmu/sphinx/util/LogMath.java",
+      "lineRange": [
+        253,
+        263
+      ],
+      "summary": "Converts a logarithmic value between two log bases.",
+      "tags": [
+        "utility",
+        "math",
+        "log-domain",
+        "singleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "type": "file",
+      "name": "SphinxLogFormatter.java",
+      "filePath": "src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "summary": "Java logging formatter producing Sphinx-style log output with optional terse mode.",
+      "tags": [
+        "utility",
+        "logging",
+        "formatter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/SphinxLogFormatter.java:SphinxLogFormatter",
+      "type": "class",
+      "name": "SphinxLogFormatter",
+      "filePath": "src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "lineRange": [
+        31,
+        86
+      ],
+      "summary": "Log formatter rendering timestamps, levels, and messages in Sphinx format.",
+      "tags": [
+        "utility",
+        "logging",
+        "formatter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/SphinxLogFormatter.java:format",
+      "type": "function",
+      "name": "format",
+      "filePath": "src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "lineRange": [
+        63,
+        84
+      ],
+      "summary": "Formats a log record in either terse or standard Sphinx log format.",
+      "tags": [
+        "utility",
+        "logging",
+        "formatter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "file",
+      "name": "Timer.java",
+      "filePath": "src/edu/cmu/sphinx/util/Timer.java",
+      "summary": "Reusable timer accumulating elapsed time statistics across repeated start/stop intervals.",
+      "tags": [
+        "utility",
+        "timing",
+        "performance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/Timer.java:Timer",
+      "type": "class",
+      "name": "Timer",
+      "filePath": "src/edu/cmu/sphinx/util/Timer.java",
+      "lineRange": [
+        28,
+        250
+      ],
+      "summary": "Timer that tracks elapsed time, counts, averages, and min/max durations.",
+      "tags": [
+        "utility",
+        "timing",
+        "performance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Timer.java:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "src/edu/cmu/sphinx/util/Timer.java",
+      "lineRange": [
+        102,
+        113
+      ],
+      "summary": "Starts the timer, recording the current time.",
+      "tags": [
+        "utility",
+        "timing",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Timer.java:stop",
+      "type": "function",
+      "name": "stop",
+      "filePath": "src/edu/cmu/sphinx/util/Timer.java",
+      "lineRange": [
+        121,
+        138
+      ],
+      "summary": "Stops the timer and updates accumulated timing statistics.",
+      "tags": [
+        "utility",
+        "timing",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Timer.java:showTimesShort",
+      "type": "function",
+      "name": "showTimesShort",
+      "filePath": "src/edu/cmu/sphinx/util/Timer.java",
+      "lineRange": [
+        227,
+        249
+      ],
+      "summary": "Returns a short-formatted summary of timing statistics.",
+      "tags": [
+        "utility",
+        "timing",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "file",
+      "name": "TimerPool.java",
+      "filePath": "src/edu/cmu/sphinx/util/TimerPool.java",
+      "summary": "Pooled registry of named timers with caching, reset, and summary reporting.",
+      "tags": [
+        "utility",
+        "timing",
+        "pool",
+        "performance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/TimerPool.java:TimerPool",
+      "type": "class",
+      "name": "TimerPool",
+      "filePath": "src/edu/cmu/sphinx/util/TimerPool.java",
+      "lineRange": [
+        14,
+        104
+      ],
+      "summary": "Global pool that caches and retrieves named Timer instances.",
+      "tags": [
+        "utility",
+        "timing",
+        "pool",
+        "performance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimerPool.java:getTimer",
+      "type": "function",
+      "name": "getTimer",
+      "filePath": "src/edu/cmu/sphinx/util/TimerPool.java",
+      "lineRange": [
+        33,
+        49
+      ],
+      "summary": "Returns the cached timer with the given name, creating it when absent.",
+      "tags": [
+        "utility",
+        "timing",
+        "pool",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimerPool.java:showTimesShortTitle",
+      "type": "function",
+      "name": "showTimesShortTitle",
+      "filePath": "src/edu/cmu/sphinx/util/TimerPool.java",
+      "lineRange": [
+        80,
+        93
+      ],
+      "summary": "Returns the header line for short timer summaries.",
+      "tags": [
+        "utility",
+        "timing",
+        "pool",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "file",
+      "name": "ConfigurationManagerUtils.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "summary": "Utility class for manipulating Sphinx configuration: validation, XML/GDL output, property setting, class-relationship checks, and resource resolution.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection",
+        "resource"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:ConfigurationManagerUtils",
+      "type": "class",
+      "name": "ConfigurationManagerUtils",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        19,
+        743
+      ],
+      "summary": "Static helpers for validating, editing, serializing, and resolving Sphinx configuration.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:editConfig",
+      "type": "function",
+      "name": "editConfig",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        74,
+        119
+      ],
+      "summary": "Interactively edits configuration property values through a property sheet.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:configureLogger",
+      "type": "function",
+      "name": "configureLogger",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        134,
+        159
+      ],
+      "summary": "Configures logging levels and handlers for a component or global symbol.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:fixDuplicateNames",
+      "type": "function",
+      "name": "fixDuplicateNames",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        197,
+        217
+      ],
+      "summary": "Renames duplicate component instance names in the configuration.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:toXML",
+      "type": "function",
+      "name": "toXML",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        227,
+        251
+      ],
+      "summary": "Serializes the configuration manager to XML.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:propSheet2XML",
+      "type": "function",
+      "name": "propSheet2XML",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        254,
+        279
+      ],
+      "summary": "Serializes a single property sheet to XML.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:save",
+      "type": "function",
+      "name": "save",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        282,
+        296
+      ],
+      "summary": "Saves the configuration to an XML file.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:showConfig",
+      "type": "function",
+      "name": "showConfig",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        317,
+        347
+      ],
+      "summary": "Prints the configuration in text, HTML, or GDL form.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:applySystemProperties",
+      "type": "function",
+      "name": "applySystemProperties",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        360,
+        393
+      ],
+      "summary": "Applies system properties to override configuration values.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:renameComponent",
+      "type": "function",
+      "name": "renameComponent",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        401,
+        446
+      ],
+      "summary": "Renames a configuration component and updates references.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getResource",
+      "type": "function",
+      "name": "getResource",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        457,
+        483
+      ],
+      "summary": "Resolves a configured resource name to a URL or file.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:resourceToURL",
+      "type": "function",
+      "name": "resourceToURL",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        487,
+        499
+      ],
+      "summary": "Converts a resource path string into a URL.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:isImplementingInterface",
+      "type": "function",
+      "name": "isImplementingInterface",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        513,
+        526
+      ],
+      "summary": "Checks whether a class implements a given interface.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:isSubClass",
+      "type": "function",
+      "name": "isSubClass",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        529,
+        538
+      ],
+      "summary": "Checks whether a class is a subclass of another class.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:listAllsPropNames",
+      "type": "function",
+      "name": "listAllsPropNames",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        559,
+        574
+      ],
+      "summary": "Lists all property names registered in a property sheet.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:dumpPropStructure",
+      "type": "function",
+      "name": "dumpPropStructure",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        577,
+        601
+      ],
+      "summary": "Dumps the hierarchical property structure for a component.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:setProperty",
+      "type": "function",
+      "name": "setProperty",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        616,
+        654
+      ],
+      "summary": "Sets a configuration property value on a component property sheet.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:toStringList",
+      "type": "function",
+      "name": "toStringList",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "lineRange": [
+        732,
+        742
+      ],
+      "summary": "Converts an iterable of objects into a list of strings.",
+      "tags": [
+        "utility",
+        "configuration",
+        "xml",
+        "reflection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "file",
+      "name": "S4String.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4String.java",
+      "summary": "Annotation marking configuration properties of type String.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "type-definition"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Utterance.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Utterance.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Utterance.java:Utterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Utterance.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Utterance.java:Utterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Cache.java",
+      "target": "class:src/edu/cmu/sphinx/util/Cache.java:Cache",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Cache.java",
+      "target": "class:src/edu/cmu/sphinx/util/Cache.java:Cache",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:ExtendedStreamTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:ExtendedStreamTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getDouble",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:getFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:skipwhite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java:ExtendedStreamTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "class:src/edu/cmu/sphinx/util/LogMath.java:LogMath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:LogMath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:getLogMath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addTableActualComputation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:subtractAsLinear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:logToLog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "target": "class:src/edu/cmu/sphinx/util/LogMath.java:LogMath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "target": "class:src/edu/cmu/sphinx/util/SphinxLogFormatter.java:SphinxLogFormatter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "target": "function:src/edu/cmu/sphinx/util/SphinxLogFormatter.java:format",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "target": "class:src/edu/cmu/sphinx/util/SphinxLogFormatter.java:SphinxLogFormatter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "target": "class:src/edu/cmu/sphinx/util/Timer.java:Timer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "target": "function:src/edu/cmu/sphinx/util/Timer.java:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "target": "function:src/edu/cmu/sphinx/util/Timer.java:stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "target": "function:src/edu/cmu/sphinx/util/Timer.java:showTimesShort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "target": "class:src/edu/cmu/sphinx/util/Timer.java:Timer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "target": "class:src/edu/cmu/sphinx/util/TimerPool.java:TimerPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimerPool.java:getTimer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimerPool.java:showTimesShortTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "target": "class:src/edu/cmu/sphinx/util/TimerPool.java:TimerPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:ConfigurationManagerUtils",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:editConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:configureLogger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:fixDuplicateNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:toXML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:propSheet2XML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:showConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:applySystemProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:renameComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getResource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:resourceToURL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:isImplementingInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:isSubClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:listAllsPropNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:dumpPropStructure",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:setProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:toStringList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:ConfigurationManagerUtils",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

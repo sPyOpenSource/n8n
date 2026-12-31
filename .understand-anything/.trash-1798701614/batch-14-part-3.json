@@ -1,0 +1,1085 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "type": "file",
+      "name": "JSGFRule.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "summary": "Base type for JSGF rule tree nodes carrying a rule name and parent reference.",
+      "tags": [
+        "data-model",
+        "rule-node",
+        "base-type"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:JSGFRule",
+      "type": "class",
+      "name": "JSGFRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "lineRange": [
+        10,
+        19
+      ],
+      "summary": "Abstract base node in the JSGF rule tree.",
+      "tags": [
+        "data-model",
+        "rule-node",
+        "base-type"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "lineRange": [
+        15,
+        18
+      ],
+      "summary": "Returns a string representation of the rule.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "type": "file",
+      "name": "JSGFRuleAlternatives.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "summary": "JSGF rule node representing an alternatives (one-of) group with weighted rule choices.",
+      "tags": [
+        "data-model",
+        "rule-alternatives",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "class",
+      "name": "JSGFRuleAlternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        12,
+        109
+      ],
+      "summary": "Represents a choice among several weighted rules in the JSGF rule tree.",
+      "tags": [
+        "data-model",
+        "rule-alternatives",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "function",
+      "name": "JSGFRuleAlternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        16,
+        17
+      ],
+      "summary": "Constructs an empty alternatives node.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@19",
+      "type": "function",
+      "name": "JSGFRuleAlternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        19,
+        22
+      ],
+      "summary": "Constructs an alternatives node from a rules list.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@24",
+      "type": "function",
+      "name": "JSGFRuleAlternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        24,
+        29
+      ],
+      "summary": "Constructs an alternatives node from rules and weights.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:append",
+      "type": "function",
+      "name": "append",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        31,
+        36
+      ],
+      "summary": "Appends a rule to the alternatives list.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getRules",
+      "type": "function",
+      "name": "getRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Returns the list of alternative rules.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getWeights",
+      "type": "function",
+      "name": "getWeights",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        42,
+        44
+      ],
+      "summary": "Returns the weights of the alternative rules.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setRules",
+      "type": "function",
+      "name": "setRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        46,
+        51
+      ],
+      "summary": "Replaces the rules list.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setWeights",
+      "type": "function",
+      "name": "setWeights",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        53,
+        84
+      ],
+      "summary": "Replaces the weights with validation for size, NaN and infinity.",
+      "tags": [
+        "mutator",
+        "data-model",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "lineRange": [
+        86,
+        108
+      ],
+      "summary": "Serializes the alternatives as a parenthesized, weighted list.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "type": "file",
+      "name": "JSGFRuleCount.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "summary": "JSGF rule node applying a repetition quantifier (optional, once-or-more, zero-or-more) to a sub-rule.",
+      "tags": [
+        "data-model",
+        "rule-quantifier",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "class",
+      "name": "JSGFRuleCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        10,
+        68
+      ],
+      "summary": "Wraps a rule with a count quantifier constant.",
+      "tags": [
+        "data-model",
+        "rule-quantifier",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "function",
+      "name": "JSGFRuleCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "Constructs a counted rule with default count.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount@23",
+      "type": "function",
+      "name": "JSGFRuleCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "Constructs a counted rule with a rule and count.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getCount",
+      "type": "function",
+      "name": "getCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Returns the repetition count.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getRule",
+      "type": "function",
+      "name": "getRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Returns the wrapped sub-rule.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setCount",
+      "type": "function",
+      "name": "setCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        36,
+        42
+      ],
+      "summary": "Sets the repetition count.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setRule",
+      "type": "function",
+      "name": "setRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "Sets the wrapped sub-rule.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "lineRange": [
+        48,
+        67
+      ],
+      "summary": "Serializes the quantified rule.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "type": "file",
+      "name": "JSGFRuleName.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "summary": "Parses and resolves qualified JSGF rule names into grammar package, grammar name and rule name components.",
+      "tags": [
+        "data-model",
+        "name-resolution",
+        "rule-name"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "class",
+      "name": "JSGFRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        12,
+        152
+      ],
+      "summary": "Represents and resolves a qualified JSGF rule name.",
+      "tags": [
+        "data-model",
+        "name-resolution",
+        "rule-name"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "function",
+      "name": "JSGFRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Constructs an empty rule name.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName@30",
+      "type": "function",
+      "name": "JSGFRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        30,
+        33
+      ],
+      "summary": "Constructs a rule name from a name string.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getFullGrammarName",
+      "type": "function",
+      "name": "getFullGrammarName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        35,
+        42
+      ],
+      "summary": "Returns the full grammar-qualified name.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getPackageName",
+      "type": "function",
+      "name": "getPackageName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "Returns the package name component.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getRuleName",
+      "type": "function",
+      "name": "getRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Returns the simple rule name component.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleGrammarName",
+      "type": "function",
+      "name": "getSimpleGrammarName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        52,
+        54
+      ],
+      "summary": "Returns the simple grammar name component.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleRuleName",
+      "type": "function",
+      "name": "getSimpleRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        56,
+        58
+      ],
+      "summary": "Returns the simple rule name component.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName",
+      "type": "function",
+      "name": "isLegalRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        60,
+        62
+      ],
+      "summary": "Validates whether the stored name is a legal rule name.",
+      "tags": [
+        "validation",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName@64",
+      "type": "function",
+      "name": "isLegalRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        64,
+        99
+      ],
+      "summary": "Validates a rule name's syntax, tokenizing dotted names and checking parts.",
+      "tags": [
+        "validation",
+        "data-model",
+        "name-resolution"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isRuleNamePart",
+      "type": "function",
+      "name": "isRuleNamePart",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        101,
+        114
+      ],
+      "summary": "Tests whether a character is a valid Java identifier part.",
+      "tags": [
+        "validation",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:setRuleName",
+      "type": "function",
+      "name": "setRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        116,
+        139
+      ],
+      "summary": "Parses a qualified name into package, grammar and rule components.",
+      "tags": [
+        "mutator",
+        "data-model",
+        "name-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:stripRuleName",
+      "type": "function",
+      "name": "stripRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        141,
+        146
+      ],
+      "summary": "Strips angle brackets from a rule name.",
+      "tags": [
+        "data-model",
+        "name-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "lineRange": [
+        148,
+        151
+      ],
+      "summary": "Returns the rule name string.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:JSGFRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:JSGFRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@19",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:JSGFRuleAlternatives@24",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:append",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:append",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:getWeights",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:setWeights",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount@23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:JSGFRuleCount@23",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:getRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:setRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName@30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:JSGFRuleName@30",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getFullGrammarName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getFullGrammarName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getPackageName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getPackageName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleGrammarName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleGrammarName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:getSimpleRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName@64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isLegalRuleName@64",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isRuleNamePart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:isRuleNamePart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:setRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:setRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:stripRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:stripRuleName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

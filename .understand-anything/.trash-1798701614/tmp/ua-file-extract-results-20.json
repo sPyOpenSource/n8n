@@ -1,0 +1,3215 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 16,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/util/FileReferenceSource.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "FileReferenceSource",
+          "startLine": 32,
+          "endLine": 58,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "getReferences",
+          "startLine": 66,
+          "endLine": 68,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "FileReferenceSource",
+          "startLine": 21,
+          "endLine": 69,
+          "methods": [
+            "FileReferenceSource",
+            "getReferences"
+          ],
+          "properties": [
+            "references"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FileReferenceSource",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "getReferences",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "FileReferenceSource",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FileReferenceSource",
+          "callee": "new LinkedList<String>",
+          "lineNumber": 33
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "new BufferedReader",
+          "lineNumber": 34
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "new FileReader",
+          "lineNumber": 34
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "reader.readLine",
+          "lineNumber": 36
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "line.startsWith",
+          "lineNumber": 37
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "line.substring",
+          "lineNumber": 42
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "type.startsWith",
+          "lineNumber": 43
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "line.indexOf",
+          "lineNumber": 48
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "line.substring(fromIndex).trim",
+          "lineNumber": 51
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "line.substring",
+          "lineNumber": 51
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "references.add",
+          "lineNumber": 53
+        },
+        {
+          "caller": "FileReferenceSource",
+          "callee": "reader.close",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/GapInsertionDetector.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 460,
+      "nonEmptyLines": 393,
+      "functions": [
+        {
+          "name": "GapInsertionDetector",
+          "startLine": 46,
+          "endLine": 51,
+          "params": [
+            "referenceFile",
+            "hypothesisFile",
+            "showGapInsertions"
+          ]
+        },
+        {
+          "name": "detect",
+          "startLine": 60,
+          "endLine": 117,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 125,
+          "endLine": 141,
+          "params": [
+            "argv"
+          ]
+        },
+        {
+          "name": "ReferenceFile",
+          "startLine": 157,
+          "endLine": 159,
+          "params": [
+            "fileName"
+          ]
+        },
+        {
+          "name": "nextUtterance",
+          "startLine": 167,
+          "endLine": 174,
+          "params": []
+        },
+        {
+          "name": "ReferenceUtterance",
+          "startLine": 194,
+          "endLine": 214,
+          "params": [
+            "line"
+          ]
+        },
+        {
+          "name": "isSilenceGap",
+          "startLine": 222,
+          "endLine": 224,
+          "params": []
+        },
+        {
+          "name": "getStartTime",
+          "startLine": 232,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "getEndTime",
+          "startLine": 242,
+          "endLine": 244,
+          "params": []
+        },
+        {
+          "name": "getWords",
+          "startLine": 252,
+          "endLine": 254,
+          "params": []
+        },
+        {
+          "name": "HypothesisFile",
+          "startLine": 269,
+          "endLine": 271,
+          "params": [
+            "fileName"
+          ]
+        },
+        {
+          "name": "nextWord",
+          "startLine": 279,
+          "endLine": 293,
+          "params": []
+        },
+        {
+          "name": "nextUtterance",
+          "startLine": 301,
+          "endLine": 314,
+          "params": []
+        },
+        {
+          "name": "getUtteranceCount",
+          "startLine": 322,
+          "endLine": 324,
+          "params": []
+        },
+        {
+          "name": "HypothesisUtterance",
+          "startLine": 340,
+          "endLine": 363,
+          "params": [
+            "line"
+          ]
+        },
+        {
+          "name": "getWordCount",
+          "startLine": 371,
+          "endLine": 373,
+          "params": []
+        },
+        {
+          "name": "getWords",
+          "startLine": 381,
+          "endLine": 385,
+          "params": []
+        },
+        {
+          "name": "getStartTime",
+          "startLine": 393,
+          "endLine": 395,
+          "params": []
+        },
+        {
+          "name": "getEndTime",
+          "startLine": 403,
+          "endLine": 405,
+          "params": []
+        },
+        {
+          "name": "HypothesisWord",
+          "startLine": 425,
+          "endLine": 429,
+          "params": [
+            "text",
+            "startTime",
+            "endTime"
+          ]
+        },
+        {
+          "name": "getText",
+          "startLine": 437,
+          "endLine": 439,
+          "params": []
+        },
+        {
+          "name": "getStartTime",
+          "startLine": 447,
+          "endLine": 449,
+          "params": []
+        },
+        {
+          "name": "getEndTime",
+          "startLine": 457,
+          "endLine": 459,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "GapInsertionDetector",
+          "startLine": 30,
+          "endLine": 142,
+          "methods": [
+            "GapInsertionDetector",
+            "detect",
+            "main"
+          ],
+          "properties": [
+            "referenceFile",
+            "hypothesisFile",
+            "showGapInsertions"
+          ]
+        },
+        {
+          "name": "ReferenceFile",
+          "startLine": 147,
+          "endLine": 175,
+          "methods": [
+            "ReferenceFile",
+            "nextUtterance"
+          ],
+          "properties": [
+            "reader"
+          ]
+        },
+        {
+          "name": "ReferenceUtterance",
+          "startLine": 180,
+          "endLine": 255,
+          "methods": [
+            "ReferenceUtterance",
+            "isSilenceGap",
+            "getStartTime",
+            "getEndTime",
+            "getWords"
+          ],
+          "properties": [
+            "isSilenceGap",
+            "startTime",
+            "endTime",
+            "words"
+          ]
+        },
+        {
+          "name": "HypothesisFile",
+          "startLine": 257,
+          "endLine": 325,
+          "methods": [
+            "HypothesisFile",
+            "nextWord",
+            "nextUtterance",
+            "getUtteranceCount"
+          ],
+          "properties": [
+            "reader",
+            "iterator",
+            "utteranceCount"
+          ]
+        },
+        {
+          "name": "HypothesisUtterance",
+          "startLine": 330,
+          "endLine": 406,
+          "methods": [
+            "HypothesisUtterance",
+            "getWordCount",
+            "getWords",
+            "getStartTime",
+            "getEndTime"
+          ],
+          "properties": [
+            "words",
+            "startTime",
+            "endTime"
+          ]
+        },
+        {
+          "name": "HypothesisWord",
+          "startLine": 411,
+          "endLine": 460,
+          "methods": [
+            "HypothesisWord",
+            "getText",
+            "getStartTime",
+            "getEndTime"
+          ],
+          "properties": [
+            "text",
+            "startTime",
+            "endTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GapInsertionDetector",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "detect",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "GapInsertionDetector",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "getUtteranceCount",
+          "line": 322,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GapInsertionDetector",
+          "callee": "new ReferenceFile",
+          "lineNumber": 49
+        },
+        {
+          "caller": "GapInsertionDetector",
+          "callee": "new HypothesisFile",
+          "lineNumber": 50
+        },
+        {
+          "caller": "detect",
+          "callee": "referenceFile.nextUtterance",
+          "lineNumber": 63
+        },
+        {
+          "caller": "detect",
+          "callee": "new StringBuilder",
+          "lineNumber": 64
+        },
+        {
+          "caller": "detect",
+          "callee": "hypothesisFile.nextWord",
+          "lineNumber": 66
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.getEndTime",
+          "lineNumber": 72
+        },
+        {
+          "caller": "detect",
+          "callee": "word.getStartTime",
+          "lineNumber": 72
+        },
+        {
+          "caller": "detect",
+          "callee": "referenceFile.nextUtterance",
+          "lineNumber": 73
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.isSilenceGap",
+          "lineNumber": 78
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.getEndTime",
+          "lineNumber": 81
+        },
+        {
+          "caller": "detect",
+          "callee": "word.getEndTime",
+          "lineNumber": 81
+        },
+        {
+          "caller": "detect",
+          "callee": "referenceFile.nextUtterance",
+          "lineNumber": 82
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.isSilenceGap",
+          "lineNumber": 84
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append(word.getText()).append(\" (\")\n                                .append(word.getStartTime()).append(',').append(word.getEndTime()).append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append(word.getText()).append(\" (\")\n                                .append(word.getStartTime()).append(',').append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append(word.getText()).append(\" (\")\n                                .append(word.getStartTime()).append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append(word.getText()).append(\" (\").append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append(word.getText()).append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount())\n                                .append(\" Word: \").append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append(hypothesisFile.getUtteranceCount()).append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"GapInsError: Utterance: \").append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "hypothesisFile.getUtteranceCount",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detect",
+          "callee": "word.getText",
+          "lineNumber": 99
+        },
+        {
+          "caller": "detect",
+          "callee": "word.getStartTime",
+          "lineNumber": 100
+        },
+        {
+          "caller": "detect",
+          "callee": "word.getEndTime",
+          "lineNumber": 100
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.isSilenceGap",
+          "lineNumber": 102
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"Reference: <sil> (\").append(reference.getStartTime())\n                                    .append(',').append(reference.getEndTime()).append",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"Reference: <sil> (\").append(reference.getStartTime())\n                                    .append(',').append",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"Reference: <sil> (\").append(reference.getStartTime()).append",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append(\"Reference: <sil> (\").append",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.getStartTime",
+          "lineNumber": 103
+        },
+        {
+          "caller": "detect",
+          "callee": "reference.getEndTime",
+          "lineNumber": 104
+        },
+        {
+          "caller": "detect",
+          "callee": "log.append",
+          "lineNumber": 106
+        },
+        {
+          "caller": "detect",
+          "callee": "System.out.println",
+          "lineNumber": 114
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "new GapInsertionDetector",
+          "lineNumber": 135
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "gid.detect",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "e.printStackTrace",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ReferenceFile",
+          "callee": "new BufferedReader",
+          "lineNumber": 158
+        },
+        {
+          "caller": "ReferenceFile",
+          "callee": "new FileReader",
+          "lineNumber": 158
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "reader.readLine",
+          "lineNumber": 168
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "new ReferenceUtterance",
+          "lineNumber": 170
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "new StringTokenizer",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 196
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 197
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 198
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "type.equals",
+          "lineNumber": 199
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "Float.parseFloat",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "Float.parseFloat",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 205
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 206
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.countTokens",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ReferenceUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 209
+        },
+        {
+          "caller": "HypothesisFile",
+          "callee": "new BufferedReader",
+          "lineNumber": 270
+        },
+        {
+          "caller": "HypothesisFile",
+          "callee": "new FileReader",
+          "lineNumber": 270
+        },
+        {
+          "caller": "nextWord",
+          "callee": "iterator.hasNext",
+          "lineNumber": 280
+        },
+        {
+          "caller": "nextWord",
+          "callee": "nextUtterance",
+          "lineNumber": 281
+        },
+        {
+          "caller": "nextWord",
+          "callee": "utterance.getWords().iterator",
+          "lineNumber": 283
+        },
+        {
+          "caller": "nextWord",
+          "callee": "utterance.getWords",
+          "lineNumber": 283
+        },
+        {
+          "caller": "nextWord",
+          "callee": "iterator.next",
+          "lineNumber": 291
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "reader.readLine",
+          "lineNumber": 302
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "new HypothesisUtterance",
+          "lineNumber": 305
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "utterance.getWordCount",
+          "lineNumber": 306
+        },
+        {
+          "caller": "nextUtterance",
+          "callee": "nextUtterance",
+          "lineNumber": 307
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "new LinkedList<HypothesisWord>",
+          "lineNumber": 341
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "new StringTokenizer",
+          "lineNumber": 342
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 343
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 344
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "Float.parseFloat",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 346
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "Float.parseFloat",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "st.nextToken",
+          "lineNumber": 347
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "new HypothesisWord",
+          "lineNumber": 348
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "words.add",
+          "lineNumber": 350
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "System.out.println",
+          "lineNumber": 352
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "nfe.printStackTrace",
+          "lineNumber": 353
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "words.isEmpty",
+          "lineNumber": 356
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "words.get",
+          "lineNumber": 357
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "firstWord.getStartTime",
+          "lineNumber": 358
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "words.get",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "words.size",
+          "lineNumber": 360
+        },
+        {
+          "caller": "HypothesisUtterance",
+          "callee": "lastWord.getEndTime",
+          "lineNumber": 361
+        },
+        {
+          "caller": "getWordCount",
+          "callee": "words.size",
+          "lineNumber": 372
+        },
+        {
+          "caller": "getWords",
+          "callee": "new LinkedList<HypothesisWord>",
+          "lineNumber": 382
+        },
+        {
+          "caller": "getWords",
+          "callee": "newList.addAll",
+          "lineNumber": 383
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 23,
+        "classCount": 6
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/PooledBatchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 271,
+      "nonEmptyLines": 221,
+      "functions": [
+        {
+          "name": "PooledBatchManager",
+          "startLine": 45,
+          "endLine": 48,
+          "params": [
+            "filename",
+            "skip"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 52,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "getNextItem",
+          "startLine": 71,
+          "endLine": 94,
+          "params": []
+        },
+        {
+          "name": "stop",
+          "startLine": 98,
+          "endLine": 105,
+          "params": []
+        },
+        {
+          "name": "getFilename",
+          "startLine": 113,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "createDirectories",
+          "startLine": 119,
+          "endLine": 127,
+          "params": []
+        },
+        {
+          "name": "createInputDirectory",
+          "startLine": 131,
+          "endLine": 141,
+          "params": []
+        },
+        {
+          "name": "createInputFile",
+          "startLine": 151,
+          "endLine": 159,
+          "params": [
+            "dir",
+            "name",
+            "line"
+          ]
+        },
+        {
+          "name": "redirectStdout",
+          "startLine": 163,
+          "endLine": 173,
+          "params": []
+        },
+        {
+          "name": "getMyName",
+          "startLine": 181,
+          "endLine": 183,
+          "params": []
+        },
+        {
+          "name": "closeStdout",
+          "startLine": 187,
+          "endLine": 190,
+          "params": []
+        },
+        {
+          "name": "lock",
+          "startLine": 194,
+          "endLine": 198,
+          "params": []
+        },
+        {
+          "name": "unlock",
+          "startLine": 202,
+          "endLine": 205,
+          "params": []
+        },
+        {
+          "name": "getCompletedFile",
+          "startLine": 214,
+          "endLine": 216,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "getProcessingFile",
+          "startLine": 225,
+          "endLine": 227,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "getNextFile",
+          "startLine": 231,
+          "endLine": 238,
+          "params": []
+        },
+        {
+          "name": "getBatchItem",
+          "startLine": 247,
+          "endLine": 255,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "accept",
+          "startLine": 261,
+          "endLine": 269,
+          "params": [
+            "pathname"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PooledBatchManager",
+          "startLine": 21,
+          "endLine": 256,
+          "methods": [
+            "PooledBatchManager",
+            "start",
+            "getNextItem",
+            "stop",
+            "getFilename",
+            "createDirectories",
+            "createInputDirectory",
+            "createInputFile",
+            "redirectStdout",
+            "getMyName",
+            "closeStdout",
+            "lock",
+            "unlock",
+            "getCompletedFile",
+            "getProcessingFile",
+            "getNextFile",
+            "getBatchItem"
+          ],
+          "properties": [
+            "batchFile",
+            "skip",
+            "processingFile",
+            "topDir",
+            "inputDir",
+            "inProcessDir",
+            "completedDir",
+            "resultsDir",
+            "lockFile",
+            "lock",
+            "oldOut",
+            "testFileFilter"
+          ]
+        },
+        {
+          "name": "TestFileFilter",
+          "startLine": 259,
+          "endLine": 270,
+          "methods": [
+            "accept"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PooledBatchManager",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "start",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "getNextItem",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "stop",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "getFilename",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "PooledBatchManager",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "accept",
+          "line": 261,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "start",
+          "callee": "lock",
+          "lineNumber": 55
+        },
+        {
+          "caller": "start",
+          "callee": "createDirectories",
+          "lineNumber": 57
+        },
+        {
+          "caller": "start",
+          "callee": "redirectStdout",
+          "lineNumber": 58
+        },
+        {
+          "caller": "start",
+          "callee": "unlock",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "lock",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "getCompletedFile",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "processingFile.renameTo",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "getNextFile",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "getProcessingFile",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "testFile.renameTo",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "System.out.println",
+          "lineNumber": 86
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "getBatchItem",
+          "lineNumber": 87
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "unlock",
+          "lineNumber": 92
+        },
+        {
+          "caller": "stop",
+          "callee": "lock",
+          "lineNumber": 99
+        },
+        {
+          "caller": "stop",
+          "callee": "closeStdout",
+          "lineNumber": 101
+        },
+        {
+          "caller": "stop",
+          "callee": "unlock",
+          "lineNumber": 103
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "topDir.isDirectory",
+          "lineNumber": 120
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "topDir.mkdir",
+          "lineNumber": 121
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "inProcessDir.mkdir",
+          "lineNumber": 122
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "completedDir.mkdir",
+          "lineNumber": 123
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "resultsDir.mkdir",
+          "lineNumber": 124
+        },
+        {
+          "caller": "createDirectories",
+          "callee": "createInputDirectory",
+          "lineNumber": 125
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "inputDir.mkdir",
+          "lineNumber": 132
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "BatchFile.getLines",
+          "lineNumber": 134
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "list.size",
+          "lineNumber": 136
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "Integer.toString",
+          "lineNumber": 137
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "list.get",
+          "lineNumber": 138
+        },
+        {
+          "caller": "createInputDirectory",
+          "callee": "createInputFile",
+          "lineNumber": 139
+        },
+        {
+          "caller": "createInputFile",
+          "callee": "new File",
+          "lineNumber": 154
+        },
+        {
+          "caller": "createInputFile",
+          "callee": "new FileOutputStream",
+          "lineNumber": 155
+        },
+        {
+          "caller": "createInputFile",
+          "callee": "new PrintStream",
+          "lineNumber": 156
+        },
+        {
+          "caller": "createInputFile",
+          "callee": "ps.println",
+          "lineNumber": 157
+        },
+        {
+          "caller": "createInputFile",
+          "callee": "ps.close",
+          "lineNumber": 158
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "getMyName",
+          "lineNumber": 164
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "File.createTempFile",
+          "lineNumber": 165
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "new FileOutputStream",
+          "lineNumber": 167
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "new PrintStream",
+          "lineNumber": 168
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "System.setOut",
+          "lineNumber": 170
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "System.out.println",
+          "lineNumber": 172
+        },
+        {
+          "caller": "redirectStdout",
+          "callee": "getMyName",
+          "lineNumber": 172
+        },
+        {
+          "caller": "getMyName",
+          "callee": "InetAddress.getLocalHost().getHostName",
+          "lineNumber": 182
+        },
+        {
+          "caller": "getMyName",
+          "callee": "InetAddress.getLocalHost",
+          "lineNumber": 182
+        },
+        {
+          "caller": "closeStdout",
+          "callee": "System.out.close",
+          "lineNumber": 188
+        },
+        {
+          "caller": "closeStdout",
+          "callee": "System.setOut",
+          "lineNumber": 189
+        },
+        {
+          "caller": "lock",
+          "callee": "new RandomAccessFile",
+          "lineNumber": 195
+        },
+        {
+          "caller": "lock",
+          "callee": "raf.getChannel().lock",
+          "lineNumber": 196
+        },
+        {
+          "caller": "lock",
+          "callee": "raf.getChannel",
+          "lineNumber": 196
+        },
+        {
+          "caller": "lock",
+          "callee": "raf.close",
+          "lineNumber": 197
+        },
+        {
+          "caller": "unlock",
+          "callee": "lock.release",
+          "lineNumber": 203
+        },
+        {
+          "caller": "getCompletedFile",
+          "callee": "new File",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getCompletedFile",
+          "callee": "file.getName",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getProcessingFile",
+          "callee": "new File",
+          "lineNumber": 226
+        },
+        {
+          "caller": "getProcessingFile",
+          "callee": "file.getName",
+          "lineNumber": 226
+        },
+        {
+          "caller": "getNextFile",
+          "callee": "inputDir.listFiles",
+          "lineNumber": 232
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "BatchFile.getLines",
+          "lineNumber": 248
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "file.getPath",
+          "lineNumber": 248
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "list.size",
+          "lineNumber": 249
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "new IOException",
+          "lineNumber": 250
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "list.get",
+          "lineNumber": 252
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "new BatchItem",
+          "lineNumber": 253
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "BatchFile.getFilename",
+          "lineNumber": 253
+        },
+        {
+          "caller": "getBatchItem",
+          "callee": "BatchFile.getReference",
+          "lineNumber": 254
+        },
+        {
+          "caller": "accept",
+          "callee": "pathname.getName",
+          "lineNumber": 262
+        },
+        {
+          "caller": "accept",
+          "callee": "Integer.parseInt",
+          "lineNumber": 264
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 18,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfCategory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 15,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 38,
+      "classes": [
+        {
+          "name": "ConfigurationChangeListener",
+          "startLine": 10,
+          "endLine": 47,
+          "methods": [
+            "configurationChanged",
+            "componentAdded",
+            "componentRemoved",
+            "componentRenamed"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ConfigurationChangeListener",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/InternalConfigurationException.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 24,
+      "functions": [
+        {
+          "name": "InternalConfigurationException",
+          "startLine": 20,
+          "endLine": 22,
+          "params": [
+            "instanceName",
+            "propertyName",
+            "msg"
+          ]
+        },
+        {
+          "name": "InternalConfigurationException",
+          "startLine": 25,
+          "endLine": 27,
+          "params": [
+            "cause",
+            "instanceName",
+            "propertyName",
+            "msg"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "InternalConfigurationException",
+          "startLine": 17,
+          "endLine": 28,
+          "methods": [
+            "InternalConfigurationException",
+            "InternalConfigurationException"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "InternalConfigurationException",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertyType.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 139,
+      "nonEmptyLines": 125,
+      "callGraph": [
+        {
+          "caller": "validateString",
+          "callee": "Integer.parseInt",
+          "lineNumber": 23
+        },
+        {
+          "caller": "validateString",
+          "callee": "obj.toLowerCase",
+          "lineNumber": 29
+        },
+        {
+          "caller": "validateString",
+          "callee": "\"true\".equals",
+          "lineNumber": 30
+        },
+        {
+          "caller": "validateString",
+          "callee": "\"false\".equals",
+          "lineNumber": 30
+        },
+        {
+          "caller": "validateString",
+          "callee": "Float.parseFloat",
+          "lineNumber": 35
+        },
+        {
+          "caller": "validateString",
+          "callee": "Double.parseDouble",
+          "lineNumber": 41
+        },
+        {
+          "caller": "validateString",
+          "callee": "obj.toLowerCase().startsWith",
+          "lineNumber": 62
+        },
+        {
+          "caller": "validateString",
+          "callee": "obj.toLowerCase",
+          "lineNumber": 62
+        },
+        {
+          "caller": "validateString",
+          "callee": "obj.indexOf",
+          "lineNumber": 66
+        },
+        {
+          "caller": "validateString",
+          "callee": "new URL",
+          "lineNumber": 70
+        },
+        {
+          "caller": "isValid",
+          "callee": "checkClass.isInstance",
+          "lineNumber": 129
+        },
+        {
+          "caller": "isValid",
+          "callee": "validateString",
+          "lineNumber": 132
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/RawPropertyData.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 160,
+      "nonEmptyLines": 140,
+      "functions": [
+        {
+          "name": "RawPropertyData",
+          "startLine": 33,
+          "endLine": 35,
+          "params": [
+            "name",
+            "className"
+          ]
+        },
+        {
+          "name": "RawPropertyData",
+          "startLine": 44,
+          "endLine": 48,
+          "params": [
+            "name",
+            "className",
+            "properties"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 56,
+          "endLine": 58,
+          "params": [
+            "propName",
+            "propValue"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 66,
+          "endLine": 68,
+          "params": [
+            "propName",
+            "propValue"
+          ]
+        },
+        {
+          "name": "remove",
+          "startLine": 75,
+          "endLine": 77,
+          "params": [
+            "propName"
+          ]
+        },
+        {
+          "name": "getClassName",
+          "startLine": 80,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "getName",
+          "startLine": 85,
+          "endLine": 87,
+          "params": []
+        },
+        {
+          "name": "getProperties",
+          "startLine": 90,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "contains",
+          "startLine": 100,
+          "endLine": 102,
+          "params": [
+            "propName"
+          ]
+        },
+        {
+          "name": "flatten",
+          "startLine": 108,
+          "endLine": 122,
+          "params": [
+            "cm"
+          ]
+        },
+        {
+          "name": "getGlobalProperty",
+          "startLine": 131,
+          "endLine": 140,
+          "params": [
+            "key",
+            "globalProperties"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 147,
+          "endLine": 159,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "RawPropertyData",
+          "startLine": 21,
+          "endLine": 160,
+          "methods": [
+            "RawPropertyData",
+            "RawPropertyData",
+            "add",
+            "add",
+            "remove",
+            "getClassName",
+            "getName",
+            "getProperties",
+            "contains",
+            "flatten",
+            "getGlobalProperty",
+            "toString"
+          ],
+          "properties": [
+            "name",
+            "className",
+            "properties"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RawPropertyData",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "RawPropertyData",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "getClassName",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "getProperties",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "contains",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "flatten",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "getGlobalProperty",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "RawPropertyData",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RawPropertyData",
+          "callee": "new HashMap<String, Object>",
+          "lineNumber": 34
+        },
+        {
+          "caller": "add",
+          "callee": "properties.put",
+          "lineNumber": 57
+        },
+        {
+          "caller": "add",
+          "callee": "properties.put",
+          "lineNumber": 67
+        },
+        {
+          "caller": "remove",
+          "callee": "properties.remove",
+          "lineNumber": 76
+        },
+        {
+          "caller": "contains",
+          "callee": "properties.get",
+          "lineNumber": 101
+        },
+        {
+          "caller": "flatten",
+          "callee": "new RawPropertyData",
+          "lineNumber": 109
+        },
+        {
+          "caller": "flatten",
+          "callee": "properties.entrySet",
+          "lineNumber": 111
+        },
+        {
+          "caller": "flatten",
+          "callee": "entry.getValue",
+          "lineNumber": 112
+        },
+        {
+          "caller": "flatten",
+          "callee": "((String) propVal).startsWith",
+          "lineNumber": 114
+        },
+        {
+          "caller": "flatten",
+          "callee": "cm.getGloPropReference",
+          "lineNumber": 115
+        },
+        {
+          "caller": "flatten",
+          "callee": "ConfigurationManagerUtils.stripGlobalSymbol",
+          "lineNumber": 115
+        },
+        {
+          "caller": "flatten",
+          "callee": "copyRPD.properties.put",
+          "lineNumber": 118
+        },
+        {
+          "caller": "flatten",
+          "callee": "entry.getKey",
+          "lineNumber": 118
+        },
+        {
+          "caller": "getGlobalProperty",
+          "callee": "key.startsWith",
+          "lineNumber": 132
+        },
+        {
+          "caller": "getGlobalProperty",
+          "callee": "globalProperties.get",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getGlobalProperty",
+          "callee": "key.startsWith",
+          "lineNumber": 137
+        },
+        {
+          "caller": "getGlobalProperty",
+          "callee": "key.endsWith",
+          "lineNumber": 137
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder().append(\"name : \").append",
+          "lineNumber": 149
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder().append",
+          "lineNumber": 149
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 149
+        },
+        {
+          "caller": "toString",
+          "callee": "properties.values",
+          "lineNumber": 150
+        },
+        {
+          "caller": "toString",
+          "callee": "output.append",
+          "lineNumber": 153
+        },
+        {
+          "caller": "toString",
+          "callee": "output.append",
+          "lineNumber": 155
+        },
+        {
+          "caller": "toString",
+          "callee": "output.toString",
+          "lineNumber": 158
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Property.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4PropWrapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 16,
+      "functions": [
+        {
+          "name": "S4PropWrapper",
+          "startLine": 15,
+          "endLine": 17,
+          "params": [
+            "annotation"
+          ]
+        },
+        {
+          "name": "getAnnotation",
+          "startLine": 20,
+          "endLine": 22,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "S4PropWrapper",
+          "startLine": 10,
+          "endLine": 23,
+          "methods": [
+            "S4PropWrapper",
+            "getAnnotation"
+          ],
+          "properties": [
+            "annotation"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "S4PropWrapper",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "getAnnotation",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "S4PropWrapper",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4StringList.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/SaxLoader.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "SaxLoader",
+          "startLine": 43,
+          "endLine": 48,
+          "params": [
+            "url",
+            "globalProperties",
+            "initRPD",
+            "replaceDuplicates"
+          ]
+        },
+        {
+          "name": "SaxLoader",
+          "startLine": 56,
+          "endLine": 58,
+          "params": [
+            "url",
+            "globalProperties"
+          ]
+        },
+        {
+          "name": "load",
+          "startLine": 66,
+          "endLine": 83,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SaxLoader",
+          "startLine": 28,
+          "endLine": 84,
+          "methods": [
+            "SaxLoader",
+            "SaxLoader",
+            "load"
+          ],
+          "properties": [
+            "url",
+            "rpdMap",
+            "globalProperties",
+            "replaceDuplicates"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SaxLoader",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "SaxLoader",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "load",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "SaxLoader",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SaxLoader",
+          "callee": "new HashMap<>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "load",
+          "callee": "SAXParserFactory.newInstance",
+          "lineNumber": 68
+        },
+        {
+          "caller": "load",
+          "callee": "factory.newSAXParser().getXMLReader",
+          "lineNumber": 69
+        },
+        {
+          "caller": "load",
+          "callee": "factory.newSAXParser",
+          "lineNumber": 69
+        },
+        {
+          "caller": "load",
+          "callee": "new ConfigHandler",
+          "lineNumber": 70
+        },
+        {
+          "caller": "load",
+          "callee": "xr.setContentHandler",
+          "lineNumber": 71
+        },
+        {
+          "caller": "load",
+          "callee": "xr.parse",
+          "lineNumber": 72
+        },
+        {
+          "caller": "load",
+          "callee": "new InputSource",
+          "lineNumber": 72
+        },
+        {
+          "caller": "load",
+          "callee": "e.getLineNumber",
+          "lineNumber": 74
+        },
+        {
+          "caller": "load",
+          "callee": "e.getMessage",
+          "lineNumber": 74
+        },
+        {
+          "caller": "load",
+          "callee": "new IOException",
+          "lineNumber": 75
+        },
+        {
+          "caller": "load",
+          "callee": "new IOException",
+          "lineNumber": 77
+        },
+        {
+          "caller": "load",
+          "callee": "new IOException",
+          "lineNumber": 79
+        },
+        {
+          "caller": "load",
+          "callee": "e.getMessage",
+          "lineNumber": 79
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SimpleBatchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 95,
+      "functions": [
+        {
+          "name": "SimpleBatchManager",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "filename",
+            "skip",
+            "whichBatch",
+            "totalBatches"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 48,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "getNextItem",
+          "startLine": 60,
+          "endLine": 68,
+          "params": []
+        },
+        {
+          "name": "stop",
+          "startLine": 72,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "getFilename",
+          "startLine": 81,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "getBatchItems",
+          "startLine": 91,
+          "endLine": 112,
+          "params": [
+            "file"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleBatchManager",
+          "startLine": 20,
+          "endLine": 113,
+          "methods": [
+            "SimpleBatchManager",
+            "start",
+            "getNextItem",
+            "stop",
+            "getFilename",
+            "getBatchItems"
+          ],
+          "properties": [
+            "batchFile",
+            "skip",
+            "whichBatch",
+            "totalBatches",
+            "curItem",
+            "items"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SimpleBatchManager",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "start",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "getNextItem",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "stop",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "getFilename",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleBatchManager",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "start",
+          "callee": "getBatchItems",
+          "lineNumber": 50
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "items.size",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "items.get",
+          "lineNumber": 64
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "new BatchItem",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "BatchFile.getFilename",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getNextItem",
+          "callee": "BatchFile.getReference",
+          "lineNumber": 66
+        },
+        {
+          "caller": "getBatchItems",
+          "callee": "BatchFile.getLines",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getBatchItems",
+          "callee": "list.size",
+          "lineNumber": 95
+        },
+        {
+          "caller": "getBatchItems",
+          "callee": "list.subList",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getBatchItems",
+          "callee": "list.size",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getBatchItems",
+          "callee": "list.subList",
+          "lineNumber": 107
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SocketCommandClient.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 299,
+      "nonEmptyLines": 250,
+      "functions": [
+        {
+          "name": "SocketCommandClient",
+          "startLine": 44,
+          "endLine": 49,
+          "params": [
+            "host",
+            "port"
+          ]
+        },
+        {
+          "name": "SocketCommandClient",
+          "startLine": 53,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "open",
+          "startLine": 64,
+          "endLine": 79,
+          "params": [
+            "aHost",
+            "aPort"
+          ]
+        },
+        {
+          "name": "open",
+          "startLine": 82,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "getSoTimeout",
+          "startLine": 92,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "setSoTimeout",
+          "startLine": 108,
+          "endLine": 115,
+          "params": [
+            "millisecs"
+          ]
+        },
+        {
+          "name": "sendCommand",
+          "startLine": 125,
+          "endLine": 141,
+          "params": [
+            "command"
+          ]
+        },
+        {
+          "name": "getResponse",
+          "startLine": 150,
+          "endLine": 164,
+          "params": []
+        },
+        {
+          "name": "isResponse",
+          "startLine": 173,
+          "endLine": 187,
+          "params": []
+        },
+        {
+          "name": "sendCommandGetResponse",
+          "startLine": 197,
+          "endLine": 203,
+          "params": [
+            "command"
+          ]
+        },
+        {
+          "name": "close",
+          "startLine": 207,
+          "endLine": 219,
+          "params": []
+        },
+        {
+          "name": "checkOpen",
+          "startLine": 223,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 236,
+          "endLine": 298,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SocketCommandClient",
+          "startLine": 28,
+          "endLine": 299,
+          "methods": [
+            "SocketCommandClient",
+            "SocketCommandClient",
+            "open",
+            "open",
+            "getSoTimeout",
+            "setSoTimeout",
+            "sendCommand",
+            "getResponse",
+            "isResponse",
+            "sendCommandGetResponse",
+            "close",
+            "checkOpen",
+            "main"
+          ],
+          "properties": [
+            "host",
+            "port",
+            "socket",
+            "inReader",
+            "outWriter"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SocketCommandClient",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "SocketCommandClient",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "open",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "getSoTimeout",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "setSoTimeout",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "sendCommand",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "getResponse",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "isResponse",
+          "line": 173,
+          "isDefault": false
+        },
+        {
+          "name": "sendCommandGetResponse",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 207,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 236,
+          "isDefault": false
+        },
+        {
+          "name": "SocketCommandClient",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SocketCommandClient",
+          "callee": "open",
+          "lineNumber": 48
+        },
+        {
+          "caller": "open",
+          "callee": "new Socket",
+          "lineNumber": 74
+        },
+        {
+          "caller": "open",
+          "callee": "new BufferedReader",
+          "lineNumber": 76
+        },
+        {
+          "caller": "open",
+          "callee": "new InputStreamReader",
+          "lineNumber": 77
+        },
+        {
+          "caller": "open",
+          "callee": "socket.getInputStream",
+          "lineNumber": 77
+        },
+        {
+          "caller": "open",
+          "callee": "new PrintWriter",
+          "lineNumber": 78
+        },
+        {
+          "caller": "open",
+          "callee": "socket.getOutputStream",
+          "lineNumber": 78
+        },
+        {
+          "caller": "open",
+          "callee": "open",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getSoTimeout",
+          "callee": "socket.getSoTimeout",
+          "lineNumber": 94
+        },
+        {
+          "caller": "setSoTimeout",
+          "callee": "socket.setSoTimeout",
+          "lineNumber": 110
+        },
+        {
+          "caller": "setSoTimeout",
+          "callee": "System.err.println",
+          "lineNumber": 112
+        },
+        {
+          "caller": "sendCommand",
+          "callee": "checkOpen",
+          "lineNumber": 129
+        },
+        {
+          "caller": "sendCommand",
+          "callee": "outWriter.println",
+          "lineNumber": 132
+        },
+        {
+          "caller": "sendCommand",
+          "callee": "outWriter.checkError",
+          "lineNumber": 133
+        },
+        {
+          "caller": "sendCommand",
+          "callee": "close",
+          "lineNumber": 134
+        },
+        {
+          "caller": "sendCommand",
+          "callee": "System.err.println",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getResponse",
+          "callee": "checkOpen",
+          "lineNumber": 153
+        },
+        {
+          "caller": "getResponse",
+          "callee": "inReader.readLine",
+          "lineNumber": 158
+        },
+        {
+          "caller": "getResponse",
+          "callee": "System.err.println",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getResponse",
+          "callee": "close",
+          "lineNumber": 161
+        },
+        {
+          "caller": "isResponse",
+          "callee": "checkOpen",
+          "lineNumber": 176
+        },
+        {
+          "caller": "isResponse",
+          "callee": "inReader.ready",
+          "lineNumber": 181
+        },
+        {
+          "caller": "isResponse",
+          "callee": "System.err.println",
+          "lineNumber": 183
+        },
+        {
+          "caller": "isResponse",
+          "callee": "close",
+          "lineNumber": 184
+        },
+        {
+          "caller": "sendCommandGetResponse",
+          "callee": "sendCommand",
+          "lineNumber": 199
+        },
+        {
+          "caller": "sendCommandGetResponse",
+          "callee": "getResponse",
+          "lineNumber": 200
+        },
+        {
+          "caller": "close",
+          "callee": "socket.close",
+          "lineNumber": 210
+        },
+        {
+          "caller": "close",
+          "callee": "System.err.println",
+          "lineNumber": 212
+        },
+        {
+          "caller": "close",
+          "callee": "System.err.println",
+          "lineNumber": 216
+        },
+        {
+          "caller": "checkOpen",
+          "callee": "open",
+          "lineNumber": 226
+        },
+        {
+          "caller": "checkOpen",
+          "callee": "System.err.println",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterpreter",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "new SocketCommandClient",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "ci.add",
+          "lineNumber": 241
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterface",
+          "lineNumber": 241
+        },
+        {
+          "caller": "execute",
+          "callee": "new StringBuilder",
+          "lineNumber": 243
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.append(args[i]).append",
+          "lineNumber": 245
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.append",
+          "lineNumber": 245
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.sendCommand",
+          "lineNumber": 247
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.toString",
+          "lineNumber": 247
+        },
+        {
+          "caller": "main",
+          "callee": "ci.add",
+          "lineNumber": 257
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterface",
+          "lineNumber": 257
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.isResponse",
+          "lineNumber": 259
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 260
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.getResponse",
+          "lineNumber": 260
+        },
+        {
+          "caller": "main",
+          "callee": "ci.add",
+          "lineNumber": 271
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterface",
+          "lineNumber": 271
+        },
+        {
+          "caller": "execute",
+          "callee": "new StringBuilder",
+          "lineNumber": 273
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.append(args[i]).append",
+          "lineNumber": 275
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.append",
+          "lineNumber": 275
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 277
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.sendCommandGetResponse",
+          "lineNumber": 277
+        },
+        {
+          "caller": "execute",
+          "callee": "cmd.toString",
+          "lineNumber": 277
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.isResponse",
+          "lineNumber": 278
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 279
+        },
+        {
+          "caller": "execute",
+          "callee": "sci.getResponse",
+          "lineNumber": 279
+        },
+        {
+          "caller": "main",
+          "callee": "ci.setPrompt",
+          "lineNumber": 290
+        },
+        {
+          "caller": "main",
+          "callee": "ci.run",
+          "lineNumber": 291
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 294
+        },
+        {
+          "caller": "main",
+          "callee": "e.printStackTrace",
+          "lineNumber": 295
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 296
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 12,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SocketCommandInterpreter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 163,
+      "nonEmptyLines": 134,
+      "functions": [
+        {
+          "name": "SocketCommandInterpreter",
+          "startLine": 45,
+          "endLine": 48,
+          "params": [
+            "port"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 58,
+          "endLine": 60,
+          "params": [
+            "name",
+            "command"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 65,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "setStopAcceptConnections",
+          "startLine": 99,
+          "endLine": 101,
+          "params": []
+        },
+        {
+          "name": "setTrace",
+          "startLine": 110,
+          "endLine": 112,
+          "params": [
+            "trace"
+          ]
+        },
+        {
+          "name": "spawnCommandInterpreter",
+          "startLine": 120,
+          "endLine": 134,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 136,
+          "endLine": 162,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SocketCommandInterpreter",
+          "startLine": 32,
+          "endLine": 163,
+          "methods": [
+            "SocketCommandInterpreter",
+            "add",
+            "run",
+            "setStopAcceptConnections",
+            "setTrace",
+            "spawnCommandInterpreter",
+            "main"
+          ],
+          "properties": [
+            "port",
+            "commandList",
+            "trace",
+            "acceptConnections"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SocketCommandInterpreter",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "setStopAcceptConnections",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "setTrace",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 136,
+          "isDefault": false
+        },
+        {
+          "name": "SocketCommandInterpreter",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SocketCommandInterpreter",
+          "callee": "new HashMap<String, CommandInterface>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "add",
+          "callee": "commandList.put",
+          "lineNumber": 59
+        },
+        {
+          "caller": "run",
+          "callee": "new ServerSocket",
+          "lineNumber": 70
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 71
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 73
+        },
+        {
+          "caller": "run",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 74
+        },
+        {
+          "caller": "run",
+          "callee": "ss.accept",
+          "lineNumber": 80
+        },
+        {
+          "caller": "run",
+          "callee": "spawnCommandInterpreter",
+          "lineNumber": 81
+        },
+        {
+          "caller": "run",
+          "callee": "System.err.println",
+          "lineNumber": 83
+        },
+        {
+          "caller": "run",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 84
+        },
+        {
+          "caller": "run",
+          "callee": "ss.close",
+          "lineNumber": 90
+        },
+        {
+          "caller": "run",
+          "callee": "System.err.println",
+          "lineNumber": 92
+        },
+        {
+          "caller": "run",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 93
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "new BufferedReader",
+          "lineNumber": 122
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "new InputStreamReader",
+          "lineNumber": 123
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "s.getInputStream",
+          "lineNumber": 123
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "new PrintWriter",
+          "lineNumber": 124
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "s.getOutputStream",
+          "lineNumber": 125
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "new CommandInterpreter",
+          "lineNumber": 126
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "ci.setSocket",
+          "lineNumber": 127
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "ci.add",
+          "lineNumber": 128
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "ci.setTrace",
+          "lineNumber": 129
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "ci.start",
+          "lineNumber": 130
+        },
+        {
+          "caller": "spawnCommandInterpreter",
+          "callee": "System.err.println",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "new SocketCommandInterpreter",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "sci.add",
+          "lineNumber": 138
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterface",
+          "lineNumber": 138
+        },
+        {
+          "caller": "main",
+          "callee": "sci.add",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterface",
+          "lineNumber": 148
+        },
+        {
+          "caller": "execute",
+          "callee": "new Date",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "sci.setTrace",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "sci.start",
+          "lineNumber": 161
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SphinxHelp.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 30,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 26,
+          "endLine": 34,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SphinxHelp",
+          "startLine": 17,
+          "endLine": 35,
+          "methods": [
+            "main"
+          ],
+          "properties": [
+            "VERSION"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SphinxHelp",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 27
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 28
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 31
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 32
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    }
+  ]
+}

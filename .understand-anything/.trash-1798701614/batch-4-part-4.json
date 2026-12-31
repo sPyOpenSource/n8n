@@ -1,0 +1,1479 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "type": "file",
+      "name": "AudioFileDataSource.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "summary": "Front-end data source that reads audio files or streams via Java Sound and emits DoubleData frames with start/end signals.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "audio-io",
+        "component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "type": "file",
+      "name": "DataDumper.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "summary": "Debug data processor that prints data frames and speech classifications to standard output.",
+      "tags": [
+        "frontend",
+        "debugging",
+        "utility",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "type": "file",
+      "name": "Microphone.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "summary": "Live microphone audio source capturing PCM audio through Java Sound and emitting DoubleData frames with endpoint signals.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "microphone",
+        "audio-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "file",
+      "name": "StreamDataSource.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "summary": "Front-end data source that reads raw PCM frames from an input stream with configured sample format.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "audio-io",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "type": "file",
+      "name": "VUMeter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "summary": "Utility computing RMS, average, peak, and clipping VU meter levels from audio sample data.",
+      "tags": [
+        "frontend",
+        "utility",
+        "audio-metering",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "type": "file",
+      "name": "ConfigMonitor.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "summary": "Monitor that optionally prints, dumps as HTML/GDL, or saves the live configuration when the recognizer state changes.",
+      "tags": [
+        "instrumentation",
+        "monitoring",
+        "configuration",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:AudioFileDataSource",
+      "type": "class",
+      "name": "AudioFileDataSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        41,
+        351
+      ],
+      "summary": "Front-end data source streaming PCM audio from files or input streams via Java Sound.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "audio-io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/DataDumper.java:DataDumper",
+      "type": "class",
+      "name": "DataDumper",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "lineRange": [
+        23,
+        134
+      ],
+      "summary": "Debugging data processor that dumps front-end data frames to standard output.",
+      "tags": [
+        "frontend",
+        "debugging",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/Microphone.java:Microphone",
+      "type": "class",
+      "name": "Microphone",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        35,
+        744
+      ],
+      "summary": "Live microphone data source capturing audio via Java Sound and emitting frames.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "microphone"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:StreamDataSource",
+      "type": "class",
+      "name": "StreamDataSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "lineRange": [
+        38,
+        271
+      ],
+      "summary": "Front-end data source that reads PCM audio frames from an InputStream.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/VUMeter.java:VUMeter",
+      "type": "class",
+      "name": "VUMeter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "lineRange": [
+        15,
+        187
+      ],
+      "summary": "Utility computing VU meter decibel levels and clipping state from audio samples.",
+      "tags": [
+        "frontend",
+        "utility",
+        "audio-metering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:ConfigMonitor",
+      "type": "class",
+      "name": "ConfigMonitor",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "lineRange": [
+        28,
+        127
+      ],
+      "summary": "Recognizer monitor that displays or serializes the live configuration.",
+      "tags": [
+        "instrumentation",
+        "monitoring",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:create",
+      "type": "function",
+      "name": "create",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        80,
+        91
+      ],
+      "summary": "Factory method creating an AudioFileDataSource with bytesPerRead and listeners configured.",
+      "tags": [
+        "factory",
+        "initialization",
+        "audio-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        94,
+        106
+      ],
+      "summary": "Initializes the data source and prepares the audio stream state.",
+      "tags": [
+        "initialization",
+        "lifecycle",
+        "audio-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setAudioFile",
+      "type": "function",
+      "name": "setAudioFile",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        132,
+        163
+      ],
+      "summary": "Opens an audio file URL through Java Sound, notifies listeners, and prepares the input stream.",
+      "tags": [
+        "audio-io",
+        "file-loading",
+        "event-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setInputStream",
+      "type": "function",
+      "name": "setInputStream",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        172,
+        200
+      ],
+      "summary": "Validates the audio input stream format and stores it for PCM frame reading.",
+      "tags": [
+        "audio-io",
+        "streaming",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        211,
+        238
+      ],
+      "summary": "Emits start/end signals and reads successive PCM frames from the audio stream.",
+      "tags": [
+        "data-access",
+        "audio-io",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "type": "function",
+      "name": "readNextFrame",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "lineRange": [
+        256,
+        300
+      ],
+      "summary": "Reads the next block of bytes from the audio stream and converts it into DoubleData.",
+      "tags": [
+        "audio-io",
+        "byte-conversion",
+        "data-source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataDumper.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "lineRange": [
+        56,
+        65
+      ],
+      "summary": "Configures output format, signals to print, and formatter from properties.",
+      "tags": [
+        "configuration",
+        "properties",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataDumper.java:dumpData",
+      "type": "function",
+      "name": "dumpData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "lineRange": [
+        95,
+        133
+      ],
+      "summary": "Prints data frames, values, and speech classification details to stdout.",
+      "tags": [
+        "debugging",
+        "logging",
+        "data-inspection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        208,
+        231
+      ],
+      "summary": "Reads microphone audio format, buffering, and mixer selection properties.",
+      "tags": [
+        "configuration",
+        "properties",
+        "microphone"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        237,
+        278
+      ],
+      "summary": "Sets up the audio line, validates or converts audio formats, and prepares the capture queue.",
+      "tags": [
+        "initialization",
+        "audio-io",
+        "microphone"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getSelectedMixer",
+      "type": "function",
+      "name": "getSelectedMixer",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        286,
+        298
+      ],
+      "summary": "Resolves the configured audio mixer by index or name.",
+      "tags": [
+        "audio-io",
+        "mixer",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getAudioLine",
+      "type": "function",
+      "name": "getAudioLine",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        304,
+        349
+      ],
+      "summary": "Obtains and configures a SourceDataLine from the selected mixer with a line listener.",
+      "tags": [
+        "audio-io",
+        "mixer",
+        "resource-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:open",
+      "type": "function",
+      "name": "open",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        358,
+        392
+      ],
+      "summary": "Opens the audio line and wraps the microphone stream as a Java Sound AudioInputStream.",
+      "tags": [
+        "audio-io",
+        "streaming",
+        "microphone"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:startRecording",
+      "type": "function",
+      "name": "startRecording",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        432,
+        448
+      ],
+      "summary": "Opens the line and starts the background recording thread if not already running.",
+      "tags": [
+        "recording",
+        "threading",
+        "microphone"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:convertStereoToMono",
+      "type": "function",
+      "name": "convertStereoToMono",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        675,
+        696
+      ],
+      "summary": "Downmixes stereo sample buffers into mono by averaging channels.",
+      "tags": [
+        "audio-io",
+        "channel-conversion",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "lineRange": [
+        715,
+        731
+      ],
+      "summary": "Returns the next captured or buffered audio data frame from the microphone queue.",
+      "tags": [
+        "data-access",
+        "microphone",
+        "audio-io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "lineRange": [
+        93,
+        102
+      ],
+      "summary": "Reads stream sample format and buffer size properties.",
+      "tags": [
+        "configuration",
+        "properties",
+        "streaming"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "lineRange": [
+        104,
+        121
+      ],
+      "summary": "Validates and stores sample rate, byte width, endianness, and signedness settings.",
+      "tags": [
+        "initialization",
+        "configuration",
+        "streaming"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "lineRange": [
+        161,
+        197
+      ],
+      "summary": "Emits stream start/end signals and returns successively read audio frames.",
+      "tags": [
+        "data-access",
+        "streaming",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "type": "function",
+      "name": "readNextFrame",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "lineRange": [
+        206,
+        254
+      ],
+      "summary": "Reads raw bytes from the stream and converts them into DoubleData frames.",
+      "tags": [
+        "streaming",
+        "byte-conversion",
+        "data-source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeter.java:calculateVULevels",
+      "type": "function",
+      "name": "calculateVULevels",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "lineRange": [
+        134,
+        184
+      ],
+      "summary": "Computes RMS, average, peak dB levels and clipping state from sample arrays; overloads handle data and offsets.",
+      "tags": [
+        "audio-metering",
+        "signal-processing",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "lineRange": [
+        78,
+        96
+      ],
+      "summary": "Loads monitoring flags, output file path, and logger configuration from properties.",
+      "tags": [
+        "configuration",
+        "properties",
+        "monitoring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "lineRange": [
+        102,
+        126
+      ],
+      "summary": "Prints, dumps HTML/GDL, or saves configuration depending on enabled options.",
+      "tags": [
+        "monitoring",
+        "configuration",
+        "reporting"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:AudioFileDataSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:create",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setAudioFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:AudioFileDataSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setAudioFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:setInputStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataDumper.java:DataDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataDumper.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataDumper.java:dumpData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataDumper.java:DataDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataDumper.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/Microphone.java:Microphone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getSelectedMixer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getAudioLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:open",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:startRecording",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:convertStereoToMono",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/Microphone.java:Microphone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:startRecording",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:StreamDataSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:StreamDataSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeter.java:VUMeter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeter.java:calculateVULevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeter.java:VUMeter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:ConfigMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:ConfigMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:AudioFileDataSource",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/DataDumper.java:DataDumper",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/Microphone.java:Microphone",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:StreamDataSource",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:ConfigMonitor",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:ConfigMonitor",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/Monitor.java:Monitor",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:getData",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:bytesToValues",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:littleEndianBytesToValues",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java:readNextFrame",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:initialize",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:getNativeAudioFormat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/Microphone.java:getData",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:getData",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataEndSignal.java:DataEndSignal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:getData",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:bytesToValues",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:littleEndianBytesToValues",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:readNextFrame",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:newProperties",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getPropertyManager",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:showConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:showConfigAsHTML",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:showConfigAsGDL",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:run",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:save",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

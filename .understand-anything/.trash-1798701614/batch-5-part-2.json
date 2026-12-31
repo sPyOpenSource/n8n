@@ -1,0 +1,2341 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "type": "file",
+      "name": "HMMStateArc.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "summary": "Value class describing a transition to an HMM state along with its linear probability.",
+      "tags": [
+        "data-model",
+        "hmm-state",
+        "arc",
+        "transition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "type": "file",
+      "name": "LeftRightContext.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "summary": "Context subclass carrying left and right phonetic context unit arrays, with factory creation, naming, and partial-match checks.",
+      "tags": [
+        "data-model",
+        "context",
+        "phonetic",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "file",
+      "name": "Unit.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "summary": "Represents a speech unit such as a phone or word, supporting context-independent and context-dependent variants, base-unit linkage, keying, equality, and context matching.",
+      "tags": [
+        "data-model",
+        "unit",
+        "phonetic",
+        "linguist"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "file",
+      "name": "UnitManager.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "summary": "Creates, caches, and resolves acoustic units by name, filler flag, and context, including the shared SILENCE unit and unique base IDs.",
+      "tags": [
+        "manager",
+        "unit",
+        "registry",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "type": "file",
+      "name": "HMMManager.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "summary": "Manages HMMs grouped by word position and unit, supporting lookup, iteration, counting, and logging of the acoustic model's HMM set.",
+      "tags": [
+        "manager",
+        "hmm",
+        "registry",
+        "tiedstate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "file",
+      "name": "SenoneHMM.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "summary": "Concrete tied-state HMM implementation binding a unit, senone sequence, transition matrix, and word position into a left-to-right model.",
+      "tags": [
+        "data-model",
+        "hmm",
+        "tiedstate",
+        "acoustic-model"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "type": "file",
+      "name": "SenoneHMMState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "summary": "Concrete HMM state backed by a Senone, handling mixture scoring, successor arcs, emitting/exit checks, and equality/hashing.",
+      "tags": [
+        "data-model",
+        "hmm-state",
+        "senone",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "type": "file",
+      "name": "SenoneSequence.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "summary": "Immutable ordered sequence of Senones used to identify tied-state HMM configurations, with value equality, hashing, and dump utility.",
+      "tags": [
+        "data-model",
+        "senone",
+        "sequence",
+        "tiedstate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "type": "file",
+      "name": "HMMPoolManager.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "summary": "Package-private trainer helper that accumulates Baum-Welch statistics into buffers for means, variances, mixture weights, and transition matrices, then normalizes and updates the model.",
+      "tags": [
+        "trainer",
+        "accumulation",
+        "baum-welch",
+        "acoustic-model"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "type": "file",
+      "name": "ModelInitializerLoader.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "summary": "Acoustic model loader that initializes tied-state pools, parses the phone list, builds senones/mixture weights/transition matrices, and registers HMMs.",
+      "tags": [
+        "loader",
+        "initialization",
+        "acoustic-model",
+        "tiedstate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "type": "file",
+      "name": "Sphinx3Saver.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "summary": "Acoustic model saver that writes means, variances, mixture weights, transition matrices, and HMM definitions in Sphinx-3 ASCII or binary formats.",
+      "tags": [
+        "saver",
+        "serialization",
+        "acoustic-model",
+        "tiedstate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "type": "file",
+      "name": "AllphoneLinguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "summary": "Linguist implementation for phone-loop allphone recognition, building context-independent or context-dependent HMM successor tables from the acoustic model.",
+      "tags": [
+        "linguist",
+        "allphone",
+        "search",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "type": "file",
+      "name": "AllphoneSearchGraph.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "summary": "Search graph for allphone decoding that starts from the silence HMM state and uses a two-level state order with data tokens first.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "linguist",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java:HMMStateArc",
+      "type": "class",
+      "name": "HMMStateArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "lineRange": [
+        21,
+        64
+      ],
+      "summary": "Immutable arc to an HMM state with a linear transition probability and string rendering.",
+      "tags": [
+        "hmm-state",
+        "arc",
+        "transition",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:LeftRightContext",
+      "type": "class",
+      "name": "LeftRightContext",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "lineRange": [
+        16,
+        109
+      ],
+      "summary": "Phonetic context carrying left and right Unit arrays, created through a factory and supporting partial matching and formatted names.",
+      "tags": [
+        "context",
+        "phonetic",
+        "data-model",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:Unit",
+      "type": "class",
+      "name": "Unit",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "lineRange": [
+        18,
+        226
+      ],
+      "summary": "Speech unit with name, filler/silence flags, base unit, context, equality, and context-matching operations.",
+      "tags": [
+        "unit",
+        "phonetic",
+        "data-model",
+        "linguist"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:UnitManager",
+      "type": "class",
+      "name": "UnitManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "lineRange": [
+        24,
+        94
+      ],
+      "summary": "Governs acoustic unit creation and caching by name, filler flag, and context, and provides the canonical silence unit.",
+      "tags": [
+        "manager",
+        "unit",
+        "registry",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java:HMMManager",
+      "type": "class",
+      "name": "HMMManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "lineRange": [
+        27,
+        95
+      ],
+      "summary": "Stores HMMs keyed by position and unit, supporting lookup, iteration, counting, and diagnostic logging.",
+      "tags": [
+        "manager",
+        "hmm",
+        "registry",
+        "tiedstate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "type": "class",
+      "name": "SenoneHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "lineRange": [
+        26,
+        229
+      ],
+      "summary": "Tied-state HMM implementation with unit, senone sequence, transition matrix, position, state access, and probability queries.",
+      "tags": [
+        "hmm",
+        "tiedstate",
+        "acoustic-model",
+        "senone"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "type": "class",
+      "name": "SenoneHMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "lineRange": [
+        26,
+        207
+      ],
+      "summary": "State of a SenoneHMM, scoring mixture components and exposing transition successors and emitting/exit predicates.",
+      "tags": [
+        "hmm-state",
+        "senone",
+        "scoring",
+        "tiedstate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java:SenoneSequence",
+      "type": "class",
+      "name": "SenoneSequence",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "lineRange": [
+        19,
+        110
+      ],
+      "summary": "Serializable ordered sequence of Senones with factory creation, element access, equality, hashing, and dump support.",
+      "tags": [
+        "senone",
+        "sequence",
+        "tiedstate",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:HMMPoolManager",
+      "type": "class",
+      "name": "HMMPoolManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        26,
+        574
+      ],
+      "summary": "Accumulates Baum-Welch statistics for acoustic model pools and applies normalized updates to means, variances, weights, and transition matrices.",
+      "tags": [
+        "trainer",
+        "baum-welch",
+        "acoustic-model",
+        "pool"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:ModelInitializerLoader",
+      "type": "class",
+      "name": "ModelInitializerLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        43,
+        632
+      ],
+      "summary": "Loader implementation that creates and wires acoustic model pools and HMMs from a Sphinx-format phone-list definition.",
+      "tags": [
+        "loader",
+        "initialization",
+        "acoustic-model",
+        "tiedstate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:Sphinx3Saver",
+      "type": "class",
+      "name": "Sphinx3Saver",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        35,
+        836
+      ],
+      "summary": "Saver implementation that serializes acoustic model pools and HMM definitions to Sphinx-3 ASCII or binary files.",
+      "tags": [
+        "saver",
+        "serialization",
+        "acoustic-model",
+        "tiedstate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:AllphoneLinguist",
+      "type": "class",
+      "name": "AllphoneLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "lineRange": [
+        24,
+        175
+      ],
+      "summary": "Linguist that builds phone-level search successors for allphone decoding, optionally using left-right context-dependent HMMs.",
+      "tags": [
+        "linguist",
+        "allphone",
+        "search",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java:AllphoneSearchGraph",
+      "type": "class",
+      "name": "AllphoneSearchGraph",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "lineRange": [
+        10,
+        30
+      ],
+      "summary": "SearchGraph implementation for allphone decoding starting from silence and ordering HMM states before words.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "linguist",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:getContextName",
+      "type": "function",
+      "name": "getContextName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "lineRange": [
+        75,
+        86
+      ],
+      "summary": "Formats an array of context Units into a compact slash-delimited name string.",
+      "tags": [
+        "formatting",
+        "context",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:isPartialMatch",
+      "type": "function",
+      "name": "isPartialMatch",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "lineRange": [
+        96,
+        107
+      ],
+      "summary": "Checks whether a supplied context partially matches this left/right context.",
+      "tags": [
+        "matching",
+        "context",
+        "predicate"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "lineRange": [
+        141,
+        151
+      ],
+      "summary": "Compares units by name, filler flag, and context.",
+      "tags": [
+        "equality",
+        "unit",
+        "value-semantics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "lineRange": [
+        168,
+        178
+      ],
+      "summary": "Renders a human-readable unit name including its left/right context suffix.",
+      "tags": [
+        "formatting",
+        "unit",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:isContextMatch",
+      "type": "function",
+      "name": "isContextMatch",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "lineRange": [
+        212,
+        225
+      ],
+      "summary": "Determines whether two context unit arrays match element-wise.",
+      "tags": [
+        "matching",
+        "context",
+        "unit"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:getUnit",
+      "type": "function",
+      "name": "getUnit",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "lineRange": [
+        57,
+        71
+      ],
+      "summary": "Creates or retrieves a context-dependent unit for a name, filler flag, and context, assigning base IDs and caching by key.",
+      "tags": [
+        "factory",
+        "unit",
+        "registry"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java:getNumHMMs",
+      "type": "function",
+      "name": "getNumHMMs",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "lineRange": [
+        75,
+        84
+      ],
+      "summary": "Counts the total number of HMMs managed across all positions and units.",
+      "tags": [
+        "counting",
+        "hmm",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "type": "function",
+      "name": "SenoneHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "lineRange": [
+        45,
+        59
+      ],
+      "summary": "Constructs a SenoneHMM from a unit, senone sequence, transition matrix, and HMM position.",
+      "tags": [
+        "constructor",
+        "hmm",
+        "tiedstate"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "lineRange": [
+        219,
+        228
+      ],
+      "summary": "Compares SenoneHMM instances by unit, senone sequence, and position.",
+      "tags": [
+        "equality",
+        "hmm",
+        "value-semantics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "type": "function",
+      "name": "SenoneHMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "lineRange": [
+        44,
+        54
+      ],
+      "summary": "Initializes a state view for an HMM and state index, caching the associated Senone.",
+      "tags": [
+        "constructor",
+        "hmm-state",
+        "senone"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "lineRange": [
+        116,
+        127
+      ],
+      "summary": "Compares SenoneHMMState instances by HMM and state index.",
+      "tags": [
+        "equality",
+        "hmm-state",
+        "value-semantics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:getSuccessors",
+      "type": "function",
+      "name": "getSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "lineRange": [
+        157,
+        172
+      ],
+      "summary": "Builds HMMStateArc successors from the state's transition matrix, omitting impossible transitions.",
+      "tags": [
+        "transition",
+        "hmm-state",
+        "successors"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "lineRange": [
+        76,
+        96
+      ],
+      "summary": "Compares two senone sequences by their ordered Senone elements.",
+      "tags": [
+        "equality",
+        "senone",
+        "value-semantics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:HMMPoolManager",
+      "type": "function",
+      "name": "HMMPoolManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        58,
+        82
+      ],
+      "summary": "Initializes accumulation buffers and references from the loader's means, variances, mixture weights, transition matrices, senone pool, and HMM manager.",
+      "tags": [
+        "constructor",
+        "trainer",
+        "pool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:create1DPoolBuffer",
+      "type": "function",
+      "name": "create1DPoolBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        102,
+        112
+      ],
+      "summary": "Allocates a 1D accumulation buffer for each entry in a float[] pool, optionally using log-space accumulation.",
+      "tags": [
+        "buffer",
+        "pool",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:createWeightsPoolBuffer",
+      "type": "function",
+      "name": "createWeightsPoolBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        114,
+        127
+      ],
+      "summary": "Allocates accumulation buffers for Gaussian mixture weight vectors.",
+      "tags": [
+        "buffer",
+        "mixture-weights",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:create2DPoolBuffer",
+      "type": "function",
+      "name": "create2DPoolBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        130,
+        144
+      ],
+      "summary": "Allocates 2D accumulation buffers for matrix pools such as transition matrices.",
+      "tags": [
+        "buffer",
+        "matrix",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulate",
+      "type": "function",
+      "name": "accumulate",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        163,
+        197
+      ],
+      "summary": "Accumulates frame-level training statistics into mixture and transition buffers for emitting HMM states, handling the all-models sentinel.",
+      "tags": [
+        "accumulation",
+        "baum-welch",
+        "trainer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateMean",
+      "type": "function",
+      "name": "accumulateMean",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        200,
+        227
+      ],
+      "summary": "Accumulates probability-weighted feature means into mean buffers for each Gaussian component.",
+      "tags": [
+        "accumulation",
+        "mean",
+        "trainer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateVariance",
+      "type": "function",
+      "name": "accumulateVariance",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        231,
+        257
+      ],
+      "summary": "Accumulates probability-weighted squared deviations into variance buffers for each Gaussian component.",
+      "tags": [
+        "accumulation",
+        "variance",
+        "trainer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateMixture",
+      "type": "function",
+      "name": "accumulateMixture",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        260,
+        275
+      ],
+      "summary": "Accumulates per-component log mixture weights from TrainerScore component gammas.",
+      "tags": [
+        "accumulation",
+        "mixture-weights",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateStateTransition",
+      "type": "function",
+      "name": "accumulateStateTransition",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        284,
+        340
+      ],
+      "summary": "Accumulates forward-backward transition statistics from each state into the transition matrix buffer using trainer scores.",
+      "tags": [
+        "accumulation",
+        "transition",
+        "trainer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateTransition",
+      "type": "function",
+      "name": "accumulateTransition",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        376,
+        393
+      ],
+      "summary": "Dispatches transition accumulation, either across all HMMs for the all-models sentinel or for the current and next frame scores.",
+      "tags": [
+        "accumulation",
+        "transition",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:logNormalize2DPool",
+      "type": "function",
+      "name": "logNormalize2DPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        450,
+        461
+      ],
+      "summary": "Normalizes a 2D buffer pool in log space while honoring a mask pool.",
+      "tags": [
+        "normalization",
+        "pool",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateMeans",
+      "type": "function",
+      "name": "updateMeans",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        484,
+        496
+      ],
+      "summary": "Computes updated mean vectors from accumulated buffers and writes them back to the means pool.",
+      "tags": [
+        "model-update",
+        "mean",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateVariances",
+      "type": "function",
+      "name": "updateVariances",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        499,
+        517
+      ],
+      "summary": "Computes updated variance vectors from accumulated buffers and writes them back to the variance pool.",
+      "tags": [
+        "model-update",
+        "variance",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateMixtureWeights",
+      "type": "function",
+      "name": "updateMixtureWeights",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        531,
+        548
+      ],
+      "summary": "Normalizes accumulated mixture weights and updates the mixture weight model.",
+      "tags": [
+        "model-update",
+        "mixture-weights",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateTransitionMatrices",
+      "type": "function",
+      "name": "updateTransitionMatrices",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "lineRange": [
+        551,
+        573
+      ],
+      "summary": "Normalizes accumulated transition counts and writes updated matrices back to the transition matrix pool.",
+      "tags": [
+        "model-update",
+        "transition",
+        "trainer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        105,
+        142
+      ],
+      "summary": "Reads loader properties, creates the HMM manager and dummy transform pools, and loads the phone-list definition.",
+      "tags": [
+        "configuration",
+        "loader",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:printPhoneListHelp",
+      "type": "function",
+      "name": "printPhoneListHelp",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        145,
+        163
+      ],
+      "summary": "Prints usage help describing supported phone-list/mdef file formats.",
+      "tags": [
+        "help",
+        "loader",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToSenonePool",
+      "type": "function",
+      "name": "addModelToSenonePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        178,
+        220
+      ],
+      "summary": "Builds GaussianMixture Senones from mean/variance pools for each state ID and inserts them into the senone pool.",
+      "tags": [
+        "initialization",
+        "senone",
+        "pool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToDensityPool",
+      "type": "function",
+      "name": "addModelToDensityPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        231,
+        265
+      ],
+      "summary": "Creates zeroed density arrays for each state and Gaussian combination and registers pool feature counts.",
+      "tags": [
+        "initialization",
+        "density",
+        "pool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        286,
+        299
+      ],
+      "summary": "Normalizes a float array of weights so that its values sum to one.",
+      "tags": [
+        "normalization",
+        "utility",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:loadPhoneList",
+      "type": "function",
+      "name": "loadPhoneList",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        310,
+        415
+      ],
+      "summary": "Parses the phone/mdef definition stream, creating units, HMMs, senones, mixture weights, and transition matrices and registering them.",
+      "tags": [
+        "loader",
+        "parsing",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:getSenoneSequence",
+      "type": "function",
+      "name": "getSenoneSequence",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        424,
+        433
+      ],
+      "summary": "Constructs a SenoneSequence by looking up each Senone for the given state IDs.",
+      "tags": [
+        "senone",
+        "sequence",
+        "loader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:initMixtureWeights",
+      "type": "function",
+      "name": "initMixtureWeights",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        444,
+        459
+      ],
+      "summary": "Initializes uniform floored and normalized Gaussian mixture weights for every state.",
+      "tags": [
+        "initialization",
+        "mixture-weights",
+        "loader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToTransitionMatrixPool",
+      "type": "function",
+      "name": "addModelToTransitionMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        471,
+        511
+      ],
+      "summary": "Creates and normalizes a left-to-right (optionally skip-state) transition matrix and stores it in the pool.",
+      "tags": [
+        "initialization",
+        "transition",
+        "pool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:createDummyMatrixPool",
+      "type": "function",
+      "name": "createDummyMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        519,
+        535
+      ],
+      "summary": "Creates a pool containing a single identity transformation matrix.",
+      "tags": [
+        "factory",
+        "transform",
+        "pool"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:createDummyVectorPool",
+      "type": "function",
+      "name": "createDummyVectorPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        543,
+        552
+      ],
+      "summary": "Creates a pool containing a single zero transformation vector.",
+      "tags": [
+        "factory",
+        "transform",
+        "pool"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:logInfo",
+      "type": "function",
+      "name": "logInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "lineRange": [
+        609,
+        623
+      ],
+      "summary": "Logs summary statistics about the loaded acoustic model pools and HMM count.",
+      "tags": [
+        "logging",
+        "loader",
+        "diagnostics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        107,
+        133
+      ],
+      "summary": "Configures the saver from properties and pulls acoustic model pools and the HMM manager from the configured loader.",
+      "tags": [
+        "configuration",
+        "saver",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:save",
+      "type": "function",
+      "name": "save",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        167,
+        195
+      ],
+      "summary": "Saves all acoustic model pools and the HMM definition to Sphinx-3 ASCII or binary files.",
+      "tags": [
+        "serialization",
+        "saver",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveDensityFileAscii",
+      "type": "function",
+      "name": "saveDensityFileAscii",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        211,
+        249
+      ],
+      "summary": "Writes a float[] density pool to a Sphinx-3 ASCII density file.",
+      "tags": [
+        "serialization",
+        "ascii",
+        "density"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveDensityFileBinary",
+      "type": "function",
+      "name": "saveDensityFileBinary",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        260,
+        317
+      ],
+      "summary": "Writes a float[] density pool to a Sphinx-3 binary density file with header and feature counts.",
+      "tags": [
+        "serialization",
+        "binary",
+        "density"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:writeS3BinaryHeader",
+      "type": "function",
+      "name": "writeS3BinaryHeader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        329,
+        350
+      ],
+      "summary": "Writes Sphinx-3 binary header key/value lines and byte-order magic to the output stream.",
+      "tags": [
+        "serialization",
+        "binary",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveHMMPool",
+      "type": "function",
+      "name": "saveHMMPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        419,
+        548
+      ],
+      "summary": "Writes the HMM definition (mdef) file describing units, HMM states, senones, and transition matrices.",
+      "tags": [
+        "serialization",
+        "hmm",
+        "mdef"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveMixtureWeightsAscii",
+      "type": "function",
+      "name": "saveMixtureWeightsAscii",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        560,
+        598
+      ],
+      "summary": "Writes Gaussian mixture weights to a Sphinx-3 ASCII file.",
+      "tags": [
+        "serialization",
+        "ascii",
+        "mixture-weights"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveMixtureWeightsBinary",
+      "type": "function",
+      "name": "saveMixtureWeightsBinary",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        609,
+        652
+      ],
+      "summary": "Writes Gaussian mixture weights to a Sphinx-3 binary file.",
+      "tags": [
+        "serialization",
+        "binary",
+        "mixture-weights"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveTransitionMatricesAscii",
+      "type": "function",
+      "name": "saveTransitionMatricesAscii",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        663,
+        719
+      ],
+      "summary": "Writes transition matrices to a Sphinx-3 ASCII file.",
+      "tags": [
+        "serialization",
+        "ascii",
+        "transition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveTransitionMatricesBinary",
+      "type": "function",
+      "name": "saveTransitionMatricesBinary",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        729,
+        779
+      ],
+      "summary": "Writes transition matrices to a Sphinx-3 binary file.",
+      "tags": [
+        "serialization",
+        "binary",
+        "transition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:logInfo",
+      "type": "function",
+      "name": "logInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "lineRange": [
+        821,
+        835
+      ],
+      "summary": "Logs summary information about the saved acoustic model and its pools.",
+      "tags": [
+        "logging",
+        "saver",
+        "diagnostics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "lineRange": [
+        58,
+        67
+      ],
+      "summary": "Configures the acoustic model and phone insertion probability and builds context-dependent or context-independent HMM successor tables.",
+      "tags": [
+        "configuration",
+        "linguist",
+        "allphone"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:createContextIndependentSuccessors",
+      "type": "function",
+      "name": "createContextIndependentSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "lineRange": [
+        113,
+        130
+      ],
+      "summary": "Iterates acoustic model HMMs to collect context-independent HMMs and group units that share senone sequences.",
+      "tags": [
+        "initialization",
+        "allphone",
+        "hmm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:createContextDependentSuccessors",
+      "type": "function",
+      "name": "createContextDependentSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "lineRange": [
+        132,
+        173
+      ],
+      "summary": "Builds left-context/base-unit successor maps, filler lists, and silence-left-context lists for context-dependent allphone decoding.",
+      "tags": [
+        "initialization",
+        "allphone",
+        "hmm"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java:HMMStateArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:LeftRightContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:Unit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:UnitManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java:HMMManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java:SenoneSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:HMMPoolManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:ModelInitializerLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:Sphinx3Saver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:AllphoneLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java:AllphoneSearchGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:getContextName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:isPartialMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:isContextMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:getUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java:getNumHMMs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:getSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:HMMPoolManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:create1DPoolBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:createWeightsPoolBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:create2DPoolBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateMean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateVariance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateMixture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateStateTransition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:accumulateTransition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:logNormalize2DPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateMeans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateVariances",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateMixtureWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java:updateTransitionMatrices",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:printPhoneListHelp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToSenonePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToDensityPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:loadPhoneList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:getSenoneSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:initMixtureWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:addModelToTransitionMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:createDummyMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:createDummyVectorPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:logInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveDensityFileAscii",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveDensityFileBinary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:writeS3BinaryHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveHMMPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveMixtureWeightsAscii",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveMixtureWeightsBinary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveTransitionMatricesAscii",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:saveTransitionMatricesBinary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:logInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:createContextIndependentSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:createContextDependentSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java:HMMStateArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:LeftRightContext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/Unit.java:Unit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:UnitManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java:HMMManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java:SenoneSequence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:ModelInitializerLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java:Sphinx3Saver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:AllphoneLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java:AllphoneSearchGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java:LeftRightContext",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/Context.java:Context",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:UnitManager",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java:SenoneHMM",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMM.java:HMM",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java:SenoneHMMState",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java:HMMState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java:AllphoneLinguist",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java:AllphoneSearchGraph",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchGraph.java:SearchGraph",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java:loadPhoneList",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java:getUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

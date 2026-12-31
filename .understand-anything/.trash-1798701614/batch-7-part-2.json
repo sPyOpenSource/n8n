@@ -1,0 +1,1852 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "type": "file",
+      "name": "HMMStateState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "summary": "Flat search state wrapping an HMM state that exposes acoustic scores from the underlying state.",
+      "tags": [
+        "search-state",
+        "hmm",
+        "scoring",
+        "flat-linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java",
+      "type": "file",
+      "name": "NonEmittingHMMState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java",
+      "summary": "Marker subclass of HMMStateState representing non-emitting HMM states in a flat search graph.",
+      "tags": [
+        "search-state",
+        "hmm",
+        "non-emitting",
+        "marker"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "type": "file",
+      "name": "PronunciationState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "summary": "Flat search state representing a dictionary pronunciation and implementing word-start search state behavior.",
+      "tags": [
+        "search-state",
+        "pronunciation",
+        "flat-linguist",
+        "word-search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "type": "file",
+      "name": "SentenceHMMStateArc.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "summary": "Search state arc connecting flat sentence HMM states with language and insertion transition probabilities.",
+      "tags": [
+        "search-arc",
+        "flat-linguist",
+        "hmm",
+        "transition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "type": "file",
+      "name": "UnitState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "summary": "Flat search state for a unit HMM sequence tracking unit, position and state naming metadata.",
+      "tags": [
+        "search-state",
+        "unit",
+        "flat-linguist",
+        "hmm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "type": "file",
+      "name": "BinaryLoader.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "summary": "Loads large-vocabulary Sphinx n-gram binary language model files while applying language weight, word insertion penalty and unigram weight.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary-loader",
+        "large-vocabulary"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "type": "file",
+      "name": "BinaryLoader.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "summary": "Loads trie-structured n-gram language model binary files including header verification, quantized data and word tables.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "binary-loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "type": "file",
+      "name": "HMMTree.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "summary": "Lexical HMM prefix tree that compiles dictionary pronunciations and language model probabilities into shared word/unit/HMM/end nodes.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "type": "file",
+      "name": "LexTreeLinguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "summary": "Linguist implementation that compiles dictionary, grammar and language model into a lexical HMM tree search graph and dynamic search states.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "search-graph",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "type": "class",
+      "name": "HMMStateState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "lineRange": [
+        24,
+        102
+      ],
+      "summary": "Search state wrapping an HMM state and exposing scores from the underlying HMM state.",
+      "tags": [
+        "search-state",
+        "hmm",
+        "scoring",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java:PronunciationState",
+      "type": "class",
+      "name": "PronunciationState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "lineRange": [
+        20,
+        95
+      ],
+      "summary": "Search state representing a dictionary pronunciation and implementing word-start semantics.",
+      "tags": [
+        "search-state",
+        "pronunciation",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "class",
+      "name": "SentenceHMMStateArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "lineRange": [
+        24,
+        137
+      ],
+      "summary": "Arc implementation connecting flat sentence HMM search states with transition probabilities.",
+      "tags": [
+        "search-arc",
+        "flat-linguist",
+        "hmm",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "function",
+      "name": "SentenceHMMStateArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "lineRange": [
+        39,
+        50
+      ],
+      "summary": "Creates an arc to a target search state with language and insertion probabilities.",
+      "tags": [
+        "search-arc",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "lineRange": [
+        59,
+        72
+      ],
+      "summary": "Compares arcs by next state and transition probabilities.",
+      "tags": [
+        "search-arc",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "class",
+      "name": "UnitState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "lineRange": [
+        21,
+        161
+      ],
+      "summary": "Search state representing a unit HMM position with naming and signature helpers for graph dumping.",
+      "tags": [
+        "search-state",
+        "unit",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "function",
+      "name": "UnitState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "lineRange": [
+        35,
+        56
+      ],
+      "summary": "Creates a unit state with unit, position, successor arcs and HMM state metadata.",
+      "tags": [
+        "search-state",
+        "unit",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "class",
+      "name": "BinaryLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        35,
+        852
+      ],
+      "summary": "Binary loader for large Sphinx n-gram language model files with probability and backoff table accessors.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary-loader",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "function",
+      "name": "BinaryLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        94,
+        112
+      ],
+      "summary": "Initializes the loader and computes the binary model layout for the configured maximum n-gram order.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:loadModelLayout",
+      "type": "function",
+      "name": "loadModelLayout",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        398,
+        462
+      ],
+      "summary": "Computes offsets and segment sizes for unigram, bigram and n-gram tables in the binary file.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readHeader",
+      "type": "function",
+      "name": "readHeader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        471,
+        567
+      ],
+      "summary": "Reads and validates the DARPA n-gram binary header, including counts and table sizes.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:skipNGrams",
+      "type": "function",
+      "name": "skipNGrams",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        577,
+        595
+      ],
+      "summary": "Skips n-gram entries in the stream to advance to a target table.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:applyUnigramWeight",
+      "type": "function",
+      "name": "applyUnigramWeight",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        613,
+        639
+      ],
+      "summary": "Applies unigram interpolation weight to unigram probabilities.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readFloatTable",
+      "type": "function",
+      "name": "readFloatTable",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        669,
+        685
+      ],
+      "summary": "Reads a float table of the given length from the input stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readIntTable",
+      "type": "function",
+      "name": "readIntTable",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        697,
+        708
+      ],
+      "summary": "Reads an integer table of the given length from the input stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readUnigrams",
+      "type": "function",
+      "name": "readUnigrams",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        720,
+        752
+      ],
+      "summary": "Reads unigram probabilities and words from the binary model.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readString",
+      "type": "function",
+      "name": "readString",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        803,
+        813
+      ],
+      "summary": "Reads a length-prefixed string from the binary stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readWords",
+      "type": "function",
+      "name": "readWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "lineRange": [
+        825,
+        850
+      ],
+      "summary": "Reads the word list and assigns start and end word IDs.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:BinaryLoader",
+      "type": "class",
+      "name": "BinaryLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        30,
+        213
+      ],
+      "summary": "Binary loader for trie-format n-gram language models reading header, counts, quantized tables and vocabulary.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:loadModelData",
+      "type": "function",
+      "name": "loadModelData",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        40,
+        50
+      ],
+      "summary": "Loads a trie n-gram model from a binary file using the configured stream or memory map.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readQuant",
+      "type": "function",
+      "name": "readQuant",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        87,
+        100
+      ],
+      "summary": "Reads quantized probability and backoff tables from the trie model.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readUnigrams",
+      "type": "function",
+      "name": "readUnigrams",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        108,
+        117
+      ],
+      "summary": "Reads unigram entries and words from the trie binary stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readWords",
+      "type": "function",
+      "name": "readWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        136,
+        158
+      ],
+      "summary": "Reads the word vocabulary table from the trie binary stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readString",
+      "type": "function",
+      "name": "readString",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "lineRange": [
+        202,
+        211
+      ],
+      "summary": "Reads a length-prefixed string from the trie binary stream.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:Node",
+      "type": "class",
+      "name": "Node",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        47,
+        276
+      ],
+      "summary": "Base lexical tree node with successor map, unigram probability and freeze/iteration helpers.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:WordNode",
+      "type": "class",
+      "name": "WordNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        280,
+        352
+      ],
+      "summary": "Lexical tree node marking a complete word with pronunciation, last unit and final status.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:InitialWordNode",
+      "type": "class",
+      "name": "InitialWordNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        359,
+        385
+      ],
+      "summary": "Word node representing sentence-start initial words with parent linkage.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:UnitNode",
+      "type": "class",
+      "name": "UnitNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        388,
+        441
+      ],
+      "summary": "Abstract lexical tree node carrying a unit position and node type.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMNode",
+      "type": "class",
+      "name": "HMMNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        445,
+        579
+      ],
+      "summary": "Lexical tree node bound to an acoustic HMM unit and its right-context set.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:EndNode",
+      "type": "class",
+      "name": "EndNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        582,
+        653
+      ],
+      "summary": "Terminal lexical tree node keyed by base unit and left context.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMTree",
+      "type": "class",
+      "name": "HMMTree",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        661,
+        1246
+      ],
+      "summary": "Lexical HMM prefix tree built from dictionary pronunciations and language model probabilities for fast search graph generation.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "compiler",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:freeze",
+      "type": "function",
+      "name": "freeze",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        135,
+        144
+      ],
+      "summary": "Freezes the node successor map into an immutable array for fast traversal.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:addSuccessor",
+      "type": "function",
+      "name": "addSuccessor",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        161,
+        174
+      ],
+      "summary": "Adds a successor node keyed by unit position and returns the merged node.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMNode",
+      "type": "function",
+      "name": "HMMNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        466,
+        481
+      ],
+      "summary": "Creates an HMM node for a unit position and HMM from the acoustic model.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMTree",
+      "type": "function",
+      "name": "HMMTree",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        693,
+        705
+      ],
+      "summary": "Constructs the lexical tree for the dictionary and language model with filler and silence options.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getHMMNodes",
+      "type": "function",
+      "name": "getHMMNodes",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        727,
+        756
+      ],
+      "summary": "Returns all HMM nodes corresponding to a unit and position in the tree.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:dumpTree",
+      "type": "function",
+      "name": "dumpTree",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        803,
+        813
+      ],
+      "summary": "Writes a textual dump of the lexical tree structure and nodes.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:collectEntryAndExitUnits",
+      "type": "function",
+      "name": "collectEntryAndExitUnits",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        817,
+        832
+      ],
+      "summary": "Collects entry and exit unit sets for the HMM tree from word pronunciations.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:addPronunciation",
+      "type": "function",
+      "name": "addPronunciation",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        879,
+        919
+      ],
+      "summary": "Adds a word pronunciation unit sequence to the lexical tree, creating or reusing nodes.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getWordUnigramProbability",
+      "type": "function",
+      "name": "getWordUnigramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        928,
+        938
+      ],
+      "summary": "Returns the language model unigram probability for a word.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getAllWords",
+      "type": "function",
+      "name": "getAllWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "lineRange": [
+        946,
+        963
+      ],
+      "summary": "Returns all words contained in the lexical tree.",
+      "tags": [
+        "lexical-tree",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "class",
+      "name": "LexTreeLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "lineRange": [
+        144,
+        1600
+      ],
+      "summary": "Linguist that builds and searches a lexical tree derived from grammar, dictionary and n-gram language model.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "search-graph",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "function",
+      "name": "LexTreeLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "lineRange": [
+        259,
+        288
+      ],
+      "summary": "Reads configuration and initializes the lex tree linguist with acoustic model, dictionary and language model.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "lineRange": [
+        299,
+        323
+      ],
+      "summary": "Declares configuration properties for grammar, acoustic model, language model, dictionary and caching.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:compileGrammar",
+      "type": "function",
+      "name": "compileGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "lineRange": [
+        408,
+        423
+      ],
+      "summary": "Compiles the grammar into the lexical HMM tree and prepares the search graph.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:calculateInsertionProbability",
+      "type": "function",
+      "name": "calculateInsertionProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "lineRange": [
+        1548,
+        1560
+      ],
+      "summary": "Computes the insertion probability for a word based on the language model and context.",
+      "tags": [
+        "linguist",
+        "lexical-tree",
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java:PronunciationState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java:PronunciationState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:equals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:BinaryLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:loadModelLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:skipNGrams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:applyUnigramWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readFloatTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readIntTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readUnigrams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java:readWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:BinaryLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:BinaryLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:loadModelData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readQuant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readQuant",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readUnigrams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readUnigrams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java:readString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:Node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:WordNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:InitialWordNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:UnitNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:EndNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:freeze",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:addSuccessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:HMMTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getHMMNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getHMMNodes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:dumpTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:collectEntryAndExitUnits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:addPronunciation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getWordUnigramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java:getAllWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:compileGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:calculateInsertionProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "target": "class:src/edu/cmu/sphinx/linguist/HMMSearchState.java:HMMSearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java:ScoreProvider",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java:PronunciationState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java:PronunciationState",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java:SentenceHMMStateArc",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "target": "class:src/edu/cmu/sphinx/linguist/UnitSearchState.java:UnitSearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java:LexTreeLinguist",
+      "target": "class:src/edu/cmu/sphinx/linguist/Linguist.java:Linguist",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

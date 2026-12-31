@@ -1,0 +1,1053 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "type": "file",
+      "name": "Connect.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "summary": "FST connectivity operation that removes inaccessible and co-inaccessible states using depth-first search and path tracking algorithms.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "graph-traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/Connect.java:Connect",
+      "type": "class",
+      "name": "Connect",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        30,
+        183
+      ],
+      "summary": "FST connectivity operation removing inaccessible and co-inaccessible states via DFS.",
+      "tags": [
+        "fst-operation",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:calcCoAccessible#34",
+      "type": "function",
+      "name": "calcCoAccessible#34",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        34,
+        57
+      ],
+      "summary": "Computes the set of co-accessible states reachable from a given state via weighted paths.",
+      "tags": [
+        "fst-operation",
+        "graph-traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:duplicatePath#62",
+      "type": "function",
+      "name": "duplicatePath#62",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        62,
+        74
+      ],
+      "summary": "Duplicates a state path up to a given index for DFS exploration.",
+      "tags": [
+        "fst-operation",
+        "graph-traversal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:depthFirstSearchNext#79",
+      "type": "function",
+      "name": "depthFirstSearchNext#79",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        79,
+        113
+      ],
+      "summary": "Recursively explores accessible states during depth-first search traversal.",
+      "tags": [
+        "fst-operation",
+        "graph-traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:depthFirstSearch#130",
+      "type": "function",
+      "name": "depthFirstSearch#130",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        130,
+        148
+      ],
+      "summary": "Performs depth-first search to find accessible and co-accessible states.",
+      "tags": [
+        "fst-operation",
+        "graph-traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:apply#155",
+      "type": "function",
+      "name": "apply#155",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "lineRange": [
+        155,
+        182
+      ],
+      "summary": "Removes inaccessible and co-inaccessible states from the given FST.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "type": "file",
+      "name": "Determinize.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "summary": "FST determinization algorithm that converts a weighted transducer into a deterministic equivalent using subset construction and state labeling.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "determinization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize",
+      "type": "class",
+      "name": "Determinize",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        26,
+        191
+      ],
+      "summary": "FST determinization algorithm converting a weighted transducer to deterministic form.",
+      "tags": [
+        "fst-operation",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize#31",
+      "type": "function",
+      "name": "Determinize#31",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Default constructor for the Determinize operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getPair#35",
+      "type": "function",
+      "name": "getPair#35",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        35,
+        51
+      ],
+      "summary": "Retrieves or creates a mapped state pair in the determinization queue.",
+      "tags": [
+        "fst-operation",
+        "determinization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getUniqueLabels#53",
+      "type": "function",
+      "name": "getUniqueLabels#53",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        53,
+        69
+      ],
+      "summary": "Collects unique input labels from the arcs of a given FST state.",
+      "tags": [
+        "fst-operation",
+        "determinization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getStateLabel#71",
+      "type": "function",
+      "name": "getStateLabel#71",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        71,
+        82
+      ],
+      "summary": "Generates a string label representing a set of NFA states.",
+      "tags": [
+        "fst-operation",
+        "determinization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:get#92",
+      "type": "function",
+      "name": "get#92",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "lineRange": [
+        92,
+        190
+      ],
+      "summary": "Determinizes the given weighted FST into a deterministic equivalent.",
+      "tags": [
+        "fst-operation",
+        "determinization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "type": "file",
+      "name": "ExtendFinal.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "summary": "FST operation that adds a new final state with epsilon transitions from existing final states, and supports undoing the transformation.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal",
+      "type": "class",
+      "name": "ExtendFinal",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "lineRange": [
+        28,
+        100
+      ],
+      "summary": "FST operation adding a final state with epsilon transitions from existing finals.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal#33",
+      "type": "function",
+      "name": "ExtendFinal#33",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "lineRange": [
+        33,
+        34
+      ],
+      "summary": "Default constructor for the ExtendFinal operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:apply#45",
+      "type": "function",
+      "name": "apply#45",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "lineRange": [
+        45,
+        66
+      ],
+      "summary": "Adds a new final state connected by epsilon transitions from all existing final states.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:undo#72",
+      "type": "function",
+      "name": "undo#72",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "lineRange": [
+        72,
+        98
+      ],
+      "summary": "Reverses the extend-final transformation on the given FST.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "type": "file",
+      "name": "ILabelCompare.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "summary": "Comparator implementation that orders FST arcs by their input label, used for arc sorting operations.",
+      "tags": [
+        "comparator",
+        "fst-operation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:ILabelCompare",
+      "type": "class",
+      "name": "ILabelCompare",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "lineRange": [
+        26,
+        45
+      ],
+      "summary": "Comparator ordering FST arcs by input label for arc sorting.",
+      "tags": [
+        "comparator",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:compare#33",
+      "type": "function",
+      "name": "compare#33",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "lineRange": [
+        33,
+        43
+      ],
+      "summary": "Compares two arcs by their input labels for sorting purposes.",
+      "tags": [
+        "comparator",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "type": "file",
+      "name": "NShortestPaths.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "summary": "FST algorithm that computes the N shortest paths through a weighted transducer, integrating reversal, determinization, extension, and Dijkstra-like search.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths",
+      "type": "class",
+      "name": "NShortestPaths",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "lineRange": [
+        42,
+        213
+      ],
+      "summary": "FST algorithm computing N shortest paths through a weighted transducer.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths#43",
+      "type": "function",
+      "name": "NShortestPaths#43",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "lineRange": [
+        43,
+        44
+      ],
+      "summary": "Default constructor for the NShortestPaths operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:shortestDistance#53",
+      "type": "function",
+      "name": "shortestDistance#53",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "lineRange": [
+        53,
+        97
+      ],
+      "summary": "Computes shortest distances from all states to the final state in the reversed FST.",
+      "tags": [
+        "fst-operation",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "type": "function",
+      "name": "get#111",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "lineRange": [
+        111,
+        212
+      ],
+      "summary": "Computes the N shortest paths through the given weighted FST.",
+      "tags": [
+        "fst-operation",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "type": "file",
+      "name": "OLabelCompare.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "summary": "Comparator implementation that orders FST arcs by their output label, used for arc sorting operations.",
+      "tags": [
+        "comparator",
+        "fst-operation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:OLabelCompare",
+      "type": "class",
+      "name": "OLabelCompare",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "lineRange": [
+        26,
+        44
+      ],
+      "summary": "Comparator ordering FST arcs by output label for arc sorting.",
+      "tags": [
+        "comparator",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:compare#33",
+      "type": "function",
+      "name": "compare#33",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "lineRange": [
+        33,
+        42
+      ],
+      "summary": "Compares two arcs by their output labels for sorting purposes.",
+      "tags": [
+        "comparator",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "type": "file",
+      "name": "Project.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "summary": "FST operation that projects a transducer onto its input or output side by swapping or copying input/output labels on arcs.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/Project.java:Project",
+      "type": "class",
+      "name": "Project",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "lineRange": [
+        17,
+        54
+      ],
+      "summary": "FST operation projecting a transducer onto its input or output side.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Project.java:Project#21",
+      "type": "function",
+      "name": "Project#21",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "lineRange": [
+        21,
+        22
+      ],
+      "summary": "Default constructor for the Project operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Project.java:apply#31",
+      "type": "function",
+      "name": "apply#31",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "lineRange": [
+        31,
+        53
+      ],
+      "summary": "Projects the FST onto its input or output side based on the projection type.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Connect.java:Connect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Connect.java:Connect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:calcCoAccessible#34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:duplicatePath#62",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:depthFirstSearchNext#79",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:depthFirstSearch#130",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:apply#155",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:apply#155",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize#31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:Determinize#31",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getPair#35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getUniqueLabels#53",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:getStateLabel#71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:get#92",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:get#92",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "target": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal#33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:ExtendFinal#33",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:apply#45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:apply#45",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:undo#72",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:undo#72",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:ILabelCompare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:ILabelCompare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:compare#33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java:compare#33",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths#43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:NShortestPaths#43",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:shortestDistance#53",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:shortestDistance#53",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "target": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:OLabelCompare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:OLabelCompare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:compare#33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java:compare#33",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Project.java:Project",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Project.java:Project",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Project.java:Project#21",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Project.java:Project#21",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Project.java:apply#31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Project.java:apply#31",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:apply#155",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteState#440",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:shortestDistance#53",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:get#40",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Determinize.java:get#92",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java:apply#45",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

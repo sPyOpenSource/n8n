@@ -1,0 +1,1494 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "type": "file",
+      "name": "LinguistProcessor.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "summary": "Wraps a Linguist component with property-based configuration and lifecycle management, exposing run and getLinguist accessors.",
+      "tags": ["utility", "processor", "linguist", "lifecycle", "config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "type": "file",
+      "name": "NGramProbability.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "summary": "Represents a single n-gram probability entry with backoff, storing follower, word, probability, and backoff identifiers.",
+      "tags": ["data-model", "ngram", "probability", "language-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "type": "file",
+      "name": "NMaxGramBuffer.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "summary": "Buffer for maximum n-gram storage with endian-aware integer reading and probability lookup.",
+      "tags": ["data-model", "buffer", "ngram", "language-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "type": "file",
+      "name": "UnigramProbability.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "summary": "Represents a unigram probability with log probability, log backoff, and first bigram entry pointer.",
+      "tags": ["data-model", "unigram", "probability", "language-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "type": "file",
+      "name": "NgramTrie.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "summary": "Trie data structure for compact n-gram storage and lookup, supporting quantized probabilities and backoff values.",
+      "tags": ["data-structure", "trie", "ngram", "language-model"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "type": "file",
+      "name": "NgramTrieBitarr.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "summary": "Bit array reader for n-gram trie memory, providing integer and float extraction from packed binary data.",
+      "tags": ["data-structure", "bit-array", "binary", "language-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "type": "file",
+      "name": "NgramTrieQuant.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "summary": "Quantization table reader for n-gram probabilities and backoff values, supporting binned value decoding.",
+      "tags": ["data-structure", "quantization", "ngram", "language-model"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "type": "file",
+      "name": "LinguistStats.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "summary": "Collects linguist state type statistics by traversing the search graph and counting state occurrences.",
+      "tags": ["instrumentation", "statistics", "linguist", "diagnostic"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict",
+      "type": "file",
+      "name": "cmudict-en-us.dict",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict",
+      "summary": "CMU pronunciation dictionary for US English, mapping words to ARPABET phoneme sequences for acoustic modeling.",
+      "tags": ["data", "dictionary", "pronunciation", "acoustic-model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old",
+      "type": "file",
+      "name": "cmudict-en-us.dict.old",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old",
+      "summary": "Legacy version of the CMU pronunciation dictionary for US English speech recognition.",
+      "tags": ["data", "dictionary", "pronunciation", "legacy"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us.lm.bin",
+      "type": "file",
+      "name": "en-us.lm.bin",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us.lm.bin",
+      "summary": "Binary language model file for US English, used by the decoder for n-gram probability lookups.",
+      "tags": ["data", "language-model", "binary", "acoustic-model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/feat.params",
+      "type": "file",
+      "name": "feat.params",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/feat.params",
+      "summary": "Feature extraction parameter configuration for the US English acoustic model frontend.",
+      "tags": ["config", "acoustic-model", "parameters"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/mdef",
+      "type": "file",
+      "name": "mdef",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/mdef",
+      "summary": "Model definition file specifying HMM states, transitions, and tieings for acoustic modeling.",
+      "tags": ["data", "acoustic-model", "model-definition"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "function",
+      "name": "LinguistProcessor",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [31, 33],
+      "summary": "Constructor that wraps a Linguist instance for property-based configuration.",
+      "tags": ["constructor", "linguist", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [41, 43],
+      "summary": "Creates and configures a LinguistProcessor from a PropertySheet.",
+      "tags": ["factory", "configuration", "linguist"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [49, 51],
+      "summary": "Returns the name of this linguist processor component.",
+      "tags": ["accessor", "naming"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [57, 59],
+      "summary": "Executes the linguist processing lifecycle.",
+      "tags": ["lifecycle", "execution", "linguist"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:getLinguist",
+      "type": "function",
+      "name": "getLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [67, 69],
+      "summary": "Returns the wrapped Linguist instance.",
+      "tags": ["accessor", "linguist"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "function",
+      "name": "NGramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [41, 48],
+      "summary": "Constructor initializing n-gram probability entry with follower, word, probability, and backoff IDs.",
+      "tags": ["constructor", "ngram", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWhichFollower",
+      "type": "function",
+      "name": "getWhichFollower",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [55, 57],
+      "summary": "Returns which follower this n-gram probability entry references.",
+      "tags": ["accessor", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWordID",
+      "type": "function",
+      "name": "getWordID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [64, 66],
+      "summary": "Returns the word ID associated with this n-gram probability.",
+      "tags": ["accessor", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getProbabilityID",
+      "type": "function",
+      "name": "getProbabilityID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [73, 75],
+      "summary": "Returns the probability ID for this n-gram entry.",
+      "tags": ["accessor", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getBackoffID",
+      "type": "function",
+      "name": "getBackoffID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [82, 84],
+      "summary": "Returns the backoff probability ID for this n-gram entry.",
+      "tags": ["accessor", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getFirstNPlus1GramEntry",
+      "type": "function",
+      "name": "getFirstNPlus1GramEntry",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [91, 93],
+      "summary": "Returns the offset of the first (N+1)-gram entry.",
+      "tags": ["accessor", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "function",
+      "name": "NMaxGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "lineRange": [37, 39],
+      "summary": "Constructor initializing the n-gram max buffer with memory, endianness, and entry parameters.",
+      "tags": ["constructor", "buffer", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getProbabilityID",
+      "type": "function",
+      "name": "getProbabilityID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "lineRange": [48, 56],
+      "summary": "Retrieves the probability ID for the nth follower from the buffer.",
+      "tags": ["accessor", "buffer", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:findNGram",
+      "type": "function",
+      "name": "findNGram",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "lineRange": [65, 85],
+      "summary": "Searches the buffer for an n-gram starting with the given word ID.",
+      "tags": ["search", "buffer", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getNGramProbability",
+      "type": "function",
+      "name": "getNGramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "lineRange": [94, 106],
+      "summary": "Gets the probability value for an n-gram follower from the buffer.",
+      "tags": ["accessor", "buffer", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "function",
+      "name": "UnigramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [36, 42],
+      "summary": "Constructor initializing unigram probability with word ID, log probability, log backoff, and bigram entry.",
+      "tags": ["constructor", "unigram", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [50, 53],
+      "summary": "Returns a string representation of the unigram probability entry.",
+      "tags": ["accessor", "string", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getWordID",
+      "type": "function",
+      "name": "getWordID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [61, 63],
+      "summary": "Returns the word ID for this unigram.",
+      "tags": ["accessor", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogProbability",
+      "type": "function",
+      "name": "getLogProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [71, 73],
+      "summary": "Returns the log probability value for this unigram.",
+      "tags": ["accessor", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogBackoff",
+      "type": "function",
+      "name": "getLogBackoff",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [81, 83],
+      "summary": "Returns the log backoff value for this unigram.",
+      "tags": ["accessor", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getFirstBigramEntry",
+      "type": "function",
+      "name": "getFirstBigramEntry",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [91, 93],
+      "summary": "Returns the offset of the first bigram entry for this unigram.",
+      "tags": ["accessor", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogProbability",
+      "type": "function",
+      "name": "setLogProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [101, 103],
+      "summary": "Sets the log probability value for this unigram.",
+      "tags": ["mutator", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogBackoff",
+      "type": "function",
+      "name": "setLogBackoff",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [111, 113],
+      "summary": "Sets the log backoff value for this unigram.",
+      "tags": ["mutator", "unigram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "function",
+      "name": "NgramTrie",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [19, 56],
+      "summary": "Constructor initializing the n-gram trie with counts, quantized probability lengths, and bit arrays.",
+      "tags": ["constructor", "trie", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getMem",
+      "type": "function",
+      "name": "getMem",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [62, 64],
+      "summary": "Returns the underlying memory array from the bit array.",
+      "tags": ["accessor", "trie", "memory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:findNgram",
+      "type": "function",
+      "name": "findNgram",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [75, 86],
+      "summary": "Finds an n-gram in the trie using uniform search and range tracking.",
+      "tags": ["search", "trie", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramBackoff",
+      "type": "function",
+      "name": "readNgramBackoff",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [98, 104],
+      "summary": "Reads the backoff value for an n-gram from the trie data.",
+      "tags": ["accessor", "trie", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramProb",
+      "type": "function",
+      "name": "readNgramProb",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [116, 122],
+      "summary": "Reads the probability value for an n-gram from the trie data.",
+      "tags": ["accessor", "trie", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:calculatePivot",
+      "type": "function",
+      "name": "calculatePivot",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [127, 129],
+      "summary": "Calculates the pivot offset for uniform search within a range.",
+      "tags": ["utility", "trie", "search"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:uniformFind",
+      "type": "function",
+      "name": "uniformFind",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [134, 150],
+      "summary": "Performs uniform binary search for an n-gram in the trie.",
+      "tags": ["search", "trie", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getNgram",
+      "type": "function",
+      "name": "getNgram",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [155, 159],
+      "summary": "Returns the n-gram set for the given order minus two.",
+      "tags": ["accessor", "trie", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:requiredBits",
+      "type": "function",
+      "name": "requiredBits",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [164, 169],
+      "summary": "Calculates the number of bits required to represent a maximum value.",
+      "tags": ["utility", "bit-manipulation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "function",
+      "name": "NgramTrieBitarr",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [11, 13],
+      "summary": "Constructor initializing the bit array reader with memory length.",
+      "tags": ["constructor", "bit-array", "binary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:getArr",
+      "type": "function",
+      "name": "getArr",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [19, 21],
+      "summary": "Returns the underlying memory array.",
+      "tags": ["accessor", "bit-array"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readInt",
+      "type": "function",
+      "name": "readInt",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [32, 41],
+      "summary": "Reads an integer value from the bit array at the given pointer and offset with mask.",
+      "tags": ["accessor", "bit-array", "binary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readNegativeFloat",
+      "type": "function",
+      "name": "readNegativeFloat",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [51, 54],
+      "summary": "Reads a negative float value from the bit array.",
+      "tags": ["accessor", "bit-array", "binary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readFloat",
+      "type": "function",
+      "name": "readFloat",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [64, 67],
+      "summary": "Reads a float value from the bit array at the given pointer and offset.",
+      "tags": ["accessor", "bit-array", "binary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "function",
+      "name": "NgramTrieQuant",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [24, 39],
+      "summary": "Constructor initializing quantization tables for a given order and quantization type.",
+      "tags": ["constructor", "quantization", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:setTable",
+      "type": "function",
+      "name": "setTable",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [47, 51],
+      "summary": "Sets a quantization table for the given order and probability flag.",
+      "tags": ["mutator", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbTableLen",
+      "type": "function",
+      "name": "getProbTableLen",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [57, 59],
+      "summary": "Returns the length of the probability table.",
+      "tags": ["accessor", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getBackoffTableLen",
+      "type": "function",
+      "name": "getBackoffTableLen",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [65, 67],
+      "summary": "Returns the length of the backoff table.",
+      "tags": ["accessor", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbBoSize",
+      "type": "function",
+      "name": "getProbBoSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [73, 83],
+      "summary": "Returns the combined size of probability and backoff tables.",
+      "tags": ["accessor", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbSize",
+      "type": "function",
+      "name": "getProbSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [89, 99],
+      "summary": "Returns the size of the probability table.",
+      "tags": ["accessor", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:binsDecode",
+      "type": "function",
+      "name": "binsDecode",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [107, 109],
+      "summary": "Decodes a binned value from the quantization table.",
+      "tags": ["decoding", "quantization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readProb",
+      "type": "function",
+      "name": "readProb",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [120, 133],
+      "summary": "Reads a probability value from the bit array using quantization tables.",
+      "tags": ["accessor", "quantization", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readBackoff",
+      "type": "function",
+      "name": "readBackoff",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [144, 156],
+      "summary": "Reads a backoff value from the bit array using quantization tables.",
+      "tags": ["accessor", "quantization", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "function",
+      "name": "LinguistStats",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "lineRange": [23, 25],
+      "summary": "Constructor initializing statistics collection for a linguist instance.",
+      "tags": ["constructor", "linguist", "statistics"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "lineRange": [32, 62],
+      "summary": "Traverses the linguist search graph and counts state type occurrences.",
+      "tags": ["statistics", "linguist", "diagnostic"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:incrementStateTypeCount",
+      "type": "function",
+      "name": "incrementStateTypeCount",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "lineRange": [70, 77],
+      "summary": "Increments the count for the given state's type in the statistics map.",
+      "tags": ["statistics", "linguist"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:dumpStateTypeCounts",
+      "type": "function",
+      "name": "dumpStateTypeCounts",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "lineRange": [81, 84],
+      "summary": "Prints the accumulated state type counts to standard output.",
+      "tags": ["statistics", "linguist", "diagnostic"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "class",
+      "name": "LinguistProcessor",
+      "filePath": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "lineRange": [18, 70],
+      "summary": "Wraps a Linguist component with property-based configuration and lifecycle management.",
+      "tags": ["wrapper", "linguist", "lifecycle"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "class",
+      "name": "NGramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "lineRange": [19, 94],
+      "summary": "Data model representing an n-gram probability entry with backoff support.",
+      "tags": ["data-model", "ngram", "probability"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "class",
+      "name": "NMaxGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "lineRange": [25, 107],
+      "summary": "Buffer for maximum n-gram storage with endian-aware reading and probability lookup.",
+      "tags": ["data-model", "buffer", "ngram"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "class",
+      "name": "UnigramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "lineRange": [20, 114],
+      "summary": "Data model representing a unigram probability with log probability and backoff.",
+      "tags": ["data-model", "unigram", "probability"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "class",
+      "name": "NgramTrie",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "lineRange": [10, 247],
+      "summary": "Trie data structure for compact n-gram storage and lookup with quantized probabilities.",
+      "tags": ["data-structure", "trie", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "class",
+      "name": "NgramTrieBitarr",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "lineRange": [7, 69],
+      "summary": "Bit array reader for n-gram trie memory, providing integer and float extraction.",
+      "tags": ["data-structure", "bit-array", "binary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "class",
+      "name": "NgramTrieQuant",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "lineRange": [11, 158],
+      "summary": "Quantization table reader for n-gram probabilities and backoff values.",
+      "tags": ["data-structure", "quantization", "ngram"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "class",
+      "name": "LinguistStats",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "lineRange": [19, 85],
+      "summary": "Collects linguist state type statistics by traversing the search graph.",
+      "tags": ["instrumentation", "statistics", "linguist"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:getLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWhichFollower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWordID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getProbabilityID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getBackoffID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getFirstNPlus1GramEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getProbabilityID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:findNGram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getNGramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getWordID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogBackoff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getFirstBigramEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogBackoff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getMem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:findNgram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramBackoff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramProb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:calculatePivot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:uniformFind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getNgram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:requiredBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:getArr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readNegativeFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:setTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbTableLen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getBackoffTableLen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbBoSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:binsDecode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readProb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readBackoff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:incrementStateTypeCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:dumpStateTypeCounts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/LinguistProcessor.java:LinguistProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWhichFollower",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getWordID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getProbabilityID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getBackoffID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:getFirstNPlus1GramEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java:NGramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getProbabilityID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:findNGram",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:getNGramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java:NMaxGramBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getWordID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getLogBackoff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:getFirstBigramEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:setLogBackoff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java:UnigramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getMem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:findNgram",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramBackoff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:readNgramProb",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:calculatePivot",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:uniformFind",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:getNgram",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:requiredBits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java:NgramTrie",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:getArr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readInt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readNegativeFloat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:readFloat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java:NgramTrieBitarr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:setTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbTableLen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getBackoffTableLen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbBoSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:getProbSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:binsDecode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readProb",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:readBackoff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java:NgramTrieQuant",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistStats.java:LinguistStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

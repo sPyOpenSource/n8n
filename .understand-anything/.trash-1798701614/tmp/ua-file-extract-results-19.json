@@ -1,0 +1,5801 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioData.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "AudioData",
+          "startLine": 33,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "AudioData",
+          "startLine": 50,
+          "endLine": 57,
+          "params": [
+            "data",
+            "sampleRate"
+          ]
+        },
+        {
+          "name": "AudioData",
+          "startLine": 67,
+          "endLine": 74,
+          "params": [
+            "ais"
+          ]
+        },
+        {
+          "name": "getAudioData",
+          "startLine": 83,
+          "endLine": 85,
+          "params": []
+        },
+        {
+          "name": "setAudioData",
+          "startLine": 93,
+          "endLine": 96,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "getAudioFormat",
+          "startLine": 104,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "addChangeListener",
+          "startLine": 114,
+          "endLine": 116,
+          "params": [
+            "listener"
+          ]
+        },
+        {
+          "name": "removeChangeListener",
+          "startLine": 124,
+          "endLine": 126,
+          "params": [
+            "listener"
+          ]
+        },
+        {
+          "name": "fireStateChanged",
+          "startLine": 130,
+          "endLine": 134,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AudioData",
+          "startLine": 24,
+          "endLine": 135,
+          "methods": [
+            "AudioData",
+            "AudioData",
+            "AudioData",
+            "getAudioData",
+            "setAudioData",
+            "getAudioFormat",
+            "addChangeListener",
+            "removeChangeListener",
+            "fireStateChanged"
+          ],
+          "properties": [
+            "format",
+            "shorts",
+            "listeners",
+            "selectionStart",
+            "selectionEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioData",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "AudioData",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "AudioData",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "getAudioData",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "setAudioData",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "getAudioFormat",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "addChangeListener",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "removeChangeListener",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "AudioData",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AudioData",
+          "callee": "new AudioFormat",
+          "lineNumber": 34
+        },
+        {
+          "caller": "AudioData",
+          "callee": "new AudioFormat",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AudioData",
+          "callee": "Utils.toSignedPCM",
+          "lineNumber": 68
+        },
+        {
+          "caller": "AudioData",
+          "callee": "new AudioFormat",
+          "lineNumber": 69
+        },
+        {
+          "caller": "AudioData",
+          "callee": "ais.getFormat().getSampleRate",
+          "lineNumber": 69
+        },
+        {
+          "caller": "AudioData",
+          "callee": "ais.getFormat",
+          "lineNumber": 69
+        },
+        {
+          "caller": "setAudioData",
+          "callee": "fireStateChanged",
+          "lineNumber": 95
+        },
+        {
+          "caller": "addChangeListener",
+          "callee": "listeners.add",
+          "lineNumber": 115
+        },
+        {
+          "caller": "removeChangeListener",
+          "callee": "listeners.remove",
+          "lineNumber": 125
+        },
+        {
+          "caller": "fireStateChanged",
+          "callee": "new ChangeEvent",
+          "lineNumber": 131
+        },
+        {
+          "caller": "fireStateChanged",
+          "callee": "listener.stateChanged",
+          "lineNumber": 133
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioDataInputStream.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 143,
+      "nonEmptyLines": 118,
+      "functions": [
+        {
+          "name": "AudioDataInputStream",
+          "startLine": 34,
+          "endLine": 44,
+          "params": [
+            "audio"
+          ]
+        },
+        {
+          "name": "read",
+          "startLine": 49,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "read",
+          "startLine": 61,
+          "endLine": 73,
+          "params": [
+            "buf"
+          ]
+        },
+        {
+          "name": "read",
+          "startLine": 78,
+          "endLine": 90,
+          "params": [
+            "buf",
+            "off",
+            "len"
+          ]
+        },
+        {
+          "name": "skip",
+          "startLine": 95,
+          "endLine": 102,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "available",
+          "startLine": 107,
+          "endLine": 110,
+          "params": []
+        },
+        {
+          "name": "close",
+          "startLine": 115,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "mark",
+          "startLine": 123,
+          "endLine": 126,
+          "params": [
+            "readLimit"
+          ]
+        },
+        {
+          "name": "markSupported",
+          "startLine": 131,
+          "endLine": 134,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 139,
+          "endLine": 142,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AudioDataInputStream",
+          "startLine": 20,
+          "endLine": 143,
+          "methods": [
+            "AudioDataInputStream",
+            "read",
+            "read",
+            "read",
+            "skip",
+            "available",
+            "close",
+            "mark",
+            "markSupported",
+            "reset"
+          ],
+          "properties": [
+            "format",
+            "currentIndex",
+            "markIndex",
+            "shorts",
+            "bytes"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioDataInputStream",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "read",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "read",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "read",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "skip",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "available",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "mark",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "markSupported",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "reset",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "AudioDataInputStream",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AudioDataInputStream",
+          "callee": "audio.getAudioData",
+          "lineNumber": 35
+        },
+        {
+          "caller": "AudioDataInputStream",
+          "callee": "Utils.toBytes",
+          "lineNumber": 40
+        },
+        {
+          "caller": "close",
+          "callee": "super.close",
+          "lineNumber": 117
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioPanel.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 349,
+      "nonEmptyLines": 292,
+      "functions": [
+        {
+          "name": "AudioPanel",
+          "startLine": 50,
+          "endLine": 89,
+          "params": [
+            "audioData",
+            "scaleX",
+            "scaleY"
+          ]
+        },
+        {
+          "name": "setLabels",
+          "startLine": 96,
+          "endLine": 100,
+          "params": [
+            "labelTimes",
+            "labels"
+          ]
+        },
+        {
+          "name": "zoomSet",
+          "startLine": 106,
+          "endLine": 114,
+          "params": [
+            "zoom"
+          ]
+        },
+        {
+          "name": "paintComponent",
+          "startLine": 122,
+          "endLine": 193,
+          "params": [
+            "g"
+          ]
+        },
+        {
+          "name": "getViewport",
+          "startLine": 197,
+          "endLine": 212,
+          "params": []
+        },
+        {
+          "name": "getSelectionStart",
+          "startLine": 222,
+          "endLine": 224,
+          "params": []
+        },
+        {
+          "name": "setSelectionStart",
+          "startLine": 234,
+          "endLine": 241,
+          "params": [
+            "newStart"
+          ]
+        },
+        {
+          "name": "getSelectionEnd",
+          "startLine": 251,
+          "endLine": 253,
+          "params": []
+        },
+        {
+          "name": "setSelectionEnd",
+          "startLine": 263,
+          "endLine": 270,
+          "params": [
+            "newEnd"
+          ]
+        },
+        {
+          "name": "crop",
+          "startLine": 280,
+          "endLine": 291,
+          "params": []
+        },
+        {
+          "name": "selectAll",
+          "startLine": 295,
+          "endLine": 299,
+          "params": []
+        },
+        {
+          "name": "mousePressed",
+          "startLine": 307,
+          "endLine": 312,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseDragged",
+          "startLine": 320,
+          "endLine": 328,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseReleased",
+          "startLine": 331,
+          "endLine": 332,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseMoved",
+          "startLine": 335,
+          "endLine": 336,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseEntered",
+          "startLine": 339,
+          "endLine": 340,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseExited",
+          "startLine": 343,
+          "endLine": 344,
+          "params": [
+            "evt"
+          ]
+        },
+        {
+          "name": "mouseClicked",
+          "startLine": 347,
+          "endLine": 348,
+          "params": [
+            "evt"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AudioPanel",
+          "startLine": 25,
+          "endLine": 349,
+          "methods": [
+            "AudioPanel",
+            "setLabels",
+            "zoomSet",
+            "paintComponent",
+            "getViewport",
+            "getSelectionStart",
+            "setSelectionStart",
+            "getSelectionEnd",
+            "setSelectionEnd",
+            "crop",
+            "selectAll",
+            "mousePressed",
+            "mouseDragged",
+            "mouseReleased",
+            "mouseMoved",
+            "mouseEntered",
+            "mouseExited",
+            "mouseClicked"
+          ],
+          "properties": [
+            "audio",
+            "labelTimes",
+            "labels",
+            "xScale",
+            "yScale",
+            "originalXScale",
+            "xDragStart",
+            "xDragEnd",
+            "selectionStart",
+            "selectionEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioPanel",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "setLabels",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "paintComponent",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "getSelectionStart",
+          "line": 222,
+          "isDefault": false
+        },
+        {
+          "name": "setSelectionStart",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "getSelectionEnd",
+          "line": 251,
+          "isDefault": false
+        },
+        {
+          "name": "setSelectionEnd",
+          "line": 263,
+          "isDefault": false
+        },
+        {
+          "name": "crop",
+          "line": 280,
+          "isDefault": false
+        },
+        {
+          "name": "selectAll",
+          "line": 295,
+          "isDefault": false
+        },
+        {
+          "name": "mousePressed",
+          "line": 307,
+          "isDefault": false
+        },
+        {
+          "name": "mouseDragged",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "mouseReleased",
+          "line": 331,
+          "isDefault": false
+        },
+        {
+          "name": "mouseMoved",
+          "line": 335,
+          "isDefault": false
+        },
+        {
+          "name": "mouseEntered",
+          "line": 339,
+          "isDefault": false
+        },
+        {
+          "name": "mouseExited",
+          "line": 343,
+          "isDefault": false
+        },
+        {
+          "name": "mouseClicked",
+          "line": 347,
+          "isDefault": false
+        },
+        {
+          "name": "AudioPanel",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AudioPanel",
+          "callee": "audio.getAudioData",
+          "lineNumber": 60
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "setPreferredSize",
+          "lineNumber": 63
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "new Dimension",
+          "lineNumber": 63
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "setBackground",
+          "lineNumber": 64
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "audio.addChangeListener",
+          "lineNumber": 66
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "new ChangeListener",
+          "lineNumber": 66
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "audio.getAudioData",
+          "lineNumber": 68
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "setSelectionStart",
+          "lineNumber": 74
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "setSelectionEnd",
+          "lineNumber": 75
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "setPreferredSize",
+          "lineNumber": 77
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "new Dimension",
+          "lineNumber": 77
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "getSize",
+          "lineNumber": 78
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "revalidate",
+          "lineNumber": 80
+        },
+        {
+          "caller": "stateChanged",
+          "callee": "repaint",
+          "lineNumber": 81
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "addMouseMotionListener",
+          "lineNumber": 85
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "addMouseListener",
+          "lineNumber": 86
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "setFocusable",
+          "lineNumber": 87
+        },
+        {
+          "caller": "AudioPanel",
+          "callee": "requestFocus",
+          "lineNumber": 88
+        },
+        {
+          "caller": "setLabels",
+          "callee": "repaint",
+          "lineNumber": 99
+        },
+        {
+          "caller": "zoomSet",
+          "callee": "audio.getAudioData",
+          "lineNumber": 108
+        },
+        {
+          "caller": "zoomSet",
+          "callee": "setPreferredSize",
+          "lineNumber": 111
+        },
+        {
+          "caller": "zoomSet",
+          "callee": "new Dimension",
+          "lineNumber": 111
+        },
+        {
+          "caller": "zoomSet",
+          "callee": "revalidate",
+          "lineNumber": 112
+        },
+        {
+          "caller": "zoomSet",
+          "callee": "repaint",
+          "lineNumber": 113
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "super.paintComponent",
+          "lineNumber": 127
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "getSize",
+          "lineNumber": 129
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "audio.getAudioData",
+          "lineNumber": 131
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "getViewport",
+          "lineNumber": 136
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "viewport.getViewRect",
+          "lineNumber": 138
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "r.getX",
+          "lineNumber": 139
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "r.getWidth",
+          "lineNumber": 140
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.setColor",
+          "lineNumber": 149
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.fillRect",
+          "lineNumber": 150
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "Math.max",
+          "lineNumber": 155
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "getSelectionStart",
+          "lineNumber": 155
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "getSelectionEnd",
+          "lineNumber": 157
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.setColor",
+          "lineNumber": 162
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.fillRect",
+          "lineNumber": 163
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.setColor",
+          "lineNumber": 180
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.drawPolyline",
+          "lineNumber": 181
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "audio.getAudioFormat().getSampleRate",
+          "lineNumber": 189
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "audio.getAudioFormat",
+          "lineNumber": 189
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.drawLine",
+          "lineNumber": 190
+        },
+        {
+          "caller": "paintComponent",
+          "callee": "g.drawString",
+          "lineNumber": 191
+        },
+        {
+          "caller": "getViewport",
+          "callee": "getParent",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getViewport",
+          "callee": "p.getParent",
+          "lineNumber": 200
+        },
+        {
+          "caller": "getViewport",
+          "callee": "scroller.getViewport",
+          "lineNumber": 203
+        },
+        {
+          "caller": "getViewport",
+          "callee": "viewport.getView",
+          "lineNumber": 204
+        },
+        {
+          "caller": "crop",
+          "callee": "audio.getAudioData",
+          "lineNumber": 281
+        },
+        {
+          "caller": "crop",
+          "callee": "Math.max",
+          "lineNumber": 282
+        },
+        {
+          "caller": "crop",
+          "callee": "getSelectionStart",
+          "lineNumber": 282
+        },
+        {
+          "caller": "crop",
+          "callee": "getSelectionEnd",
+          "lineNumber": 283
+        },
+        {
+          "caller": "crop",
+          "callee": "audio.setAudioData",
+          "lineNumber": 287
+        },
+        {
+          "caller": "crop",
+          "callee": "Arrays.copyOfRange",
+          "lineNumber": 287
+        },
+        {
+          "caller": "crop",
+          "callee": "setSelectionStart",
+          "lineNumber": 289
+        },
+        {
+          "caller": "crop",
+          "callee": "setSelectionEnd",
+          "lineNumber": 290
+        },
+        {
+          "caller": "selectAll",
+          "callee": "setSelectionStart",
+          "lineNumber": 296
+        },
+        {
+          "caller": "selectAll",
+          "callee": "setSelectionEnd",
+          "lineNumber": 297
+        },
+        {
+          "caller": "selectAll",
+          "callee": "repaint",
+          "lineNumber": 298
+        },
+        {
+          "caller": "mousePressed",
+          "callee": "Math.max",
+          "lineNumber": 308
+        },
+        {
+          "caller": "mousePressed",
+          "callee": "evt.getX",
+          "lineNumber": 308
+        },
+        {
+          "caller": "mousePressed",
+          "callee": "setSelectionStart",
+          "lineNumber": 309
+        },
+        {
+          "caller": "mousePressed",
+          "callee": "setSelectionEnd",
+          "lineNumber": 310
+        },
+        {
+          "caller": "mousePressed",
+          "callee": "repaint",
+          "lineNumber": 311
+        },
+        {
+          "caller": "mouseDragged",
+          "callee": "evt.getX",
+          "lineNumber": 321
+        },
+        {
+          "caller": "mouseDragged",
+          "callee": "getSelectionStart",
+          "lineNumber": 322
+        },
+        {
+          "caller": "mouseDragged",
+          "callee": "setSelectionStart",
+          "lineNumber": 323
+        },
+        {
+          "caller": "mouseDragged",
+          "callee": "setSelectionEnd",
+          "lineNumber": 325
+        },
+        {
+          "caller": "mouseDragged",
+          "callee": "repaint",
+          "lineNumber": 327
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 17,
+        "functionCount": 18,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioPlayer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "AudioPlayer",
+          "startLine": 30,
+          "endLine": 34,
+          "params": [
+            "audio"
+          ]
+        },
+        {
+          "name": "play",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "selectionStart",
+            "selectionEnd"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 48,
+          "endLine": 85,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AudioPlayer",
+          "startLine": 21,
+          "endLine": 86,
+          "methods": [
+            "AudioPlayer",
+            "play",
+            "run"
+          ],
+          "properties": [
+            "audio",
+            "line",
+            "selectionStart",
+            "selectionEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioPlayer",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "play",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "AudioPlayer",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AudioPlayer",
+          "callee": "audio.getAudioData",
+          "lineNumber": 33
+        },
+        {
+          "caller": "play",
+          "callee": "audio.notify",
+          "lineNumber": 42
+        },
+        {
+          "caller": "run",
+          "callee": "audio.wait",
+          "lineNumber": 53
+        },
+        {
+          "caller": "run",
+          "callee": "audio.getAudioFormat",
+          "lineNumber": 54
+        },
+        {
+          "caller": "run",
+          "callee": "audio.getAudioData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "run",
+          "callee": "Math.max",
+          "lineNumber": 56
+        },
+        {
+          "caller": "run",
+          "callee": "new DataLine.Info",
+          "lineNumber": 63
+        },
+        {
+          "caller": "run",
+          "callee": "AudioSystem.getLine",
+          "lineNumber": 65
+        },
+        {
+          "caller": "run",
+          "callee": "line.open",
+          "lineNumber": 66
+        },
+        {
+          "caller": "run",
+          "callee": "line.start",
+          "lineNumber": 67
+        },
+        {
+          "caller": "run",
+          "callee": "Utils.toBytes",
+          "lineNumber": 72
+        },
+        {
+          "caller": "run",
+          "callee": "line.write",
+          "lineNumber": 73
+        },
+        {
+          "caller": "run",
+          "callee": "line.drain",
+          "lineNumber": 76
+        },
+        {
+          "caller": "run",
+          "callee": "line.close",
+          "lineNumber": 77
+        },
+        {
+          "caller": "run",
+          "callee": "e.printStackTrace",
+          "lineNumber": 81
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Downsampler.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 56,
+      "functions": [
+        {
+          "name": "downsample",
+          "startLine": 28,
+          "endLine": 60,
+          "params": [
+            "inSamples",
+            "srIn",
+            "srOut"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Downsampler",
+          "startLine": 18,
+          "endLine": 61,
+          "methods": [
+            "downsample"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "downsample",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "Downsampler",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "downsample",
+          "callee": "Arrays.copyOf",
+          "lineNumber": 59
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/FilenameDialog.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 138,
+      "nonEmptyLines": 117,
+      "functions": [
+        {
+          "name": "FilenameDialog",
+          "startLine": 37,
+          "endLine": 50,
+          "params": [
+            "parent",
+            "modal",
+            "title"
+          ]
+        },
+        {
+          "name": "createFilenamePanel",
+          "startLine": 54,
+          "endLine": 108,
+          "params": []
+        },
+        {
+          "name": "getFilename",
+          "startLine": 116,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 121,
+          "endLine": 137,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FilenameDialog",
+          "startLine": 23,
+          "endLine": 138,
+          "methods": [
+            "FilenameDialog",
+            "createFilenamePanel",
+            "getFilename",
+            "main"
+          ],
+          "properties": [
+            "action",
+            "filename"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FilenameDialog",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "getFilename",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 121,
+          "isDefault": false
+        },
+        {
+          "name": "FilenameDialog",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FilenameDialog",
+          "callee": "setTitle",
+          "lineNumber": 41
+        },
+        {
+          "caller": "FilenameDialog",
+          "callee": "addWindowListener",
+          "lineNumber": 42
+        },
+        {
+          "caller": "FilenameDialog",
+          "callee": "new WindowAdapter",
+          "lineNumber": 42
+        },
+        {
+          "caller": "windowClosing",
+          "callee": "setVisible",
+          "lineNumber": 45
+        },
+        {
+          "caller": "FilenameDialog",
+          "callee": "createFilenamePanel",
+          "lineNumber": 48
+        },
+        {
+          "caller": "FilenameDialog",
+          "callee": "pack",
+          "lineNumber": 49
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "getContentPane",
+          "lineNumber": 55
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new GridBagLayout",
+          "lineNumber": 56
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "contentPane.setLayout",
+          "lineNumber": 60
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new JTextField",
+          "lineNumber": 61
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new JLabel",
+          "lineNumber": 62
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "filenameLabel.setLabelFor",
+          "lineNumber": 63
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new Insets",
+          "lineNumber": 65
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new GridBagConstraints",
+          "lineNumber": 66
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "gridBag.setConstraints",
+          "lineNumber": 73
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "contentPane.add",
+          "lineNumber": 74
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new Insets",
+          "lineNumber": 76
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new GridBagConstraints",
+          "lineNumber": 77
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "gridBag.setConstraints",
+          "lineNumber": 84
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "contentPane.add",
+          "lineNumber": 85
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new JButton",
+          "lineNumber": 89
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "okButton.addActionListener",
+          "lineNumber": 90
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new ActionListener",
+          "lineNumber": 90
+        },
+        {
+          "caller": "actionPerformed",
+          "callee": "setVisible",
+          "lineNumber": 92
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new Insets",
+          "lineNumber": 96
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "new GridBagConstraints",
+          "lineNumber": 97
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "gridBag.setConstraints",
+          "lineNumber": 104
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "contentPane.add",
+          "lineNumber": 105
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "getRootPane().setDefaultButton",
+          "lineNumber": 107
+        },
+        {
+          "caller": "createFilenamePanel",
+          "callee": "getRootPane",
+          "lineNumber": 107
+        },
+        {
+          "caller": "getFilename",
+          "callee": "filename.getText",
+          "lineNumber": 117
+        },
+        {
+          "caller": "main",
+          "callee": "new JFrame",
+          "lineNumber": 122
+        },
+        {
+          "caller": "main",
+          "callee": "frame.setTitle",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "frame.setDefaultCloseOperation",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "frame.pack",
+          "lineNumber": 125
+        },
+        {
+          "caller": "main",
+          "callee": "frame.setVisible",
+          "lineNumber": 126
+        },
+        {
+          "caller": "main",
+          "callee": "new FilenameDialog",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 130
+        },
+        {
+          "caller": "main",
+          "callee": "dialog.setVisible",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "dialog.getFilename",
+          "lineNumber": 133
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 134
+        },
+        {
+          "caller": "main",
+          "callee": "filename.length",
+          "lineNumber": 135
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 136
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawReader.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 109,
+      "functions": [
+        {
+          "name": "readAudioData",
+          "startLine": 34,
+          "endLine": 116,
+          "params": [
+            "audioStream",
+            "audioFormat"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RawReader",
+          "startLine": 24,
+          "endLine": 117,
+          "methods": [
+            "readAudioData"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "readAudioData",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "RawReader",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "readAudioData",
+          "callee": "audioFormat.getEncoding",
+          "lineNumber": 43
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "audioFormat.getSampleSizeInBits",
+          "lineNumber": 44
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "System.err.println",
+          "lineNumber": 50
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "System.exit",
+          "lineNumber": 51
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "audioFormat.isBigEndian",
+          "lineNumber": 53
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "new ArrayList<Short>",
+          "lineNumber": 60
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "audioStream.read",
+          "lineNumber": 65
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "audioStream.read",
+          "lineNumber": 71
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "samples.add",
+          "lineNumber": 105
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "samples.size",
+          "lineNumber": 111
+        },
+        {
+          "caller": "readAudioData",
+          "callee": "samples.get",
+          "lineNumber": 113
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 167,
+      "nonEmptyLines": 145,
+      "functions": [
+        {
+          "name": "RawRecorder",
+          "startLine": 37,
+          "endLine": 70,
+          "params": [
+            "audioFormat"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 78,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "stop",
+          "startLine": 95,
+          "endLine": 119,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "RawRecorder",
+          "startLine": 21,
+          "endLine": 167,
+          "methods": [
+            "RawRecorder",
+            "start",
+            "stop"
+          ],
+          "properties": [
+            "lock",
+            "recorder",
+            "inFormat",
+            "outFormat",
+            "microphone",
+            "downsample"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RawRecorder",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "start",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "stop",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "RawRecorder",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RawRecorder",
+          "callee": "new DataLine.Info",
+          "lineNumber": 50
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "AudioSystem.isLineSupported",
+          "lineNumber": 53
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "new AudioFormat",
+          "lineNumber": 55
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "new DataLine.Info",
+          "lineNumber": 60
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "AudioSystem.isLineSupported",
+          "lineNumber": 62
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "new LineUnavailableException",
+          "lineNumber": 63
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "AudioSystem.getLine",
+          "lineNumber": 68
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "microphone.open",
+          "lineNumber": 69
+        },
+        {
+          "caller": "RawRecorder",
+          "callee": "microphone.getBufferSize",
+          "lineNumber": 69
+        },
+        {
+          "caller": "start",
+          "callee": "recorder.stopRecording",
+          "lineNumber": 81
+        },
+        {
+          "caller": "start",
+          "callee": "new RecordThread",
+          "lineNumber": 83
+        },
+        {
+          "caller": "start",
+          "callee": "recorder.start",
+          "lineNumber": 84
+        },
+        {
+          "caller": "stop",
+          "callee": "recorder.stopRecording",
+          "lineNumber": 100
+        },
+        {
+          "caller": "stop",
+          "callee": "microphone.close",
+          "lineNumber": 101
+        },
+        {
+          "caller": "stop",
+          "callee": "out.toByteArray",
+          "lineNumber": 103
+        },
+        {
+          "caller": "stop",
+          "callee": "new ByteArrayInputStream",
+          "lineNumber": 104
+        },
+        {
+          "caller": "stop",
+          "callee": "RawReader.readAudioData",
+          "lineNumber": 106
+        },
+        {
+          "caller": "stop",
+          "callee": "Downsampler.downsample",
+          "lineNumber": 108
+        },
+        {
+          "caller": "stop",
+          "callee": "inFormat.getSampleRate",
+          "lineNumber": 110
+        },
+        {
+          "caller": "stop",
+          "callee": "outFormat.getSampleRate",
+          "lineNumber": 111
+        },
+        {
+          "caller": "stop",
+          "callee": "e.printStackTrace",
+          "lineNumber": 115
+        },
+        {
+          "caller": "stopRecording",
+          "callee": "lock.wait",
+          "lineNumber": 133
+        },
+        {
+          "caller": "run",
+          "callee": "microphone.getBufferSize",
+          "lineNumber": 143
+        },
+        {
+          "caller": "run",
+          "callee": "new ByteArrayOutputStream",
+          "lineNumber": 144
+        },
+        {
+          "caller": "run",
+          "callee": "microphone.flush",
+          "lineNumber": 147
+        },
+        {
+          "caller": "run",
+          "callee": "microphone.start",
+          "lineNumber": 148
+        },
+        {
+          "caller": "run",
+          "callee": "microphone.read",
+          "lineNumber": 150
+        },
+        {
+          "caller": "run",
+          "callee": "out.write",
+          "lineNumber": 152
+        },
+        {
+          "caller": "run",
+          "callee": "microphone.stop",
+          "lineNumber": 157
+        },
+        {
+          "caller": "run",
+          "callee": "out.flush",
+          "lineNumber": 158
+        },
+        {
+          "caller": "run",
+          "callee": "e.printStackTrace",
+          "lineNumber": 160
+        },
+        {
+          "caller": "run",
+          "callee": "lock.notify",
+          "lineNumber": 163
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "RawWriter",
+          "startLine": 28,
+          "endLine": 41,
+          "params": [
+            "outputStream",
+            "audioFormat"
+          ]
+        },
+        {
+          "name": "writeSample",
+          "startLine": 50,
+          "endLine": 64,
+          "params": [
+            "sample"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RawWriter",
+          "startLine": 21,
+          "endLine": 65,
+          "methods": [
+            "RawWriter",
+            "writeSample"
+          ],
+          "properties": [
+            "outputStream",
+            "bytesPerSample",
+            "signedData"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RawWriter",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "writeSample",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "RawWriter",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RawWriter",
+          "callee": "audioFormat.getEncoding",
+          "lineNumber": 30
+        },
+        {
+          "caller": "RawWriter",
+          "callee": "audioFormat.getSampleSizeInBits",
+          "lineNumber": 32
+        },
+        {
+          "caller": "RawWriter",
+          "callee": "System.err.println",
+          "lineNumber": 38
+        },
+        {
+          "caller": "RawWriter",
+          "callee": "System.exit",
+          "lineNumber": 39
+        },
+        {
+          "caller": "writeSample",
+          "callee": "outputStream.write",
+          "lineNumber": 54
+        },
+        {
+          "caller": "writeSample",
+          "callee": "outputStream.write",
+          "lineNumber": 56
+        },
+        {
+          "caller": "writeSample",
+          "callee": "outputStream.write",
+          "lineNumber": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 34,
+      "functions": [
+        {
+          "name": "Sinusoid",
+          "startLine": 27,
+          "endLine": 37,
+          "params": [
+            "frequency",
+            "phase",
+            "amplitude",
+            "duration"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Sinusoid",
+          "startLine": 17,
+          "endLine": 38,
+          "methods": [
+            "Sinusoid"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Sinusoid",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "Sinusoid",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Sinusoid",
+          "callee": "Math.cos",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 88,
+      "nonEmptyLines": 65,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 234,
+      "nonEmptyLines": 207,
+      "functions": [
+        {
+          "name": "Utils",
+          "startLine": 58,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "toShort",
+          "startLine": 67,
+          "endLine": 75,
+          "params": [
+            "bytes",
+            "bigEndian"
+          ]
+        },
+        {
+          "name": "toUnsignedShort",
+          "startLine": 83,
+          "endLine": 91,
+          "params": [
+            "bytes",
+            "bigEndian"
+          ]
+        },
+        {
+          "name": "toBytes",
+          "startLine": 99,
+          "endLine": 107,
+          "params": [
+            "sVal",
+            "bytes",
+            "bigEndian"
+          ]
+        },
+        {
+          "name": "bytesToShort",
+          "startLine": 118,
+          "endLine": 141,
+          "params": [
+            "format",
+            "byteArray"
+          ]
+        },
+        {
+          "name": "toSignedPCM",
+          "startLine": 152,
+          "endLine": 165,
+          "params": [
+            "ais"
+          ]
+        },
+        {
+          "name": "readAudioFile",
+          "startLine": 176,
+          "endLine": 187,
+          "params": [
+            "filename"
+          ]
+        },
+        {
+          "name": "readRawFile",
+          "startLine": 197,
+          "endLine": 208,
+          "params": [
+            "filename"
+          ]
+        },
+        {
+          "name": "writeRawFile",
+          "startLine": 216,
+          "endLine": 233,
+          "params": [
+            "audio",
+            "filename"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Utils",
+          "startLine": 25,
+          "endLine": 234,
+          "methods": [
+            "Utils",
+            "toShort",
+            "toUnsignedShort",
+            "toBytes",
+            "bytesToShort",
+            "toSignedPCM",
+            "readAudioFile",
+            "readRawFile",
+            "writeRawFile"
+          ],
+          "properties": [
+            "ulawTable"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "toShort",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "toUnsignedShort",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "toBytes",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "bytesToShort",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "toSignedPCM",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "readAudioFile",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "readRawFile",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "writeRawFile",
+          "line": 216,
+          "isDefault": false
+        },
+        {
+          "name": "Utils",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "bytesToShort",
+          "callee": "format.getEncoding",
+          "lineNumber": 121
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "format.getFrameSize",
+          "lineNumber": 122
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "toShort",
+          "lineNumber": 125
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "format.isBigEndian",
+          "lineNumber": 125
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "toUnsignedShort",
+          "lineNumber": 130
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "format.isBigEndian",
+          "lineNumber": 130
+        },
+        {
+          "caller": "bytesToShort",
+          "callee": "System.out.println",
+          "lineNumber": 138
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "ais.getFormat",
+          "lineNumber": 154
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "ais.available",
+          "lineNumber": 156
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "aisFormat.getFrameSize",
+          "lineNumber": 156
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "aisFormat.getFrameSize",
+          "lineNumber": 157
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "ais.read",
+          "lineNumber": 160
+        },
+        {
+          "caller": "toSignedPCM",
+          "callee": "bytesToShort",
+          "lineNumber": 161
+        },
+        {
+          "caller": "readAudioFile",
+          "callee": "new BufferedInputStream",
+          "lineNumber": 178
+        },
+        {
+          "caller": "readAudioFile",
+          "callee": "new FileInputStream",
+          "lineNumber": 179
+        },
+        {
+          "caller": "readAudioFile",
+          "callee": "AudioSystem.getAudioInputStream",
+          "lineNumber": 180
+        },
+        {
+          "caller": "readAudioFile",
+          "callee": "new AudioData",
+          "lineNumber": 181
+        },
+        {
+          "caller": "readAudioFile",
+          "callee": "stream.close",
+          "lineNumber": 182
+        },
+        {
+          "caller": "readRawFile",
+          "callee": "new FileInputStream",
+          "lineNumber": 199
+        },
+        {
+          "caller": "readRawFile",
+          "callee": "new AudioFormat",
+          "lineNumber": 200
+        },
+        {
+          "caller": "readRawFile",
+          "callee": "RawReader.readAudioData",
+          "lineNumber": 205
+        },
+        {
+          "caller": "readRawFile",
+          "callee": "stream.close",
+          "lineNumber": 206
+        },
+        {
+          "caller": "readRawFile",
+          "callee": "new AudioData",
+          "lineNumber": 207
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "new FileOutputStream",
+          "lineNumber": 219
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "new AudioFormat",
+          "lineNumber": 220
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "new RawWriter",
+          "lineNumber": 226
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "audio.getAudioData",
+          "lineNumber": 227
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "writer.writeSample",
+          "lineNumber": 229
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "outputStream.flush",
+          "lineNumber": 231
+        },
+        {
+          "caller": "writeRawFile",
+          "callee": "outputStream.close",
+          "lineNumber": 232
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 107,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "Edge",
+          "startLine": 32,
+          "endLine": 36,
+          "params": [
+            "source",
+            "destination",
+            "id"
+          ]
+        },
+        {
+          "name": "Edge",
+          "startLine": 42,
+          "endLine": 44,
+          "params": [
+            "source",
+            "destination"
+          ]
+        },
+        {
+          "name": "setDestination",
+          "startLine": 53,
+          "endLine": 55,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "setSource",
+          "startLine": 64,
+          "endLine": 66,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "getDestination",
+          "startLine": 75,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "getSource",
+          "startLine": 86,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "validate",
+          "startLine": 96,
+          "endLine": 98,
+          "params": []
+        },
+        {
+          "name": "print",
+          "startLine": 102,
+          "endLine": 106,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Edge",
+          "startLine": 17,
+          "endLine": 107,
+          "methods": [
+            "Edge",
+            "Edge",
+            "setDestination",
+            "setSource",
+            "getDestination",
+            "getSource",
+            "validate",
+            "print"
+          ],
+          "properties": [
+            "id",
+            "sourceNode",
+            "destinationNode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "id",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "sourceNode",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "destinationNode",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "setDestination",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "setSource",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "getDestination",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "getSource",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "validate",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "print",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "Edge",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 103
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 104
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.println",
+          "lineNumber": 105
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 376,
+      "nonEmptyLines": 312,
+      "functions": [
+        {
+          "name": "Graph",
+          "startLine": 37,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "setInitialNode",
+          "startLine": 47,
+          "endLine": 53,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "setFinalNode",
+          "startLine": 60,
+          "endLine": 66,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "getInitialNode",
+          "startLine": 72,
+          "endLine": 74,
+          "params": []
+        },
+        {
+          "name": "getFinalNode",
+          "startLine": 80,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "size",
+          "startLine": 90,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "getNode",
+          "startLine": 101,
+          "endLine": 103,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "nodeToArray",
+          "startLine": 111,
+          "endLine": 113,
+          "params": []
+        },
+        {
+          "name": "indexOf",
+          "startLine": 122,
+          "endLine": 124,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "isInitialNode",
+          "startLine": 133,
+          "endLine": 135,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "isFinalNode",
+          "startLine": 144,
+          "endLine": 146,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "linkNodes",
+          "startLine": 156,
+          "endLine": 173,
+          "params": [
+            "sourceNode",
+            "destinationNode"
+          ]
+        },
+        {
+          "name": "addNode",
+          "startLine": 179,
+          "endLine": 181,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "addEdge",
+          "startLine": 187,
+          "endLine": 189,
+          "params": [
+            "edge"
+          ]
+        },
+        {
+          "name": "isNodeInGraph",
+          "startLine": 196,
+          "endLine": 198,
+          "params": [
+            "node"
+          ]
+        },
+        {
+          "name": "isEdgeInGraph",
+          "startLine": 205,
+          "endLine": 207,
+          "params": [
+            "edge"
+          ]
+        },
+        {
+          "name": "startNodeIterator",
+          "startLine": 211,
+          "endLine": 213,
+          "params": []
+        },
+        {
+          "name": "hasMoreNodes",
+          "startLine": 218,
+          "endLine": 220,
+          "params": []
+        },
+        {
+          "name": "nextNode",
+          "startLine": 225,
+          "endLine": 227,
+          "params": []
+        },
+        {
+          "name": "startEdgeIterator",
+          "startLine": 231,
+          "endLine": 233,
+          "params": []
+        },
+        {
+          "name": "hasMoreEdges",
+          "startLine": 238,
+          "endLine": 240,
+          "params": []
+        },
+        {
+          "name": "nextEdge",
+          "startLine": 244,
+          "endLine": 246,
+          "params": []
+        },
+        {
+          "name": "copyGraph",
+          "startLine": 254,
+          "endLine": 267,
+          "params": [
+            "graph"
+          ]
+        },
+        {
+          "name": "insertGraph",
+          "startLine": 276,
+          "endLine": 306,
+          "params": [
+            "graph",
+            "node"
+          ]
+        },
+        {
+          "name": "validate",
+          "startLine": 315,
+          "endLine": 352,
+          "params": []
+        },
+        {
+          "name": "printGraph",
+          "startLine": 356,
+          "endLine": 375,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Graph",
+          "startLine": 20,
+          "endLine": 376,
+          "methods": [
+            "Graph",
+            "setInitialNode",
+            "setFinalNode",
+            "getInitialNode",
+            "getFinalNode",
+            "size",
+            "getNode",
+            "nodeToArray",
+            "indexOf",
+            "isInitialNode",
+            "isFinalNode",
+            "linkNodes",
+            "addNode",
+            "addEdge",
+            "isNodeInGraph",
+            "isEdgeInGraph",
+            "startNodeIterator",
+            "hasMoreNodes",
+            "nextNode",
+            "startEdgeIterator",
+            "hasMoreEdges",
+            "nextEdge",
+            "copyGraph",
+            "insertGraph",
+            "validate",
+            "printGraph"
+          ],
+          "properties": [
+            "edges",
+            "nodes",
+            "edgeIterator",
+            "nodeIterator",
+            "initialNode",
+            "finalNode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Graph",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "setInitialNode",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "setFinalNode",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "getInitialNode",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "getFinalNode",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "size",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "getNode",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "nodeToArray",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "indexOf",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "isInitialNode",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "isFinalNode",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "linkNodes",
+          "line": 156,
+          "isDefault": false
+        },
+        {
+          "name": "addNode",
+          "line": 179,
+          "isDefault": false
+        },
+        {
+          "name": "addEdge",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "isNodeInGraph",
+          "line": 196,
+          "isDefault": false
+        },
+        {
+          "name": "isEdgeInGraph",
+          "line": 205,
+          "isDefault": false
+        },
+        {
+          "name": "startNodeIterator",
+          "line": 211,
+          "isDefault": false
+        },
+        {
+          "name": "hasMoreNodes",
+          "line": 218,
+          "isDefault": false
+        },
+        {
+          "name": "nextNode",
+          "line": 225,
+          "isDefault": false
+        },
+        {
+          "name": "startEdgeIterator",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "hasMoreEdges",
+          "line": 238,
+          "isDefault": false
+        },
+        {
+          "name": "nextEdge",
+          "line": 244,
+          "isDefault": false
+        },
+        {
+          "name": "copyGraph",
+          "line": 254,
+          "isDefault": false
+        },
+        {
+          "name": "insertGraph",
+          "line": 276,
+          "isDefault": false
+        },
+        {
+          "name": "validate",
+          "line": 315,
+          "isDefault": false
+        },
+        {
+          "name": "printGraph",
+          "line": 356,
+          "isDefault": false
+        },
+        {
+          "name": "Graph",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Graph",
+          "callee": "new ArrayList<Edge>",
+          "lineNumber": 38
+        },
+        {
+          "caller": "Graph",
+          "callee": "new ArrayList<Node>",
+          "lineNumber": 39
+        },
+        {
+          "caller": "setInitialNode",
+          "callee": "isNodeInGraph",
+          "lineNumber": 48
+        },
+        {
+          "caller": "setInitialNode",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 51
+        },
+        {
+          "caller": "setFinalNode",
+          "callee": "isNodeInGraph",
+          "lineNumber": 61
+        },
+        {
+          "caller": "setFinalNode",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 64
+        },
+        {
+          "caller": "size",
+          "callee": "nodes.size",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getNode",
+          "callee": "nodes.get",
+          "lineNumber": 102
+        },
+        {
+          "caller": "nodeToArray",
+          "callee": "nodes.toArray",
+          "lineNumber": 112
+        },
+        {
+          "caller": "nodeToArray",
+          "callee": "nodes.size",
+          "lineNumber": 112
+        },
+        {
+          "caller": "indexOf",
+          "callee": "nodes.indexOf",
+          "lineNumber": 123
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "new Edge",
+          "lineNumber": 157
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "sourceNode.addOutgoingEdge",
+          "lineNumber": 159
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "destinationNode.addIncomingEdge",
+          "lineNumber": 160
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "isNodeInGraph",
+          "lineNumber": 162
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "addNode",
+          "lineNumber": 163
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "isNodeInGraph",
+          "lineNumber": 166
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "addNode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "linkNodes",
+          "callee": "addEdge",
+          "lineNumber": 170
+        },
+        {
+          "caller": "addNode",
+          "callee": "nodes.add",
+          "lineNumber": 180
+        },
+        {
+          "caller": "addEdge",
+          "callee": "edges.add",
+          "lineNumber": 188
+        },
+        {
+          "caller": "isNodeInGraph",
+          "callee": "nodes.contains",
+          "lineNumber": 197
+        },
+        {
+          "caller": "isEdgeInGraph",
+          "callee": "edges.contains",
+          "lineNumber": 206
+        },
+        {
+          "caller": "startNodeIterator",
+          "callee": "nodes.iterator",
+          "lineNumber": 212
+        },
+        {
+          "caller": "hasMoreNodes",
+          "callee": "nodeIterator.hasNext",
+          "lineNumber": 219
+        },
+        {
+          "caller": "nextNode",
+          "callee": "nodeIterator.next",
+          "lineNumber": 226
+        },
+        {
+          "caller": "startEdgeIterator",
+          "callee": "edges.iterator",
+          "lineNumber": 232
+        },
+        {
+          "caller": "hasMoreEdges",
+          "callee": "edgeIterator.hasNext",
+          "lineNumber": 239
+        },
+        {
+          "caller": "nextEdge",
+          "callee": "edgeIterator.next",
+          "lineNumber": 245
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "nodes.isEmpty",
+          "lineNumber": 256
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "edges.isEmpty",
+          "lineNumber": 256
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.startNodeIterator",
+          "lineNumber": 257
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.hasMoreNodes",
+          "lineNumber": 258
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "addNode",
+          "lineNumber": 259
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.nextNode",
+          "lineNumber": 259
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.startEdgeIterator",
+          "lineNumber": 261
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.hasMoreEdges",
+          "lineNumber": 262
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "addEdge",
+          "lineNumber": 263
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.nextEdge",
+          "lineNumber": 263
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "setInitialNode",
+          "lineNumber": 265
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.getInitialNode",
+          "lineNumber": 265
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "setFinalNode",
+          "lineNumber": 266
+        },
+        {
+          "caller": "copyGraph",
+          "callee": "graph.getFinalNode",
+          "lineNumber": 266
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "isNodeInGraph",
+          "lineNumber": 278
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "isFinalNode",
+          "lineNumber": 280
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "isInitialNode",
+          "lineNumber": 280
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "nodes.indexOf",
+          "lineNumber": 281
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "nodes.remove",
+          "lineNumber": 282
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.startNodeIterator",
+          "lineNumber": 284
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.hasMoreNodes",
+          "lineNumber": 285
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "nodes.add",
+          "lineNumber": 286
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.nextNode",
+          "lineNumber": 286
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.startEdgeIterator",
+          "lineNumber": 288
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.hasMoreEdges",
+          "lineNumber": 289
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "addEdge",
+          "lineNumber": 290
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.nextEdge",
+          "lineNumber": 290
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.getInitialNode",
+          "lineNumber": 292
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.startIncomingEdgeIterator",
+          "lineNumber": 293
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.hasMoreIncomingEdges",
+          "lineNumber": 294
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.nextIncomingEdge",
+          "lineNumber": 295
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "edge.setDestination",
+          "lineNumber": 296
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "initialNode.addIncomingEdge",
+          "lineNumber": 297
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "graph.getFinalNode",
+          "lineNumber": 299
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.startOutgoingEdgeIterator",
+          "lineNumber": 300
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.hasMoreOutgoingEdges",
+          "lineNumber": 301
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "node.nextOutgoingEdge",
+          "lineNumber": 302
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "edge.setSource",
+          "lineNumber": 303
+        },
+        {
+          "caller": "insertGraph",
+          "callee": "finalNode.addOutgoingEdge",
+          "lineNumber": 304
+        },
+        {
+          "caller": "validate",
+          "callee": "startNodeIterator",
+          "lineNumber": 317
+        },
+        {
+          "caller": "validate",
+          "callee": "hasMoreNodes",
+          "lineNumber": 318
+        },
+        {
+          "caller": "validate",
+          "callee": "nextNode",
+          "lineNumber": 319
+        },
+        {
+          "caller": "validate",
+          "callee": "node.validate",
+          "lineNumber": 320
+        },
+        {
+          "caller": "validate",
+          "callee": "node.incomingEdgesSize",
+          "lineNumber": 321
+        },
+        {
+          "caller": "validate",
+          "callee": "node.outgoingEdgesSize",
+          "lineNumber": 322
+        },
+        {
+          "caller": "validate",
+          "callee": "isInitialNode",
+          "lineNumber": 324
+        },
+        {
+          "caller": "validate",
+          "callee": "System.out.println",
+          "lineNumber": 325
+        },
+        {
+          "caller": "validate",
+          "callee": "node.startIncomingEdgeIterator",
+          "lineNumber": 329
+        },
+        {
+          "caller": "validate",
+          "callee": "node.hasMoreIncomingEdges",
+          "lineNumber": 330
+        },
+        {
+          "caller": "validate",
+          "callee": "edges.contains",
+          "lineNumber": 331
+        },
+        {
+          "caller": "validate",
+          "callee": "node.nextIncomingEdge",
+          "lineNumber": 331
+        },
+        {
+          "caller": "validate",
+          "callee": "isFinalNode",
+          "lineNumber": 334
+        },
+        {
+          "caller": "validate",
+          "callee": "System.out.println",
+          "lineNumber": 335
+        },
+        {
+          "caller": "validate",
+          "callee": "node.startOutgoingEdgeIterator",
+          "lineNumber": 339
+        },
+        {
+          "caller": "validate",
+          "callee": "node.hasMoreOutgoingEdges",
+          "lineNumber": 340
+        },
+        {
+          "caller": "validate",
+          "callee": "edges.contains",
+          "lineNumber": 341
+        },
+        {
+          "caller": "validate",
+          "callee": "node.nextOutgoingEdge",
+          "lineNumber": 341
+        },
+        {
+          "caller": "validate",
+          "callee": "startEdgeIterator",
+          "lineNumber": 344
+        },
+        {
+          "caller": "validate",
+          "callee": "hasMoreEdges",
+          "lineNumber": 345
+        },
+        {
+          "caller": "validate",
+          "callee": "nextEdge",
+          "lineNumber": 346
+        },
+        {
+          "caller": "validate",
+          "callee": "edge.validate",
+          "lineNumber": 347
+        },
+        {
+          "caller": "validate",
+          "callee": "nodes.contains",
+          "lineNumber": 348
+        },
+        {
+          "caller": "validate",
+          "callee": "edge.getSource",
+          "lineNumber": 348
+        },
+        {
+          "caller": "validate",
+          "callee": "nodes.contains",
+          "lineNumber": 349
+        },
+        {
+          "caller": "validate",
+          "callee": "edge.getDestination",
+          "lineNumber": 349
+        },
+        {
+          "caller": "printGraph",
+          "callee": "startNodeIterator",
+          "lineNumber": 357
+        },
+        {
+          "caller": "printGraph",
+          "callee": "hasMoreNodes",
+          "lineNumber": 358
+        },
+        {
+          "caller": "printGraph",
+          "callee": "nextNode",
+          "lineNumber": 359
+        },
+        {
+          "caller": "printGraph",
+          "callee": "isInitialNode",
+          "lineNumber": 360
+        },
+        {
+          "caller": "printGraph",
+          "callee": "System.out.println",
+          "lineNumber": 361
+        },
+        {
+          "caller": "printGraph",
+          "callee": "isFinalNode",
+          "lineNumber": 363
+        },
+        {
+          "caller": "printGraph",
+          "callee": "System.out.println",
+          "lineNumber": 364
+        },
+        {
+          "caller": "printGraph",
+          "callee": "System.out.println",
+          "lineNumber": 366
+        },
+        {
+          "caller": "printGraph",
+          "callee": "node.print",
+          "lineNumber": 367
+        },
+        {
+          "caller": "printGraph",
+          "callee": "startEdgeIterator",
+          "lineNumber": 369
+        },
+        {
+          "caller": "printGraph",
+          "callee": "hasMoreEdges",
+          "lineNumber": 370
+        },
+        {
+          "caller": "printGraph",
+          "callee": "nextEdge",
+          "lineNumber": 371
+        },
+        {
+          "caller": "printGraph",
+          "callee": "System.out.println",
+          "lineNumber": 372
+        },
+        {
+          "caller": "printGraph",
+          "callee": "edge.print",
+          "lineNumber": 373
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 27,
+        "functionCount": 26,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Node.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 249,
+      "nonEmptyLines": 202,
+      "functions": [
+        {
+          "name": "Node",
+          "startLine": 48,
+          "endLine": 54,
+          "params": [
+            "nodeType",
+            "nodeSymbol"
+          ]
+        },
+        {
+          "name": "Node",
+          "startLine": 62,
+          "endLine": 64,
+          "params": [
+            "nodeType"
+          ]
+        },
+        {
+          "name": "setObject",
+          "startLine": 72,
+          "endLine": 74,
+          "params": [
+            "object"
+          ]
+        },
+        {
+          "name": "getObject",
+          "startLine": 82,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "addIncomingEdge",
+          "startLine": 93,
+          "endLine": 95,
+          "params": [
+            "edge"
+          ]
+        },
+        {
+          "name": "startIncomingEdgeIterator",
+          "startLine": 99,
+          "endLine": 101,
+          "params": []
+        },
+        {
+          "name": "hasMoreIncomingEdges",
+          "startLine": 109,
+          "endLine": 111,
+          "params": []
+        },
+        {
+          "name": "nextIncomingEdge",
+          "startLine": 119,
+          "endLine": 121,
+          "params": []
+        },
+        {
+          "name": "incomingEdgesSize",
+          "startLine": 129,
+          "endLine": 131,
+          "params": []
+        },
+        {
+          "name": "addOutgoingEdge",
+          "startLine": 140,
+          "endLine": 142,
+          "params": [
+            "edge"
+          ]
+        },
+        {
+          "name": "startOutgoingEdgeIterator",
+          "startLine": 146,
+          "endLine": 148,
+          "params": []
+        },
+        {
+          "name": "hasMoreOutgoingEdges",
+          "startLine": 156,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "nextOutgoingEdge",
+          "startLine": 166,
+          "endLine": 168,
+          "params": []
+        },
+        {
+          "name": "outgoingEdgesSize",
+          "startLine": 176,
+          "endLine": 178,
+          "params": []
+        },
+        {
+          "name": "isType",
+          "startLine": 187,
+          "endLine": 189,
+          "params": [
+            "type"
+          ]
+        },
+        {
+          "name": "getType",
+          "startLine": 197,
+          "endLine": 199,
+          "params": []
+        },
+        {
+          "name": "getID",
+          "startLine": 207,
+          "endLine": 209,
+          "params": []
+        },
+        {
+          "name": "validate",
+          "startLine": 217,
+          "endLine": 231,
+          "params": []
+        },
+        {
+          "name": "print",
+          "startLine": 235,
+          "endLine": 248,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Node",
+          "startLine": 20,
+          "endLine": 249,
+          "methods": [
+            "Node",
+            "Node",
+            "setObject",
+            "getObject",
+            "addIncomingEdge",
+            "startIncomingEdgeIterator",
+            "hasMoreIncomingEdges",
+            "nextIncomingEdge",
+            "incomingEdgesSize",
+            "addOutgoingEdge",
+            "startOutgoingEdgeIterator",
+            "hasMoreOutgoingEdges",
+            "nextOutgoingEdge",
+            "outgoingEdgesSize",
+            "isType",
+            "getType",
+            "getID",
+            "validate",
+            "print"
+          ],
+          "properties": [
+            "nodeId",
+            "object",
+            "nodeType",
+            "incomingEdges",
+            "incomingEdgeIterator",
+            "outgoingEdges",
+            "outgoingEdgeIterator"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "setObject",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "getObject",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "addIncomingEdge",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "startIncomingEdgeIterator",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "hasMoreIncomingEdges",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "nextIncomingEdge",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "incomingEdgesSize",
+          "line": 129,
+          "isDefault": false
+        },
+        {
+          "name": "addOutgoingEdge",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "startOutgoingEdgeIterator",
+          "line": 146,
+          "isDefault": false
+        },
+        {
+          "name": "hasMoreOutgoingEdges",
+          "line": 156,
+          "isDefault": false
+        },
+        {
+          "name": "nextOutgoingEdge",
+          "line": 166,
+          "isDefault": false
+        },
+        {
+          "name": "outgoingEdgesSize",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "isType",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "getType",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "getID",
+          "line": 207,
+          "isDefault": false
+        },
+        {
+          "name": "validate",
+          "line": 217,
+          "isDefault": false
+        },
+        {
+          "name": "print",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "Node",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Node",
+          "callee": "new ArrayList<Edge>",
+          "lineNumber": 49
+        },
+        {
+          "caller": "Node",
+          "callee": "new ArrayList<Edge>",
+          "lineNumber": 50
+        },
+        {
+          "caller": "addIncomingEdge",
+          "callee": "incomingEdges.add",
+          "lineNumber": 94
+        },
+        {
+          "caller": "startIncomingEdgeIterator",
+          "callee": "incomingEdges.iterator",
+          "lineNumber": 100
+        },
+        {
+          "caller": "hasMoreIncomingEdges",
+          "callee": "incomingEdgeIterator.hasNext",
+          "lineNumber": 110
+        },
+        {
+          "caller": "nextIncomingEdge",
+          "callee": "incomingEdgeIterator.next",
+          "lineNumber": 120
+        },
+        {
+          "caller": "incomingEdgesSize",
+          "callee": "incomingEdges.size",
+          "lineNumber": 130
+        },
+        {
+          "caller": "addOutgoingEdge",
+          "callee": "outgoingEdges.add",
+          "lineNumber": 141
+        },
+        {
+          "caller": "startOutgoingEdgeIterator",
+          "callee": "outgoingEdges.iterator",
+          "lineNumber": 147
+        },
+        {
+          "caller": "hasMoreOutgoingEdges",
+          "callee": "outgoingEdgeIterator.hasNext",
+          "lineNumber": 157
+        },
+        {
+          "caller": "nextOutgoingEdge",
+          "callee": "outgoingEdgeIterator.next",
+          "lineNumber": 167
+        },
+        {
+          "caller": "outgoingEdgesSize",
+          "callee": "outgoingEdges.size",
+          "lineNumber": 177
+        },
+        {
+          "caller": "isType",
+          "callee": "type.equals",
+          "lineNumber": 188
+        },
+        {
+          "caller": "isType",
+          "callee": "this.nodeType.toString",
+          "lineNumber": 188
+        },
+        {
+          "caller": "validate",
+          "callee": "isType",
+          "lineNumber": 220
+        },
+        {
+          "caller": "validate",
+          "callee": "isType",
+          "lineNumber": 220
+        },
+        {
+          "caller": "validate",
+          "callee": "System.out.println",
+          "lineNumber": 222
+        },
+        {
+          "caller": "validate",
+          "callee": "incomingEdgesSize",
+          "lineNumber": 226
+        },
+        {
+          "caller": "validate",
+          "callee": "outgoingEdgesSize",
+          "lineNumber": 226
+        },
+        {
+          "caller": "validate",
+          "callee": "System.out.println",
+          "lineNumber": 227
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 236
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 237
+        },
+        {
+          "caller": "print",
+          "callee": "startIncomingEdgeIterator",
+          "lineNumber": 238
+        },
+        {
+          "caller": "print",
+          "callee": "hasMoreIncomingEdges",
+          "lineNumber": 239
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 240
+        },
+        {
+          "caller": "print",
+          "callee": "nextIncomingEdge",
+          "lineNumber": 240
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 242
+        },
+        {
+          "caller": "print",
+          "callee": "startOutgoingEdgeIterator",
+          "lineNumber": 243
+        },
+        {
+          "caller": "print",
+          "callee": "hasMoreOutgoingEdges",
+          "lineNumber": 244
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.print",
+          "lineNumber": 245
+        },
+        {
+          "caller": "print",
+          "callee": "nextOutgoingEdge",
+          "lineNumber": 245
+        },
+        {
+          "caller": "print",
+          "callee": "System.out.println",
+          "lineNumber": 247
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 18,
+        "functionCount": 19,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/NodeType.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "NodeType",
+          "startLine": 48,
+          "endLine": 50,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "equals",
+          "startLine": 59,
+          "endLine": 65,
+          "params": [
+            "nodeType"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 73,
+          "endLine": 76,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "NodeType",
+          "startLine": 17,
+          "endLine": 77,
+          "methods": [
+            "NodeType",
+            "equals",
+            "toString"
+          ],
+          "properties": [
+            "name",
+            "DUMMY",
+            "SILENCE_WITH_LOOPBACK",
+            "UTTERANCE_END",
+            "UTTERANCE_BEGIN",
+            "WORD",
+            "PHONE",
+            "STATE"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DUMMY",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SILENCE_WITH_LOOPBACK",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "UTTERANCE_END",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "UTTERANCE_BEGIN",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "WORD",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "PHONE",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "STATE",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "equals",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "NodeType",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "equals",
+          "callee": "toString().equals",
+          "lineNumber": 61
+        },
+        {
+          "caller": "equals",
+          "callee": "toString",
+          "lineNumber": 61
+        },
+        {
+          "caller": "equals",
+          "callee": "nodeType.toString",
+          "lineNumber": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Stage.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 97,
+      "nonEmptyLines": 78,
+      "functions": [
+        {
+          "name": "Stage",
+          "startLine": 52,
+          "endLine": 54,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "equals",
+          "startLine": 63,
+          "endLine": 69,
+          "params": [
+            "stage"
+          ]
+        },
+        {
+          "name": "equals",
+          "startLine": 78,
+          "endLine": 84,
+          "params": [
+            "stage"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 92,
+          "endLine": 95,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Stage",
+          "startLine": 21,
+          "endLine": 97,
+          "methods": [
+            "Stage",
+            "equals",
+            "equals",
+            "toString"
+          ],
+          "properties": [
+            "name",
+            "_00_INITIALIZATION",
+            "_10_CI_TRAIN",
+            "_20_UNTIED_CD_TRAIN",
+            "_30_STATE_PRUNING",
+            "_40_TIED_CD_TRAIN",
+            "_90_CP_MODEL"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "_00_INITIALIZATION",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "_10_CI_TRAIN",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "_20_UNTIED_CD_TRAIN",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "_30_STATE_PRUNING",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "_40_TIED_CD_TRAIN",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "_90_CP_MODEL",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "equals",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "equals",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "Stage",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "equals",
+          "callee": "toString().equals",
+          "lineNumber": 65
+        },
+        {
+          "caller": "equals",
+          "callee": "toString",
+          "lineNumber": 65
+        },
+        {
+          "caller": "equals",
+          "callee": "stage.toString",
+          "lineNumber": 65
+        },
+        {
+          "caller": "equals",
+          "callee": "toString().equals",
+          "lineNumber": 80
+        },
+        {
+          "caller": "equals",
+          "callee": "toString",
+          "lineNumber": 80
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainerLink.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "TrainerLink",
+          "startLine": 23,
+          "endLine": 27,
+          "params": [
+            "transition",
+            "source",
+            "destination"
+          ]
+        },
+        {
+          "name": "getSource",
+          "startLine": 30,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "getDestination",
+          "startLine": 35,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "getTransition",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TrainerLink",
+          "startLine": 16,
+          "endLine": 43,
+          "methods": [
+            "TrainerLink",
+            "getSource",
+            "getDestination",
+            "getTransition"
+          ],
+          "properties": [
+            "source",
+            "destination",
+            "transition"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TrainerLink",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "getSource",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "getDestination",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "getTransition",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "TrainerLink",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainerToken.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 24,
+      "classes": [
+        {
+          "name": "TrainerToken",
+          "startLine": 16,
+          "endLine": 27,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TrainerToken",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TranscriptGraph.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 15,
+      "classes": [
+        {
+          "name": "TranscriptGraph",
+          "startLine": 17,
+          "endLine": 19,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "TranscriptGraph",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/UtteranceGraph.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 70,
+      "classes": [
+        {
+          "name": "UtteranceGraph",
+          "startLine": 17,
+          "endLine": 90,
+          "methods": [
+            "add",
+            "size",
+            "getNode",
+            "getInitialNode",
+            "getFinalNode",
+            "isInitialNode",
+            "isFinalNode",
+            "indexOf",
+            "validate"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UtteranceGraph",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "BatchItem",
+          "startLine": 29,
+          "endLine": 32,
+          "params": [
+            "filename",
+            "transcript"
+          ]
+        },
+        {
+          "name": "getFilename",
+          "startLine": 40,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "getTranscript",
+          "startLine": 50,
+          "endLine": 52,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchItem",
+          "startLine": 17,
+          "endLine": 53,
+          "methods": [
+            "BatchItem",
+            "getFilename",
+            "getTranscript"
+          ],
+          "properties": [
+            "filename",
+            "transcript"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BatchItem",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "getFilename",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getTranscript",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "BatchItem",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 41,
+      "classes": [
+        {
+          "name": "BatchManager",
+          "startLine": 19,
+          "endLine": 53,
+          "methods": [
+            "start",
+            "getNextItem",
+            "stop",
+            "getFilename"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BatchManager",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CommandInterface.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "classes": [
+        {
+          "name": "CommandInterface",
+          "startLine": 20,
+          "endLine": 38,
+          "methods": [
+            "execute",
+            "getHelp"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CommandInterface",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 767,
+      "nonEmptyLines": 631,
+      "functions": [
+        {
+          "name": "CommandInterpreter",
+          "startLine": 45,
+          "endLine": 47,
+          "params": [
+            "in",
+            "out"
+          ]
+        },
+        {
+          "name": "setTrace",
+          "startLine": 54,
+          "endLine": 56,
+          "params": [
+            "trace"
+          ]
+        },
+        {
+          "name": "CommandInterpreter",
+          "startLine": 60,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "init",
+          "startLine": 71,
+          "endLine": 75,
+          "params": [
+            "in",
+            "out"
+          ]
+        },
+        {
+          "name": "setStreams",
+          "startLine": 83,
+          "endLine": 86,
+          "params": [
+            "in",
+            "out"
+          ]
+        },
+        {
+          "name": "getSocket",
+          "startLine": 89,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "setSocket",
+          "startLine": 98,
+          "endLine": 100,
+          "params": [
+            "skt"
+          ]
+        },
+        {
+          "name": "addStandardCommands",
+          "startLine": 104,
+          "endLine": 354,
+          "params": []
+        },
+        {
+          "name": "dumpCommands",
+          "startLine": 359,
+          "endLine": 362,
+          "params": []
+        },
+        {
+          "name": "add",
+          "startLine": 371,
+          "endLine": 373,
+          "params": [
+            "name",
+            "command"
+          ]
+        },
+        {
+          "name": "addAlias",
+          "startLine": 382,
+          "endLine": 384,
+          "params": [
+            "command",
+            "alias"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 392,
+          "endLine": 394,
+          "params": [
+            "newCommands"
+          ]
+        },
+        {
+          "name": "putResponse",
+          "startLine": 403,
+          "endLine": 411,
+          "params": [
+            "response"
+          ]
+        },
+        {
+          "name": "onExit",
+          "startLine": 416,
+          "endLine": 419,
+          "params": []
+        },
+        {
+          "name": "execute",
+          "startLine": 428,
+          "endLine": 445,
+          "params": [
+            "args"
+          ]
+        },
+        {
+          "name": "execute",
+          "startLine": 454,
+          "endLine": 459,
+          "params": [
+            "cmdString"
+          ]
+        },
+        {
+          "name": "parseMessage",
+          "startLine": 468,
+          "endLine": 497,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "run",
+          "startLine": 502,
+          "endLine": 527,
+          "params": []
+        },
+        {
+          "name": "getInputLine",
+          "startLine": 544,
+          "endLine": 610,
+          "params": []
+        },
+        {
+          "name": "close",
+          "startLine": 613,
+          "endLine": 615,
+          "params": []
+        },
+        {
+          "name": "printPrompt",
+          "startLine": 620,
+          "endLine": 625,
+          "params": []
+        },
+        {
+          "name": "load",
+          "startLine": 628,
+          "endLine": 645,
+          "params": [
+            "filename"
+          ]
+        },
+        {
+          "name": "setPrompt",
+          "startLine": 654,
+          "endLine": 656,
+          "params": [
+            "prompt"
+          ]
+        },
+        {
+          "name": "getPrompt",
+          "startLine": 665,
+          "endLine": 667,
+          "params": []
+        },
+        {
+          "name": "getPrintWriter",
+          "startLine": 675,
+          "endLine": 677,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 680,
+          "endLine": 691,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CommandInterpreter",
+          "startLine": 27,
+          "endLine": 767,
+          "methods": [
+            "CommandInterpreter",
+            "setTrace",
+            "CommandInterpreter",
+            "init",
+            "setStreams",
+            "getSocket",
+            "setSocket",
+            "addStandardCommands",
+            "dumpCommands",
+            "add",
+            "addAlias",
+            "add",
+            "putResponse",
+            "onExit",
+            "execute",
+            "execute",
+            "parseMessage",
+            "run",
+            "getInputLine",
+            "close",
+            "printPrompt",
+            "load",
+            "setPrompt",
+            "getPrompt",
+            "getPrintWriter",
+            "main"
+          ],
+          "properties": [
+            "commandList",
+            "totalCommands",
+            "in",
+            "out",
+            "prompt",
+            "done",
+            "trace",
+            "history",
+            "socket",
+            "historyPush",
+            "editPattern",
+            "bbPattern"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "CommandInterpreter",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "setTrace",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "CommandInterpreter",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "setStreams",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "getSocket",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "setSocket",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 371,
+          "isDefault": false
+        },
+        {
+          "name": "addAlias",
+          "line": 382,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 392,
+          "isDefault": false
+        },
+        {
+          "name": "putResponse",
+          "line": 403,
+          "isDefault": false
+        },
+        {
+          "name": "execute",
+          "line": 454,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 502,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 613,
+          "isDefault": false
+        },
+        {
+          "name": "load",
+          "line": 628,
+          "isDefault": false
+        },
+        {
+          "name": "setPrompt",
+          "line": 654,
+          "isDefault": false
+        },
+        {
+          "name": "getPrompt",
+          "line": 665,
+          "isDefault": false
+        },
+        {
+          "name": "getPrintWriter",
+          "line": 675,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 680,
+          "isDefault": false
+        },
+        {
+          "name": "CommandInterpreter",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CommandInterpreter",
+          "callee": "init",
+          "lineNumber": 46
+        },
+        {
+          "caller": "CommandInterpreter",
+          "callee": "new BufferedReader",
+          "lineNumber": 62
+        },
+        {
+          "caller": "CommandInterpreter",
+          "callee": "new InputStreamReader",
+          "lineNumber": 62
+        },
+        {
+          "caller": "CommandInterpreter",
+          "callee": "new PrintWriter",
+          "lineNumber": 64
+        },
+        {
+          "caller": "CommandInterpreter",
+          "callee": "init",
+          "lineNumber": 65
+        },
+        {
+          "caller": "init",
+          "callee": "new HashMap<>",
+          "lineNumber": 72
+        },
+        {
+          "caller": "init",
+          "callee": "addStandardCommands",
+          "lineNumber": 73
+        },
+        {
+          "caller": "init",
+          "callee": "setStreams",
+          "lineNumber": 74
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 105
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 105
+        },
+        {
+          "caller": "execute",
+          "callee": "dumpCommands",
+          "lineNumber": 108
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 119
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 119
+        },
+        {
+          "caller": "execute",
+          "callee": "history.dump",
+          "lineNumber": 122
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 133
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 133
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 136
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 146
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 146
+        },
+        {
+          "caller": "execute",
+          "callee": "new StringBuilder",
+          "lineNumber": 148
+        },
+        {
+          "caller": "execute",
+          "callee": "b.append",
+          "lineNumber": 151
+        },
+        {
+          "caller": "execute",
+          "callee": "b.append",
+          "lineNumber": 152
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 154
+        },
+        {
+          "caller": "execute",
+          "callee": "b.toString",
+          "lineNumber": 154
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 164
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 164
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 176
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 176
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 187
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 187
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 189
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 199
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 199
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime().gc",
+          "lineNumber": 201
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 201
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 211
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 211
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime().totalMemory",
+          "lineNumber": 213
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 213
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime().freeMemory",
+          "lineNumber": 214
+        },
+        {
+          "caller": "execute",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 214
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 216
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 218
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 230
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 230
+        },
+        {
+          "caller": "execute",
+          "callee": "Float.parseFloat",
+          "lineNumber": 234
+        },
+        {
+          "caller": "execute",
+          "callee": "Thread.sleep",
+          "lineNumber": 235
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 237
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 241
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 252
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 252
+        },
+        {
+          "caller": "execute",
+          "callee": "Integer.parseInt",
+          "lineNumber": 256
+        },
+        {
+          "caller": "execute",
+          "callee": "Arrays.copyOfRange",
+          "lineNumber": 257
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 259
+        },
+        {
+          "caller": "execute",
+          "callee": "CommandInterpreter.this.execute",
+          "lineNumber": 259
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 262
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 265
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 276
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 276
+        },
+        {
+          "caller": "execute",
+          "callee": "load",
+          "lineNumber": 279
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 280
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 283
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 294
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 294
+        },
+        {
+          "caller": "execute",
+          "callee": "new ArrayList<String[]>",
+          "lineNumber": 298
+        },
+        {
+          "caller": "execute",
+          "callee": "args[i].equals",
+          "lineNumber": 301
+        },
+        {
+          "caller": "execute",
+          "callee": "commands.add",
+          "lineNumber": 303
+        },
+        {
+          "caller": "execute",
+          "callee": "Arrays.copyOf",
+          "lineNumber": 303
+        },
+        {
+          "caller": "execute",
+          "callee": "commands.add",
+          "lineNumber": 312
+        },
+        {
+          "caller": "execute",
+          "callee": "Arrays.copyOf",
+          "lineNumber": 312
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 316
+        },
+        {
+          "caller": "execute",
+          "callee": "CommandInterpreter.this.execute",
+          "lineNumber": 316
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 319
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "add",
+          "lineNumber": 330
+        },
+        {
+          "caller": "addStandardCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 330
+        },
+        {
+          "caller": "execute",
+          "callee": "Arrays.copyOfRange",
+          "lineNumber": 333
+        },
+        {
+          "caller": "execute",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 334
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 337
+        },
+        {
+          "caller": "execute",
+          "callee": "CommandInterpreter.this.execute",
+          "lineNumber": 337
+        },
+        {
+          "caller": "execute",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 338
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 340
+        },
+        {
+          "caller": "execute",
+          "callee": "putResponse",
+          "lineNumber": 344
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "new TreeMap<>(commandList).entrySet",
+          "lineNumber": 360
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "new TreeMap<>",
+          "lineNumber": 360
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "putResponse",
+          "lineNumber": 361
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "entry.getKey",
+          "lineNumber": 361
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "entry.getValue().getHelp",
+          "lineNumber": 361
+        },
+        {
+          "caller": "dumpCommands",
+          "callee": "entry.getValue",
+          "lineNumber": 361
+        },
+        {
+          "caller": "add",
+          "callee": "commandList.put",
+          "lineNumber": 372
+        },
+        {
+          "caller": "addAlias",
+          "callee": "commandList.put",
+          "lineNumber": 383
+        },
+        {
+          "caller": "addAlias",
+          "callee": "commandList.get",
+          "lineNumber": 383
+        },
+        {
+          "caller": "add",
+          "callee": "commandList.putAll",
+          "lineNumber": 393
+        },
+        {
+          "caller": "putResponse",
+          "callee": "response.isEmpty",
+          "lineNumber": 404
+        },
+        {
+          "caller": "putResponse",
+          "callee": "out.println",
+          "lineNumber": 405
+        },
+        {
+          "caller": "putResponse",
+          "callee": "out.flush",
+          "lineNumber": 406
+        },
+        {
+          "caller": "putResponse",
+          "callee": "System.out.println",
+          "lineNumber": 408
+        },
+        {
+          "caller": "onExit",
+          "callee": "execute",
+          "lineNumber": 417
+        },
+        {
+          "caller": "onExit",
+          "callee": "System.out.println",
+          "lineNumber": 418
+        },
+        {
+          "caller": "execute",
+          "callee": "commandList.get",
+          "lineNumber": 435
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.execute",
+          "lineNumber": 437
+        },
+        {
+          "caller": "execute",
+          "callee": "System.out.println",
+          "lineNumber": 456
+        },
+        {
+          "caller": "execute",
+          "callee": "execute",
+          "lineNumber": 458
+        },
+        {
+          "caller": "execute",
+          "callee": "parseMessage",
+          "lineNumber": 458
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "new ArrayList<String>",
+          "lineNumber": 470
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "new StreamTokenizer",
+          "lineNumber": 471
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "new StringReader",
+          "lineNumber": 471
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.resetSyntax",
+          "lineNumber": 473
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.whitespaceChars",
+          "lineNumber": 474
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.wordChars",
+          "lineNumber": 475
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.quoteChar",
+          "lineNumber": 476
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.quoteChar",
+          "lineNumber": 477
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.commentChar",
+          "lineNumber": 478
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "st.nextToken",
+          "lineNumber": 482
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "words.add",
+          "lineNumber": 484
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "words.add",
+          "lineNumber": 486
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "System.out.println",
+          "lineNumber": 488
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "words.toArray",
+          "lineNumber": 496
+        },
+        {
+          "caller": "parseMessage",
+          "callee": "words.size",
+          "lineNumber": 496
+        },
+        {
+          "caller": "run",
+          "callee": "printPrompt",
+          "lineNumber": 506
+        },
+        {
+          "caller": "run",
+          "callee": "getInputLine",
+          "lineNumber": 507
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 512
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 513
+        },
+        {
+          "caller": "run",
+          "callee": "message.trim",
+          "lineNumber": 515
+        },
+        {
+          "caller": "run",
+          "callee": "message.isEmpty",
+          "lineNumber": 516
+        },
+        {
+          "caller": "run",
+          "callee": "putResponse",
+          "lineNumber": 517
+        },
+        {
+          "caller": "run",
+          "callee": "execute",
+          "lineNumber": 517
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 522
+        },
+        {
+          "caller": "run",
+          "callee": "onExit",
+          "lineNumber": 526
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "in.readLine",
+          "lineNumber": 545
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "historyPush.matcher",
+          "lineNumber": 553
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.matches",
+          "lineNumber": 554
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.group",
+          "lineNumber": 557
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.startsWith",
+          "lineNumber": 559
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "editPattern.matcher",
+          "lineNumber": 560
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.matches",
+          "lineNumber": 561
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.group",
+          "lineNumber": 562
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.group",
+          "lineNumber": 563
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "Pattern.compile",
+          "lineNumber": 565
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "pat.matcher",
+          "lineNumber": 566
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.getLast",
+          "lineNumber": 566
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "subMatcher.find",
+          "lineNumber": 567
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "subMatcher.replaceFirst",
+          "lineNumber": 568
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "putResponse",
+          "lineNumber": 572
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "putResponse",
+          "lineNumber": 576
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "pse.getDescription",
+          "lineNumber": 576
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "putResponse",
+          "lineNumber": 580
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "(m = bbPattern.matcher(message)).find",
+          "lineNumber": 582
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "bbPattern.matcher",
+          "lineNumber": 582
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "m.replaceAll",
+          "lineNumber": 583
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.getLast",
+          "lineNumber": 583
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.startsWith",
+          "lineNumber": 585
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.matches",
+          "lineNumber": 586
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "Integer.parseInt",
+          "lineNumber": 587
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.substring",
+          "lineNumber": 587
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.get",
+          "lineNumber": 588
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.matches",
+          "lineNumber": 589
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "Integer.parseInt",
+          "lineNumber": 590
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.substring",
+          "lineNumber": 590
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.getLast",
+          "lineNumber": 591
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.findLast",
+          "lineNumber": 593
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.substring",
+          "lineNumber": 593
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "message.isEmpty",
+          "lineNumber": 602
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "history.add",
+          "lineNumber": 603
+        },
+        {
+          "caller": "getInputLine",
+          "callee": "putResponse",
+          "lineNumber": 607
+        },
+        {
+          "caller": "printPrompt",
+          "callee": "out.print",
+          "lineNumber": 622
+        },
+        {
+          "caller": "printPrompt",
+          "callee": "out.flush",
+          "lineNumber": 623
+        },
+        {
+          "caller": "load",
+          "callee": "new FileReader",
+          "lineNumber": 630
+        },
+        {
+          "caller": "load",
+          "callee": "new BufferedReader",
+          "lineNumber": 631
+        },
+        {
+          "caller": "load",
+          "callee": "br.readLine",
+          "lineNumber": 634
+        },
+        {
+          "caller": "load",
+          "callee": "CommandInterpreter.this.execute",
+          "lineNumber": 635
+        },
+        {
+          "caller": "load",
+          "callee": "response.equals",
+          "lineNumber": 636
+        },
+        {
+          "caller": "load",
+          "callee": "putResponse",
+          "lineNumber": 637
+        },
+        {
+          "caller": "load",
+          "callee": "fr.close",
+          "lineNumber": 640
+        },
+        {
+          "caller": "main",
+          "callee": "new CommandInterpreter",
+          "lineNumber": 681
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 684
+        },
+        {
+          "caller": "main",
+          "callee": "ci.setPrompt",
+          "lineNumber": 685
+        },
+        {
+          "caller": "main",
+          "callee": "ci.run",
+          "lineNumber": 686
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 687
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 689
+        },
+        {
+          "caller": "add",
+          "callee": "history.add",
+          "lineNumber": 705
+        },
+        {
+          "caller": "getLast",
+          "callee": "history.size",
+          "lineNumber": 716
+        },
+        {
+          "caller": "getLast",
+          "callee": "history.get",
+          "lineNumber": 717
+        },
+        {
+          "caller": "getLast",
+          "callee": "history.size",
+          "lineNumber": 717
+        },
+        {
+          "caller": "getLast",
+          "callee": "putResponse",
+          "lineNumber": 719
+        },
+        {
+          "caller": "get",
+          "callee": "history.size",
+          "lineNumber": 732
+        },
+        {
+          "caller": "get",
+          "callee": "history.get",
+          "lineNumber": 733
+        },
+        {
+          "caller": "get",
+          "callee": "putResponse",
+          "lineNumber": 735
+        },
+        {
+          "caller": "findLast",
+          "callee": "history.size",
+          "lineNumber": 748
+        },
+        {
+          "caller": "findLast",
+          "callee": "get",
+          "lineNumber": 749
+        },
+        {
+          "caller": "findLast",
+          "callee": "cmd.startsWith",
+          "lineNumber": 750
+        },
+        {
+          "caller": "findLast",
+          "callee": "putResponse",
+          "lineNumber": 754
+        },
+        {
+          "caller": "dump",
+          "callee": "history.size",
+          "lineNumber": 761
+        },
+        {
+          "caller": "dump",
+          "callee": "get",
+          "lineNumber": 762
+        },
+        {
+          "caller": "dump",
+          "callee": "putResponse",
+          "lineNumber": 763
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 19,
+        "functionCount": 26,
+        "classCount": 1
+      }
+    }
+  ]
+}

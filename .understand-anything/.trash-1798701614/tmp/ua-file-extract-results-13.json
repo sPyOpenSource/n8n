@@ -1,0 +1,7225 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 23,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 72,
+      "functions": [
+        {
+          "name": "BestPathAccuracyTracker",
+          "startLine": 29,
+          "endLine": 32,
+          "params": [
+            "recognizer",
+            "showSummary",
+            "showDetails",
+            "showResults",
+            "showAlignedResults",
+            "showRawResults",
+            "showFullPath"
+          ]
+        },
+        {
+          "name": "BestPathAccuracyTracker",
+          "startLine": 34,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 44,
+          "endLine": 48,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "showFullPath",
+          "startLine": 56,
+          "endLine": 67,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "newResult",
+          "startLine": 75,
+          "endLine": 84,
+          "params": [
+            "result"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BestPathAccuracyTracker",
+          "startLine": 21,
+          "endLine": 85,
+          "methods": [
+            "BestPathAccuracyTracker",
+            "BestPathAccuracyTracker",
+            "newProperties",
+            "showFullPath",
+            "newResult"
+          ],
+          "properties": [
+            "PROP_SHOW_FULL_PATH",
+            "showFullPath"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_SHOW_FULL_PATH",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "BestPathAccuracyTracker",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "BestPathAccuracyTracker",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "newResult",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "BestPathAccuracyTracker",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 46
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 47
+        },
+        {
+          "caller": "showFullPath",
+          "callee": "System.out.println",
+          "lineNumber": 58
+        },
+        {
+          "caller": "showFullPath",
+          "callee": "result.getBestToken",
+          "lineNumber": 59
+        },
+        {
+          "caller": "showFullPath",
+          "callee": "bestToken.dumpTokenPath",
+          "lineNumber": 61
+        },
+        {
+          "caller": "showFullPath",
+          "callee": "System.out.println",
+          "lineNumber": 63
+        },
+        {
+          "caller": "showFullPath",
+          "callee": "System.out.println",
+          "lineNumber": 65
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.getReferenceText",
+          "lineNumber": 77
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.isFinal",
+          "lineNumber": 78
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 79
+        },
+        {
+          "caller": "newResult",
+          "callee": "getAligner().align",
+          "lineNumber": 80
+        },
+        {
+          "caller": "newResult",
+          "callee": "getAligner",
+          "lineNumber": 80
+        },
+        {
+          "caller": "newResult",
+          "callee": "showFullPath",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newResult",
+          "callee": "showDetails",
+          "lineNumber": 82
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.toString",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 148,
+      "nonEmptyLines": 127,
+      "functions": [
+        {
+          "name": "MemoryTracker",
+          "startLine": 57,
+          "endLine": 62,
+          "params": [
+            "recognizer",
+            "showSummary",
+            "showDetails"
+          ]
+        },
+        {
+          "name": "MemoryTracker",
+          "startLine": 64,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 73,
+          "endLine": 80,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initRecognizer",
+          "startLine": 82,
+          "endLine": 94,
+          "params": [
+            "newRecognizer"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 102,
+          "endLine": 104,
+          "params": []
+        },
+        {
+          "name": "calculateMemoryUsage",
+          "startLine": 109,
+          "endLine": 129,
+          "params": [
+            "show"
+          ]
+        },
+        {
+          "name": "newResult",
+          "startLine": 137,
+          "endLine": 141,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "statusChanged",
+          "startLine": 143,
+          "endLine": 147,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MemoryTracker",
+          "startLine": 25,
+          "endLine": 148,
+          "methods": [
+            "MemoryTracker",
+            "MemoryTracker",
+            "newProperties",
+            "initRecognizer",
+            "getName",
+            "calculateMemoryUsage",
+            "newResult",
+            "statusChanged"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_SHOW_SUMMARY",
+            "PROP_SHOW_DETAILS",
+            "memFormat",
+            "name",
+            "recognizer",
+            "showSummary",
+            "showDetails",
+            "maxMemoryUsed",
+            "numMemoryStats",
+            "avgMemoryUsed"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_SUMMARY",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_DETAILS",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryTracker",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryTracker",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "newResult",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "statusChanged",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryTracker",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MemoryTracker",
+          "callee": "initRecognizer",
+          "lineNumber": 58
+        },
+        {
+          "caller": "MemoryTracker",
+          "callee": "initLogger",
+          "lineNumber": 59
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 74
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 75
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initRecognizer",
+          "lineNumber": 77
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 78
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 79
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 85
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 86
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeResultListener",
+          "lineNumber": 88
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeStateListener",
+          "lineNumber": 89
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 91
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 92
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "Runtime.getRuntime().totalMemory",
+          "lineNumber": 110
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 110
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "Runtime.getRuntime().freeMemory",
+          "lineNumber": 112
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 112
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "logger.info",
+          "lineNumber": 123
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "memFormat.format",
+          "lineNumber": 123
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "memFormat.format",
+          "lineNumber": 124
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "logger.info",
+          "lineNumber": 125
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "memFormat.format",
+          "lineNumber": 125
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "memFormat.format",
+          "lineNumber": 126
+        },
+        {
+          "caller": "calculateMemoryUsage",
+          "callee": "memFormat.format",
+          "lineNumber": 127
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.isFinal",
+          "lineNumber": 138
+        },
+        {
+          "caller": "newResult",
+          "callee": "calculateMemoryUsage",
+          "lineNumber": 139
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "calculateMemoryUsage",
+          "lineNumber": 145
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 10,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "classes": [
+        {
+          "name": "Monitor",
+          "startLine": 27,
+          "endLine": 29,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Monitor",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "RecognizerMonitor",
+          "startLine": 48,
+          "endLine": 52,
+          "params": [
+            "recognizer",
+            "allocatedMonitors",
+            "deallocatedMonitors"
+          ]
+        },
+        {
+          "name": "RecognizerMonitor",
+          "startLine": 54,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 62,
+          "endLine": 66,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initRecognizer",
+          "startLine": 68,
+          "endLine": 77,
+          "params": [
+            "newRecognizer"
+          ]
+        },
+        {
+          "name": "statusChanged",
+          "startLine": 79,
+          "endLine": 92,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RecognizerMonitor",
+          "startLine": 26,
+          "endLine": 93,
+          "methods": [
+            "RecognizerMonitor",
+            "RecognizerMonitor",
+            "newProperties",
+            "initRecognizer",
+            "statusChanged"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_ALLOCATED_MONITORS",
+            "PROP_DEALLOCATED_MONITORS",
+            "recognizer",
+            "allocatedMonitors",
+            "deallocatedMonitors",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ALLOCATED_MONITORS",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_DEALLOCATED_MONITORS",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "RecognizerMonitor",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "RecognizerMonitor",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "statusChanged",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "RecognizerMonitor",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RecognizerMonitor",
+          "callee": "initRecognizer",
+          "lineNumber": 49
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initRecognizer",
+          "lineNumber": 63
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 63
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 64
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 65
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 71
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeStateListener",
+          "lineNumber": 73
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 75
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "r.run",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 8,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 182,
+      "nonEmptyLines": 155,
+      "functions": [
+        {
+          "name": "RejectionTracker",
+          "startLine": 68,
+          "endLine": 72,
+          "params": [
+            "recognizer",
+            "showSummary",
+            "showDetails"
+          ]
+        },
+        {
+          "name": "RejectionTracker",
+          "startLine": 74,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 82,
+          "endLine": 86,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initRecognizer",
+          "startLine": 88,
+          "endLine": 100,
+          "params": [
+            "newRecognizer"
+          ]
+        },
+        {
+          "name": "reset",
+          "startLine": 108,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "getName",
+          "startLine": 123,
+          "endLine": 125,
+          "params": []
+        },
+        {
+          "name": "newResult",
+          "startLine": 133,
+          "endLine": 154,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "printStats",
+          "startLine": 157,
+          "endLine": 174,
+          "params": []
+        },
+        {
+          "name": "statusChanged",
+          "startLine": 177,
+          "endLine": 181,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RejectionTracker",
+          "startLine": 23,
+          "endLine": 182,
+          "methods": [
+            "RejectionTracker",
+            "RejectionTracker",
+            "newProperties",
+            "initRecognizer",
+            "reset",
+            "getName",
+            "newResult",
+            "printStats",
+            "statusChanged"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_SHOW_SUMMARY",
+            "PROP_SHOW_DETAILS",
+            "name",
+            "recognizer",
+            "showSummary",
+            "showDetails",
+            "numUtterances",
+            "numOutOfGrammarUtterances",
+            "numCorrectOutOfGrammarUtterances",
+            "numFalseOutOfGrammarUtterances",
+            "numCorrectInGrammarUtterances",
+            "numFalseInGrammarUtterances"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_SUMMARY",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_DETAILS",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "RejectionTracker",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "RejectionTracker",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "reset",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "newResult",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "statusChanged",
+          "line": 177,
+          "isDefault": false
+        },
+        {
+          "name": "RejectionTracker",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RejectionTracker",
+          "callee": "initRecognizer",
+          "lineNumber": 69
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initRecognizer",
+          "lineNumber": 83
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 83
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 84
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 85
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 91
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 92
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeResultListener",
+          "lineNumber": 94
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeStateListener",
+          "lineNumber": 95
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 97
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 98
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.getReferenceText",
+          "lineNumber": 134
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.isFinal",
+          "lineNumber": 135
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 137
+        },
+        {
+          "caller": "newResult",
+          "callee": "ref.equals",
+          "lineNumber": 138
+        },
+        {
+          "caller": "newResult",
+          "callee": "hyp.equals",
+          "lineNumber": 140
+        },
+        {
+          "caller": "newResult",
+          "callee": "hyp.equals",
+          "lineNumber": 146
+        },
+        {
+          "caller": "newResult",
+          "callee": "printStats",
+          "lineNumber": 152
+        },
+        {
+          "caller": "printStats",
+          "callee": "System.out.println",
+          "lineNumber": 163
+        },
+        {
+          "caller": "printStats",
+          "callee": "System.out.println",
+          "lineNumber": 167
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "printStats",
+          "lineNumber": 179
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 11,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "classes": [
+        {
+          "name": "Resetable",
+          "startLine": 17,
+          "endLine": 22,
+          "methods": [
+            "reset"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Resetable",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 291,
+      "nonEmptyLines": 249,
+      "functions": [
+        {
+          "name": "SpeedTracker",
+          "startLine": 88,
+          "endLine": 96,
+          "params": [
+            "recognizer",
+            "frontEnd",
+            "showSummary",
+            "showDetails",
+            "showResponseTime",
+            "showTimers"
+          ]
+        },
+        {
+          "name": "SpeedTracker",
+          "startLine": 98,
+          "endLine": 99,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 106,
+          "endLine": 114,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initFrontEnd",
+          "startLine": 116,
+          "endLine": 125,
+          "params": [
+            "newFrontEnd"
+          ]
+        },
+        {
+          "name": "initRecognizer",
+          "startLine": 127,
+          "endLine": 139,
+          "params": [
+            "newRecognizer"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 147,
+          "endLine": 149,
+          "params": []
+        },
+        {
+          "name": "newResult",
+          "startLine": 157,
+          "endLine": 166,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "showAudioUsage",
+          "startLine": 170,
+          "endLine": 177,
+          "params": []
+        },
+        {
+          "name": "showAudioSummary",
+          "startLine": 181,
+          "endLine": 196,
+          "params": []
+        },
+        {
+          "name": "getSpeed",
+          "startLine": 204,
+          "endLine": 210,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 214,
+          "endLine": 218,
+          "params": []
+        },
+        {
+          "name": "getCumulativeSpeed",
+          "startLine": 226,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "signalOccurred",
+          "startLine": 240,
+          "endLine": 258,
+          "params": [
+            "signal"
+          ]
+        },
+        {
+          "name": "getTime",
+          "startLine": 266,
+          "endLine": 268,
+          "params": []
+        },
+        {
+          "name": "statusChanged",
+          "startLine": 271,
+          "endLine": 290,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeedTracker",
+          "startLine": 29,
+          "endLine": 291,
+          "methods": [
+            "SpeedTracker",
+            "SpeedTracker",
+            "newProperties",
+            "initFrontEnd",
+            "initRecognizer",
+            "getName",
+            "newResult",
+            "showAudioUsage",
+            "showAudioSummary",
+            "getSpeed",
+            "reset",
+            "getCumulativeSpeed",
+            "signalOccurred",
+            "getTime",
+            "statusChanged"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_FRONTEND",
+            "PROP_SHOW_SUMMARY",
+            "PROP_SHOW_DETAILS",
+            "PROP_SHOW_RESPONSE_TIME",
+            "PROP_SHOW_TIMERS",
+            "timeFormat",
+            "name",
+            "recognizer",
+            "frontEnd",
+            "showSummary",
+            "showDetails",
+            "showTimers",
+            "startTime",
+            "audioStartTime",
+            "audioTime",
+            "processingTime",
+            "totalAudioTime",
+            "totalProcessingTime",
+            "showResponseTime",
+            "numUtteranceStart",
+            "maxResponseTime",
+            "minResponseTime",
+            "totalResponseTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FRONTEND",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_SUMMARY",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_DETAILS",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_RESPONSE_TIME",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_TIMERS",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "SpeedTracker",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "SpeedTracker",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "newResult",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "getSpeed",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "reset",
+          "line": 214,
+          "isDefault": false
+        },
+        {
+          "name": "getCumulativeSpeed",
+          "line": 226,
+          "isDefault": false
+        },
+        {
+          "name": "signalOccurred",
+          "line": 240,
+          "isDefault": false
+        },
+        {
+          "name": "statusChanged",
+          "line": 271,
+          "isDefault": false
+        },
+        {
+          "name": "SpeedTracker",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpeedTracker",
+          "callee": "initLogger",
+          "lineNumber": 89
+        },
+        {
+          "caller": "SpeedTracker",
+          "callee": "initRecognizer",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SpeedTracker",
+          "callee": "initFrontEnd",
+          "lineNumber": 91
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 107
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initRecognizer",
+          "lineNumber": 108
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 108
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initFrontEnd",
+          "lineNumber": 109
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 109
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 110
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 111
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 112
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 113
+        },
+        {
+          "caller": "initFrontEnd",
+          "callee": "frontEnd.addSignalListener",
+          "lineNumber": 119
+        },
+        {
+          "caller": "initFrontEnd",
+          "callee": "frontEnd.removeSignalListener",
+          "lineNumber": 121
+        },
+        {
+          "caller": "initFrontEnd",
+          "callee": "frontEnd.addSignalListener",
+          "lineNumber": 123
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 130
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 131
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeResultListener",
+          "lineNumber": 133
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeStateListener",
+          "lineNumber": 134
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 136
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 137
+        },
+        {
+          "caller": "newResult",
+          "callee": "result.isFinal",
+          "lineNumber": 158
+        },
+        {
+          "caller": "newResult",
+          "callee": "getTime",
+          "lineNumber": 159
+        },
+        {
+          "caller": "newResult",
+          "callee": "showAudioUsage",
+          "lineNumber": 163
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "logger.info",
+          "lineNumber": 171
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "timeFormat.format",
+          "lineNumber": 171
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "timeFormat.format",
+          "lineNumber": 173
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "timeFormat.format",
+          "lineNumber": 174
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "getSpeed",
+          "lineNumber": 174
+        },
+        {
+          "caller": "showAudioUsage",
+          "callee": "showAudioSummary",
+          "lineNumber": 176
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "logger.info",
+          "lineNumber": 182
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "timeFormat.format",
+          "lineNumber": 183
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "timeFormat.format",
+          "lineNumber": 184
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "timeFormat.format",
+          "lineNumber": 186
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "getCumulativeSpeed",
+          "lineNumber": 186
+        },
+        {
+          "caller": "showAudioSummary",
+          "callee": "logger.info",
+          "lineNumber": 191
+        },
+        {
+          "caller": "signalOccurred",
+          "callee": "getTime",
+          "lineNumber": 242
+        },
+        {
+          "caller": "signalOccurred",
+          "callee": "signal.getTime",
+          "lineNumber": 243
+        },
+        {
+          "caller": "signalOccurred",
+          "callee": "signal.getTime",
+          "lineNumber": 254
+        },
+        {
+          "caller": "signalOccurred",
+          "callee": "((DataEndSignal) signal).getDuration",
+          "lineNumber": 256
+        },
+        {
+          "caller": "getTime",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 267
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "TimerPool.dumpAll",
+          "lineNumber": 274
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "TimerPool.dumpAll",
+          "lineNumber": 280
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "showAudioSummary",
+          "lineNumber": 286
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 17,
+        "functionCount": 15,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 164,
+      "nonEmptyLines": 144,
+      "classes": [
+        {
+          "name": "Linguist",
+          "startLine": 78,
+          "endLine": 163,
+          "methods": [
+            "getSearchGraph",
+            "startRecognition",
+            "stopRecognition",
+            "allocate",
+            "deallocate"
+          ],
+          "properties": [
+            "PROP_WORD_INSERTION_PROBABILITY",
+            "PROP_UNIT_INSERTION_PROBABILITY",
+            "PROP_SILENCE_INSERTION_PROBABILITY",
+            "PROP_FILLER_INSERTION_PROBABILITY",
+            "PROP_LANGUAGE_WEIGHT"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Linguist",
+          "line": 78,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 94,
+      "functions": [
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "startLine": 37,
+          "endLine": 41,
+          "params": [
+            "refFile",
+            "showGrammar",
+            "optimizeGrammar",
+            "addSilenceWords",
+            "addFillerWords",
+            "dictionary"
+          ]
+        },
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "startLine": 43,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 51,
+          "endLine": 56,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "createGrammar",
+          "startLine": 59,
+          "endLine": 103,
+          "params": []
+        },
+        {
+          "name": "getInitialNode",
+          "startLine": 106,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "setUtterance",
+          "startLine": 112,
+          "endLine": 115,
+          "params": [
+            "utteranceName"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "startLine": 27,
+          "endLine": 116,
+          "methods": [
+            "BatchForcedAlignerGrammar",
+            "BatchForcedAlignerGrammar",
+            "newProperties",
+            "createGrammar",
+            "getInitialNode",
+            "setUtterance"
+          ],
+          "properties": [
+            "PROP_REF_FILE",
+            "refFile",
+            "grammars",
+            "currentUttName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_REF_FILE",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getInitialNode",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "setUtterance",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerGrammar",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 53
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 55
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createGrammarNode",
+          "lineNumber": 69
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "new LineNumberReader",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "new FileReader",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "in.readLine",
+          "lineNumber": 74
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.isEmpty",
+          "lineNumber": 76
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.indexOf",
+          "lineNumber": 79
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.indexOf",
+          "lineNumber": 80
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.substring",
+          "lineNumber": 85
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.substring(0, uttNameStart - 1).trim",
+          "lineNumber": 86
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "line.substring",
+          "lineNumber": 86
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "transcript.isEmpty",
+          "lineNumber": 88
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createGrammarNode",
+          "lineNumber": 91
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createForcedAlignerGrammar",
+          "lineNumber": 92
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "grammars.put",
+          "lineNumber": 93
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "in.close",
+          "lineNumber": 96
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "new Error",
+          "lineNumber": 98
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "new Error",
+          "lineNumber": 100
+        },
+        {
+          "caller": "setUtterance",
+          "callee": "grammars.get",
+          "lineNumber": 113
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 70,
+      "functions": [
+        {
+          "name": "ForcedAlignerGrammar",
+          "startLine": 30,
+          "endLine": 32,
+          "params": [
+            "showGrammar",
+            "optimizeGrammar",
+            "addSilenceWords",
+            "addFillerWords",
+            "dictionary"
+          ]
+        },
+        {
+          "name": "ForcedAlignerGrammar",
+          "startLine": 34,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "createGrammar",
+          "startLine": 40,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "createGrammar",
+          "startLine": 47,
+          "endLine": 56,
+          "params": [
+            "referenceText"
+          ]
+        },
+        {
+          "name": "createForcedAlignerGrammar",
+          "startLine": 68,
+          "endLine": 94,
+          "params": [
+            "iNode",
+            "fNode",
+            "transcript"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ForcedAlignerGrammar",
+          "startLine": 26,
+          "endLine": 95,
+          "methods": [
+            "ForcedAlignerGrammar",
+            "ForcedAlignerGrammar",
+            "createGrammar",
+            "createGrammar",
+            "createForcedAlignerGrammar"
+          ],
+          "properties": [
+            "finalNode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ForcedAlignerGrammar",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ForcedAlignerGrammar",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "ForcedAlignerGrammar",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createGrammar",
+          "callee": "new Error",
+          "lineNumber": 42
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createGrammarNode",
+          "lineNumber": 51
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createGrammarNode",
+          "lineNumber": 52
+        },
+        {
+          "caller": "createGrammar",
+          "callee": "createForcedAlignerGrammar",
+          "lineNumber": 53
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "new StringTokenizer",
+          "lineNumber": 71
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "tok.hasMoreTokens",
+          "lineNumber": 76
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "tok.nextToken",
+          "lineNumber": 79
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "createGrammarNode",
+          "lineNumber": 82
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "prevNode.add",
+          "lineNumber": 86
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "iNode.add",
+          "lineNumber": 90
+        },
+        {
+          "caller": "createForcedAlignerGrammar",
+          "callee": "lastNode.add",
+          "lineNumber": 91
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 243,
+      "nonEmptyLines": 216,
+      "functions": [
+        {
+          "name": "Recognizer",
+          "startLine": 72,
+          "endLine": 76,
+          "params": [
+            "decoder",
+            "monitors"
+          ]
+        },
+        {
+          "name": "Recognizer",
+          "startLine": 78,
+          "endLine": 79,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 84,
+          "endLine": 90,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "recognize",
+          "startLine": 101,
+          "endLine": 111,
+          "params": [
+            "referenceText"
+          ]
+        },
+        {
+          "name": "recognize",
+          "startLine": 120,
+          "endLine": 122,
+          "params": []
+        },
+        {
+          "name": "checkState",
+          "startLine": 130,
+          "endLine": 135,
+          "params": [
+            "desiredState"
+          ]
+        },
+        {
+          "name": "setState",
+          "startLine": 142,
+          "endLine": 149,
+          "params": [
+            "newState"
+          ]
+        },
+        {
+          "name": "allocate",
+          "startLine": 157,
+          "endLine": 163,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 171,
+          "endLine": 176,
+          "params": []
+        },
+        {
+          "name": "getState",
+          "startLine": 183,
+          "endLine": 185,
+          "params": []
+        },
+        {
+          "name": "resetMonitors",
+          "startLine": 188,
+          "endLine": 193,
+          "params": []
+        },
+        {
+          "name": "addResultListener",
+          "startLine": 201,
+          "endLine": 204,
+          "params": [
+            "resultListener"
+          ]
+        },
+        {
+          "name": "addStateListener",
+          "startLine": 212,
+          "endLine": 214,
+          "params": [
+            "stateListener"
+          ]
+        },
+        {
+          "name": "removeResultListener",
+          "startLine": 221,
+          "endLine": 224,
+          "params": [
+            "resultListener"
+          ]
+        },
+        {
+          "name": "removeStateListener",
+          "startLine": 231,
+          "endLine": 233,
+          "params": [
+            "stateListener"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 238,
+          "endLine": 241,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Recognizer",
+          "startLine": 52,
+          "endLine": 243,
+          "methods": [
+            "Recognizer",
+            "Recognizer",
+            "newProperties",
+            "recognize",
+            "recognize",
+            "checkState",
+            "setState",
+            "allocate",
+            "deallocate",
+            "getState",
+            "resetMonitors",
+            "addResultListener",
+            "addStateListener",
+            "removeResultListener",
+            "removeStateListener",
+            "toString"
+          ],
+          "properties": [
+            "PROP_DECODER",
+            "PROP_MONITORS",
+            "name",
+            "decoder",
+            "currentState",
+            "stateListeners",
+            "monitors"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_DECODER",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MONITORS",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "Recognizer",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "Recognizer",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 171,
+          "isDefault": false
+        },
+        {
+          "name": "getState",
+          "line": 183,
+          "isDefault": false
+        },
+        {
+          "name": "resetMonitors",
+          "line": 188,
+          "isDefault": false
+        },
+        {
+          "name": "addResultListener",
+          "line": 201,
+          "isDefault": false
+        },
+        {
+          "name": "addStateListener",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "removeResultListener",
+          "line": 221,
+          "isDefault": false
+        },
+        {
+          "name": "removeStateListener",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 238,
+          "isDefault": false
+        },
+        {
+          "name": "Recognizer",
+          "line": 52,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 86
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 87
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInstanceName",
+          "lineNumber": 89
+        },
+        {
+          "caller": "recognize",
+          "callee": "checkState",
+          "lineNumber": 103
+        },
+        {
+          "caller": "recognize",
+          "callee": "setState",
+          "lineNumber": 105
+        },
+        {
+          "caller": "recognize",
+          "callee": "decoder.decode",
+          "lineNumber": 106
+        },
+        {
+          "caller": "recognize",
+          "callee": "setState",
+          "lineNumber": 108
+        },
+        {
+          "caller": "recognize",
+          "callee": "recognize",
+          "lineNumber": 121
+        },
+        {
+          "caller": "checkState",
+          "callee": "new IllegalStateException",
+          "lineNumber": 132
+        },
+        {
+          "caller": "setState",
+          "callee": "sl.statusChanged",
+          "lineNumber": 146
+        },
+        {
+          "caller": "allocate",
+          "callee": "checkState",
+          "lineNumber": 158
+        },
+        {
+          "caller": "allocate",
+          "callee": "setState",
+          "lineNumber": 159
+        },
+        {
+          "caller": "allocate",
+          "callee": "decoder.allocate",
+          "lineNumber": 160
+        },
+        {
+          "caller": "allocate",
+          "callee": "setState",
+          "lineNumber": 161
+        },
+        {
+          "caller": "allocate",
+          "callee": "setState",
+          "lineNumber": 162
+        },
+        {
+          "caller": "deallocate",
+          "callee": "checkState",
+          "lineNumber": 172
+        },
+        {
+          "caller": "deallocate",
+          "callee": "setState",
+          "lineNumber": 173
+        },
+        {
+          "caller": "deallocate",
+          "callee": "decoder.deallocate",
+          "lineNumber": 174
+        },
+        {
+          "caller": "deallocate",
+          "callee": "setState",
+          "lineNumber": 175
+        },
+        {
+          "caller": "resetMonitors",
+          "callee": "((Resetable)listener).reset",
+          "lineNumber": 191
+        },
+        {
+          "caller": "addResultListener",
+          "callee": "decoder.addResultListener",
+          "lineNumber": 203
+        },
+        {
+          "caller": "addStateListener",
+          "callee": "stateListeners.add",
+          "lineNumber": 213
+        },
+        {
+          "caller": "removeResultListener",
+          "callee": "decoder.removeResultListener",
+          "lineNumber": 223
+        },
+        {
+          "caller": "removeStateListener",
+          "callee": "stateListeners.remove",
+          "lineNumber": 232
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 17,
+        "functionCount": 16,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 24,
+      "classes": [
+        {
+          "name": "StateListener",
+          "startLine": 20,
+          "endLine": 28,
+          "methods": [
+            "statusChanged"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "StateListener",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Result.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 553,
+      "nonEmptyLines": 502,
+      "functions": [
+        {
+          "name": "Result",
+          "startLine": 68,
+          "endLine": 72,
+          "params": [
+            "alternateHypothesisManager",
+            "activeList",
+            "resultList",
+            "collectTime",
+            "isFinal",
+            "wordTokenFirst",
+            "toCreateLattice"
+          ]
+        },
+        {
+          "name": "Result",
+          "startLine": 89,
+          "endLine": 97,
+          "params": [
+            "activeList",
+            "resultList",
+            "collectTime",
+            "isFinal",
+            "wordTokenFirst",
+            "toCreateLattice"
+          ]
+        },
+        {
+          "name": "isFinal",
+          "startLine": 107,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "toCreateLattice",
+          "startLine": 117,
+          "endLine": 119,
+          "params": []
+        },
+        {
+          "name": "getLogMath",
+          "startLine": 126,
+          "endLine": 128,
+          "params": []
+        },
+        {
+          "name": "getActiveTokens",
+          "startLine": 145,
+          "endLine": 147,
+          "params": []
+        },
+        {
+          "name": "getResultTokens",
+          "startLine": 164,
+          "endLine": 166,
+          "params": []
+        },
+        {
+          "name": "getAlternateHypothesisManager",
+          "startLine": 173,
+          "endLine": 175,
+          "params": []
+        },
+        {
+          "name": "getCollectTime",
+          "startLine": 182,
+          "endLine": 184,
+          "params": []
+        },
+        {
+          "name": "getBestFinalToken",
+          "startLine": 192,
+          "endLine": 200,
+          "params": []
+        },
+        {
+          "name": "getBestToken",
+          "startLine": 210,
+          "endLine": 218,
+          "params": []
+        },
+        {
+          "name": "getBestActiveToken",
+          "startLine": 225,
+          "endLine": 235,
+          "params": []
+        },
+        {
+          "name": "findToken",
+          "startLine": 245,
+          "endLine": 253,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "findPartialMatchingTokens",
+          "startLine": 263,
+          "endLine": 272,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "getBestActiveParitalMatchingToken",
+          "startLine": 282,
+          "endLine": 291,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "getFrameStatistics",
+          "startLine": 300,
+          "endLine": 302,
+          "params": []
+        },
+        {
+          "name": "getStartFrame",
+          "startLine": 310,
+          "endLine": 312,
+          "params": []
+        },
+        {
+          "name": "getEndFrame",
+          "startLine": 320,
+          "endLine": 322,
+          "params": []
+        },
+        {
+          "name": "getDataFrames",
+          "startLine": 330,
+          "endLine": 348,
+          "params": []
+        },
+        {
+          "name": "getBestResultNoFiller",
+          "startLine": 359,
+          "endLine": 366,
+          "params": []
+        },
+        {
+          "name": "getBestFinalResultNoFiller",
+          "startLine": 377,
+          "endLine": 384,
+          "params": []
+        },
+        {
+          "name": "getBestPronunciationResult",
+          "startLine": 394,
+          "endLine": 401,
+          "params": []
+        },
+        {
+          "name": "getTimedBestResult",
+          "startLine": 410,
+          "endLine": 421,
+          "params": [
+            "withFillers"
+          ]
+        },
+        {
+          "name": "getTimedWordPath",
+          "startLine": 431,
+          "endLine": 453,
+          "params": [
+            "token",
+            "withFillers"
+          ]
+        },
+        {
+          "name": "getTimedWordTokenLastPath",
+          "startLine": 462,
+          "endLine": 485,
+          "params": [
+            "token",
+            "withFillers"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 488,
+          "endLine": 496,
+          "params": []
+        },
+        {
+          "name": "setFinal",
+          "startLine": 504,
+          "endLine": 506,
+          "params": [
+            "finalResult"
+          ]
+        },
+        {
+          "name": "validate",
+          "startLine": 513,
+          "endLine": 522,
+          "params": []
+        },
+        {
+          "name": "setReferenceText",
+          "startLine": 530,
+          "endLine": 532,
+          "params": [
+            "ref"
+          ]
+        },
+        {
+          "name": "getReferenceText",
+          "startLine": 540,
+          "endLine": 542,
+          "params": []
+        },
+        {
+          "name": "getWordTokenFirst",
+          "startLine": 549,
+          "endLine": 551,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Result",
+          "startLine": 41,
+          "endLine": 553,
+          "methods": [
+            "Result",
+            "Result",
+            "isFinal",
+            "toCreateLattice",
+            "getLogMath",
+            "getActiveTokens",
+            "getResultTokens",
+            "getAlternateHypothesisManager",
+            "getCollectTime",
+            "getBestFinalToken",
+            "getBestToken",
+            "getBestActiveToken",
+            "findToken",
+            "findPartialMatchingTokens",
+            "getBestActiveParitalMatchingToken",
+            "getFrameStatistics",
+            "getStartFrame",
+            "getEndFrame",
+            "getDataFrames",
+            "getBestResultNoFiller",
+            "getBestFinalResultNoFiller",
+            "getBestPronunciationResult",
+            "getTimedBestResult",
+            "getTimedWordPath",
+            "getTimedWordTokenLastPath",
+            "toString",
+            "setFinal",
+            "validate",
+            "setReferenceText",
+            "getReferenceText",
+            "getWordTokenFirst"
+          ],
+          "properties": [
+            "activeList",
+            "resultList",
+            "alternateHypothesisManager",
+            "isFinal",
+            "wordTokenFirst",
+            "currentCollectTime",
+            "reference",
+            "logMath",
+            "toCreateLattice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Result",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "Result",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "isFinal",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "toCreateLattice",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "getLogMath",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "getActiveTokens",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "getResultTokens",
+          "line": 164,
+          "isDefault": false
+        },
+        {
+          "name": "getAlternateHypothesisManager",
+          "line": 173,
+          "isDefault": false
+        },
+        {
+          "name": "getCollectTime",
+          "line": 182,
+          "isDefault": false
+        },
+        {
+          "name": "getBestFinalToken",
+          "line": 192,
+          "isDefault": false
+        },
+        {
+          "name": "getBestToken",
+          "line": 210,
+          "isDefault": false
+        },
+        {
+          "name": "getBestActiveToken",
+          "line": 225,
+          "isDefault": false
+        },
+        {
+          "name": "findToken",
+          "line": 245,
+          "isDefault": false
+        },
+        {
+          "name": "findPartialMatchingTokens",
+          "line": 263,
+          "isDefault": false
+        },
+        {
+          "name": "getBestActiveParitalMatchingToken",
+          "line": 282,
+          "isDefault": false
+        },
+        {
+          "name": "getFrameStatistics",
+          "line": 300,
+          "isDefault": false
+        },
+        {
+          "name": "getStartFrame",
+          "line": 310,
+          "isDefault": false
+        },
+        {
+          "name": "getEndFrame",
+          "line": 320,
+          "isDefault": false
+        },
+        {
+          "name": "getDataFrames",
+          "line": 330,
+          "isDefault": false
+        },
+        {
+          "name": "getBestResultNoFiller",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "getBestFinalResultNoFiller",
+          "line": 377,
+          "isDefault": false
+        },
+        {
+          "name": "getBestPronunciationResult",
+          "line": 394,
+          "isDefault": false
+        },
+        {
+          "name": "getTimedBestResult",
+          "line": 410,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 488,
+          "isDefault": false
+        },
+        {
+          "name": "validate",
+          "line": 513,
+          "isDefault": false
+        },
+        {
+          "name": "setReferenceText",
+          "line": 530,
+          "isDefault": false
+        },
+        {
+          "name": "getReferenceText",
+          "line": 540,
+          "isDefault": false
+        },
+        {
+          "name": "getWordTokenFirst",
+          "line": 549,
+          "isDefault": false
+        },
+        {
+          "name": "Result",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Result",
+          "callee": "LogMath.getLogMath",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getBestFinalToken",
+          "callee": "token.getScore",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getBestFinalToken",
+          "callee": "bestToken.getScore",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "getBestFinalToken",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "getBestActiveToken",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getBestActiveToken",
+          "callee": "token.getScore",
+          "lineNumber": 229
+        },
+        {
+          "caller": "getBestActiveToken",
+          "callee": "bestToken.getScore",
+          "lineNumber": 229
+        },
+        {
+          "caller": "findToken",
+          "callee": "text.trim",
+          "lineNumber": 246
+        },
+        {
+          "caller": "findToken",
+          "callee": "text.equals",
+          "lineNumber": 248
+        },
+        {
+          "caller": "findToken",
+          "callee": "token.getWordPathNoFiller",
+          "lineNumber": 248
+        },
+        {
+          "caller": "findPartialMatchingTokens",
+          "callee": "new ArrayList<Token>",
+          "lineNumber": 264
+        },
+        {
+          "caller": "findPartialMatchingTokens",
+          "callee": "text.trim",
+          "lineNumber": 265
+        },
+        {
+          "caller": "findPartialMatchingTokens",
+          "callee": "text.startsWith",
+          "lineNumber": 267
+        },
+        {
+          "caller": "findPartialMatchingTokens",
+          "callee": "token.getWordPathNoFiller",
+          "lineNumber": 267
+        },
+        {
+          "caller": "findPartialMatchingTokens",
+          "callee": "list.add",
+          "lineNumber": 268
+        },
+        {
+          "caller": "getBestActiveParitalMatchingToken",
+          "callee": "findPartialMatchingTokens",
+          "lineNumber": 283
+        },
+        {
+          "caller": "getBestActiveParitalMatchingToken",
+          "callee": "token.getScore",
+          "lineNumber": 286
+        },
+        {
+          "caller": "getBestActiveParitalMatchingToken",
+          "callee": "bestToken.getScore",
+          "lineNumber": 286
+        },
+        {
+          "caller": "getDataFrames",
+          "callee": "getBestToken",
+          "lineNumber": 332
+        },
+        {
+          "caller": "getDataFrames",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 337
+        },
+        {
+          "caller": "getDataFrames",
+          "callee": "token.getData",
+          "lineNumber": 340
+        },
+        {
+          "caller": "getDataFrames",
+          "callee": "featureList.add",
+          "lineNumber": 342
+        },
+        {
+          "caller": "getDataFrames",
+          "callee": "token.getPredecessor",
+          "lineNumber": 344
+        },
+        {
+          "caller": "getBestResultNoFiller",
+          "callee": "getBestToken",
+          "lineNumber": 360
+        },
+        {
+          "caller": "getBestResultNoFiller",
+          "callee": "token.getWordPathNoFiller",
+          "lineNumber": 364
+        },
+        {
+          "caller": "getBestFinalResultNoFiller",
+          "callee": "getBestFinalToken",
+          "lineNumber": 378
+        },
+        {
+          "caller": "getBestFinalResultNoFiller",
+          "callee": "token.getWordPathNoFiller",
+          "lineNumber": 382
+        },
+        {
+          "caller": "getBestPronunciationResult",
+          "callee": "getBestFinalToken",
+          "lineNumber": 395
+        },
+        {
+          "caller": "getBestPronunciationResult",
+          "callee": "token.getWordPath",
+          "lineNumber": 399
+        },
+        {
+          "caller": "getTimedBestResult",
+          "callee": "getBestToken",
+          "lineNumber": 411
+        },
+        {
+          "caller": "getTimedBestResult",
+          "callee": "emptyList",
+          "lineNumber": 413
+        },
+        {
+          "caller": "getTimedBestResult",
+          "callee": "getTimedWordPath",
+          "lineNumber": 416
+        },
+        {
+          "caller": "getTimedBestResult",
+          "callee": "getTimedWordTokenLastPath",
+          "lineNumber": 418
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "new ArrayList<WordResult>",
+          "lineNumber": 433
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getCollectTime",
+          "lineNumber": 438
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.isWord",
+          "lineNumber": 440
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getWord",
+          "lineNumber": 441
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "word.isFiller",
+          "lineNumber": 442
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "new TimeFrame",
+          "lineNumber": 443
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getCollectTime",
+          "lineNumber": 443
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "result.add",
+          "lineNumber": 444
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "new WordResult",
+          "lineNumber": 444
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getScore",
+          "lineNumber": 444
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getCollectTime",
+          "lineNumber": 446
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "token.getPredecessor",
+          "lineNumber": 448
+        },
+        {
+          "caller": "getTimedWordPath",
+          "callee": "reverse",
+          "lineNumber": 451
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "new ArrayList<WordResult>",
+          "lineNumber": 467
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.isWord",
+          "lineNumber": 469
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "word.isFiller",
+          "lineNumber": 471
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "new TimeFrame",
+          "lineNumber": 472
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "result.add",
+          "lineNumber": 473
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "new WordResult",
+          "lineNumber": 473
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.getScore",
+          "lineNumber": 473
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.getCollectTime",
+          "lineNumber": 476
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.getWord",
+          "lineNumber": 477
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.getCollectTime",
+          "lineNumber": 479
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "token.getPredecessor",
+          "lineNumber": 480
+        },
+        {
+          "caller": "getTimedWordTokenLastPath",
+          "callee": "reverse",
+          "lineNumber": 483
+        },
+        {
+          "caller": "toString",
+          "callee": "getBestToken",
+          "lineNumber": 490
+        },
+        {
+          "caller": "toString",
+          "callee": "token.getWordPath",
+          "lineNumber": 494
+        },
+        {
+          "caller": "validate",
+          "callee": "token.validate",
+          "lineNumber": 516
+        },
+        {
+          "caller": "validate",
+          "callee": "token.dumpTokenPath",
+          "lineNumber": 518
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 29,
+        "functionCount": 31,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 95,
+      "functions": [
+        {
+          "name": "setInputStream",
+          "startLine": 41,
+          "endLine": 45,
+          "params": [
+            "utt"
+          ]
+        },
+        {
+          "name": "handleResult",
+          "startLine": 48,
+          "endLine": 53,
+          "params": [
+            "out",
+            "utt",
+            "result"
+          ]
+        },
+        {
+          "name": "dumpTokenTimes",
+          "startLine": 56,
+          "endLine": 61,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "startLine": 64,
+          "endLine": 89,
+          "params": [
+            "bfaGrammar",
+            "recognizer",
+            "inputDataProcessors",
+            "ctlFile",
+            "dataDir",
+            "refFile",
+            "ctmFile",
+            "bitsPerSample",
+            "samplesPerSecond",
+            "framesPerSecond",
+            "channelCount"
+          ]
+        },
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "startLine": 91,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 100,
+          "endLine": 105,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 108,
+          "endLine": 116,
+          "params": [
+            "argv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "startLine": 34,
+          "endLine": 117,
+          "methods": [
+            "setInputStream",
+            "handleResult",
+            "dumpTokenTimes",
+            "BatchForcedAlignerRecognizer",
+            "BatchForcedAlignerRecognizer",
+            "newProperties",
+            "main"
+          ],
+          "properties": [
+            "segFile",
+            "forcedAlignerGrammar",
+            "bfaGrammar"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "bfaGrammar",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "BatchForcedAlignerRecognizer",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "setInputStream",
+          "callee": "super.setInputStream",
+          "lineNumber": 43
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "bfaGrammar.setUtterance",
+          "lineNumber": 44
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "utt.getName",
+          "lineNumber": 44
+        },
+        {
+          "caller": "handleResult",
+          "callee": "System.out.println",
+          "lineNumber": 50
+        },
+        {
+          "caller": "handleResult",
+          "callee": "result.getBestToken",
+          "lineNumber": 51
+        },
+        {
+          "caller": "handleResult",
+          "callee": "dumpTokenTimes",
+          "lineNumber": 52
+        },
+        {
+          "caller": "dumpTokenTimes",
+          "callee": "dumpTokenTimes",
+          "lineNumber": 58
+        },
+        {
+          "caller": "dumpTokenTimes",
+          "callee": "token.getPredecessor",
+          "lineNumber": 58
+        },
+        {
+          "caller": "dumpTokenTimes",
+          "callee": "System.out.println",
+          "lineNumber": 59
+        },
+        {
+          "caller": "dumpTokenTimes",
+          "callee": "token.getWord",
+          "lineNumber": 59
+        },
+        {
+          "caller": "dumpTokenTimes",
+          "callee": "token.getCollectTime",
+          "lineNumber": 59
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 102
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 104
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 111
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 112
+        },
+        {
+          "caller": "main",
+          "callee": "BatchNISTRecognizer.main",
+          "lineNumber": 115
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 675,
+      "nonEmptyLines": 586,
+      "functions": [
+        {
+          "name": "BatchModeRecognizer",
+          "startLine": 133,
+          "endLine": 153,
+          "params": [
+            "recognizer",
+            "inputDataProcessors",
+            "skip",
+            "utteranceId",
+            "whichBatch",
+            "totalBatches",
+            "usePooledBatchManager"
+          ]
+        },
+        {
+          "name": "BatchModeRecognizer",
+          "startLine": 155,
+          "endLine": 157,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 165,
+          "endLine": 181,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "setBatchFile",
+          "startLine": 189,
+          "endLine": 196,
+          "params": [
+            "batchFile"
+          ]
+        },
+        {
+          "name": "decode",
+          "startLine": 204,
+          "endLine": 230,
+          "params": [
+            "batchFile"
+          ]
+        },
+        {
+          "name": "setInputStream",
+          "startLine": 239,
+          "endLine": 273,
+          "params": [
+            "filename"
+          ]
+        },
+        {
+          "name": "addCommands",
+          "startLine": 281,
+          "endLine": 572,
+          "params": [
+            "ci"
+          ]
+        },
+        {
+          "name": "shell",
+          "startLine": 575,
+          "endLine": 591,
+          "params": [
+            "batchfile"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 599,
+          "endLine": 639,
+          "params": [
+            "argv"
+          ]
+        },
+        {
+          "name": "start",
+          "startLine": 645,
+          "endLine": 652,
+          "params": [
+            "batchFile"
+          ]
+        },
+        {
+          "name": "stop",
+          "startLine": 655,
+          "endLine": 658,
+          "params": []
+        },
+        {
+          "name": "recognize",
+          "startLine": 661,
+          "endLine": 674,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchModeRecognizer",
+          "startLine": 68,
+          "endLine": 675,
+          "methods": [
+            "BatchModeRecognizer",
+            "BatchModeRecognizer",
+            "newProperties",
+            "setBatchFile",
+            "decode",
+            "setInputStream",
+            "addCommands",
+            "shell",
+            "main",
+            "start",
+            "stop",
+            "recognize"
+          ],
+          "properties": [
+            "PROP_SKIP",
+            "PROP_COUNT",
+            "PROP_WHICH_BATCH",
+            "PROP_TOTAL_BATCHES",
+            "PROP_USE_POOLED_BATCH_MANAGER",
+            "PROP_RECOGNIZER",
+            "PROP_INPUT_DATA_PROCESSORS",
+            "name",
+            "inputDataProcessors",
+            "skip",
+            "utteranceId",
+            "whichBatch",
+            "totalBatches",
+            "usePooledBatchManager",
+            "batchManager",
+            "recognizer",
+            "logger",
+            "curBatchItem",
+            "cm",
+            "count"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_SKIP",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_COUNT",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_WHICH_BATCH",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_TOTAL_BATCHES",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_USE_POOLED_BATCH_MANAGER",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_INPUT_DATA_PROCESSORS",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "BatchModeRecognizer",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "BatchModeRecognizer",
+          "line": 155,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 165,
+          "isDefault": false
+        },
+        {
+          "name": "setBatchFile",
+          "line": 189,
+          "isDefault": false
+        },
+        {
+          "name": "decode",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "shell",
+          "line": 575,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 599,
+          "isDefault": false
+        },
+        {
+          "name": "start",
+          "line": 645,
+          "isDefault": false
+        },
+        {
+          "name": "stop",
+          "line": 655,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 661,
+          "isDefault": false
+        },
+        {
+          "name": "BatchModeRecognizer",
+          "line": 68,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BatchModeRecognizer",
+          "callee": "Logger.getLogger",
+          "lineNumber": 142
+        },
+        {
+          "caller": "BatchModeRecognizer",
+          "callee": "getClass().getName",
+          "lineNumber": 142
+        },
+        {
+          "caller": "BatchModeRecognizer",
+          "callee": "getClass",
+          "lineNumber": 142
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 166
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ConfigurationManagerUtils.getPropertyManager",
+          "lineNumber": 167
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 169
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 170
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 175
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 176
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 177
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 179
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 180
+        },
+        {
+          "caller": "setBatchFile",
+          "callee": "new PooledBatchManager",
+          "lineNumber": 191
+        },
+        {
+          "caller": "setBatchFile",
+          "callee": "new SimpleBatchManager",
+          "lineNumber": 193
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.allocate",
+          "lineNumber": 208
+        },
+        {
+          "caller": "decode",
+          "callee": "setBatchFile",
+          "lineNumber": 209
+        },
+        {
+          "caller": "decode",
+          "callee": "batchManager.start",
+          "lineNumber": 211
+        },
+        {
+          "caller": "decode",
+          "callee": "logger.info",
+          "lineNumber": 212
+        },
+        {
+          "caller": "decode",
+          "callee": "batchManager.getFilename",
+          "lineNumber": 213
+        },
+        {
+          "caller": "decode",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 216
+        },
+        {
+          "caller": "decode",
+          "callee": "setInputStream",
+          "lineNumber": 217
+        },
+        {
+          "caller": "decode",
+          "callee": "batchItem.getFilename",
+          "lineNumber": 217
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.recognize",
+          "lineNumber": 218
+        },
+        {
+          "caller": "decode",
+          "callee": "batchItem.getTranscript",
+          "lineNumber": 218
+        },
+        {
+          "caller": "decode",
+          "callee": "logger.info",
+          "lineNumber": 219
+        },
+        {
+          "caller": "decode",
+          "callee": "batchItem.getFilename",
+          "lineNumber": 219
+        },
+        {
+          "caller": "decode",
+          "callee": "logger.info",
+          "lineNumber": 220
+        },
+        {
+          "caller": "decode",
+          "callee": "batchManager.stop",
+          "lineNumber": 223
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.deallocate",
+          "lineNumber": 224
+        },
+        {
+          "caller": "decode",
+          "callee": "logger.severe",
+          "lineNumber": 226
+        },
+        {
+          "caller": "decode",
+          "callee": "io.getMessage",
+          "lineNumber": 226
+        },
+        {
+          "caller": "decode",
+          "callee": "logger.info",
+          "lineNumber": 229
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "new File",
+          "lineNumber": 243
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 244
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "AudioSystem.getAudioFileFormat(file).toString",
+          "lineNumber": 245
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "AudioSystem.getAudioFileFormat",
+          "lineNumber": 245
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "AudioSystem.getAudioInputStream",
+          "lineNumber": 246
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 248
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "new FileInputStream",
+          "lineNumber": 250
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "filename.toLowerCase().endsWith",
+          "lineNumber": 253
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "filename.toLowerCase",
+          "lineNumber": 253
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 254
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "is.skip",
+          "lineNumber": 255
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "((StreamDataSource) dataSource).setInputStream",
+          "lineNumber": 259
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "Utilities.isCepstraFileBigEndian",
+          "lineNumber": 261
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "cepstrumSource.setInputStream",
+          "lineNumber": 265
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "cepstrumSource.setInputStream",
+          "lineNumber": 270
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 282
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 282
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 285
+        },
+        {
+          "caller": "execute",
+          "callee": "cm.getInstanceNames",
+          "lineNumber": 287
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 288
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 298
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 298
+        },
+        {
+          "caller": "execute",
+          "callee": "ConfigurationManagerUtils.showConfig",
+          "lineNumber": 301
+        },
+        {
+          "caller": "execute",
+          "callee": "ConfigurationManagerUtils.showConfig",
+          "lineNumber": 305
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 316
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 316
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 319
+        },
+        {
+          "caller": "execute",
+          "callee": "ConfigurationManagerUtils.editConfig",
+          "lineNumber": 322
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 324
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 336
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 336
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 339
+        },
+        {
+          "caller": "execute",
+          "callee": "ConfigurationManagerUtils.save",
+          "lineNumber": 341
+        },
+        {
+          "caller": "execute",
+          "callee": "new File",
+          "lineNumber": 341
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 352
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 352
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 355
+        },
+        {
+          "caller": "execute",
+          "callee": "ConfigurationManagerUtils.setProperty",
+          "lineNumber": 358
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 368
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 368
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 373
+        },
+        {
+          "caller": "execute",
+          "callee": "setInputStream",
+          "lineNumber": 382
+        },
+        {
+          "caller": "execute",
+          "callee": "recognizer.recognize",
+          "lineNumber": 383
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 385
+        },
+        {
+          "caller": "execute",
+          "callee": "io.getMessage",
+          "lineNumber": 386
+        },
+        {
+          "caller": "execute",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 390
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.addAlias",
+          "lineNumber": 398
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 400
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 400
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 403
+        },
+        {
+          "caller": "execute",
+          "callee": "recognizer.resetMonitors",
+          "lineNumber": 405
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 416
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 416
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 421
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.start",
+          "lineNumber": 426
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 427
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getFilename",
+          "lineNumber": 429
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getTranscript",
+          "lineNumber": 430
+        },
+        {
+          "caller": "execute",
+          "callee": "setInputStream",
+          "lineNumber": 431
+        },
+        {
+          "caller": "execute",
+          "callee": "recognizer.recognize",
+          "lineNumber": 432
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 434
+        },
+        {
+          "caller": "execute",
+          "callee": "io.getMessage",
+          "lineNumber": 435
+        },
+        {
+          "caller": "execute",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 438
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.addAlias",
+          "lineNumber": 446
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 448
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 448
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 453
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.start",
+          "lineNumber": 461
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 463
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.start",
+          "lineNumber": 469
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 470
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getFilename",
+          "lineNumber": 473
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getTranscript",
+          "lineNumber": 474
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 476
+        },
+        {
+          "caller": "execute",
+          "callee": "setInputStream",
+          "lineNumber": 478
+        },
+        {
+          "caller": "execute",
+          "callee": "recognizer.recognize",
+          "lineNumber": 479
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 482
+        },
+        {
+          "caller": "execute",
+          "callee": "io.getMessage",
+          "lineNumber": 483
+        },
+        {
+          "caller": "execute",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 486
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.addAlias",
+          "lineNumber": 494
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 496
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 496
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 501
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.start",
+          "lineNumber": 505
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 509
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getFilename",
+          "lineNumber": 515
+        },
+        {
+          "caller": "execute",
+          "callee": "curBatchItem.getTranscript",
+          "lineNumber": 516
+        },
+        {
+          "caller": "execute",
+          "callee": "setInputStream",
+          "lineNumber": 517
+        },
+        {
+          "caller": "execute",
+          "callee": "recognizer.recognize",
+          "lineNumber": 518
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 521
+        },
+        {
+          "caller": "execute",
+          "callee": "io.getMessage",
+          "lineNumber": 522
+        },
+        {
+          "caller": "execute",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 525
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 534
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 534
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 537
+        },
+        {
+          "caller": "execute",
+          "callee": "batchManager.start",
+          "lineNumber": 540
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 542
+        },
+        {
+          "caller": "addCommands",
+          "callee": "ci.add",
+          "lineNumber": 553
+        },
+        {
+          "caller": "addCommands",
+          "callee": "new CommandInterface",
+          "lineNumber": 553
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 556
+        },
+        {
+          "caller": "execute",
+          "callee": "setBatchFile",
+          "lineNumber": 559
+        },
+        {
+          "caller": "execute",
+          "callee": "ci.putResponse",
+          "lineNumber": 561
+        },
+        {
+          "caller": "shell",
+          "callee": "new CommandInterpreter",
+          "lineNumber": 577
+        },
+        {
+          "caller": "shell",
+          "callee": "ci.setPrompt",
+          "lineNumber": 578
+        },
+        {
+          "caller": "shell",
+          "callee": "addCommands",
+          "lineNumber": 579
+        },
+        {
+          "caller": "shell",
+          "callee": "setBatchFile",
+          "lineNumber": 580
+        },
+        {
+          "caller": "shell",
+          "callee": "recognizer.allocate",
+          "lineNumber": 581
+        },
+        {
+          "caller": "shell",
+          "callee": "ci.run",
+          "lineNumber": 582
+        },
+        {
+          "caller": "shell",
+          "callee": "batchManager.stop",
+          "lineNumber": 583
+        },
+        {
+          "caller": "shell",
+          "callee": "recognizer.getState",
+          "lineNumber": 584
+        },
+        {
+          "caller": "shell",
+          "callee": "recognizer.deallocate",
+          "lineNumber": 585
+        },
+        {
+          "caller": "shell",
+          "callee": "logger.severe",
+          "lineNumber": 588
+        },
+        {
+          "caller": "shell",
+          "callee": "io.getMessage",
+          "lineNumber": 588
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 601
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 603
+        },
+        {
+          "caller": "main",
+          "callee": "new FileInputStream",
+          "lineNumber": 611
+        },
+        {
+          "caller": "main",
+          "callee": "new File",
+          "lineNumber": 611
+        },
+        {
+          "caller": "main",
+          "callee": "new ConfigurationManager",
+          "lineNumber": 612
+        },
+        {
+          "caller": "main",
+          "callee": "cm.lookup",
+          "lineNumber": 613
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 615
+        },
+        {
+          "caller": "main",
+          "callee": "argv[2].equals",
+          "lineNumber": 618
+        },
+        {
+          "caller": "main",
+          "callee": "bmr.shell",
+          "lineNumber": 619
+        },
+        {
+          "caller": "main",
+          "callee": "bmr.decode",
+          "lineNumber": 621
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 623
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 623
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 636
+        },
+        {
+          "caller": "main",
+          "callee": "e.printStackTrace",
+          "lineNumber": 637
+        },
+        {
+          "caller": "start",
+          "callee": "recognizer.allocate",
+          "lineNumber": 646
+        },
+        {
+          "caller": "start",
+          "callee": "setBatchFile",
+          "lineNumber": 647
+        },
+        {
+          "caller": "start",
+          "callee": "batchManager.start",
+          "lineNumber": 648
+        },
+        {
+          "caller": "start",
+          "callee": "logger.info",
+          "lineNumber": 649
+        },
+        {
+          "caller": "start",
+          "callee": "batchManager.getFilename",
+          "lineNumber": 650
+        },
+        {
+          "caller": "stop",
+          "callee": "batchManager.stop",
+          "lineNumber": 656
+        },
+        {
+          "caller": "stop",
+          "callee": "recognizer.deallocate",
+          "lineNumber": 657
+        },
+        {
+          "caller": "recognize",
+          "callee": "batchManager.getNextItem",
+          "lineNumber": 665
+        },
+        {
+          "caller": "recognize",
+          "callee": "setInputStream",
+          "lineNumber": 666
+        },
+        {
+          "caller": "recognize",
+          "callee": "batchItem.getFilename",
+          "lineNumber": 666
+        },
+        {
+          "caller": "recognize",
+          "callee": "recognizer.recognize",
+          "lineNumber": 667
+        },
+        {
+          "caller": "recognize",
+          "callee": "batchItem.getTranscript",
+          "lineNumber": 667
+        },
+        {
+          "caller": "recognize",
+          "callee": "logger.info",
+          "lineNumber": 668
+        },
+        {
+          "caller": "recognize",
+          "callee": "batchItem.getFilename",
+          "lineNumber": 668
+        },
+        {
+          "caller": "recognize",
+          "callee": "logger.info",
+          "lineNumber": 669
+        },
+        {
+          "caller": "recognize",
+          "callee": "logger.info",
+          "lineNumber": 672
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 18,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 301,
+      "nonEmptyLines": 259,
+      "functions": [
+        {
+          "name": "LiveModeRecognizer",
+          "startLine": 77,
+          "endLine": 84,
+          "params": [
+            "recognizer",
+            "dataSource",
+            "skip",
+            "showGapInsertions",
+            "hypothesisFile",
+            "alignInterval"
+          ]
+        },
+        {
+          "name": "LiveModeRecognizer",
+          "startLine": 86,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 95,
+          "endLine": 106,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "decode",
+          "startLine": 111,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "showLiveSummary",
+          "startLine": 161,
+          "endLine": 170,
+          "params": []
+        },
+        {
+          "name": "detectGapInsertionErrors",
+          "startLine": 173,
+          "endLine": 181,
+          "params": []
+        },
+        {
+          "name": "alignResults",
+          "startLine": 190,
+          "endLine": 206,
+          "params": [
+            "hypothesisList",
+            "referenceList"
+          ]
+        },
+        {
+          "name": "saveAlignedText",
+          "startLine": 214,
+          "endLine": 224,
+          "params": [
+            "hypothesis",
+            "reference"
+          ]
+        },
+        {
+          "name": "listToString",
+          "startLine": 232,
+          "endLine": 238,
+          "params": [
+            "resultList"
+          ]
+        },
+        {
+          "name": "getAlignTimer",
+          "startLine": 241,
+          "endLine": 243,
+          "params": []
+        },
+        {
+          "name": "close",
+          "startLine": 248,
+          "endLine": 250,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 257,
+          "endLine": 290,
+          "params": [
+            "argv"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LiveModeRecognizer",
+          "startLine": 33,
+          "endLine": 301,
+          "methods": [
+            "LiveModeRecognizer",
+            "LiveModeRecognizer",
+            "newProperties",
+            "decode",
+            "showLiveSummary",
+            "detectGapInsertionErrors",
+            "alignResults",
+            "saveAlignedText",
+            "listToString",
+            "getAlignTimer",
+            "close",
+            "main"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_INPUT_SOURCE",
+            "PROP_SHOW_GAP_INSERTIONS",
+            "PROP_HYPOTHESIS_TRANSCRIPT",
+            "PROP_ALIGN_INTERVAL",
+            "recognizer",
+            "dataSource",
+            "hypothesisFile",
+            "showGapInsertions",
+            "alignInterval",
+            "numUtterances",
+            "hypothesisTranscript",
+            "referenceSource",
+            "aligner"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_INPUT_SOURCE",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_GAP_INSERTIONS",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_HYPOTHESIS_TRANSCRIPT",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ALIGN_INTERVAL",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "LiveModeRecognizer",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "LiveModeRecognizer",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "decode",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 248,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 257,
+          "isDefault": false
+        },
+        {
+          "name": "LiveModeRecognizer",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 97
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 98
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 99
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 101
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 103
+        },
+        {
+          "caller": "decode",
+          "callee": "new LinkedList<>",
+          "lineNumber": 112
+        },
+        {
+          "caller": "decode",
+          "callee": "new FileWriter",
+          "lineNumber": 115
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.allocate",
+          "lineNumber": 116
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.recognize",
+          "lineNumber": 117
+        },
+        {
+          "caller": "decode",
+          "callee": "result.getBestResultNoFiller",
+          "lineNumber": 119
+        },
+        {
+          "caller": "decode",
+          "callee": "System.out.println",
+          "lineNumber": 121
+        },
+        {
+          "caller": "decode",
+          "callee": "System.out.println",
+          "lineNumber": 122
+        },
+        {
+          "caller": "decode",
+          "callee": "resultList.add",
+          "lineNumber": 123
+        },
+        {
+          "caller": "decode",
+          "callee": "result.getTimedBestResult",
+          "lineNumber": 125
+        },
+        {
+          "caller": "decode",
+          "callee": "hypothesisTranscript.write",
+          "lineNumber": 126
+        },
+        {
+          "caller": "decode",
+          "callee": "wr.toString",
+          "lineNumber": 126
+        },
+        {
+          "caller": "decode",
+          "callee": "hypothesisTranscript.write",
+          "lineNumber": 127
+        },
+        {
+          "caller": "decode",
+          "callee": "hypothesisTranscript.write",
+          "lineNumber": 129
+        },
+        {
+          "caller": "decode",
+          "callee": "hypothesisTranscript.flush",
+          "lineNumber": 130
+        },
+        {
+          "caller": "decode",
+          "callee": "referenceSource.getReferences",
+          "lineNumber": 134
+        },
+        {
+          "caller": "decode",
+          "callee": "references.subList",
+          "lineNumber": 135
+        },
+        {
+          "caller": "decode",
+          "callee": "references.size",
+          "lineNumber": 135
+        },
+        {
+          "caller": "decode",
+          "callee": "alignResults",
+          "lineNumber": 137
+        },
+        {
+          "caller": "decode",
+          "callee": "new LinkedList<>",
+          "lineNumber": 138
+        },
+        {
+          "caller": "decode",
+          "callee": "references.size",
+          "lineNumber": 139
+        },
+        {
+          "caller": "decode",
+          "callee": "hypothesisTranscript.close",
+          "lineNumber": 143
+        },
+        {
+          "caller": "decode",
+          "callee": "referenceSource.getReferences",
+          "lineNumber": 146
+        },
+        {
+          "caller": "decode",
+          "callee": "references.subList",
+          "lineNumber": 147
+        },
+        {
+          "caller": "decode",
+          "callee": "references.size",
+          "lineNumber": 147
+        },
+        {
+          "caller": "decode",
+          "callee": "resultList.isEmpty",
+          "lineNumber": 148
+        },
+        {
+          "caller": "decode",
+          "callee": "section.isEmpty",
+          "lineNumber": 148
+        },
+        {
+          "caller": "decode",
+          "callee": "alignResults",
+          "lineNumber": 149
+        },
+        {
+          "caller": "decode",
+          "callee": "System.out.println",
+          "lineNumber": 151
+        },
+        {
+          "caller": "decode",
+          "callee": "aligner.printTotalSummary",
+          "lineNumber": 152
+        },
+        {
+          "caller": "decode",
+          "callee": "recognizer.deallocate",
+          "lineNumber": 154
+        },
+        {
+          "caller": "decode",
+          "callee": "showLiveSummary",
+          "lineNumber": 156
+        },
+        {
+          "caller": "decode",
+          "callee": "System.out.println",
+          "lineNumber": 157
+        },
+        {
+          "caller": "showLiveSummary",
+          "callee": "referenceSource.getReferences().size",
+          "lineNumber": 162
+        },
+        {
+          "caller": "showLiveSummary",
+          "callee": "referenceSource.getReferences",
+          "lineNumber": 162
+        },
+        {
+          "caller": "showLiveSummary",
+          "callee": "detectGapInsertionErrors",
+          "lineNumber": 163
+        },
+        {
+          "caller": "showLiveSummary",
+          "callee": "System.out.println",
+          "lineNumber": 165
+        },
+        {
+          "caller": "showLiveSummary",
+          "callee": "System.out.println",
+          "lineNumber": 168
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 174
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "gapTimer.start",
+          "lineNumber": 175
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "new GapInsertionDetector",
+          "lineNumber": 176
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "dataSource.getTranscriptFile",
+          "lineNumber": 176
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "gid.detect",
+          "lineNumber": 178
+        },
+        {
+          "caller": "detectGapInsertionErrors",
+          "callee": "gapTimer.stop",
+          "lineNumber": 179
+        },
+        {
+          "caller": "alignResults",
+          "callee": "System.out.println",
+          "lineNumber": 191
+        },
+        {
+          "caller": "alignResults",
+          "callee": "System.out.println",
+          "lineNumber": 192
+        },
+        {
+          "caller": "alignResults",
+          "callee": "System.out.println",
+          "lineNumber": 193
+        },
+        {
+          "caller": "alignResults",
+          "callee": "hypothesisList.size",
+          "lineNumber": 193
+        },
+        {
+          "caller": "alignResults",
+          "callee": "referenceList.size",
+          "lineNumber": 194
+        },
+        {
+          "caller": "alignResults",
+          "callee": "listToString",
+          "lineNumber": 196
+        },
+        {
+          "caller": "alignResults",
+          "callee": "listToString",
+          "lineNumber": 197
+        },
+        {
+          "caller": "alignResults",
+          "callee": "saveAlignedText",
+          "lineNumber": 198
+        },
+        {
+          "caller": "alignResults",
+          "callee": "getAlignTimer().start",
+          "lineNumber": 200
+        },
+        {
+          "caller": "alignResults",
+          "callee": "getAlignTimer",
+          "lineNumber": 200
+        },
+        {
+          "caller": "alignResults",
+          "callee": "aligner.align",
+          "lineNumber": 201
+        },
+        {
+          "caller": "alignResults",
+          "callee": "getAlignTimer().stop",
+          "lineNumber": 202
+        },
+        {
+          "caller": "alignResults",
+          "callee": "getAlignTimer",
+          "lineNumber": 202
+        },
+        {
+          "caller": "alignResults",
+          "callee": "System.out.println",
+          "lineNumber": 204
+        },
+        {
+          "caller": "alignResults",
+          "callee": "System.out.println",
+          "lineNumber": 205
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "new FileWriter",
+          "lineNumber": 216
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "writer.write",
+          "lineNumber": 217
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "writer.write",
+          "lineNumber": 218
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "writer.write",
+          "lineNumber": 219
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "writer.close",
+          "lineNumber": 220
+        },
+        {
+          "caller": "saveAlignedText",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 222
+        },
+        {
+          "caller": "listToString",
+          "callee": "new StringBuilder",
+          "lineNumber": 233
+        },
+        {
+          "caller": "listToString",
+          "callee": "sb.append(result).append",
+          "lineNumber": 235
+        },
+        {
+          "caller": "listToString",
+          "callee": "sb.append",
+          "lineNumber": 235
+        },
+        {
+          "caller": "listToString",
+          "callee": "sb.toString",
+          "lineNumber": 237
+        },
+        {
+          "caller": "getAlignTimer",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 242
+        },
+        {
+          "caller": "close",
+          "callee": "hypothesisTranscript.close",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 260
+        },
+        {
+          "caller": "main",
+          "callee": "System.exit",
+          "lineNumber": 261
+        },
+        {
+          "caller": "main",
+          "callee": "new FileInputStream",
+          "lineNumber": 268
+        },
+        {
+          "caller": "main",
+          "callee": "new File",
+          "lineNumber": 268
+        },
+        {
+          "caller": "main",
+          "callee": "new ConfigurationManager",
+          "lineNumber": 269
+        },
+        {
+          "caller": "main",
+          "callee": "cm.lookup",
+          "lineNumber": 270
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 272
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 275
+        },
+        {
+          "caller": "main",
+          "callee": "e.printStackTrace",
+          "lineNumber": 276
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 281
+        },
+        {
+          "caller": "main",
+          "callee": "lmr.decode",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 288
+        },
+        {
+          "caller": "main",
+          "callee": "ioe.getMessage",
+          "lineNumber": 288
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 12,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 37,
+      "classes": [
+        {
+          "name": "ControlFile",
+          "startLine": 21,
+          "endLine": 52,
+          "methods": [
+            "startUtteranceIterator",
+            "hasMoreUtterances",
+            "nextUtterance"
+          ],
+          "properties": [
+            "PROP_AUDIO_FILE",
+            "PROP_TRANSCRIPT_FILE",
+            "PROP_WHICH_BATCH",
+            "PROP_TOTAL_BATCHES"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ControlFile",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Learner.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 46,
+      "classes": [
+        {
+          "name": "Learner",
+          "startLine": 22,
+          "endLine": 62,
+          "methods": [
+            "start",
+            "stop",
+            "setUtterance",
+            "initializeComputation",
+            "setGraph",
+            "getScore"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Learner",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 75,
+      "functions": [
+        {
+          "name": "getLines",
+          "startLine": 32,
+          "endLine": 34,
+          "params": [
+            "batchFile"
+          ]
+        },
+        {
+          "name": "getLines",
+          "startLine": 45,
+          "endLine": 62,
+          "params": [
+            "batchFile",
+            "skip"
+          ]
+        },
+        {
+          "name": "getFilename",
+          "startLine": 71,
+          "endLine": 74,
+          "params": [
+            "batchFileLine"
+          ]
+        },
+        {
+          "name": "getReference",
+          "startLine": 84,
+          "endLine": 87,
+          "params": [
+            "batchFileLine"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchFile",
+          "startLine": 23,
+          "endLine": 88,
+          "methods": [
+            "getLines",
+            "getLines",
+            "getFilename",
+            "getReference"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getLines",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "getLines",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "getFilename",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "getReference",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "BatchFile",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getLines",
+          "callee": "getLines",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getLines",
+          "callee": "new ArrayList<String>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getLines",
+          "callee": "new BufferedReader",
+          "lineNumber": 48
+        },
+        {
+          "caller": "getLines",
+          "callee": "new FileReader",
+          "lineNumber": 48
+        },
+        {
+          "caller": "getLines",
+          "callee": "reader.readLine",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getLines",
+          "callee": "line.isEmpty",
+          "lineNumber": 53
+        },
+        {
+          "caller": "getLines",
+          "callee": "list.add",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getLines",
+          "callee": "reader.close",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getFilename",
+          "callee": "batchFileLine.indexOf",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getFilename",
+          "callee": "batchFileLine.substring(0, firstSpace).trim",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getFilename",
+          "callee": "batchFileLine.substring",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getReference",
+          "callee": "batchFileLine.indexOf",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getReference",
+          "callee": "batchFileLine.substring(firstSpace + 1).trim",
+          "lineNumber": 86
+        },
+        {
+          "caller": "getReference",
+          "callee": "batchFileLine.substring",
+          "lineNumber": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 980,
+      "nonEmptyLines": 848,
+      "functions": [
+        {
+          "name": "NISTAlign",
+          "startLine": 117,
+          "endLine": 121,
+          "params": [
+            "showResults",
+            "showAlignedResults"
+          ]
+        },
+        {
+          "name": "setShowResults",
+          "startLine": 129,
+          "endLine": 131,
+          "params": [
+            "showResults"
+          ]
+        },
+        {
+          "name": "setShowAlignedResults",
+          "startLine": 139,
+          "endLine": 141,
+          "params": [
+            "showAlignedResults"
+          ]
+        },
+        {
+          "name": "resetTotals",
+          "startLine": 145,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "align",
+          "startLine": 169,
+          "endLine": 245,
+          "params": [
+            "reference",
+            "hypothesis"
+          ]
+        },
+        {
+          "name": "getReference",
+          "startLine": 254,
+          "endLine": 256,
+          "params": []
+        },
+        {
+          "name": "getHypothesis",
+          "startLine": 265,
+          "endLine": 267,
+          "params": []
+        },
+        {
+          "name": "getAlignedReference",
+          "startLine": 275,
+          "endLine": 277,
+          "params": []
+        },
+        {
+          "name": "getAlignedHypothesis",
+          "startLine": 285,
+          "endLine": 287,
+          "params": []
+        },
+        {
+          "name": "getTotalWordErrors",
+          "startLine": 295,
+          "endLine": 297,
+          "params": []
+        },
+        {
+          "name": "getTotalWordAccuracy",
+          "startLine": 305,
+          "endLine": 311,
+          "params": []
+        },
+        {
+          "name": "getTotalWordErrorRate",
+          "startLine": 319,
+          "endLine": 326,
+          "params": []
+        },
+        {
+          "name": "getTotalSentenceAccuracy",
+          "startLine": 334,
+          "endLine": 341,
+          "params": []
+        },
+        {
+          "name": "getTotalWords",
+          "startLine": 349,
+          "endLine": 351,
+          "params": []
+        },
+        {
+          "name": "getTotalSubstitutions",
+          "startLine": 359,
+          "endLine": 361,
+          "params": []
+        },
+        {
+          "name": "getTotalInsertions",
+          "startLine": 369,
+          "endLine": 371,
+          "params": []
+        },
+        {
+          "name": "getTotalDeletions",
+          "startLine": 379,
+          "endLine": 381,
+          "params": []
+        },
+        {
+          "name": "getTotalSentences",
+          "startLine": 389,
+          "endLine": 391,
+          "params": []
+        },
+        {
+          "name": "getTotalSentencesWithErrors",
+          "startLine": 399,
+          "endLine": 401,
+          "params": []
+        },
+        {
+          "name": "printSentenceSummary",
+          "startLine": 410,
+          "endLine": 420,
+          "params": []
+        },
+        {
+          "name": "printTotalSummary",
+          "startLine": 429,
+          "endLine": 450,
+          "params": []
+        },
+        {
+          "name": "printNISTSentenceSummary",
+          "startLine": 454,
+          "endLine": 499,
+          "params": []
+        },
+        {
+          "name": "printNISTTotalSummary",
+          "startLine": 503,
+          "endLine": 587,
+          "params": []
+        },
+        {
+          "name": "createBacktraceTable",
+          "startLine": 600,
+          "endLine": 689,
+          "params": [
+            "referenceItems",
+            "hypothesisItems",
+            "comparator"
+          ]
+        },
+        {
+          "name": "backtrace",
+          "startLine": 699,
+          "endLine": 726,
+          "params": [
+            "backtraceTable"
+          ]
+        },
+        {
+          "name": "alignWords",
+          "startLine": 736,
+          "endLine": 808,
+          "params": [
+            "backtrace",
+            "renderer"
+          ]
+        },
+        {
+          "name": "updateTotals",
+          "startLine": 812,
+          "endLine": 834,
+          "params": []
+        },
+        {
+          "name": "toPercentage",
+          "startLine": 845,
+          "endLine": 851,
+          "params": [
+            "pattern",
+            "numerator",
+            "denominator"
+          ]
+        },
+        {
+          "name": "toPercentage",
+          "startLine": 861,
+          "endLine": 864,
+          "params": [
+            "pattern",
+            "value"
+          ]
+        },
+        {
+          "name": "padLeft",
+          "startLine": 874,
+          "endLine": 876,
+          "params": [
+            "width",
+            "i"
+          ]
+        },
+        {
+          "name": "padLeft",
+          "startLine": 886,
+          "endLine": 893,
+          "params": [
+            "width",
+            "string"
+          ]
+        },
+        {
+          "name": "toList",
+          "startLine": 902,
+          "endLine": 910,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 919,
+          "endLine": 928,
+          "params": [
+            "list"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 935,
+          "endLine": 969,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NISTAlign",
+          "startLine": 26,
+          "endLine": 980,
+          "methods": [
+            "NISTAlign",
+            "setShowResults",
+            "setShowAlignedResults",
+            "resetTotals",
+            "align",
+            "getReference",
+            "getHypothesis",
+            "getAlignedReference",
+            "getAlignedHypothesis",
+            "getTotalWordErrors",
+            "getTotalWordAccuracy",
+            "getTotalWordErrorRate",
+            "getTotalSentenceAccuracy",
+            "getTotalWords",
+            "getTotalSubstitutions",
+            "getTotalInsertions",
+            "getTotalDeletions",
+            "getTotalSentences",
+            "getTotalSentencesWithErrors",
+            "printSentenceSummary",
+            "printTotalSummary",
+            "printNISTSentenceSummary",
+            "printNISTTotalSummary",
+            "createBacktraceTable",
+            "backtrace",
+            "alignWords",
+            "updateTotals",
+            "toPercentage",
+            "toPercentage",
+            "padLeft",
+            "padLeft",
+            "toList",
+            "toString",
+            "main"
+          ],
+          "properties": [
+            "OK",
+            "SUBSTITUTION",
+            "INSERTION",
+            "DELETION",
+            "MAX_PENALTY",
+            "SUBSTITUTION_PENALTY",
+            "INSERTION_PENALTY",
+            "DELETION_PENALTY",
+            "STARS",
+            "SPACES",
+            "HRULE",
+            "totalSentences",
+            "totalSentencesWithErrors",
+            "totalSentencesWithSubtitutions",
+            "totalSentencesWithInsertions",
+            "totalSentencesWithDeletions",
+            "totalReferenceWords",
+            "totalHypothesisWords",
+            "totalAlignedWords",
+            "totalWordsCorrect",
+            "totalSubstitutions",
+            "totalInsertions",
+            "totalDeletions",
+            "substitutions",
+            "insertions",
+            "deletions",
+            "correct",
+            "rawReference",
+            "referenceAnnotation",
+            "referenceItems",
+            "alignedReferenceWords",
+            "rawHypothesis",
+            "hypothesisItems",
+            "alignedHypothesisWords",
+            "percentageFormat",
+            "showResults",
+            "showAlignedResults"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NISTAlign",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "setShowResults",
+          "line": 129,
+          "isDefault": false
+        },
+        {
+          "name": "setShowAlignedResults",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "resetTotals",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "align",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "getReference",
+          "line": 254,
+          "isDefault": false
+        },
+        {
+          "name": "getHypothesis",
+          "line": 265,
+          "isDefault": false
+        },
+        {
+          "name": "getAlignedReference",
+          "line": 275,
+          "isDefault": false
+        },
+        {
+          "name": "getAlignedHypothesis",
+          "line": 285,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalWordErrors",
+          "line": 295,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalWordAccuracy",
+          "line": 305,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalWordErrorRate",
+          "line": 319,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalSentenceAccuracy",
+          "line": 334,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalWords",
+          "line": 349,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalSubstitutions",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalInsertions",
+          "line": 369,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalDeletions",
+          "line": 379,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalSentences",
+          "line": 389,
+          "isDefault": false
+        },
+        {
+          "name": "getTotalSentencesWithErrors",
+          "line": 399,
+          "isDefault": false
+        },
+        {
+          "name": "printSentenceSummary",
+          "line": 410,
+          "isDefault": false
+        },
+        {
+          "name": "printTotalSummary",
+          "line": 429,
+          "isDefault": false
+        },
+        {
+          "name": "printNISTSentenceSummary",
+          "line": 454,
+          "isDefault": false
+        },
+        {
+          "name": "printNISTTotalSummary",
+          "line": 503,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 935,
+          "isDefault": false
+        },
+        {
+          "name": "NISTAlign",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NISTAlign",
+          "callee": "resetTotals",
+          "lineNumber": 120
+        },
+        {
+          "caller": "align",
+          "callee": "rawReference.indexOf",
+          "lineNumber": 180
+        },
+        {
+          "caller": "align",
+          "callee": "rawReference.substring",
+          "lineNumber": 182
+        },
+        {
+          "caller": "align",
+          "callee": "toList",
+          "lineNumber": 183
+        },
+        {
+          "caller": "align",
+          "callee": "rawReference.substring",
+          "lineNumber": 183
+        },
+        {
+          "caller": "align",
+          "callee": "toList",
+          "lineNumber": 186
+        },
+        {
+          "caller": "align",
+          "callee": "rawHypothesis.indexOf",
+          "lineNumber": 194
+        },
+        {
+          "caller": "align",
+          "callee": "toList",
+          "lineNumber": 196
+        },
+        {
+          "caller": "align",
+          "callee": "rawHypothesis.substring",
+          "lineNumber": 197
+        },
+        {
+          "caller": "align",
+          "callee": "toList",
+          "lineNumber": 199
+        },
+        {
+          "caller": "align",
+          "callee": "alignWords",
+          "lineNumber": 212
+        },
+        {
+          "caller": "align",
+          "callee": "backtrace",
+          "lineNumber": 212
+        },
+        {
+          "caller": "align",
+          "callee": "createBacktraceTable",
+          "lineNumber": 212
+        },
+        {
+          "caller": "align",
+          "callee": "new Comparator",
+          "lineNumber": 213
+        },
+        {
+          "caller": "isSimilar",
+          "callee": "((String)ref).equals",
+          "lineNumber": 217
+        },
+        {
+          "caller": "align",
+          "callee": "new StringRenderer",
+          "lineNumber": 221
+        },
+        {
+          "caller": "align",
+          "callee": "alignedReferenceWords.size",
+          "lineNumber": 236
+        },
+        {
+          "caller": "align",
+          "callee": "updateTotals",
+          "lineNumber": 242
+        },
+        {
+          "caller": "getReference",
+          "callee": "toString",
+          "lineNumber": 255
+        },
+        {
+          "caller": "getHypothesis",
+          "callee": "toString",
+          "lineNumber": 266
+        },
+        {
+          "caller": "getAlignedReference",
+          "callee": "toString",
+          "lineNumber": 276
+        },
+        {
+          "caller": "getAlignedHypothesis",
+          "callee": "toString",
+          "lineNumber": 286
+        },
+        {
+          "caller": "getTotalWordErrorRate",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 323
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 412
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 412
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 413
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 413
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 417
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 417
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 418
+        },
+        {
+          "caller": "printSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 418
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "System.out.print",
+          "lineNumber": 431
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 432
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "getTotalWordAccuracy",
+          "lineNumber": 433
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 434
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 435
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 439
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 442
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "getTotalWordErrorRate",
+          "lineNumber": 443
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 444
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 447
+        },
+        {
+          "caller": "printTotalSummary",
+          "callee": "getTotalSentenceAccuracy",
+          "lineNumber": 448
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 457
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.print",
+          "lineNumber": 459
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 459
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.print",
+          "lineNumber": 461
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 463
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.print",
+          "lineNumber": 465
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "toString",
+          "lineNumber": 465
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.print",
+          "lineNumber": 467
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 469
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 471
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 474
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 477
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 480
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "toPercentage",
+          "lineNumber": 481
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "referenceItems.size",
+          "lineNumber": 483
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "padLeft",
+          "lineNumber": 484
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "padLeft",
+          "lineNumber": 486
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 488
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "toPercentage",
+          "lineNumber": 489
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "referenceItems.size",
+          "lineNumber": 491
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "padLeft",
+          "lineNumber": 492
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "padLeft",
+          "lineNumber": 494
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 497
+        },
+        {
+          "caller": "printNISTSentenceSummary",
+          "callee": "System.out.println",
+          "lineNumber": 498
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 506
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 507
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 508
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 509
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 510
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 512
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 514
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 515
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 516
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 518
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 519
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 520
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 522
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 523
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 524
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 526
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 527
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 528
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 530
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 531
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 533
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 534
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 535
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 537
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 538
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 540
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 541
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 542
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 544
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 545
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 546
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 548
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 549
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 550
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 552
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 553
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 554
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 556
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 556
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 557
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 557
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 559
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 561
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 562
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 563
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 564
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 565
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 566
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 568
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 569
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 571
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 573
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 575
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "toPercentage",
+          "lineNumber": 577
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 578
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 581
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "getTotalWordErrors",
+          "lineNumber": 581
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "padLeft",
+          "lineNumber": 583
+        },
+        {
+          "caller": "printNISTTotalSummary",
+          "callee": "System.out.println",
+          "lineNumber": 586
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "referenceItems.size",
+          "lineNumber": 609
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 609
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "referenceItems.size",
+          "lineNumber": 612
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 612
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "referenceItems.size",
+          "lineNumber": 626
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 635
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "referenceItems.size",
+          "lineNumber": 644
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 645
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "comparator.isSimilar",
+          "lineNumber": 660
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "referenceItems.get",
+          "lineNumber": 660
+        },
+        {
+          "caller": "createBacktraceTable",
+          "callee": "hypothesisItems.get",
+          "lineNumber": 660
+        },
+        {
+          "caller": "backtrace",
+          "callee": "new LinkedList<Integer>",
+          "lineNumber": 700
+        },
+        {
+          "caller": "backtrace",
+          "callee": "referenceItems.size",
+          "lineNumber": 701
+        },
+        {
+          "caller": "backtrace",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 702
+        },
+        {
+          "caller": "backtrace",
+          "callee": "list.add",
+          "lineNumber": 704
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceItems.listIterator",
+          "lineNumber": 737
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisItems.listIterator",
+          "lineNumber": 738
+        },
+        {
+          "caller": "alignWords",
+          "callee": "new LinkedList<String>",
+          "lineNumber": 744
+        },
+        {
+          "caller": "alignWords",
+          "callee": "new LinkedList<String>",
+          "lineNumber": 745
+        },
+        {
+          "caller": "alignWords",
+          "callee": "backtrace.size",
+          "lineNumber": 748
+        },
+        {
+          "caller": "alignWords",
+          "callee": "backtrace.get",
+          "lineNumber": 749
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWordsIterator.next",
+          "lineNumber": 752
+        },
+        {
+          "caller": "alignWords",
+          "callee": "renderer.getRef",
+          "lineNumber": 753
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWordsIterator.next",
+          "lineNumber": 758
+        },
+        {
+          "caller": "alignWords",
+          "callee": "renderer.getHyp",
+          "lineNumber": 759
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.toUpperCase",
+          "lineNumber": 765
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.toUpperCase",
+          "lineNumber": 766
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.toUpperCase",
+          "lineNumber": 770
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.toUpperCase",
+          "lineNumber": 774
+        },
+        {
+          "caller": "alignWords",
+          "callee": "STARS.substring",
+          "lineNumber": 784
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.length",
+          "lineNumber": 784
+        },
+        {
+          "caller": "alignWords",
+          "callee": "STARS.substring",
+          "lineNumber": 787
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.length",
+          "lineNumber": 787
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.length",
+          "lineNumber": 793
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.length",
+          "lineNumber": 793
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.concat",
+          "lineNumber": 794
+        },
+        {
+          "caller": "alignWords",
+          "callee": "SPACES.substring",
+          "lineNumber": 795
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.length",
+          "lineNumber": 796
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.length",
+          "lineNumber": 797
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.length",
+          "lineNumber": 798
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.length",
+          "lineNumber": 798
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.concat",
+          "lineNumber": 799
+        },
+        {
+          "caller": "alignWords",
+          "callee": "SPACES.substring",
+          "lineNumber": 800
+        },
+        {
+          "caller": "alignWords",
+          "callee": "hypothesisWord.length",
+          "lineNumber": 801
+        },
+        {
+          "caller": "alignWords",
+          "callee": "referenceWord.length",
+          "lineNumber": 802
+        },
+        {
+          "caller": "alignWords",
+          "callee": "alignedReferenceWords.add",
+          "lineNumber": 805
+        },
+        {
+          "caller": "alignWords",
+          "callee": "alignedHypothesisWords.add",
+          "lineNumber": 806
+        },
+        {
+          "caller": "updateTotals",
+          "callee": "referenceItems.size",
+          "lineNumber": 826
+        },
+        {
+          "caller": "updateTotals",
+          "callee": "hypothesisItems.size",
+          "lineNumber": 827
+        },
+        {
+          "caller": "updateTotals",
+          "callee": "alignedReferenceWords.size",
+          "lineNumber": 828
+        },
+        {
+          "caller": "toPercentage",
+          "callee": "percentageFormat.applyPattern",
+          "lineNumber": 846
+        },
+        {
+          "caller": "toPercentage",
+          "callee": "padLeft",
+          "lineNumber": 847
+        },
+        {
+          "caller": "toPercentage",
+          "callee": "percentageFormat.format",
+          "lineNumber": 849
+        },
+        {
+          "caller": "toPercentage",
+          "callee": "percentageFormat.applyPattern",
+          "lineNumber": 862
+        },
+        {
+          "caller": "toPercentage",
+          "callee": "percentageFormat.format",
+          "lineNumber": 863
+        },
+        {
+          "caller": "padLeft",
+          "callee": "padLeft",
+          "lineNumber": 875
+        },
+        {
+          "caller": "padLeft",
+          "callee": "Integer.toString",
+          "lineNumber": 875
+        },
+        {
+          "caller": "padLeft",
+          "callee": "string.length",
+          "lineNumber": 887
+        },
+        {
+          "caller": "padLeft",
+          "callee": "SPACES.substring(0, width - len).concat",
+          "lineNumber": 889
+        },
+        {
+          "caller": "padLeft",
+          "callee": "SPACES.substring",
+          "lineNumber": 889
+        },
+        {
+          "caller": "toList",
+          "callee": "new LinkedList<Object>",
+          "lineNumber": 903
+        },
+        {
+          "caller": "toList",
+          "callee": "new StringTokenizer",
+          "lineNumber": 904
+        },
+        {
+          "caller": "toList",
+          "callee": "s.trim",
+          "lineNumber": 904
+        },
+        {
+          "caller": "toList",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 905
+        },
+        {
+          "caller": "toList",
+          "callee": "st.nextToken",
+          "lineNumber": 906
+        },
+        {
+          "caller": "toList",
+          "callee": "list.add",
+          "lineNumber": 907
+        },
+        {
+          "caller": "toString",
+          "callee": "list.isEmpty",
+          "lineNumber": 920
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 922
+        },
+        {
+          "caller": "toString",
+          "callee": "list.listIterator",
+          "lineNumber": 923
+        },
+        {
+          "caller": "toString",
+          "callee": "iterator.hasNext",
+          "lineNumber": 924
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(iterator.next()).append",
+          "lineNumber": 925
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 925
+        },
+        {
+          "caller": "toString",
+          "callee": "iterator.next",
+          "lineNumber": 925
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.setLength",
+          "lineNumber": 926
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.length",
+          "lineNumber": 926
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.toString",
+          "lineNumber": 927
+        },
+        {
+          "caller": "main",
+          "callee": "new NISTAlign",
+          "lineNumber": 936
+        },
+        {
+          "caller": "main",
+          "callee": "new BufferedReader",
+          "lineNumber": 944
+        },
+        {
+          "caller": "main",
+          "callee": "new InputStreamReader",
+          "lineNumber": 945
+        },
+        {
+          "caller": "main",
+          "callee": "new FileInputStream",
+          "lineNumber": 945
+        },
+        {
+          "caller": "main",
+          "callee": "new BufferedReader",
+          "lineNumber": 946
+        },
+        {
+          "caller": "main",
+          "callee": "new InputStreamReader",
+          "lineNumber": 947
+        },
+        {
+          "caller": "main",
+          "callee": "new FileInputStream",
+          "lineNumber": 947
+        },
+        {
+          "caller": "main",
+          "callee": "referenceFile.readLine",
+          "lineNumber": 950
+        },
+        {
+          "caller": "main",
+          "callee": "hypothesisFile.readLine",
+          "lineNumber": 951
+        },
+        {
+          "caller": "main",
+          "callee": "align.align",
+          "lineNumber": 955
+        },
+        {
+          "caller": "main",
+          "callee": "align.printNISTSentenceSummary",
+          "lineNumber": 956
+        },
+        {
+          "caller": "main",
+          "callee": "align.printNISTTotalSummary",
+          "lineNumber": 961
+        },
+        {
+          "caller": "main",
+          "callee": "System.err.println",
+          "lineNumber": 963
+        },
+        {
+          "caller": "main",
+          "callee": "e.printStackTrace",
+          "lineNumber": 964
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 965
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 966
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 967
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 25,
+        "functionCount": 34,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 18,
+      "classes": [
+        {
+          "name": "ReferenceSource",
+          "startLine": 17,
+          "endLine": 21,
+          "methods": [
+            "getReferences"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ReferenceSource",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 200,
+      "nonEmptyLines": 158,
+      "functions": [
+        {
+          "name": "getStatisticsVariable",
+          "startLine": 41,
+          "endLine": 49,
+          "params": [
+            "statName"
+          ]
+        },
+        {
+          "name": "getStatisticsVariable",
+          "startLine": 60,
+          "endLine": 63,
+          "params": [
+            "instanceName",
+            "statName"
+          ]
+        },
+        {
+          "name": "dumpAll",
+          "startLine": 67,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "resetAll",
+          "startLine": 76,
+          "endLine": 80,
+          "params": []
+        },
+        {
+          "name": "StatisticsVariable",
+          "startLine": 88,
+          "endLine": 91,
+          "params": [
+            "statName"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 99,
+          "endLine": 101,
+          "params": []
+        },
+        {
+          "name": "getValue",
+          "startLine": 109,
+          "endLine": 111,
+          "params": []
+        },
+        {
+          "name": "setValue",
+          "startLine": 119,
+          "endLine": 121,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "reset",
+          "startLine": 125,
+          "endLine": 127,
+          "params": []
+        },
+        {
+          "name": "dump",
+          "startLine": 131,
+          "endLine": 135,
+          "params": []
+        },
+        {
+          "name": "isEnabled",
+          "startLine": 143,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "setEnabled",
+          "startLine": 153,
+          "endLine": 155,
+          "params": [
+            "enabled"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 158,
+          "endLine": 199,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "StatisticsVariable",
+          "startLine": 23,
+          "endLine": 200,
+          "methods": [
+            "getStatisticsVariable",
+            "getStatisticsVariable",
+            "dumpAll",
+            "resetAll",
+            "StatisticsVariable",
+            "getName",
+            "getValue",
+            "setValue",
+            "reset",
+            "dump",
+            "isEnabled",
+            "setEnabled",
+            "main"
+          ],
+          "properties": [
+            "pool",
+            "value",
+            "name",
+            "enabled"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "value",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "getStatisticsVariable",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getStatisticsVariable",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "dumpAll",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "resetAll",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "getValue",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "setValue",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "reset",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "dump",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "isEnabled",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "setEnabled",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 158,
+          "isDefault": false
+        },
+        {
+          "name": "StatisticsVariable",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getStatisticsVariable",
+          "callee": "pool.get",
+          "lineNumber": 43
+        },
+        {
+          "caller": "getStatisticsVariable",
+          "callee": "new StatisticsVariable",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getStatisticsVariable",
+          "callee": "pool.put",
+          "lineNumber": 46
+        },
+        {
+          "caller": "getStatisticsVariable",
+          "callee": "getStatisticsVariable",
+          "lineNumber": 62
+        },
+        {
+          "caller": "dumpAll",
+          "callee": "System.out.println",
+          "lineNumber": 68
+        },
+        {
+          "caller": "dumpAll",
+          "callee": "pool.values",
+          "lineNumber": 69
+        },
+        {
+          "caller": "dumpAll",
+          "callee": "stats.dump",
+          "lineNumber": 70
+        },
+        {
+          "caller": "resetAll",
+          "callee": "pool.values",
+          "lineNumber": 77
+        },
+        {
+          "caller": "resetAll",
+          "callee": "stats.reset",
+          "lineNumber": 78
+        },
+        {
+          "caller": "reset",
+          "callee": "setValue",
+          "lineNumber": 126
+        },
+        {
+          "caller": "dump",
+          "callee": "isEnabled",
+          "lineNumber": 132
+        },
+        {
+          "caller": "dump",
+          "callee": "System.out.println",
+          "lineNumber": 133
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 162
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 167
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "foot.setValue",
+          "lineNumber": 171
+        },
+        {
+          "caller": "main",
+          "callee": "leg.setValue",
+          "lineNumber": 172
+        },
+        {
+          "caller": "main",
+          "callee": "finger.setValue",
+          "lineNumber": 173
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.dumpAll",
+          "lineNumber": 175
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.dumpAll",
+          "lineNumber": 176
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.dumpAll",
+          "lineNumber": 183
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 187
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 189
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.dumpAll",
+          "lineNumber": 196
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.resetAll",
+          "lineNumber": 197
+        },
+        {
+          "caller": "main",
+          "callee": "StatisticsVariable.dumpAll",
+          "lineNumber": 198
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 14,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 70,
+      "classes": [
+        {
+          "name": "Configurable",
+          "startLine": 63,
+          "endLine": 73,
+          "methods": [
+            "newProperties"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Configurable",
+          "line": 63,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    }
+  ]
+}

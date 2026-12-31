@@ -1,0 +1,2547 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/ItemContents.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "ItemContents",
+          "startLine": 24,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "addItemRelation",
+          "startLine": 38,
+          "endLine": 42,
+          "params": [
+            "relationName",
+            "item"
+          ]
+        },
+        {
+          "name": "removeItemRelation",
+          "startLine": 49,
+          "endLine": 51,
+          "params": [
+            "relationName"
+          ]
+        },
+        {
+          "name": "getItemRelation",
+          "startLine": 62,
+          "endLine": 64,
+          "params": [
+            "relationName"
+          ]
+        },
+        {
+          "name": "getFeatures",
+          "startLine": 71,
+          "endLine": 73,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ItemContents",
+          "startLine": 17,
+          "endLine": 74,
+          "methods": [
+            "ItemContents",
+            "addItemRelation",
+            "removeItemRelation",
+            "getItemRelation",
+            "getFeatures"
+          ],
+          "properties": [
+            "features",
+            "relations"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ItemContents",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "addItemRelation",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "removeItemRelation",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "getItemRelation",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "getFeatures",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "ItemContents",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ItemContents",
+          "callee": "new FeatureSet",
+          "lineNumber": 25
+        },
+        {
+          "caller": "ItemContents",
+          "callee": "new FeatureSet",
+          "lineNumber": 26
+        },
+        {
+          "caller": "addItemRelation",
+          "callee": "relations.setObject",
+          "lineNumber": 41
+        },
+        {
+          "caller": "removeItemRelation",
+          "callee": "relations.remove",
+          "lineNumber": 50
+        },
+        {
+          "caller": "getItemRelation",
+          "callee": "relations.getObject",
+          "lineNumber": 63
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PathExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 264,
+      "nonEmptyLines": 230,
+      "functions": [
+        {
+          "name": "PathExtractor",
+          "startLine": 70,
+          "endLine": 95,
+          "params": [
+            "pathAndFeature",
+            "wantFeature"
+          ]
+        },
+        {
+          "name": "findItem",
+          "startLine": 103,
+          "endLine": 148,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "findFeature",
+          "startLine": 156,
+          "endLine": 177,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "compile",
+          "startLine": 186,
+          "endLine": 208,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 212,
+          "endLine": 214,
+          "params": []
+        },
+        {
+          "name": "OpEnum",
+          "startLine": 246,
+          "endLine": 249,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getInstance",
+          "startLine": 256,
+          "endLine": 258,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 261,
+          "endLine": 263,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PathExtractor",
+          "startLine": 37,
+          "endLine": 221,
+          "methods": [
+            "PathExtractor",
+            "findItem",
+            "findFeature",
+            "compile",
+            "toString"
+          ],
+          "properties": [
+            "LOGGER",
+            "INTERPRET_PATHS_PROPERTY",
+            "LAZY_COMPILE_PROPERTY",
+            "INTERPRET_PATHS",
+            "LAZY_COMPILE",
+            "pathAndFeature",
+            "path",
+            "feature",
+            "compiledPath"
+          ]
+        },
+        {
+          "name": "OpEnum",
+          "startLine": 227,
+          "endLine": 264,
+          "methods": [
+            "OpEnum",
+            "getInstance",
+            "toString"
+          ],
+          "properties": [
+            "map",
+            "NEXT",
+            "PREV",
+            "NEXT_NEXT",
+            "PREV_PREV",
+            "PARENT",
+            "DAUGHTER",
+            "LAST_DAUGHTER",
+            "RELATION",
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "INTERPRET_PATHS_PROPERTY",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "LAZY_COMPILE_PROPERTY",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "PathExtractor",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "findItem",
+          "line": 103,
+          "isDefault": false
+        },
+        {
+          "name": "findFeature",
+          "line": 156,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "PathExtractor",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "NEXT",
+          "line": 230,
+          "isDefault": false
+        },
+        {
+          "name": "PREV",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "NEXT_NEXT",
+          "line": 232,
+          "isDefault": false
+        },
+        {
+          "name": "PREV_PREV",
+          "line": 233,
+          "isDefault": false
+        },
+        {
+          "name": "PARENT",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "DAUGHTER",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "LAST_DAUGHTER",
+          "line": 236,
+          "isDefault": false
+        },
+        {
+          "name": "RELATION",
+          "line": 237,
+          "isDefault": false
+        },
+        {
+          "name": "getInstance",
+          "line": 256,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 261,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PathExtractor",
+          "callee": "pathAndFeature.lastIndexOf",
+          "lineNumber": 78
+        },
+        {
+          "caller": "PathExtractor",
+          "callee": "pathAndFeature.substring",
+          "lineNumber": 85
+        },
+        {
+          "caller": "PathExtractor",
+          "callee": "pathAndFeature.substring",
+          "lineNumber": 86
+        },
+        {
+          "caller": "PathExtractor",
+          "callee": "compile",
+          "lineNumber": 93
+        },
+        {
+          "caller": "findItem",
+          "callee": "item.findItem",
+          "lineNumber": 106
+        },
+        {
+          "caller": "findItem",
+          "callee": "compile",
+          "lineNumber": 110
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 118
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 120
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 122
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 124
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 127
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 129
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getParent",
+          "lineNumber": 132
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getDaughter",
+          "lineNumber": 134
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getLastDaughter",
+          "lineNumber": 136
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getSharedContents().getItemRelation",
+          "lineNumber": 140
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getSharedContents",
+          "lineNumber": 140
+        },
+        {
+          "caller": "findItem",
+          "callee": "System.out.println",
+          "lineNumber": 143
+        },
+        {
+          "caller": "findFeature",
+          "callee": "item.findFeature",
+          "lineNumber": 159
+        },
+        {
+          "caller": "findFeature",
+          "callee": "findItem",
+          "lineNumber": 162
+        },
+        {
+          "caller": "findFeature",
+          "callee": "LOGGER.isLoggable",
+          "lineNumber": 165
+        },
+        {
+          "caller": "findFeature",
+          "callee": "LOGGER.finer",
+          "lineNumber": 166
+        },
+        {
+          "caller": "findFeature",
+          "callee": "pitem.getFeatures().getObject",
+          "lineNumber": 169
+        },
+        {
+          "caller": "findFeature",
+          "callee": "pitem.getFeatures",
+          "lineNumber": 169
+        },
+        {
+          "caller": "findFeature",
+          "callee": "LOGGER.isLoggable",
+          "lineNumber": 173
+        },
+        {
+          "caller": "findFeature",
+          "callee": "LOGGER.finer",
+          "lineNumber": 174
+        },
+        {
+          "caller": "compile",
+          "callee": "new ArrayList<Object>",
+          "lineNumber": 191
+        },
+        {
+          "caller": "compile",
+          "callee": "new StringTokenizer",
+          "lineNumber": 192
+        },
+        {
+          "caller": "compile",
+          "callee": "tok.hasMoreTokens",
+          "lineNumber": 194
+        },
+        {
+          "caller": "compile",
+          "callee": "tok.nextToken",
+          "lineNumber": 195
+        },
+        {
+          "caller": "compile",
+          "callee": "OpEnum.getInstance",
+          "lineNumber": 196
+        },
+        {
+          "caller": "compile",
+          "callee": "new Error",
+          "lineNumber": 198
+        },
+        {
+          "caller": "compile",
+          "callee": "list.add",
+          "lineNumber": 201
+        },
+        {
+          "caller": "compile",
+          "callee": "list.add",
+          "lineNumber": 204
+        },
+        {
+          "caller": "compile",
+          "callee": "tok.nextToken",
+          "lineNumber": 204
+        },
+        {
+          "caller": "compile",
+          "callee": "list.toArray",
+          "lineNumber": 207
+        },
+        {
+          "caller": "OpEnum",
+          "callee": "map.put",
+          "lineNumber": 248
+        },
+        {
+          "caller": "getInstance",
+          "callee": "map.get",
+          "lineNumber": 257
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 17,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/default.config.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 340,
+      "nonEmptyLines": 282,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Microphone.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "Microphone",
+          "startLine": 27,
+          "endLine": 41,
+          "params": [
+            "sampleRate",
+            "sampleSize",
+            "signed",
+            "bigEndian"
+          ]
+        },
+        {
+          "name": "startRecording",
+          "startLine": 43,
+          "endLine": 45,
+          "params": []
+        },
+        {
+          "name": "stopRecording",
+          "startLine": 47,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "closeConnection",
+          "startLine": 51,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getStream",
+          "startLine": 55,
+          "endLine": 57,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Microphone",
+          "startLine": 22,
+          "endLine": 59,
+          "methods": [
+            "Microphone",
+            "startRecording",
+            "stopRecording",
+            "closeConnection",
+            "getStream"
+          ],
+          "properties": [
+            "line",
+            "inputStream"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Microphone",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "startRecording",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecording",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "closeConnection",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getStream",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "Microphone",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Microphone",
+          "callee": "new AudioFormat",
+          "lineNumber": 33
+        },
+        {
+          "caller": "Microphone",
+          "callee": "AudioSystem.getTargetDataLine",
+          "lineNumber": 35
+        },
+        {
+          "caller": "Microphone",
+          "callee": "line.open",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Microphone",
+          "callee": "new IllegalStateException",
+          "lineNumber": 38
+        },
+        {
+          "caller": "Microphone",
+          "callee": "new AudioInputStream",
+          "lineNumber": 40
+        },
+        {
+          "caller": "startRecording",
+          "callee": "line.start",
+          "lineNumber": 44
+        },
+        {
+          "caller": "stopRecording",
+          "callee": "line.stop",
+          "lineNumber": 48
+        },
+        {
+          "caller": "closeConnection",
+          "callee": "line.close",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechSourceProvider.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 16,
+      "functions": [
+        {
+          "name": "getMicrophone",
+          "startLine": 17,
+          "endLine": 19,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeechSourceProvider",
+          "startLine": 15,
+          "endLine": 21,
+          "methods": [
+            "getMicrophone"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpeechSourceProvider",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getMicrophone",
+          "callee": "new Microphone",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SkewPruningSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav",
+      "language": "wav",
+      "fileCategory": "code",
+      "totalLines": 821,
+      "nonEmptyLines": 821,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/dialog.gram",
+      "language": "gram",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/digits.grxml",
+      "language": "grxml",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 21,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/weather.lm",
+      "language": "lm",
+      "fileCategory": "code",
+      "totalLines": 62229,
+      "nonEmptyLines": 62217,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/weather.samples",
+      "language": "samples",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 45,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/AbstractFeatureExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 243,
+      "nonEmptyLines": 213,
+      "functions": [
+        {
+          "name": "AbstractFeatureExtractor",
+          "startLine": 41,
+          "endLine": 44,
+          "params": [
+            "window"
+          ]
+        },
+        {
+          "name": "AbstractFeatureExtractor",
+          "startLine": 46,
+          "endLine": 47,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 54,
+          "endLine": 58,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 66,
+          "endLine": 74,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 78,
+          "endLine": 81,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 90,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "getNextData",
+          "startLine": 121,
+          "endLine": 129,
+          "params": []
+        },
+        {
+          "name": "processFirstCepstrum",
+          "startLine": 140,
+          "endLine": 178,
+          "params": [
+            "cepstrum"
+          ]
+        },
+        {
+          "name": "addCepstrum",
+          "startLine": 186,
+          "endLine": 189,
+          "params": [
+            "cepstrum"
+          ]
+        },
+        {
+          "name": "replicateLastCepstrum",
+          "startLine": 197,
+          "endLine": 210,
+          "params": []
+        },
+        {
+          "name": "computeFeatures",
+          "startLine": 218,
+          "endLine": 227,
+          "params": [
+            "totalFeatures"
+          ]
+        },
+        {
+          "name": "computeFeature",
+          "startLine": 231,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "computeNextFeature",
+          "startLine": 242,
+          "endLine": 242,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AbstractFeatureExtractor",
+          "startLine": 25,
+          "endLine": 243,
+          "methods": [
+            "AbstractFeatureExtractor",
+            "AbstractFeatureExtractor",
+            "newProperties",
+            "initialize",
+            "reset",
+            "getData",
+            "getNextData",
+            "processFirstCepstrum",
+            "addCepstrum",
+            "replicateLastCepstrum",
+            "computeFeatures",
+            "computeFeature",
+            "computeNextFeature"
+          ],
+          "properties": [
+            "PROP_FEATURE_WINDOW",
+            "bufferPosition",
+            "pendingSignal",
+            "outputQueue",
+            "cepstraBufferEdge",
+            "window",
+            "currentPosition",
+            "cepstraBufferSize",
+            "cepstraBuffer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_FEATURE_WINDOW",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractFeatureExtractor",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractFeatureExtractor",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractFeatureExtractor",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AbstractFeatureExtractor",
+          "callee": "initLogger",
+          "lineNumber": 42
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 56
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 57
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 68
+        },
+        {
+          "caller": "initialize",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 72
+        },
+        {
+          "caller": "initialize",
+          "callee": "reset",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.isEmpty",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getData",
+          "callee": "getNextData",
+          "lineNumber": 93
+        },
+        {
+          "caller": "getData",
+          "callee": "addCepstrum",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getData",
+          "callee": "computeFeatures",
+          "lineNumber": 97
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getData",
+          "callee": "getNextData",
+          "lineNumber": 101
+        },
+        {
+          "caller": "getData",
+          "callee": "processFirstCepstrum",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getData",
+          "callee": "computeFeatures",
+          "lineNumber": 103
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getData",
+          "callee": "replicateLastCepstrum",
+          "lineNumber": 109
+        },
+        {
+          "caller": "getData",
+          "callee": "computeFeatures",
+          "lineNumber": 110
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 111
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 113
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.isEmpty",
+          "lineNumber": 117
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.removeFirst",
+          "lineNumber": 117
+        },
+        {
+          "caller": "getNextData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 122
+        },
+        {
+          "caller": "getNextData",
+          "callee": "getPredecessor",
+          "lineNumber": 122
+        },
+        {
+          "caller": "getNextData",
+          "callee": "outputQueue.add",
+          "lineNumber": 124
+        },
+        {
+          "caller": "getNextData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 125
+        },
+        {
+          "caller": "getNextData",
+          "callee": "getPredecessor",
+          "lineNumber": 125
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "outputQueue.add",
+          "lineNumber": 143
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "new Error",
+          "lineNumber": 146
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "Arrays.fill",
+          "lineNumber": 152
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "getNextData",
+          "lineNumber": 160
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "addCepstrum",
+          "lineNumber": 164
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "replicateLastCepstrum",
+          "lineNumber": 168
+        },
+        {
+          "caller": "processFirstCepstrum",
+          "callee": "new Error",
+          "lineNumber": 172
+        },
+        {
+          "caller": "replicateLastCepstrum",
+          "callee": "new Error",
+          "lineNumber": 204
+        },
+        {
+          "caller": "replicateLastCepstrum",
+          "callee": "addCepstrum",
+          "lineNumber": 207
+        },
+        {
+          "caller": "computeFeatures",
+          "callee": "computeFeature",
+          "lineNumber": 220
+        },
+        {
+          "caller": "computeFeatures",
+          "callee": "computeFeature",
+          "lineNumber": 224
+        },
+        {
+          "caller": "computeFeature",
+          "callee": "computeNextFeature",
+          "lineNumber": 232
+        },
+        {
+          "caller": "computeFeature",
+          "callee": "outputQueue.add",
+          "lineNumber": 233
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/ConcatFeatureExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 50,
+      "functions": [
+        {
+          "name": "ConcatFeatureExtractor",
+          "startLine": 26,
+          "endLine": 28,
+          "params": [
+            "window"
+          ]
+        },
+        {
+          "name": "ConcatFeatureExtractor",
+          "startLine": 30,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "computeNextFeature",
+          "startLine": 38,
+          "endLine": 55,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ConcatFeatureExtractor",
+          "startLine": 24,
+          "endLine": 56,
+          "methods": [
+            "ConcatFeatureExtractor",
+            "ConcatFeatureExtractor",
+            "computeNextFeature"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ConcatFeatureExtractor",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatFeatureExtractor",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatFeatureExtractor",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getValues",
+          "lineNumber": 41
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[position].getValues",
+          "lineNumber": 45
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "new FloatData",
+          "lineNumber": 52
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getSampleRate",
+          "lineNumber": 53
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getFirstSampleNumber",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/DeltasFeatureExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 84,
+      "functions": [
+        {
+          "name": "DeltasFeatureExtractor",
+          "startLine": 41,
+          "endLine": 43,
+          "params": [
+            "window"
+          ]
+        },
+        {
+          "name": "DeltasFeatureExtractor",
+          "startLine": 45,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "computeNextFeature",
+          "startLine": 53,
+          "endLine": 92,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DeltasFeatureExtractor",
+          "startLine": 39,
+          "endLine": 93,
+          "methods": [
+            "DeltasFeatureExtractor",
+            "DeltasFeatureExtractor",
+            "computeNextFeature"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DeltasFeatureExtractor",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "DeltasFeatureExtractor",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "DeltasFeatureExtractor",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf3].getValues",
+          "lineNumber": 64
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf2].getValues",
+          "lineNumber": 65
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf1].getValues",
+          "lineNumber": 66
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getValues",
+          "lineNumber": 67
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp1].getValues",
+          "lineNumber": 68
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp2].getValues",
+          "lineNumber": 69
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp3].getValues",
+          "lineNumber": 70
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "new FloatData",
+          "lineNumber": 89
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getSampleRate",
+          "lineNumber": 90
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getFirstSampleNumber",
+          "lineNumber": 91
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/FeatureTransform.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 112,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "FeatureTransform",
+          "startLine": 40,
+          "endLine": 43,
+          "params": [
+            "loader"
+          ]
+        },
+        {
+          "name": "FeatureTransform",
+          "startLine": 45,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 55,
+          "endLine": 59,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "init",
+          "startLine": 61,
+          "endLine": 71,
+          "params": [
+            "loader"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 83,
+          "endLine": 111,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "FeatureTransform",
+          "startLine": 26,
+          "endLine": 112,
+          "methods": [
+            "FeatureTransform",
+            "FeatureTransform",
+            "newProperties",
+            "init",
+            "getData"
+          ],
+          "properties": [
+            "PROP_LOADER",
+            "transform",
+            "loader",
+            "rows",
+            "values"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_LOADER",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "FeatureTransform",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "FeatureTransform",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "FeatureTransform",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FeatureTransform",
+          "callee": "initLogger",
+          "lineNumber": 41
+        },
+        {
+          "caller": "FeatureTransform",
+          "callee": "init",
+          "lineNumber": 42
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 57
+        },
+        {
+          "caller": "newProperties",
+          "callee": "init",
+          "lineNumber": 58
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 58
+        },
+        {
+          "caller": "init",
+          "callee": "loader.load",
+          "lineNumber": 65
+        },
+        {
+          "caller": "init",
+          "callee": "e.printStackTrace",
+          "lineNumber": 67
+        },
+        {
+          "caller": "init",
+          "callee": "loader.getTransformMatrix",
+          "lineNumber": 70
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getData",
+          "callee": "floatData.getValues",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getData",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getData",
+          "callee": "new FloatData",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getData",
+          "callee": "floatData.getSampleRate",
+          "lineNumber": 109
+        },
+        {
+          "caller": "getData",
+          "callee": "floatData.getFirstSampleNumber",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/KaldiDeltasFeatureExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "startLine": 16,
+          "endLine": 18,
+          "params": [
+            "window"
+          ]
+        },
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "startLine": 20,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "computeNextFeature",
+          "startLine": 23,
+          "endLine": 64,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "startLine": 14,
+          "endLine": 65,
+          "methods": [
+            "KaldiDeltasFeatureExtractor",
+            "KaldiDeltasFeatureExtractor",
+            "computeNextFeature"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "KaldiDeltasFeatureExtractor",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf4].getValues",
+          "lineNumber": 36
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf3].getValues",
+          "lineNumber": 37
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf2].getValues",
+          "lineNumber": 38
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf1].getValues",
+          "lineNumber": 39
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getValues",
+          "lineNumber": 40
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp1].getValues",
+          "lineNumber": 41
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp2].getValues",
+          "lineNumber": 42
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp3].getValues",
+          "lineNumber": 43
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp4].getValues",
+          "lineNumber": 44
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "new FloatData",
+          "lineNumber": 61
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getSampleRate",
+          "lineNumber": 62
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getFirstSampleNumber",
+          "lineNumber": 63
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/S3FeatureExtractor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 70,
+      "functions": [
+        {
+          "name": "computeNextFeature",
+          "startLine": 34,
+          "endLine": 80,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "S3FeatureExtractor",
+          "startLine": 27,
+          "endLine": 81,
+          "methods": [
+            "computeNextFeature"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "S3FeatureExtractor",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf3].getValues",
+          "lineNumber": 45
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf2].getValues",
+          "lineNumber": 46
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jf1].getValues",
+          "lineNumber": 47
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getValues",
+          "lineNumber": 48
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp1].getValues",
+          "lineNumber": 49
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp2].getValues",
+          "lineNumber": 50
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "cepstraBuffer[jp3].getValues",
+          "lineNumber": 51
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "new FloatData",
+          "lineNumber": 77
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getSampleRate",
+          "lineNumber": 78
+        },
+        {
+          "caller": "computeNextFeature",
+          "callee": "currentCepstrum.getFirstSampleNumber",
+          "lineNumber": 79
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/Preemphasizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 119,
+      "nonEmptyLines": 105,
+      "functions": [
+        {
+          "name": "Preemphasizer",
+          "startLine": 50,
+          "endLine": 53,
+          "params": [
+            "preemphasisFactor"
+          ]
+        },
+        {
+          "name": "Preemphasizer",
+          "startLine": 55,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 65,
+          "endLine": 69,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 80,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "applyPreemphasis",
+          "startLine": 99,
+          "endLine": 117,
+          "params": [
+            "in"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Preemphasizer",
+          "startLine": 41,
+          "endLine": 119,
+          "methods": [
+            "Preemphasizer",
+            "Preemphasizer",
+            "newProperties",
+            "getData",
+            "applyPreemphasis"
+          ],
+          "properties": [
+            "PROP_PREEMPHASIS_FACTOR",
+            "preemphasisFactor",
+            "prior"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_PREEMPHASIS_FACTOR",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "Preemphasizer",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "Preemphasizer",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "Preemphasizer",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Preemphasizer",
+          "callee": "initLogger",
+          "lineNumber": 51
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 67
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 68
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getData",
+          "callee": "applyPreemphasis",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getData",
+          "callee": "((DoubleData) input).getValues",
+          "lineNumber": 85
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "hertzToBark",
+          "startLine": 49,
+          "endLine": 52,
+          "params": [
+            "hertz"
+          ]
+        },
+        {
+          "name": "barkToHertz",
+          "startLine": 62,
+          "endLine": 65,
+          "params": [
+            "bark"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FrequencyWarper",
+          "startLine": 23,
+          "endLine": 67,
+          "methods": [
+            "hertzToBark",
+            "barkToHertz"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "hertzToBark",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "barkToHertz",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "FrequencyWarper",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "hertzToBark",
+          "callee": "Math.log",
+          "lineNumber": 51
+        },
+        {
+          "caller": "hertzToBark",
+          "callee": "Math.sqrt",
+          "lineNumber": 51
+        },
+        {
+          "caller": "barkToHertz",
+          "callee": "Math.exp",
+          "lineNumber": 64
+        },
+        {
+          "caller": "barkToHertz",
+          "callee": "Math.exp",
+          "lineNumber": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 205,
+      "nonEmptyLines": 175,
+      "functions": [
+        {
+          "name": "LinearPredictor",
+          "startLine": 38,
+          "endLine": 47,
+          "params": [
+            "order"
+          ]
+        },
+        {
+          "name": "getARFilter",
+          "startLine": 57,
+          "endLine": 92,
+          "params": [
+            "autocor"
+          ]
+        },
+        {
+          "name": "reflectionCoeffsToARParameters",
+          "startLine": 102,
+          "endLine": 119,
+          "params": [
+            "RC",
+            "lpcorder"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 131,
+          "endLine": 164,
+          "params": [
+            "ceporder"
+          ]
+        },
+        {
+          "name": "getBilinearCepstra",
+          "startLine": 178,
+          "endLine": 204,
+          "params": [
+            "warp",
+            "nbilincepstra"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LinearPredictor",
+          "startLine": 22,
+          "endLine": 205,
+          "methods": [
+            "LinearPredictor",
+            "getARFilter",
+            "reflectionCoeffsToARParameters",
+            "getData",
+            "getBilinearCepstra"
+          ],
+          "properties": [
+            "order",
+            "cepstrumOrder",
+            "reflectionCoeffs",
+            "ARParameters",
+            "alpha",
+            "cepstra",
+            "bilinearCepstra"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LinearPredictor",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "getARFilter",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "reflectionCoeffsToARParameters",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "getBilinearCepstra",
+          "line": 178,
+          "isDefault": false
+        },
+        {
+          "name": "LinearPredictor",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "reflectionCoeffsToARParameters",
+          "callee": "RC.clone",
+          "lineNumber": 106
+        },
+        {
+          "caller": "getData",
+          "callee": "Math.log",
+          "lineNumber": 142
+        },
+        {
+          "caller": "getData",
+          "callee": "Math.min",
+          "lineNumber": 149
+        },
+        {
+          "caller": "getBilinearCepstra",
+          "callee": "Arrays.copyOf",
+          "lineNumber": 182
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 161,
+      "nonEmptyLines": 146,
+      "functions": [
+        {
+          "name": "MelFilter",
+          "startLine": 59,
+          "endLine": 140,
+          "params": [
+            "leftEdge",
+            "centerFreq",
+            "rightEdge",
+            "initialFreq",
+            "deltaFreq"
+          ]
+        },
+        {
+          "name": "filterOutput",
+          "startLine": 149,
+          "endLine": 160,
+          "params": [
+            "spectrum"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MelFilter",
+          "startLine": 37,
+          "endLine": 161,
+          "methods": [
+            "MelFilter",
+            "filterOutput"
+          ],
+          "properties": [
+            "weight",
+            "initialFreqIndex"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MelFilter",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "filterOutput",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "MelFilter",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MelFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 72
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "Math.round",
+          "lineNumber": 78
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "Math.round",
+          "lineNumber": 79
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "Math.round",
+          "lineNumber": 80
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 81
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "Math.round",
+          "lineNumber": 89
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 94
+        },
+        {
+          "caller": "MelFilter",
+          "callee": "Math.round",
+          "lineNumber": 138
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter2.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "MelFilter2",
+          "startLine": 48,
+          "endLine": 70,
+          "params": [
+            "center",
+            "delta",
+            "melPoints"
+          ]
+        },
+        {
+          "name": "apply",
+          "startLine": 72,
+          "endLine": 78,
+          "params": [
+            "powerSpectrum"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MelFilter2",
+          "startLine": 43,
+          "endLine": 79,
+          "methods": [
+            "MelFilter2",
+            "apply"
+          ],
+          "properties": [
+            "offset",
+            "weights"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MelFilter2",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "apply",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "MelFilter2",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MelFilter2",
+          "callee": "Math.min",
+          "lineNumber": 58
+        },
+        {
+          "caller": "MelFilter2",
+          "callee": "copyOfRange",
+          "lineNumber": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 120,
+      "nonEmptyLines": 99,
+      "functions": [
+        {
+          "name": "PLPFilter",
+          "startLine": 62,
+          "endLine": 94,
+          "params": [
+            "DFTFrequenciesInHz",
+            "centerFreqInHz"
+          ]
+        },
+        {
+          "name": "filterOutput",
+          "startLine": 105,
+          "endLine": 119,
+          "params": [
+            "spectrum"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PLPFilter",
+          "startLine": 27,
+          "endLine": 120,
+          "methods": [
+            "PLPFilter",
+            "filterOutput"
+          ],
+          "properties": [
+            "filterCoefficients",
+            "numDFTPoints",
+            "centerFreqInHz",
+            "centerFreqInBark"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "centerFreqInHz",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "centerFreqInBark",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "PLPFilter",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "filterOutput",
+          "line": 105,
+          "isDefault": false
+        },
+        {
+          "name": "PLPFilter",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PLPFilter",
+          "callee": "new FrequencyWarper",
+          "lineNumber": 65
+        },
+        {
+          "caller": "PLPFilter",
+          "callee": "bark.hertzToBark",
+          "lineNumber": 69
+        },
+        {
+          "caller": "PLPFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 73
+        },
+        {
+          "caller": "PLPFilter",
+          "callee": "bark.hertzToBark",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PLPFilter",
+          "callee": "Math.pow",
+          "lineNumber": 86
+        },
+        {
+          "caller": "PLPFilter",
+          "callee": "Math.pow",
+          "lineNumber": 90
+        },
+        {
+          "caller": "filterOutput",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/SignalListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 21,
+      "classes": [
+        {
+          "name": "SignalListener",
+          "startLine": 17,
+          "endLine": 25,
+          "methods": [
+            "signalOccurred"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SignalListener",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/KaldiDiscreteCosineTransform.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "startLine": 22,
+          "endLine": 25,
+          "params": [
+            "numberMelFilters",
+            "cepstrumSize"
+          ]
+        },
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "startLine": 27,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "computeMelCosine",
+          "startLine": 30,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "applyMelCosine",
+          "startLine": 45,
+          "endLine": 55,
+          "params": [
+            "melspectrum"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "startLine": 20,
+          "endLine": 57,
+          "methods": [
+            "KaldiDiscreteCosineTransform",
+            "KaldiDiscreteCosineTransform",
+            "computeMelCosine",
+            "applyMelCosine"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "KaldiDiscreteCosineTransform",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "computeMelCosine",
+          "callee": "Arrays.fill",
+          "lineNumber": 33
+        },
+        {
+          "caller": "computeMelCosine",
+          "callee": "Math.sqrt",
+          "lineNumber": 33
+        },
+        {
+          "caller": "computeMelCosine",
+          "callee": "Math.sqrt",
+          "lineNumber": 35
+        },
+        {
+          "caller": "computeMelCosine",
+          "callee": "Math.cos",
+          "lineNumber": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    }
+  ]
+}

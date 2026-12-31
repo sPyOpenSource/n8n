@@ -1,0 +1,290 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "language": "java",
+      "sizeLines": 200,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/Data.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "language": "java",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "language": "java",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "language": "java",
+      "sizeLines": 303,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "language": "java",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "language": "java",
+      "sizeLines": 220,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "language": "java",
+      "sizeLines": 299,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "language": "java",
+      "sizeLines": 210,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "language": "java",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "language": "java",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "language": "java",
+      "sizeLines": 464,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "language": "java",
+      "sizeLines": 352,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "language": "java",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "language": "java",
+      "sizeLines": 744,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "language": "java",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "language": "java",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "language": "java",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/Data.java": [],
+    "src/edu/cmu/sphinx/frontend/DataEndSignal.java": [],
+    "src/edu/cmu/sphinx/frontend/DataProcessingException.java": [],
+    "src/edu/cmu/sphinx/frontend/DataStartSignal.java": [],
+    "src/edu/cmu/sphinx/frontend/DoubleData.java": [
+      "src/edu/cmu/sphinx/util/machlearn/OVector.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/FloatData.java": [
+      "src/edu/cmu/sphinx/util/MatrixUtils.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/FrontEnd.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/DataListener.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/denoise/Denoise.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/Complex.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/Lifter.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java": [],
+    "src/edu/cmu/sphinx/frontend/util/DataDumper.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/Microphone.java": [],
+    "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java": [
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/VUMeter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java": [
+      "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java"
+    ]
+  }
+}

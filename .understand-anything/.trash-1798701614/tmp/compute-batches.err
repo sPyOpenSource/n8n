@@ -1,0 +1,10 @@
+Loaded 484 files (482 code).
+Warning: compute-batches: community size 47 > max 35 — splitting via alphabetical chunking — modularity may decrease
+Warning: compute-batches: community size 54 > max 35 — splitting via alphabetical chunking — modularity may decrease
+Warning: compute-batches: community size 58 > max 35 — splitting via alphabetical chunking — modularity may decrease
+Warning: compute-batches: community size 53 > max 35 — splitting via alphabetical chunking — modularity may decrease
+Warning: compute-batches: community size 54 > max 35 — splitting via alphabetical chunking — modularity may decrease
+Info: compute-batches: merged 116 small batches (116 files) into 5 misc batches — singletons and orphans consolidated
+Warning: compute-batches: neighborMap for src/edu/cmu/sphinx/util/props/PropertyException.java has high 1-hop degree 56 — exceeds soft cap of 50 — keeping top 43 cross-batch entries (0 dropped by degree sort)
+Warning: compute-batches: neighborMap for src/edu/cmu/sphinx/util/props/PropertySheet.java has high 1-hop degree 57 — exceeds soft cap of 50 — keeping top 44 cross-batch entries (0 dropped by degree sort)
+Wrote 20 batches (sizes: max=29, min=13) to /Users/xuyi/Source/Java/sphinx4/.understand-anything/intermediate/batches.json

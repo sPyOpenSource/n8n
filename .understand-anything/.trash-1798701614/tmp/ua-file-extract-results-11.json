@@ -1,0 +1,6511 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 24,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 126,
+      "functions": [
+        {
+          "name": "AbstractDecoder",
+          "startLine": 56,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "AbstractDecoder",
+          "startLine": 66,
+          "endLine": 70,
+          "params": [
+            "searchManager",
+            "fireNonFinalResults",
+            "autoAllocate",
+            "resultListeners"
+          ]
+        },
+        {
+          "name": "decode",
+          "startLine": 78,
+          "endLine": 78,
+          "params": [
+            "referenceText"
+          ]
+        },
+        {
+          "name": "newProperties",
+          "startLine": 80,
+          "endLine": 82,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "init",
+          "startLine": 84,
+          "endLine": 98,
+          "params": [
+            "name",
+            "logger",
+            "searchManager",
+            "fireNonFinalResults",
+            "autoAllocate",
+            "listeners"
+          ]
+        },
+        {
+          "name": "allocate",
+          "startLine": 102,
+          "endLine": 104,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 108,
+          "endLine": 110,
+          "params": []
+        },
+        {
+          "name": "addResultListener",
+          "startLine": 119,
+          "endLine": 121,
+          "params": [
+            "resultListener"
+          ]
+        },
+        {
+          "name": "removeResultListener",
+          "startLine": 129,
+          "endLine": 131,
+          "params": [
+            "resultListener"
+          ]
+        },
+        {
+          "name": "fireResultListeners",
+          "startLine": 139,
+          "endLine": 147,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 150,
+          "endLine": 153,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AbstractDecoder",
+          "startLine": 23,
+          "endLine": 154,
+          "methods": [
+            "AbstractDecoder",
+            "AbstractDecoder",
+            "decode",
+            "newProperties",
+            "init",
+            "allocate",
+            "deallocate",
+            "addResultListener",
+            "removeResultListener",
+            "fireResultListeners",
+            "toString"
+          ],
+          "properties": [
+            "PROP_SEARCH_MANAGER",
+            "searchManager",
+            "PROP_RESULT_LISTENERS",
+            "resultListeners",
+            "AUTO_ALLOCATE",
+            "FIRE_NON_FINAL_RESULTS",
+            "fireNonFinalResults",
+            "name",
+            "logger"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_SEARCH_MANAGER",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_RESULT_LISTENERS",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "AUTO_ALLOCATE",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "FIRE_NON_FINAL_RESULTS",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractDecoder",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractDecoder",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "decode",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "addResultListener",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "removeResultListener",
+          "line": 129,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "AbstractDecoder",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AbstractDecoder",
+          "callee": "getClass().getName",
+          "lineNumber": 67
+        },
+        {
+          "caller": "AbstractDecoder",
+          "callee": "getClass",
+          "lineNumber": 67
+        },
+        {
+          "caller": "AbstractDecoder",
+          "callee": "init",
+          "lineNumber": 68
+        },
+        {
+          "caller": "AbstractDecoder",
+          "callee": "Logger.getLogger",
+          "lineNumber": 68
+        },
+        {
+          "caller": "newProperties",
+          "callee": "init",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInstanceName",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 81
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 81
+        },
+        {
+          "caller": "init",
+          "callee": "searchManager.allocate",
+          "lineNumber": 92
+        },
+        {
+          "caller": "init",
+          "callee": "addResultListener",
+          "lineNumber": 96
+        },
+        {
+          "caller": "allocate",
+          "callee": "searchManager.allocate",
+          "lineNumber": 103
+        },
+        {
+          "caller": "deallocate",
+          "callee": "searchManager.deallocate",
+          "lineNumber": 109
+        },
+        {
+          "caller": "addResultListener",
+          "callee": "resultListeners.add",
+          "lineNumber": 120
+        },
+        {
+          "caller": "removeResultListener",
+          "callee": "resultListeners.remove",
+          "lineNumber": 130
+        },
+        {
+          "caller": "fireResultListeners",
+          "callee": "result.isFinal",
+          "lineNumber": 140
+        },
+        {
+          "caller": "fireResultListeners",
+          "callee": "resultListener.newResult",
+          "lineNumber": 142
+        },
+        {
+          "caller": "fireResultListeners",
+          "callee": "logger.finer",
+          "lineNumber": 145
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 14,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 104,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "FrameDecoder",
+          "startLine": 36,
+          "endLine": 38,
+          "params": [
+            "searchManager",
+            "fireNonFinalResults",
+            "autoAllocate",
+            "listeners"
+          ]
+        },
+        {
+          "name": "FrameDecoder",
+          "startLine": 40,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "decode",
+          "startLine": 49,
+          "endLine": 52,
+          "params": [
+            "referenceText"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 54,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "getPredecessor",
+          "startLine": 91,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "setPredecessor",
+          "startLine": 96,
+          "endLine": 98,
+          "params": [
+            "predecessor"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 101,
+          "endLine": 102,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "FrameDecoder",
+          "startLine": 29,
+          "endLine": 104,
+          "methods": [
+            "FrameDecoder",
+            "FrameDecoder",
+            "decode",
+            "getData",
+            "getPredecessor",
+            "setPredecessor",
+            "initialize"
+          ],
+          "properties": [
+            "predecessor",
+            "isRecognizing",
+            "result"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FrameDecoder",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "FrameDecoder",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "decode",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "getPredecessor",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "setPredecessor",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "FrameDecoder",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "decode",
+          "callee": "searchManager.recognize",
+          "lineNumber": 51
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getData",
+          "callee": "decode",
+          "lineNumber": 58
+        },
+        {
+          "caller": "getData",
+          "callee": "fireResultListeners",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getData",
+          "callee": "searchManager.stopRecognition",
+          "lineNumber": 68
+        },
+        {
+          "caller": "getData",
+          "callee": "searchManager.startRecognition",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getData",
+          "callee": "searchManager.stopRecognition",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getData",
+          "callee": "fireResultListeners",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "classes": [
+        {
+          "name": "ResultListener",
+          "startLine": 21,
+          "endLine": 29,
+          "methods": [
+            "newResult"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResultListener",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "classes": [
+        {
+          "name": "ResultProducer",
+          "startLine": 21,
+          "endLine": 33,
+          "methods": [
+            "addResultListener",
+            "removeResultListener"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResultProducer",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 32,
+      "classes": [
+        {
+          "name": "Pruner",
+          "startLine": 20,
+          "endLine": 47,
+          "methods": [
+            "startRecognition",
+            "prune",
+            "stopRecognition",
+            "allocate",
+            "deallocate"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Pruner",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 41,
+      "classes": [
+        {
+          "name": "AcousticScorer",
+          "startLine": 21,
+          "endLine": 55,
+          "methods": [
+            "allocate",
+            "deallocate",
+            "startRecognition",
+            "stopRecognition",
+            "calculateScores",
+            "calculateScoresAndStoreData"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AcousticScorer",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 23,
+      "classes": [
+        {
+          "name": "ScoreNormalizer",
+          "startLine": 15,
+          "endLine": 27,
+          "methods": [
+            "normalize"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ScoreNormalizer",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 95,
+      "classes": [
+        {
+          "name": "ActiveList",
+          "startLine": 23,
+          "endLine": 116,
+          "methods": [
+            "add",
+            "purge",
+            "size",
+            "getTokens",
+            "getBeamThreshold",
+            "getBestScore",
+            "setBestToken",
+            "getBestToken",
+            "newInstance"
+          ],
+          "properties": [
+            "PROP_ABSOLUTE_BEAM_WIDTH",
+            "PROP_RELATIVE_BEAM_WIDTH",
+            "PROP_STRICT_PRUNING"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ActiveList",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 50,
+      "classes": [
+        {
+          "name": "SearchManager",
+          "startLine": 23,
+          "endLine": 62,
+          "methods": [
+            "allocate",
+            "deallocate",
+            "startRecognition",
+            "stopRecognition",
+            "recognize"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchManager",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 676,
+      "nonEmptyLines": 577,
+      "functions": [
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "startLine": 135,
+          "endLine": 137,
+          "params": []
+        },
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "startLine": 151,
+          "endLine": 167,
+          "params": [
+            "linguist",
+            "pruner",
+            "scorer",
+            "activeListFactory",
+            "showTokenCount",
+            "relativeWordBeamWidth",
+            "growSkipInterval",
+            "wantEntryPruning"
+          ]
+        },
+        {
+          "name": "newProperties",
+          "startLine": 169,
+          "endLine": 189,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "startRecognition",
+          "startLine": 193,
+          "endLine": 203,
+          "params": []
+        },
+        {
+          "name": "recognize",
+          "startLine": 212,
+          "endLine": 238,
+          "params": [
+            "nFrames"
+          ]
+        },
+        {
+          "name": "undoLastGrowStep",
+          "startLine": 247,
+          "endLine": 265,
+          "params": []
+        },
+        {
+          "name": "stopRecognition",
+          "startLine": 269,
+          "endLine": 276,
+          "params": []
+        },
+        {
+          "name": "recognize",
+          "startLine": 284,
+          "endLine": 295,
+          "params": []
+        },
+        {
+          "name": "localStart",
+          "startLine": 299,
+          "endLine": 308,
+          "params": []
+        },
+        {
+          "name": "localStop",
+          "startLine": 312,
+          "endLine": 313,
+          "params": []
+        },
+        {
+          "name": "growBranches",
+          "startLine": 320,
+          "endLine": 343,
+          "params": []
+        },
+        {
+          "name": "scoreTokens",
+          "startLine": 351,
+          "endLine": 383,
+          "params": []
+        },
+        {
+          "name": "getTotalTime",
+          "startLine": 390,
+          "endLine": 392,
+          "params": []
+        },
+        {
+          "name": "pruneBranches",
+          "startLine": 395,
+          "endLine": 401,
+          "params": []
+        },
+        {
+          "name": "getBestToken",
+          "startLine": 409,
+          "endLine": 415,
+          "params": [
+            "state"
+          ]
+        },
+        {
+          "name": "setBestToken",
+          "startLine": 425,
+          "endLine": 427,
+          "params": [
+            "token",
+            "state"
+          ]
+        },
+        {
+          "name": "getActiveList",
+          "startLine": 430,
+          "endLine": 432,
+          "params": []
+        },
+        {
+          "name": "collectSuccessorTokens",
+          "startLine": 440,
+          "endLine": 517,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "isVisited",
+          "startLine": 526,
+          "endLine": 538,
+          "params": [
+            "t"
+          ]
+        },
+        {
+          "name": "showTokenCount",
+          "startLine": 542,
+          "endLine": 561,
+          "params": []
+        },
+        {
+          "name": "getBestTokenMap",
+          "startLine": 569,
+          "endLine": 571,
+          "params": []
+        },
+        {
+          "name": "setBestTokenMap",
+          "startLine": 579,
+          "endLine": 581,
+          "params": [
+            "bestTokenMap"
+          ]
+        },
+        {
+          "name": "getResultList",
+          "startLine": 589,
+          "endLine": 591,
+          "params": []
+        },
+        {
+          "name": "getCurrentFrameNumber",
+          "startLine": 599,
+          "endLine": 601,
+          "params": []
+        },
+        {
+          "name": "getGrowTimer",
+          "startLine": 609,
+          "endLine": 611,
+          "params": []
+        },
+        {
+          "name": "getTokensCreated",
+          "startLine": 619,
+          "endLine": 621,
+          "params": []
+        },
+        {
+          "name": "allocate",
+          "startLine": 629,
+          "endLine": 654,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 661,
+          "endLine": 670,
+          "params": []
+        },
+        {
+          "name": "toString",
+          "startLine": 672,
+          "endLine": 675,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "startLine": 44,
+          "endLine": 676,
+          "methods": [
+            "SimpleBreadthFirstSearchManager",
+            "SimpleBreadthFirstSearchManager",
+            "newProperties",
+            "startRecognition",
+            "recognize",
+            "undoLastGrowStep",
+            "stopRecognition",
+            "recognize",
+            "localStart",
+            "localStop",
+            "growBranches",
+            "scoreTokens",
+            "getTotalTime",
+            "pruneBranches",
+            "getBestToken",
+            "setBestToken",
+            "getActiveList",
+            "collectSuccessorTokens",
+            "isVisited",
+            "showTokenCount",
+            "getBestTokenMap",
+            "setBestTokenMap",
+            "getResultList",
+            "getCurrentFrameNumber",
+            "getGrowTimer",
+            "getTokensCreated",
+            "allocate",
+            "deallocate",
+            "toString"
+          ],
+          "properties": [
+            "PROP_LINGUIST",
+            "PROP_PRUNER",
+            "PROP_SCORER",
+            "PROP_ACTIVE_LIST_FACTORY",
+            "PROP_SHOW_TOKEN_COUNT",
+            "PROP_RELATIVE_WORD_BEAM_WIDTH",
+            "PROP_WANT_ENTRY_PRUNING",
+            "PROP_GROW_SKIP_INTERVAL",
+            "linguist",
+            "pruner",
+            "scorer",
+            "currentFrameNumber",
+            "currentCollectTime",
+            "activeList",
+            "resultList",
+            "logMath",
+            "logger",
+            "name",
+            "scoreTimer",
+            "pruneTimer",
+            "growTimer",
+            "totalTokensScored",
+            "tokensPerSecond",
+            "curTokensScored",
+            "tokensCreated",
+            "viterbiPruned",
+            "beamPruned",
+            "showTokenCount",
+            "wantEntryPruning",
+            "bestTokenMap",
+            "logRelativeWordBeamWidth",
+            "totalHmms",
+            "startTime",
+            "threshold",
+            "wordThreshold",
+            "growSkipInterval",
+            "activeListFactory",
+            "streamEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_LINGUIST",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_PRUNER",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SCORER",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ACTIVE_LIST_FACTORY",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_TOKEN_COUNT",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_RELATIVE_WORD_BEAM_WIDTH",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_WANT_ENTRY_PRUNING",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_GROW_SKIP_INTERVAL",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "line": 135,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "startRecognition",
+          "line": 193,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecognition",
+          "line": 269,
+          "isDefault": false
+        },
+        {
+          "name": "getActiveList",
+          "line": 430,
+          "isDefault": false
+        },
+        {
+          "name": "getResultList",
+          "line": 589,
+          "isDefault": false
+        },
+        {
+          "name": "getCurrentFrameNumber",
+          "line": 599,
+          "isDefault": false
+        },
+        {
+          "name": "getGrowTimer",
+          "line": 609,
+          "isDefault": false
+        },
+        {
+          "name": "getTokensCreated",
+          "line": 619,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 629,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 661,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 672,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleBreadthFirstSearchManager",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SimpleBreadthFirstSearchManager",
+          "callee": "getClass().getName",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SimpleBreadthFirstSearchManager",
+          "callee": "getClass",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SimpleBreadthFirstSearchManager",
+          "callee": "Logger.getLogger",
+          "lineNumber": 156
+        },
+        {
+          "caller": "SimpleBreadthFirstSearchManager",
+          "callee": "LogMath.getLogMath",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SimpleBreadthFirstSearchManager",
+          "callee": "logMath.linearToLog",
+          "lineNumber": 165
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 171
+        },
+        {
+          "caller": "newProperties",
+          "callee": "LogMath.getLogMath",
+          "lineNumber": 173
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 174
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInstanceName",
+          "lineNumber": 175
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 177
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 178
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 179
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 180
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 181
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 183
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 184
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 185
+        },
+        {
+          "caller": "newProperties",
+          "callee": "logMath.linearToLog",
+          "lineNumber": 186
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "logger.finer",
+          "lineNumber": 194
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "linguist.startRecognition",
+          "lineNumber": 196
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "pruner.startRecognition",
+          "lineNumber": 197
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "scorer.startRecognition",
+          "lineNumber": 198
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "localStart",
+          "lineNumber": 199
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 201
+        },
+        {
+          "caller": "recognize",
+          "callee": "recognize",
+          "lineNumber": 218
+        },
+        {
+          "caller": "recognize",
+          "callee": "activeList.getBestToken",
+          "lineNumber": 223
+        },
+        {
+          "caller": "recognize",
+          "callee": "undoLastGrowStep",
+          "lineNumber": 225
+        },
+        {
+          "caller": "recognize",
+          "callee": "new Result",
+          "lineNumber": 230
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph().getWordTokenFirst",
+          "lineNumber": 230
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 230
+        },
+        {
+          "caller": "recognize",
+          "callee": "showTokenCount",
+          "lineNumber": 234
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "activeList.newInstance",
+          "lineNumber": 248
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "token.getPredecessor",
+          "lineNumber": 251
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getPredecessor",
+          "lineNumber": 254
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.isFinal",
+          "lineNumber": 255
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getPredecessor",
+          "lineNumber": 255
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getPredecessor().isFinal",
+          "lineNumber": 255
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getPredecessor",
+          "lineNumber": 255
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.isEmitting",
+          "lineNumber": 256
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getData",
+          "lineNumber": 256
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.isFinal",
+          "lineNumber": 257
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.isEmitting",
+          "lineNumber": 257
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "curToken.getPredecessor",
+          "lineNumber": 258
+        },
+        {
+          "caller": "undoLastGrowStep",
+          "callee": "fixedList.add",
+          "lineNumber": 261
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "localStop",
+          "lineNumber": 270
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "scorer.stopRecognition",
+          "lineNumber": 271
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "pruner.stopRecognition",
+          "lineNumber": 272
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "linguist.stopRecognition",
+          "lineNumber": 273
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "logger.finer",
+          "lineNumber": 275
+        },
+        {
+          "caller": "recognize",
+          "callee": "scoreTokens",
+          "lineNumber": 285
+        },
+        {
+          "caller": "recognize",
+          "callee": "pruneBranches",
+          "lineNumber": 287
+        },
+        {
+          "caller": "recognize",
+          "callee": "growBranches",
+          "lineNumber": 291
+        },
+        {
+          "caller": "localStart",
+          "callee": "activeListFactory.newInstance",
+          "lineNumber": 302
+        },
+        {
+          "caller": "localStart",
+          "callee": "linguist.getSearchGraph().getInitialState",
+          "lineNumber": 303
+        },
+        {
+          "caller": "localStart",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 303
+        },
+        {
+          "caller": "localStart",
+          "callee": "newActiveList.add",
+          "lineNumber": 304
+        },
+        {
+          "caller": "localStart",
+          "callee": "new Token",
+          "lineNumber": 304
+        },
+        {
+          "caller": "localStart",
+          "callee": "growBranches",
+          "lineNumber": 307
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeList.size",
+          "lineNumber": 321
+        },
+        {
+          "caller": "growBranches",
+          "callee": "growTimer.start",
+          "lineNumber": 325
+        },
+        {
+          "caller": "growBranches",
+          "callee": "new HashMap<SearchState, Token>",
+          "lineNumber": 326
+        },
+        {
+          "caller": "growBranches",
+          "callee": "new LinkedList<Token>",
+          "lineNumber": 328
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeListFactory.newInstance",
+          "lineNumber": 329
+        },
+        {
+          "caller": "growBranches",
+          "callee": "oldActiveList.getBeamThreshold",
+          "lineNumber": 330
+        },
+        {
+          "caller": "growBranches",
+          "callee": "oldActiveList.getBestScore",
+          "lineNumber": 331
+        },
+        {
+          "caller": "growBranches",
+          "callee": "collectSuccessorTokens",
+          "lineNumber": 334
+        },
+        {
+          "caller": "growBranches",
+          "callee": "growTimer.stop",
+          "lineNumber": 336
+        },
+        {
+          "caller": "growBranches",
+          "callee": "logger.isLoggable",
+          "lineNumber": 337
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeList.size",
+          "lineNumber": 338
+        },
+        {
+          "caller": "growBranches",
+          "callee": "logger.fine",
+          "lineNumber": 340
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scoreTimer.start",
+          "lineNumber": 354
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scorer.calculateScores",
+          "lineNumber": 355
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.getTokens",
+          "lineNumber": 355
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scoreTimer.stop",
+          "lineNumber": 356
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "bestToken.getCollectTime",
+          "lineNumber": 367
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.setBestToken",
+          "lineNumber": 368
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.size",
+          "lineNumber": 372
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.size",
+          "lineNumber": 373
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "getTotalTime",
+          "lineNumber": 374
+        },
+        {
+          "caller": "getTotalTime",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 391
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "activeList.size",
+          "lineNumber": 396
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruneTimer.start",
+          "lineNumber": 397
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruner.prune",
+          "lineNumber": 398
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "activeList.size",
+          "lineNumber": 399
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruneTimer.stop",
+          "lineNumber": 400
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "bestTokenMap.get",
+          "lineNumber": 410
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "logger.isLoggable",
+          "lineNumber": 411
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "logger.finer",
+          "lineNumber": 412
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "bestTokenMap.put",
+          "lineNumber": 426
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getSearchState",
+          "lineNumber": 441
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.isFinal",
+          "lineNumber": 443
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "resultList.add",
+          "lineNumber": 444
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 446
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 450
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "state.getSuccessors",
+          "lineNumber": 453
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getState",
+          "lineNumber": 463
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 466
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getProbability",
+          "lineNumber": 466
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 476
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "nextState.isEmitting",
+          "lineNumber": 484
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 485
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 486
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 487
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "isVisited",
+          "lineNumber": 490
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "collectSuccessorTokens",
+          "lineNumber": 491
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getBestToken",
+          "lineNumber": 496
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 498
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 499
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 500
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "setBestToken",
+          "lineNumber": 503
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "activeList.add",
+          "lineNumber": 504
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.getScore",
+          "lineNumber": 506
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.update",
+          "lineNumber": 507
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 508
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 509
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getSearchState",
+          "lineNumber": 527
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getPredecessor",
+          "lineNumber": 529
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.isEmitting",
+          "lineNumber": 531
+        },
+        {
+          "caller": "isVisited",
+          "callee": "curState.equals",
+          "lineNumber": 532
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getSearchState",
+          "lineNumber": 532
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getPredecessor",
+          "lineNumber": 535
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "logger.isLoggable",
+          "lineNumber": 543
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "new HashSet<>",
+          "lineNumber": 544
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.add",
+          "lineNumber": 547
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "token.getPredecessor",
+          "lineNumber": 548
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "logger.info",
+          "lineNumber": 551
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.size",
+          "lineNumber": 551
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "new HashSet<>",
+          "lineNumber": 552
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.add",
+          "lineNumber": 555
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "token.getPredecessor",
+          "lineNumber": 556
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "logger.info",
+          "lineNumber": 559
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.size",
+          "lineNumber": 559
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 631
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 633
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 635
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 637
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 639
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 641
+        },
+        {
+          "caller": "allocate",
+          "callee": "linguist.allocate",
+          "lineNumber": 644
+        },
+        {
+          "caller": "allocate",
+          "callee": "pruner.allocate",
+          "lineNumber": 645
+        },
+        {
+          "caller": "allocate",
+          "callee": "scorer.allocate",
+          "lineNumber": 646
+        },
+        {
+          "caller": "allocate",
+          "callee": "new RuntimeException",
+          "lineNumber": 648
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 651
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 652
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 653
+        },
+        {
+          "caller": "deallocate",
+          "callee": "scorer.deallocate",
+          "lineNumber": 664
+        },
+        {
+          "caller": "deallocate",
+          "callee": "pruner.deallocate",
+          "lineNumber": 665
+        },
+        {
+          "caller": "deallocate",
+          "callee": "linguist.deallocate",
+          "lineNumber": 666
+        },
+        {
+          "caller": "deallocate",
+          "callee": "new RuntimeException",
+          "lineNumber": 668
+        }
+      ],
+      "metrics": {
+        "importCount": 12,
+        "exportCount": 23,
+        "functionCount": 29,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 497,
+      "nonEmptyLines": 434,
+      "functions": [
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "startLine": 120,
+          "endLine": 141,
+          "params": [
+            "linguist",
+            "fastmatchLinguist",
+            "loader",
+            "pruner",
+            "scorer",
+            "activeListManager",
+            "fastmatchActiveListFactory",
+            "showTokenCount",
+            "relativeWordBeamWidth",
+            "growSkipInterval",
+            "checkStateOrder",
+            "buildWordLattice",
+            "lookaheadWindow",
+            "lookaheadWeight",
+            "maxLatticeEdges",
+            "acousticLookaheadFrames",
+            "keepAllTokens"
+          ]
+        },
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "startLine": 143,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 154,
+          "endLine": 170,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "recognize",
+          "startLine": 179,
+          "endLine": 203,
+          "params": [
+            "nFrames"
+          ]
+        },
+        {
+          "name": "fastMatchRecognize",
+          "startLine": 205,
+          "endLine": 214,
+          "params": []
+        },
+        {
+          "name": "createFastMatchBestTokenMap",
+          "startLine": 219,
+          "endLine": 225,
+          "params": []
+        },
+        {
+          "name": "localStart",
+          "startLine": 231,
+          "endLine": 247,
+          "params": []
+        },
+        {
+          "name": "growFastmatchBranches",
+          "startLine": 254,
+          "endLine": 281,
+          "params": []
+        },
+        {
+          "name": "scoreFastMatchTokens",
+          "startLine": 283,
+          "endLine": 308,
+          "params": []
+        },
+        {
+          "name": "pruneFastMatchBranches",
+          "startLine": 311,
+          "endLine": 315,
+          "params": []
+        },
+        {
+          "name": "getFastMatchBestToken",
+          "startLine": 317,
+          "endLine": 319,
+          "params": [
+            "state"
+          ]
+        },
+        {
+          "name": "setFastMatchBestToken",
+          "startLine": 321,
+          "endLine": 323,
+          "params": [
+            "token",
+            "state"
+          ]
+        },
+        {
+          "name": "collectFastMatchSuccessorTokens",
+          "startLine": 325,
+          "endLine": 373,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "collectSuccessorTokens",
+          "startLine": 383,
+          "endLine": 472,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "updateLookaheadPenalty",
+          "startLine": 474,
+          "endLine": 485,
+          "params": [
+            "baseId"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "startLine": 48,
+          "endLine": 497,
+          "methods": [
+            "WordPruningBreadthFirstLookaheadSearchManager",
+            "WordPruningBreadthFirstLookaheadSearchManager",
+            "newProperties",
+            "recognize",
+            "fastMatchRecognize",
+            "createFastMatchBestTokenMap",
+            "localStart",
+            "growFastmatchBranches",
+            "scoreFastMatchTokens",
+            "pruneFastMatchBranches",
+            "getFastMatchBestToken",
+            "setFastMatchBestToken",
+            "collectFastMatchSuccessorTokens",
+            "collectSuccessorTokens",
+            "updateLookaheadPenalty"
+          ],
+          "properties": [
+            "PROP_LOADER",
+            "PROP_FASTMATCH_LINGUIST",
+            "PROP_FM_ACTIVE_LIST_FACTORY",
+            "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+            "PROP_LOOKAHEAD_WINDOW",
+            "fastmatchLinguist",
+            "loader",
+            "fastmatchActiveListFactory",
+            "lookaheadWindow",
+            "lookaheadWeight",
+            "penalties",
+            "ciScores",
+            "currentFastMatchFrameNumber",
+            "fastmatchActiveList",
+            "fastMatchBestTokenMap",
+            "fastmatchStreamEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_LOADER",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FASTMATCH_LINGUIST",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FM_ACTIVE_LIST_FACTORY",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_LOOKAHEAD_WINDOW",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 154,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 179,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstLookaheadSearchManager",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WordPruningBreadthFirstLookaheadSearchManager",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 135
+        },
+        {
+          "caller": "WordPruningBreadthFirstLookaheadSearchManager",
+          "callee": "new LinkedList<FrameCiScores>",
+          "lineNumber": 137
+        },
+        {
+          "caller": "WordPruningBreadthFirstLookaheadSearchManager",
+          "callee": "new HashMap<Integer, Float>",
+          "lineNumber": 138
+        },
+        {
+          "caller": "WordPruningBreadthFirstLookaheadSearchManager",
+          "callee": "((Sphinx3Loader) loader).hasTiedMixtures",
+          "lineNumber": 139
+        },
+        {
+          "caller": "WordPruningBreadthFirstLookaheadSearchManager",
+          "callee": "((Sphinx3Loader) loader).setGauScoresQueueLength",
+          "lineNumber": 140
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 156
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 158
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 159
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 160
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 161
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getFloat",
+          "lineNumber": 162
+        },
+        {
+          "caller": "newProperties",
+          "callee": "new PropertyException",
+          "lineNumber": 164
+        },
+        {
+          "caller": "newProperties",
+          "callee": "WordPruningBreadthFirstLookaheadSearchManager.class.getName",
+          "lineNumber": 164
+        },
+        {
+          "caller": "newProperties",
+          "callee": "new LinkedList<FrameCiScores>",
+          "lineNumber": 166
+        },
+        {
+          "caller": "newProperties",
+          "callee": "new HashMap<Integer, Float>",
+          "lineNumber": 167
+        },
+        {
+          "caller": "newProperties",
+          "callee": "((Sphinx3Loader) loader).hasTiedMixtures",
+          "lineNumber": 168
+        },
+        {
+          "caller": "newProperties",
+          "callee": "((Sphinx3Loader) loader).setGauScoresQueueLength",
+          "lineNumber": 169
+        },
+        {
+          "caller": "recognize",
+          "callee": "fastMatchRecognize",
+          "lineNumber": 187
+        },
+        {
+          "caller": "recognize",
+          "callee": "penalties.clear",
+          "lineNumber": 188
+        },
+        {
+          "caller": "recognize",
+          "callee": "ciScores.poll",
+          "lineNumber": 189
+        },
+        {
+          "caller": "recognize",
+          "callee": "recognize",
+          "lineNumber": 190
+        },
+        {
+          "caller": "recognize",
+          "callee": "new Result",
+          "lineNumber": 194
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph().getWordTokenFirst",
+          "lineNumber": 194
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 194
+        },
+        {
+          "caller": "recognize",
+          "callee": "showTokenCount",
+          "lineNumber": 200
+        },
+        {
+          "caller": "fastMatchRecognize",
+          "callee": "scoreFastMatchTokens",
+          "lineNumber": 206
+        },
+        {
+          "caller": "fastMatchRecognize",
+          "callee": "pruneFastMatchBranches",
+          "lineNumber": 209
+        },
+        {
+          "caller": "fastMatchRecognize",
+          "callee": "createFastMatchBestTokenMap",
+          "lineNumber": 211
+        },
+        {
+          "caller": "fastMatchRecognize",
+          "callee": "growFastmatchBranches",
+          "lineNumber": 212
+        },
+        {
+          "caller": "createFastMatchBestTokenMap",
+          "callee": "fastmatchActiveList.size",
+          "lineNumber": 220
+        },
+        {
+          "caller": "createFastMatchBestTokenMap",
+          "callee": "new HashMap<SearchState, Token>",
+          "lineNumber": 224
+        },
+        {
+          "caller": "localStart",
+          "callee": "((Sphinx3Loader) loader).hasTiedMixtures",
+          "lineNumber": 234
+        },
+        {
+          "caller": "localStart",
+          "callee": "((Sphinx3Loader) loader).clearGauScores",
+          "lineNumber": 235
+        },
+        {
+          "caller": "localStart",
+          "callee": "fastmatchActiveListFactory.newInstance",
+          "lineNumber": 237
+        },
+        {
+          "caller": "localStart",
+          "callee": "fastmatchLinguist.getSearchGraph().getInitialState",
+          "lineNumber": 238
+        },
+        {
+          "caller": "localStart",
+          "callee": "fastmatchLinguist.getSearchGraph",
+          "lineNumber": 238
+        },
+        {
+          "caller": "localStart",
+          "callee": "fastmatchActiveList.add",
+          "lineNumber": 239
+        },
+        {
+          "caller": "localStart",
+          "callee": "new Token",
+          "lineNumber": 239
+        },
+        {
+          "caller": "localStart",
+          "callee": "createFastMatchBestTokenMap",
+          "lineNumber": 240
+        },
+        {
+          "caller": "localStart",
+          "callee": "growFastmatchBranches",
+          "lineNumber": 241
+        },
+        {
+          "caller": "localStart",
+          "callee": "fastMatchRecognize",
+          "lineNumber": 244
+        },
+        {
+          "caller": "localStart",
+          "callee": "super.localStart",
+          "lineNumber": 246
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "growTimer.start",
+          "lineNumber": 255
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "fastmatchActiveListFactory.newInstance",
+          "lineNumber": 257
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "oldActiveList.getBeamThreshold",
+          "lineNumber": 258
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "Arrays.fill",
+          "lineNumber": 262
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "token.getScore",
+          "lineNumber": 265
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "token.getSearchState",
+          "lineNumber": 270
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "((PhoneHmmSearchState) token.getSearchState()).getBaseId",
+          "lineNumber": 271
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "token.getSearchState",
+          "lineNumber": 271
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "collectFastMatchSuccessorTokens",
+          "lineNumber": 277
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "ciScores.add",
+          "lineNumber": 279
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "new FrameCiScores",
+          "lineNumber": 279
+        },
+        {
+          "caller": "growFastmatchBranches",
+          "callee": "growTimer.stop",
+          "lineNumber": 280
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "scoreTimer.start",
+          "lineNumber": 285
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "scorer.calculateScoresAndStoreData",
+          "lineNumber": 286
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "fastmatchActiveList.getTokens",
+          "lineNumber": 286
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "scoreTimer.stop",
+          "lineNumber": 287
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "fastmatchActiveList.setBestToken",
+          "lineNumber": 297
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "monitorStates",
+          "lineNumber": 300
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "fastmatchActiveList.size",
+          "lineNumber": 304
+        },
+        {
+          "caller": "scoreFastMatchTokens",
+          "callee": "fastmatchActiveList.size",
+          "lineNumber": 305
+        },
+        {
+          "caller": "pruneFastMatchBranches",
+          "callee": "pruneTimer.start",
+          "lineNumber": 312
+        },
+        {
+          "caller": "pruneFastMatchBranches",
+          "callee": "pruner.prune",
+          "lineNumber": 313
+        },
+        {
+          "caller": "pruneFastMatchBranches",
+          "callee": "pruneTimer.stop",
+          "lineNumber": 314
+        },
+        {
+          "caller": "getFastMatchBestToken",
+          "callee": "fastMatchBestTokenMap.get",
+          "lineNumber": 318
+        },
+        {
+          "caller": "setFastMatchBestToken",
+          "callee": "fastMatchBestTokenMap.put",
+          "lineNumber": 322
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "token.getSearchState",
+          "lineNumber": 326
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "state.getSuccessors",
+          "lineNumber": 327
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getState",
+          "lineNumber": 337
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 340
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getProbability",
+          "lineNumber": 340
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 341
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "nextState.isEmitting",
+          "lineNumber": 349
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 350
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 350
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 351
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "isVisited",
+          "lineNumber": 353
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "collectFastMatchSuccessorTokens",
+          "lineNumber": 354
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "getFastMatchBestToken",
+          "lineNumber": 359
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 361
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 361
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 362
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "setFastMatchBestToken",
+          "lineNumber": 364
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "fastmatchActiveList.add",
+          "lineNumber": 365
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "bestToken.getScore",
+          "lineNumber": 367
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "bestToken.update",
+          "lineNumber": 368
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 368
+        },
+        {
+          "caller": "collectFastMatchSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 369
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.isFinal",
+          "lineNumber": 391
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "resultList.add",
+          "lineNumber": 392
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 392
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.isEmitting",
+          "lineNumber": 405
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "isVisited",
+          "lineNumber": 405
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getSearchState",
+          "lineNumber": 409
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "state.getSuccessors",
+          "lineNumber": 410
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 411
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 422
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "activeList.getBeamThreshold",
+          "lineNumber": 423
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getState",
+          "lineNumber": 427
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "((LexTreeHMMState) nextState).getHMMState().getHMM().getBaseUnit().getBaseID",
+          "lineNumber": 433
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "((LexTreeHMMState) nextState).getHMMState().getHMM().getBaseUnit",
+          "lineNumber": 433
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "((LexTreeHMMState) nextState).getHMMState().getHMM",
+          "lineNumber": 433
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "((LexTreeHMMState) nextState).getHMMState",
+          "lineNumber": 433
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "penalties.get",
+          "lineNumber": 434
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "updateLookaheadPenalty",
+          "lineNumber": 435
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "checkStateOrder",
+          "lineNumber": 442
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getProbability",
+          "lineNumber": 447
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getBestToken",
+          "lineNumber": 449
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 452
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 452
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 453
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "setBestToken",
+          "lineNumber": 455
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "activeListAdd",
+          "lineNumber": 456
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.getScore",
+          "lineNumber": 457
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.getPredecessor",
+          "lineNumber": 460
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.update",
+          "lineNumber": 461
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 461
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 462
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "loserManager.addAlternatePredecessor",
+          "lineNumber": 464
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "loserManager.addAlternatePredecessor",
+          "lineNumber": 468
+        },
+        {
+          "caller": "updateLookaheadPenalty",
+          "callee": "ciScores.isEmpty",
+          "lineNumber": 475
+        },
+        {
+          "caller": "updateLookaheadPenalty",
+          "callee": "penalties.put",
+          "lineNumber": 483
+        }
+      ],
+      "metrics": {
+        "importCount": 16,
+        "exportCount": 10,
+        "functionCount": 15,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 796,
+      "nonEmptyLines": 689,
+      "functions": [
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "startLine": 171,
+          "endLine": 191,
+          "params": [
+            "linguist",
+            "pruner",
+            "scorer",
+            "activeListManager",
+            "showTokenCount",
+            "relativeWordBeamWidth",
+            "growSkipInterval",
+            "checkStateOrder",
+            "buildWordLattice",
+            "maxLatticeEdges",
+            "acousticLookaheadFrames",
+            "keepAllTokens"
+          ]
+        },
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "startLine": 193,
+          "endLine": 195,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 204,
+          "endLine": 223,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "allocate",
+          "startLine": 230,
+          "endLine": 249,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 256,
+          "endLine": 264,
+          "params": []
+        },
+        {
+          "name": "startRecognition",
+          "startLine": 270,
+          "endLine": 275,
+          "params": []
+        },
+        {
+          "name": "recognize",
+          "startLine": 284,
+          "endLine": 303,
+          "params": [
+            "nFrames"
+          ]
+        },
+        {
+          "name": "recognize",
+          "startLine": 305,
+          "endLine": 320,
+          "params": []
+        },
+        {
+          "name": "clearCollectors",
+          "startLine": 325,
+          "endLine": 329,
+          "params": []
+        },
+        {
+          "name": "createBestTokenMap",
+          "startLine": 334,
+          "endLine": 340,
+          "params": []
+        },
+        {
+          "name": "stopRecognition",
+          "startLine": 343,
+          "endLine": 348,
+          "params": []
+        },
+        {
+          "name": "localStart",
+          "startLine": 354,
+          "endLine": 375,
+          "params": []
+        },
+        {
+          "name": "localStop",
+          "startLine": 378,
+          "endLine": 380,
+          "params": []
+        },
+        {
+          "name": "growBranches",
+          "startLine": 387,
+          "endLine": 400,
+          "params": []
+        },
+        {
+          "name": "growEmittingBranches",
+          "startLine": 406,
+          "endLine": 425,
+          "params": []
+        },
+        {
+          "name": "growNonEmittingBranches",
+          "startLine": 430,
+          "endLine": 439,
+          "params": []
+        },
+        {
+          "name": "scoreTokens",
+          "startLine": 448,
+          "endLine": 477,
+          "params": []
+        },
+        {
+          "name": "monitorWords",
+          "startLine": 486,
+          "endLine": 518,
+          "params": [
+            "activeList"
+          ]
+        },
+        {
+          "name": "monitorStates",
+          "startLine": 526,
+          "endLine": 534,
+          "params": [
+            "activeList"
+          ]
+        },
+        {
+          "name": "pruneBranches",
+          "startLine": 537,
+          "endLine": 541,
+          "params": []
+        },
+        {
+          "name": "getBestToken",
+          "startLine": 550,
+          "endLine": 552,
+          "params": [
+            "state"
+          ]
+        },
+        {
+          "name": "setBestToken",
+          "startLine": 562,
+          "endLine": 564,
+          "params": [
+            "token",
+            "state"
+          ]
+        },
+        {
+          "name": "checkStateOrder",
+          "startLine": 572,
+          "endLine": 582,
+          "params": [
+            "fromState",
+            "toState"
+          ]
+        },
+        {
+          "name": "collectSuccessorTokens",
+          "startLine": 592,
+          "endLine": 664,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "isVisited",
+          "startLine": 673,
+          "endLine": 686,
+          "params": [
+            "t"
+          ]
+        },
+        {
+          "name": "activeListAdd",
+          "startLine": 688,
+          "endLine": 690,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "allowExpansion",
+          "startLine": 699,
+          "endLine": 701,
+          "params": [
+            "t"
+          ]
+        },
+        {
+          "name": "showTokenCount",
+          "startLine": 707,
+          "endLine": 729,
+          "params": []
+        },
+        {
+          "name": "getActiveList",
+          "startLine": 736,
+          "endLine": 738,
+          "params": []
+        },
+        {
+          "name": "setActiveList",
+          "startLine": 746,
+          "endLine": 748,
+          "params": [
+            "activeList"
+          ]
+        },
+        {
+          "name": "getResultList",
+          "startLine": 755,
+          "endLine": 757,
+          "params": []
+        },
+        {
+          "name": "setResultList",
+          "startLine": 765,
+          "endLine": 767,
+          "params": [
+            "resultList"
+          ]
+        },
+        {
+          "name": "getCurrentFrameNumber",
+          "startLine": 774,
+          "endLine": 776,
+          "params": []
+        },
+        {
+          "name": "getGrowTimer",
+          "startLine": 783,
+          "endLine": 785,
+          "params": []
+        },
+        {
+          "name": "getTokensCreated",
+          "startLine": 792,
+          "endLine": 794,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "startLine": 42,
+          "endLine": 796,
+          "methods": [
+            "WordPruningBreadthFirstSearchManager",
+            "WordPruningBreadthFirstSearchManager",
+            "newProperties",
+            "allocate",
+            "deallocate",
+            "startRecognition",
+            "recognize",
+            "recognize",
+            "clearCollectors",
+            "createBestTokenMap",
+            "stopRecognition",
+            "localStart",
+            "localStop",
+            "growBranches",
+            "growEmittingBranches",
+            "growNonEmittingBranches",
+            "scoreTokens",
+            "monitorWords",
+            "monitorStates",
+            "pruneBranches",
+            "getBestToken",
+            "setBestToken",
+            "checkStateOrder",
+            "collectSuccessorTokens",
+            "isVisited",
+            "activeListAdd",
+            "allowExpansion",
+            "showTokenCount",
+            "getActiveList",
+            "setActiveList",
+            "getResultList",
+            "setResultList",
+            "getCurrentFrameNumber",
+            "getGrowTimer",
+            "getTokensCreated"
+          ],
+          "properties": [
+            "PROP_LINGUIST",
+            "PROP_PRUNER",
+            "PROP_SCORER",
+            "PROP_SHOW_TOKEN_COUNT",
+            "PROP_GROW_SKIP_INTERVAL",
+            "PROP_ACTIVE_LIST_MANAGER",
+            "PROP_CHECK_STATE_ORDER",
+            "PROP_MAX_LATTICE_EDGES",
+            "PROP_ACOUSTIC_LOOKAHEAD_FRAMES",
+            "PROP_RELATIVE_BEAM_WIDTH",
+            "linguist",
+            "pruner",
+            "scorer",
+            "activeListManager",
+            "logMath",
+            "logger",
+            "showTokenCount",
+            "checkStateOrder",
+            "growSkipInterval",
+            "relativeBeamWidth",
+            "acousticLookaheadFrames",
+            "maxLatticeEdges",
+            "scoreTimer",
+            "pruneTimer",
+            "growTimer",
+            "totalTokensScored",
+            "curTokensScored",
+            "tokensCreated",
+            "tokenSum",
+            "tokenCount",
+            "currentFrameNumber",
+            "currentCollectTime",
+            "activeList",
+            "resultList",
+            "bestTokenMap",
+            "loserManager",
+            "numStateOrder",
+            "streamEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_LINGUIST",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_PRUNER",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SCORER",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_TOKEN_COUNT",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_GROW_SKIP_INTERVAL",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ACTIVE_LIST_MANAGER",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_CHECK_STATE_ORDER",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MAX_LATTICE_EDGES",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ACOUSTIC_LOOKAHEAD_FRAMES",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_RELATIVE_BEAM_WIDTH",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "line": 171,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "line": 193,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 230,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 256,
+          "isDefault": false
+        },
+        {
+          "name": "startRecognition",
+          "line": 270,
+          "isDefault": false
+        },
+        {
+          "name": "recognize",
+          "line": 284,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecognition",
+          "line": 343,
+          "isDefault": false
+        },
+        {
+          "name": "getActiveList",
+          "line": 736,
+          "isDefault": false
+        },
+        {
+          "name": "setActiveList",
+          "line": 746,
+          "isDefault": false
+        },
+        {
+          "name": "getResultList",
+          "line": 755,
+          "isDefault": false
+        },
+        {
+          "name": "setResultList",
+          "line": 765,
+          "isDefault": false
+        },
+        {
+          "name": "getCurrentFrameNumber",
+          "line": 774,
+          "isDefault": false
+        },
+        {
+          "name": "getGrowTimer",
+          "line": 783,
+          "isDefault": false
+        },
+        {
+          "name": "getTokensCreated",
+          "line": 792,
+          "isDefault": false
+        },
+        {
+          "name": "WordPruningBreadthFirstSearchManager",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WordPruningBreadthFirstSearchManager",
+          "callee": "Logger.getLogger",
+          "lineNumber": 176
+        },
+        {
+          "caller": "WordPruningBreadthFirstSearchManager",
+          "callee": "getClass().getName",
+          "lineNumber": 176
+        },
+        {
+          "caller": "WordPruningBreadthFirstSearchManager",
+          "callee": "getClass",
+          "lineNumber": 176
+        },
+        {
+          "caller": "WordPruningBreadthFirstSearchManager",
+          "callee": "LogMath.getLogMath",
+          "lineNumber": 177
+        },
+        {
+          "caller": "WordPruningBreadthFirstSearchManager",
+          "callee": "logMath.linearToLog",
+          "lineNumber": 190
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 206
+        },
+        {
+          "caller": "newProperties",
+          "callee": "LogMath.getLogMath",
+          "lineNumber": 208
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 209
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 211
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 212
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 213
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 214
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 215
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 216
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 218
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 219
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getFloat",
+          "lineNumber": 220
+        },
+        {
+          "caller": "newProperties",
+          "callee": "logMath.linearToLog",
+          "lineNumber": 222
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 222
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 234
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 235
+        },
+        {
+          "caller": "allocate",
+          "callee": "TimerPool.getTimer",
+          "lineNumber": 236
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 238
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 239
+        },
+        {
+          "caller": "allocate",
+          "callee": "StatisticsVariable.getStatisticsVariable",
+          "lineNumber": 240
+        },
+        {
+          "caller": "allocate",
+          "callee": "linguist.allocate",
+          "lineNumber": 243
+        },
+        {
+          "caller": "allocate",
+          "callee": "pruner.allocate",
+          "lineNumber": 244
+        },
+        {
+          "caller": "allocate",
+          "callee": "scorer.allocate",
+          "lineNumber": 245
+        },
+        {
+          "caller": "allocate",
+          "callee": "new RuntimeException",
+          "lineNumber": 247
+        },
+        {
+          "caller": "deallocate",
+          "callee": "scorer.deallocate",
+          "lineNumber": 258
+        },
+        {
+          "caller": "deallocate",
+          "callee": "pruner.deallocate",
+          "lineNumber": 259
+        },
+        {
+          "caller": "deallocate",
+          "callee": "linguist.deallocate",
+          "lineNumber": 260
+        },
+        {
+          "caller": "deallocate",
+          "callee": "new RuntimeException",
+          "lineNumber": 262
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "linguist.startRecognition",
+          "lineNumber": 271
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "pruner.startRecognition",
+          "lineNumber": 272
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "scorer.startRecognition",
+          "lineNumber": 273
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "localStart",
+          "lineNumber": 274
+        },
+        {
+          "caller": "recognize",
+          "callee": "recognize",
+          "lineNumber": 290
+        },
+        {
+          "caller": "recognize",
+          "callee": "new Result",
+          "lineNumber": 294
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph().getWordTokenFirst",
+          "lineNumber": 294
+        },
+        {
+          "caller": "recognize",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 294
+        },
+        {
+          "caller": "recognize",
+          "callee": "showTokenCount",
+          "lineNumber": 300
+        },
+        {
+          "caller": "recognize",
+          "callee": "activeListManager.getEmittingList",
+          "lineNumber": 307
+        },
+        {
+          "caller": "recognize",
+          "callee": "scoreTokens",
+          "lineNumber": 308
+        },
+        {
+          "caller": "recognize",
+          "callee": "pruneBranches",
+          "lineNumber": 311
+        },
+        {
+          "caller": "recognize",
+          "callee": "clearCollectors",
+          "lineNumber": 314
+        },
+        {
+          "caller": "recognize",
+          "callee": "growEmittingBranches",
+          "lineNumber": 315
+        },
+        {
+          "caller": "recognize",
+          "callee": "growNonEmittingBranches",
+          "lineNumber": 316
+        },
+        {
+          "caller": "clearCollectors",
+          "callee": "new LinkedList<Token>",
+          "lineNumber": 326
+        },
+        {
+          "caller": "clearCollectors",
+          "callee": "createBestTokenMap",
+          "lineNumber": 327
+        },
+        {
+          "caller": "clearCollectors",
+          "callee": "activeListManager.clearEmittingList",
+          "lineNumber": 328
+        },
+        {
+          "caller": "createBestTokenMap",
+          "callee": "activeList.size",
+          "lineNumber": 335
+        },
+        {
+          "caller": "createBestTokenMap",
+          "callee": "new HashMap<SearchState, Token>",
+          "lineNumber": 339
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "localStop",
+          "lineNumber": 344
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "scorer.stopRecognition",
+          "lineNumber": 345
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "pruner.stopRecognition",
+          "lineNumber": 346
+        },
+        {
+          "caller": "stopRecognition",
+          "callee": "linguist.stopRecognition",
+          "lineNumber": 347
+        },
+        {
+          "caller": "localStart",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 355
+        },
+        {
+          "caller": "localStart",
+          "callee": "searchGraph.getNumStateOrder",
+          "lineNumber": 358
+        },
+        {
+          "caller": "localStart",
+          "callee": "activeListManager.setNumStateOrder",
+          "lineNumber": 359
+        },
+        {
+          "caller": "localStart",
+          "callee": "new AlternateHypothesisManager",
+          "lineNumber": 361
+        },
+        {
+          "caller": "localStart",
+          "callee": "searchGraph.getInitialState",
+          "lineNumber": 364
+        },
+        {
+          "caller": "localStart",
+          "callee": "activeListManager.getEmittingList",
+          "lineNumber": 366
+        },
+        {
+          "caller": "localStart",
+          "callee": "activeList.add",
+          "lineNumber": 367
+        },
+        {
+          "caller": "localStart",
+          "callee": "new Token",
+          "lineNumber": 367
+        },
+        {
+          "caller": "localStart",
+          "callee": "clearCollectors",
+          "lineNumber": 369
+        },
+        {
+          "caller": "localStart",
+          "callee": "growBranches",
+          "lineNumber": 371
+        },
+        {
+          "caller": "localStart",
+          "callee": "growNonEmittingBranches",
+          "lineNumber": 372
+        },
+        {
+          "caller": "growBranches",
+          "callee": "growTimer.start",
+          "lineNumber": 388
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeList.getBeamThreshold",
+          "lineNumber": 389
+        },
+        {
+          "caller": "growBranches",
+          "callee": "logger.isLoggable",
+          "lineNumber": 390
+        },
+        {
+          "caller": "growBranches",
+          "callee": "logger.fine",
+          "lineNumber": 391
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeList.getBestScore",
+          "lineNumber": 392
+        },
+        {
+          "caller": "growBranches",
+          "callee": "activeList.getBestToken",
+          "lineNumber": 392
+        },
+        {
+          "caller": "growBranches",
+          "callee": "token.getScore",
+          "lineNumber": 395
+        },
+        {
+          "caller": "growBranches",
+          "callee": "allowExpansion",
+          "lineNumber": 395
+        },
+        {
+          "caller": "growBranches",
+          "callee": "collectSuccessorTokens",
+          "lineNumber": 396
+        },
+        {
+          "caller": "growBranches",
+          "callee": "growTimer.stop",
+          "lineNumber": 399
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "growBranches",
+          "lineNumber": 408
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "growTimer.start",
+          "lineNumber": 411
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "t.getScore",
+          "lineNumber": 414
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "t.getAcousticScore",
+          "lineNumber": 414
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "t.getScore",
+          "lineNumber": 421
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "t.getAcousticScore",
+          "lineNumber": 421
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "collectSuccessorTokens",
+          "lineNumber": 422
+        },
+        {
+          "caller": "growEmittingBranches",
+          "callee": "growTimer.stop",
+          "lineNumber": 424
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "activeListManager.getNonEmittingListIterator",
+          "lineNumber": 431
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "i.hasNext",
+          "lineNumber": 431
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "i.next",
+          "lineNumber": 432
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "i.remove",
+          "lineNumber": 434
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "pruneBranches",
+          "lineNumber": 435
+        },
+        {
+          "caller": "growNonEmittingBranches",
+          "callee": "growBranches",
+          "lineNumber": 436
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scoreTimer.start",
+          "lineNumber": 450
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scorer.calculateScores",
+          "lineNumber": 451
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.getTokens",
+          "lineNumber": 451
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "scoreTimer.stop",
+          "lineNumber": 452
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "bestToken.getCollectTime",
+          "lineNumber": 462
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.setBestToken",
+          "lineNumber": 466
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "monitorStates",
+          "lineNumber": 469
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.size",
+          "lineNumber": 473
+        },
+        {
+          "caller": "scoreTokens",
+          "callee": "activeList.size",
+          "lineNumber": 474
+        },
+        {
+          "caller": "monitorStates",
+          "callee": "activeList.size",
+          "lineNumber": 528
+        },
+        {
+          "caller": "monitorStates",
+          "callee": "logger.info",
+          "lineNumber": 532
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruneTimer.start",
+          "lineNumber": 538
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruner.prune",
+          "lineNumber": 539
+        },
+        {
+          "caller": "pruneBranches",
+          "callee": "pruneTimer.stop",
+          "lineNumber": 540
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "bestTokenMap.get",
+          "lineNumber": 551
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "bestTokenMap.put",
+          "lineNumber": 563
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.getOrder",
+          "lineNumber": 573
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.getOrder",
+          "lineNumber": 577
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "toState.getOrder",
+          "lineNumber": 577
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "new Error",
+          "lineNumber": 578
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.getClass().getName",
+          "lineNumber": 578
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.getClass",
+          "lineNumber": 578
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.toPrettyString",
+          "lineNumber": 578
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "fromState.getOrder",
+          "lineNumber": 579
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "toState.getClass().getName",
+          "lineNumber": 579
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "toState.getClass",
+          "lineNumber": 579
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "toState.toPrettyString",
+          "lineNumber": 579
+        },
+        {
+          "caller": "checkStateOrder",
+          "callee": "toState.getOrder",
+          "lineNumber": 580
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.isFinal",
+          "lineNumber": 599
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "resultList.add",
+          "lineNumber": 600
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 600
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.isEmitting",
+          "lineNumber": 613
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "isVisited",
+          "lineNumber": 613
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getSearchState",
+          "lineNumber": 617
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "state.getSuccessors",
+          "lineNumber": 618
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getResultListPredecessor",
+          "lineNumber": 619
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getState",
+          "lineNumber": 631
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "checkStateOrder",
+          "lineNumber": 634
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "token.getScore",
+          "lineNumber": 639
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getProbability",
+          "lineNumber": 639
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "getBestToken",
+          "lineNumber": 641
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "new Token",
+          "lineNumber": 644
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 644
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 645
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "setBestToken",
+          "lineNumber": 647
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "activeListAdd",
+          "lineNumber": 648
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.getScore",
+          "lineNumber": 649
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.getPredecessor",
+          "lineNumber": 652
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "bestToken.update",
+          "lineNumber": 653
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getInsertionProbability",
+          "lineNumber": 653
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "arc.getLanguageProbability",
+          "lineNumber": 654
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "loserManager.addAlternatePredecessor",
+          "lineNumber": 656
+        },
+        {
+          "caller": "collectSuccessorTokens",
+          "callee": "loserManager.addAlternatePredecessor",
+          "lineNumber": 660
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getSearchState",
+          "lineNumber": 674
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getPredecessor",
+          "lineNumber": 676
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.isEmitting",
+          "lineNumber": 678
+        },
+        {
+          "caller": "isVisited",
+          "callee": "curState.equals",
+          "lineNumber": 679
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getSearchState",
+          "lineNumber": 679
+        },
+        {
+          "caller": "isVisited",
+          "callee": "System.out.println",
+          "lineNumber": 680
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getSearchState",
+          "lineNumber": 680
+        },
+        {
+          "caller": "isVisited",
+          "callee": "t.getPredecessor",
+          "lineNumber": 683
+        },
+        {
+          "caller": "activeListAdd",
+          "callee": "activeListManager.add",
+          "lineNumber": 689
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "new HashSet<Token>",
+          "lineNumber": 708
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.add",
+          "lineNumber": 712
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "token.getPredecessor",
+          "lineNumber": 713
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "System.out.println",
+          "lineNumber": 717
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.size",
+          "lineNumber": 717
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "new HashSet<Token>",
+          "lineNumber": 719
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.add",
+          "lineNumber": 723
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "token.getPredecessor",
+          "lineNumber": 724
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "System.out.println",
+          "lineNumber": 728
+        },
+        {
+          "caller": "showTokenCount",
+          "callee": "tokenSet.size",
+          "lineNumber": 728
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 26,
+        "functionCount": 35,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 59,
+      "classes": [
+        {
+          "name": "DataProcessor",
+          "startLine": 35,
+          "endLine": 68,
+          "methods": [
+            "initialize",
+            "getData",
+            "getPredecessor",
+            "setPredecessor"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataProcessor",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/Signal.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "Signal",
+          "startLine": 44,
+          "endLine": 46,
+          "params": [
+            "time"
+          ]
+        },
+        {
+          "name": "getTime",
+          "startLine": 54,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "getProps",
+          "startLine": 62,
+          "endLine": 67,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Signal",
+          "startLine": 27,
+          "endLine": 68,
+          "methods": [
+            "Signal",
+            "getTime",
+            "getProps"
+          ],
+          "properties": [
+            "time",
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getTime",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "getProps",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "Signal",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getProps",
+          "callee": "new HashMap<String, Object>",
+          "lineNumber": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "DataProducer",
+          "startLine": 6,
+          "endLine": 18,
+          "methods": [
+            "addDataListener",
+            "removeDataListener"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataProducer",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "SpeechEndSignal",
+          "startLine": 22,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "SpeechEndSignal",
+          "startLine": 32,
+          "endLine": 34,
+          "params": [
+            "time"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 42,
+          "endLine": 45,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeechEndSignal",
+          "startLine": 19,
+          "endLine": 46,
+          "methods": [
+            "SpeechEndSignal",
+            "SpeechEndSignal",
+            "toString"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpeechEndSignal",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechEndSignal",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechEndSignal",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpeechEndSignal",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "SpeechStartSignal",
+          "startLine": 22,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "SpeechStartSignal",
+          "startLine": 32,
+          "endLine": 34,
+          "params": [
+            "time"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 42,
+          "endLine": 45,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeechStartSignal",
+          "startLine": 19,
+          "endLine": 46,
+          "methods": [
+            "SpeechStartSignal",
+            "SpeechStartSignal",
+            "toString"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SpeechStartSignal",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechStartSignal",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechStartSignal",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpeechStartSignal",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 23,
+      "classes": [
+        {
+          "name": "AudioFileProcessListener",
+          "startLine": 14,
+          "endLine": 30,
+          "methods": [
+            "audioFileProcStarted",
+            "audioFileProcFinished"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AudioFileProcessListener",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 227,
+      "nonEmptyLines": 186,
+      "functions": [
+        {
+          "name": "ConcatAudioFileDataSource",
+          "startLine": 32,
+          "endLine": 35,
+          "params": [
+            "bytesPerRead",
+            "listeners"
+          ]
+        },
+        {
+          "name": "ConcatAudioFileDataSource",
+          "startLine": 37,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "initialize",
+          "startLine": 42,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "setBatchFile",
+          "startLine": 57,
+          "endLine": 59,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "setBatchFiles",
+          "startLine": 61,
+          "endLine": 72,
+          "params": [
+            "files"
+          ]
+        },
+        {
+          "name": "setBatchUrls",
+          "startLine": 74,
+          "endLine": 77,
+          "params": [
+            "urls"
+          ]
+        },
+        {
+          "name": "readDriver",
+          "startLine": 84,
+          "endLine": 105,
+          "params": [
+            "fileName"
+          ]
+        },
+        {
+          "name": "setAudioFile",
+          "startLine": 107,
+          "endLine": 110,
+          "params": [
+            "audioFileURL",
+            "streamName"
+          ]
+        },
+        {
+          "name": "getReferences",
+          "startLine": 118,
+          "endLine": 120,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ConcatAudioFileDataSource",
+          "startLine": 23,
+          "endLine": 227,
+          "methods": [
+            "ConcatAudioFileDataSource",
+            "ConcatAudioFileDataSource",
+            "initialize",
+            "setBatchFile",
+            "setBatchFiles",
+            "setBatchUrls",
+            "readDriver",
+            "setAudioFile",
+            "getReferences"
+          ],
+          "properties": [
+            "nextFile",
+            "referenceList",
+            "isInitialized",
+            "batchFiles"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ConcatAudioFileDataSource",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatAudioFileDataSource",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "setBatchFile",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "setBatchFiles",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "setBatchUrls",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "setAudioFile",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "getReferences",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatAudioFileDataSource",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 44
+        },
+        {
+          "caller": "initialize",
+          "callee": "new ArrayList<String>",
+          "lineNumber": 50
+        },
+        {
+          "caller": "initialize",
+          "callee": "new SequenceInputStream",
+          "lineNumber": 51
+        },
+        {
+          "caller": "initialize",
+          "callee": "new InputStreamEnumeration",
+          "lineNumber": 51
+        },
+        {
+          "caller": "initialize",
+          "callee": "e.printStackTrace",
+          "lineNumber": 53
+        },
+        {
+          "caller": "setBatchFile",
+          "callee": "setBatchUrls",
+          "lineNumber": 58
+        },
+        {
+          "caller": "setBatchFile",
+          "callee": "readDriver",
+          "lineNumber": 58
+        },
+        {
+          "caller": "setBatchFile",
+          "callee": "file.getAbsolutePath",
+          "lineNumber": 58
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "new ArrayList<URL>",
+          "lineNumber": 62
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "urls.add",
+          "lineNumber": 66
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "file.toURI().toURL",
+          "lineNumber": 66
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "file.toURI",
+          "lineNumber": 66
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "e.printStackTrace",
+          "lineNumber": 68
+        },
+        {
+          "caller": "setBatchFiles",
+          "callee": "setBatchUrls",
+          "lineNumber": 71
+        },
+        {
+          "caller": "setBatchUrls",
+          "callee": "new ArrayList<URL>",
+          "lineNumber": 75
+        },
+        {
+          "caller": "setBatchUrls",
+          "callee": "initialize",
+          "lineNumber": 76
+        },
+        {
+          "caller": "readDriver",
+          "callee": "new File",
+          "lineNumber": 85
+        },
+        {
+          "caller": "readDriver",
+          "callee": "new BufferedReader",
+          "lineNumber": 89
+        },
+        {
+          "caller": "readDriver",
+          "callee": "new FileReader",
+          "lineNumber": 89
+        },
+        {
+          "caller": "readDriver",
+          "callee": "new ArrayList<URL>",
+          "lineNumber": 90
+        },
+        {
+          "caller": "readDriver",
+          "callee": "bf.readLine",
+          "lineNumber": 93
+        },
+        {
+          "caller": "readDriver",
+          "callee": "line.trim().length",
+          "lineNumber": 93
+        },
+        {
+          "caller": "readDriver",
+          "callee": "line.trim",
+          "lineNumber": 93
+        },
+        {
+          "caller": "readDriver",
+          "callee": "new File",
+          "lineNumber": 94
+        },
+        {
+          "caller": "readDriver",
+          "callee": "driverFiles.add",
+          "lineNumber": 95
+        },
+        {
+          "caller": "readDriver",
+          "callee": "file.toURI().toURL",
+          "lineNumber": 95
+        },
+        {
+          "caller": "readDriver",
+          "callee": "file.toURI",
+          "lineNumber": 95
+        },
+        {
+          "caller": "readDriver",
+          "callee": "bf.close",
+          "lineNumber": 98
+        },
+        {
+          "caller": "readDriver",
+          "callee": "e.printStackTrace",
+          "lineNumber": 100
+        },
+        {
+          "caller": "setAudioFile",
+          "callee": "new UnsupportedOperationException",
+          "lineNumber": 109
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "new ArrayList<URL>(files).iterator",
+          "lineNumber": 134
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "new ArrayList<URL>",
+          "lineNumber": 134
+        },
+        {
+          "caller": "hasMoreElements",
+          "callee": "readNext",
+          "lineNumber": 145
+        },
+        {
+          "caller": "nextElement",
+          "callee": "readNext",
+          "lineNumber": 159
+        },
+        {
+          "caller": "nextElement",
+          "callee": "AudioSystem.getAudioInputStream",
+          "lineNumber": 164
+        },
+        {
+          "caller": "nextElement",
+          "callee": "ais.getFormat",
+          "lineNumber": 169
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.isBigEndian",
+          "lineNumber": 173
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getSampleRate",
+          "lineNumber": 174
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getEncoding().equals",
+          "lineNumber": 175
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getEncoding",
+          "lineNumber": 175
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getSampleSizeInBits",
+          "lineNumber": 177
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getSampleRate",
+          "lineNumber": 180
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.getChannels",
+          "lineNumber": 181
+        },
+        {
+          "caller": "nextElement",
+          "callee": "format.isBigEndian",
+          "lineNumber": 182
+        },
+        {
+          "caller": "nextElement",
+          "callee": "new RuntimeException",
+          "lineNumber": 183
+        },
+        {
+          "caller": "nextElement",
+          "callee": "logger.finer",
+          "lineNumber": 187
+        },
+        {
+          "caller": "nextElement",
+          "callee": "lastFile.getFile",
+          "lineNumber": 188
+        },
+        {
+          "caller": "nextElement",
+          "callee": "fl.audioFileProcStarted",
+          "lineNumber": 190
+        },
+        {
+          "caller": "nextElement",
+          "callee": "new File",
+          "lineNumber": 190
+        },
+        {
+          "caller": "nextElement",
+          "callee": "nextFile.getFile",
+          "lineNumber": 190
+        },
+        {
+          "caller": "nextElement",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 195
+        },
+        {
+          "caller": "nextElement",
+          "callee": "new Error",
+          "lineNumber": 196
+        },
+        {
+          "caller": "nextElement",
+          "callee": "e.printStackTrace",
+          "lineNumber": 199
+        },
+        {
+          "caller": "readNext",
+          "callee": "logger.finest",
+          "lineNumber": 213
+        },
+        {
+          "caller": "readNext",
+          "callee": "lastFile.getFile",
+          "lineNumber": 213
+        },
+        {
+          "caller": "readNext",
+          "callee": "fl.audioFileProcFinished",
+          "lineNumber": 216
+        },
+        {
+          "caller": "readNext",
+          "callee": "new File",
+          "lineNumber": 216
+        },
+        {
+          "caller": "readNext",
+          "callee": "lastFile.getFile",
+          "lineNumber": 216
+        },
+        {
+          "caller": "readNext",
+          "callee": "fileIt.hasNext",
+          "lineNumber": 221
+        },
+        {
+          "caller": "readNext",
+          "callee": "fileIt.next",
+          "lineNumber": 222
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 432,
+      "nonEmptyLines": 382,
+      "functions": [
+        {
+          "name": "ConcatFileDataSource",
+          "startLine": 139,
+          "endLine": 159,
+          "params": [
+            "sampleRate",
+            "bytesPerRead",
+            "bitsPerSample",
+            "bigEndian",
+            "signedData",
+            "addRandomSilence",
+            "maxSilence",
+            "skip",
+            "silenceFileName",
+            "startFile",
+            "totalFiles",
+            "transcriptFile",
+            "batchFile"
+          ]
+        },
+        {
+          "name": "ConcatFileDataSource",
+          "startLine": 161,
+          "endLine": 163,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 170,
+          "endLine": 183,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 187,
+          "endLine": 209,
+          "params": []
+        },
+        {
+          "name": "getReferences",
+          "startLine": 217,
+          "endLine": 219,
+          "params": []
+        },
+        {
+          "name": "getTranscriptFile",
+          "startLine": 227,
+          "endLine": 229,
+          "params": []
+        },
+        {
+          "name": "getSeconds",
+          "startLine": 238,
+          "endLine": 240,
+          "params": [
+            "bytes"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ConcatFileDataSource",
+          "startLine": 75,
+          "endLine": 432,
+          "methods": [
+            "ConcatFileDataSource",
+            "ConcatFileDataSource",
+            "newProperties",
+            "initialize",
+            "getReferences",
+            "getTranscriptFile",
+            "getSeconds"
+          ],
+          "properties": [
+            "PROP_START_FILE",
+            "PROP_SKIP",
+            "PROP_TOTAL_FILES",
+            "PROP_SILENCE_FILE",
+            "PROP_ADD_RANDOM_SILENCE",
+            "PROP_MAX_SILENCE",
+            "PROP_TRANSCRIPT_FILE",
+            "PROP_BATCH_FILE",
+            "GAP_LABEL",
+            "addRandomSilence",
+            "skip",
+            "maxSilence",
+            "silenceCount",
+            "bytesPerSecond",
+            "totalBytes",
+            "silenceFileLength",
+            "silenceFileName",
+            "nextFile",
+            "context",
+            "transcriptFile",
+            "referenceList",
+            "transcript",
+            "startFile",
+            "totalFiles",
+            "batchFile"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_START_FILE",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SKIP",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_TOTAL_FILES",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SILENCE_FILE",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ADD_RANDOM_SILENCE",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MAX_SILENCE",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_TRANSCRIPT_FILE",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_BATCH_FILE",
+          "line": 117,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatFileDataSource",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatFileDataSource",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 170,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "getReferences",
+          "line": 217,
+          "isDefault": false
+        },
+        {
+          "name": "getTranscriptFile",
+          "line": 227,
+          "isDefault": false
+        },
+        {
+          "name": "ConcatFileDataSource",
+          "line": 75,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 172
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 175
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 176
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 177
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 178
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 179
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 180
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 181
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 182
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 189
+        },
+        {
+          "caller": "initialize",
+          "callee": "new File",
+          "lineNumber": 192
+        },
+        {
+          "caller": "initialize",
+          "callee": "silenceFile.length",
+          "lineNumber": 193
+        },
+        {
+          "caller": "initialize",
+          "callee": "new FileWriter",
+          "lineNumber": 196
+        },
+        {
+          "caller": "initialize",
+          "callee": "new Error",
+          "lineNumber": 199
+        },
+        {
+          "caller": "initialize",
+          "callee": "setInputStream",
+          "lineNumber": 201
+        },
+        {
+          "caller": "initialize",
+          "callee": "new SequenceInputStream",
+          "lineNumber": 202
+        },
+        {
+          "caller": "initialize",
+          "callee": "new InputStreamEnumeration",
+          "lineNumber": 203
+        },
+        {
+          "caller": "initialize",
+          "callee": "new LinkedList<String>",
+          "lineNumber": 205
+        },
+        {
+          "caller": "initialize",
+          "callee": "e.printStackTrace",
+          "lineNumber": 207
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "new BufferedReader",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "new FileReader",
+          "lineNumber": 260
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "new Random",
+          "lineNumber": 263
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 263
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "getSilenceCount",
+          "lineNumber": 264
+        },
+        {
+          "caller": "InputStreamEnumeration",
+          "callee": "reader.readLine",
+          "lineNumber": 268
+        },
+        {
+          "caller": "hasMoreElements",
+          "callee": "readNext",
+          "lineNumber": 281
+        },
+        {
+          "caller": "nextElement",
+          "callee": "readNext",
+          "lineNumber": 296
+        },
+        {
+          "caller": "nextElement",
+          "callee": "new FileInputStream",
+          "lineNumber": 300
+        },
+        {
+          "caller": "nextElement",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 304
+        },
+        {
+          "caller": "nextElement",
+          "callee": "new Error",
+          "lineNumber": 305
+        },
+        {
+          "caller": "nextElement",
+          "callee": "transcript.close",
+          "lineNumber": 313
+        },
+        {
+          "caller": "nextElement",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 315
+        },
+        {
+          "caller": "readNext",
+          "callee": "readNextDataFile",
+          "lineNumber": 329
+        },
+        {
+          "caller": "readNext",
+          "callee": "writeSilenceToTranscript",
+          "lineNumber": 336
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "referenceList.size",
+          "lineNumber": 356
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "reader.readLine",
+          "lineNumber": 359
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "BatchFile.getReference",
+          "lineNumber": 361
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "referenceList.add",
+          "lineNumber": 362
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "BatchFile.getFilename",
+          "lineNumber": 363
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "reader.readLine",
+          "lineNumber": 365
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "getSilenceCount",
+          "lineNumber": 368
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "writeTranscript",
+          "lineNumber": 372
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 377
+        },
+        {
+          "caller": "readNextDataFile",
+          "callee": "new Error",
+          "lineNumber": 378
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "new File",
+          "lineNumber": 391
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "getSeconds",
+          "lineNumber": 392
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "file.length",
+          "lineNumber": 393
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "getSeconds",
+          "lineNumber": 394
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "transcript.write",
+          "lineNumber": 395
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "transcript.flush",
+          "lineNumber": 397
+        },
+        {
+          "caller": "writeTranscript",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 399
+        },
+        {
+          "caller": "writeSilenceToTranscript",
+          "callee": "getSeconds",
+          "lineNumber": 407
+        },
+        {
+          "caller": "writeSilenceToTranscript",
+          "callee": "getSeconds",
+          "lineNumber": 409
+        },
+        {
+          "caller": "writeSilenceToTranscript",
+          "callee": "transcript.write",
+          "lineNumber": 410
+        },
+        {
+          "caller": "writeSilenceToTranscript",
+          "callee": "transcript.flush",
+          "lineNumber": 412
+        },
+        {
+          "caller": "writeSilenceToTranscript",
+          "callee": "ioe.printStackTrace",
+          "lineNumber": 414
+        },
+        {
+          "caller": "getSilenceCount",
+          "callee": "silenceRandom.nextInt",
+          "lineNumber": 426
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 15,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 29,
+      "functions": [
+        {
+          "name": "getFrontEndProcessor",
+          "startLine": 22,
+          "endLine": 35,
+          "params": [
+            "dp",
+            "predecClass"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FrontEndUtils",
+          "startLine": 11,
+          "endLine": 36,
+          "methods": [
+            "getFrontEndProcessor"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getFrontEndProcessor",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "FrontEndUtils",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getFrontEndProcessor",
+          "callee": "predecClass.isInstance",
+          "lineNumber": 23
+        },
+        {
+          "caller": "getFrontEndProcessor",
+          "callee": "((FrontEnd) dp).getLastDataProcessor",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getFrontEndProcessor",
+          "callee": "dp.getPredecessor",
+          "lineNumber": 27
+        },
+        {
+          "caller": "getFrontEndProcessor",
+          "callee": "predecClass.cast",
+          "lineNumber": 34
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 227,
+      "nonEmptyLines": 194,
+      "functions": [
+        {
+          "name": "StreamHTKCepstrum",
+          "startLine": 69,
+          "endLine": 75,
+          "params": [
+            "frameShiftMs",
+            "frameSizeMs",
+            "bigEndian",
+            "sampleRate"
+          ]
+        },
+        {
+          "name": "StreamHTKCepstrum",
+          "startLine": 77,
+          "endLine": 78,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 85,
+          "endLine": 97,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 101,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "setInputStream",
+          "startLine": 118,
+          "endLine": 155,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "readLittleEndianShort",
+          "startLine": 157,
+          "endLine": 165,
+          "params": [
+            "dataStream"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 174,
+          "endLine": 226,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "StreamHTKCepstrum",
+          "startLine": 33,
+          "endLine": 227,
+          "methods": [
+            "StreamHTKCepstrum",
+            "StreamHTKCepstrum",
+            "newProperties",
+            "initialize",
+            "setInputStream",
+            "readLittleEndianShort",
+            "getData"
+          ],
+          "properties": [
+            "PROP_BINARY",
+            "PROP_BIGENDIAN",
+            "PROP_FRAME_SIZE_MS",
+            "PROP_FRAME_SHIFT_MS",
+            "PROP_CEPSTRUM_LENGTH",
+            "PROP_SAMPLE_RATE",
+            "binaryStream",
+            "numPoints",
+            "curPoint",
+            "cepstrumLength",
+            "frameShift",
+            "frameSize",
+            "sampleRate",
+            "firstSampleNumber",
+            "bigEndian"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_BINARY",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_BIGENDIAN",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FRAME_SIZE_MS",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FRAME_SHIFT_MS",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_CEPSTRUM_LENGTH",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SAMPLE_RATE",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "StreamHTKCepstrum",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "StreamHTKCepstrum",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "setInputStream",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "readLittleEndianShort",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 174,
+          "isDefault": false
+        },
+        {
+          "name": "StreamHTKCepstrum",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "StreamHTKCepstrum",
+          "callee": "initLogger",
+          "lineNumber": 70
+        },
+        {
+          "caller": "StreamHTKCepstrum",
+          "callee": "DataUtil.getSamplesPerWindow",
+          "lineNumber": 73
+        },
+        {
+          "caller": "StreamHTKCepstrum",
+          "callee": "DataUtil.getSamplesPerShift",
+          "lineNumber": 74
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 87
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getFloat",
+          "lineNumber": 88
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getFloat",
+          "lineNumber": 90
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 92
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 93
+        },
+        {
+          "caller": "newProperties",
+          "callee": "DataUtil.getSamplesPerWindow",
+          "lineNumber": 94
+        },
+        {
+          "caller": "newProperties",
+          "callee": "DataUtil.getSamplesPerShift",
+          "lineNumber": 95
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 96
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 103
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "new DataInputStream",
+          "lineNumber": 122
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "new BufferedInputStream",
+          "lineNumber": 122
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "binaryStream.readInt",
+          "lineNumber": 124
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "binaryStream.readInt",
+          "lineNumber": 125
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "binaryStream.readShort",
+          "lineNumber": 126
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "binaryStream.readShort",
+          "lineNumber": 127
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 132
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 133
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 134
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 135
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "Utilities.readLittleEndianInt",
+          "lineNumber": 137
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "Utilities.readLittleEndianInt",
+          "lineNumber": 139
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "readLittleEndianShort",
+          "lineNumber": 140
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "readLittleEndianShort",
+          "lineNumber": 141
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 146
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 147
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 148
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "logger.info",
+          "lineNumber": 149
+        },
+        {
+          "caller": "setInputStream",
+          "callee": "System.out.println",
+          "lineNumber": 151
+        },
+        {
+          "caller": "readLittleEndianShort",
+          "callee": "dataStream.readByte",
+          "lineNumber": 161
+        },
+        {
+          "caller": "getData",
+          "callee": "new DataStartSignal",
+          "lineNumber": 180
+        },
+        {
+          "caller": "getData",
+          "callee": "new DataEndSignal",
+          "lineNumber": 193
+        },
+        {
+          "caller": "getData",
+          "callee": "binaryStream.close",
+          "lineNumber": 196
+        },
+        {
+          "caller": "getData",
+          "callee": "new DataProcessingException",
+          "lineNumber": 199
+        },
+        {
+          "caller": "getData",
+          "callee": "binaryStream.readFloat",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getData",
+          "callee": "Utilities.readLittleEndianFloat",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getData",
+          "callee": "new DataProcessingException",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getData",
+          "callee": "new DoubleData",
+          "lineNumber": 220
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 14,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 256,
+      "nonEmptyLines": 193,
+      "functions": [
+        {
+          "name": "WavWriter",
+          "startLine": 59,
+          "endLine": 74,
+          "params": [
+            "dumpFilePath",
+            "isCompletePath",
+            "bitsPerSample",
+            "isSigned",
+            "captureUtts"
+          ]
+        },
+        {
+          "name": "WavWriter",
+          "startLine": 76,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 82,
+          "endLine": 98,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 100,
+          "endLine": 143,
+          "params": []
+        },
+        {
+          "name": "getNextFreeIndex",
+          "startLine": 146,
+          "endLine": 165,
+          "params": [
+            "outPattern"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 168,
+          "endLine": 174,
+          "params": []
+        },
+        {
+          "name": "setOutFilePattern",
+          "startLine": 182,
+          "endLine": 184,
+          "params": [
+            "outFileNamePattern"
+          ]
+        },
+        {
+          "name": "getTargetType",
+          "startLine": 186,
+          "endLine": 196,
+          "params": [
+            "extension"
+          ]
+        },
+        {
+          "name": "valuesToBytes",
+          "startLine": 210,
+          "endLine": 230,
+          "params": [
+            "values",
+            "bytesPerValue",
+            "signedData"
+          ]
+        },
+        {
+          "name": "writeFile",
+          "startLine": 238,
+          "endLine": 255,
+          "params": [
+            "wavName"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "WavWriter",
+          "startLine": 21,
+          "endLine": 256,
+          "methods": [
+            "WavWriter",
+            "WavWriter",
+            "newProperties",
+            "getData",
+            "getNextFreeIndex",
+            "initialize",
+            "setOutFilePattern",
+            "getTargetType",
+            "valuesToBytes",
+            "writeFile"
+          ],
+          "properties": [
+            "PROP_OUT_FILE_NAME_PATTERN",
+            "PROP_IS_COMPLETE_PATH",
+            "PROP_BITS_PER_SAMPLE",
+            "PROP_SIGNED_DATA",
+            "PROP_CAPTURE_UTTERANCES",
+            "baos",
+            "dos",
+            "sampleRate",
+            "isInSpeech",
+            "isSigned",
+            "bitsPerSample",
+            "outFileNamePattern",
+            "captureUtts",
+            "isCompletePath"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_OUT_FILE_NAME_PATTERN",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_IS_COMPLETE_PATH",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_BITS_PER_SAMPLE",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SIGNED_DATA",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_CAPTURE_UTTERANCES",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "WavWriter",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "WavWriter",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 168,
+          "isDefault": false
+        },
+        {
+          "name": "setOutFilePattern",
+          "line": 182,
+          "isDefault": false
+        },
+        {
+          "name": "valuesToBytes",
+          "line": 210,
+          "isDefault": false
+        },
+        {
+          "name": "WavWriter",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "WavWriter",
+          "callee": "initLogger",
+          "lineNumber": 60
+        },
+        {
+          "caller": "WavWriter",
+          "callee": "new Error",
+          "lineNumber": 67
+        },
+        {
+          "caller": "WavWriter",
+          "callee": "initialize",
+          "lineNumber": 73
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 84
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getString",
+          "lineNumber": 86
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 87
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 89
+        },
+        {
+          "caller": "newProperties",
+          "callee": "new Error",
+          "lineNumber": 91
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 94
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 95
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initialize",
+          "lineNumber": 97
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getData",
+          "callee": "((DataStartSignal) data).getSampleRate",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getData",
+          "callee": "new ByteArrayOutputStream",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getData",
+          "callee": "new DataOutputStream",
+          "lineNumber": 109
+        },
+        {
+          "caller": "getData",
+          "callee": "getNextFreeIndex",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getData",
+          "callee": "writeFile",
+          "lineNumber": 121
+        },
+        {
+          "caller": "getData",
+          "callee": "DataUtil.FloatData2DoubleData",
+          "lineNumber": 130
+        },
+        {
+          "caller": "getData",
+          "callee": "dd.getValues",
+          "lineNumber": 131
+        },
+        {
+          "caller": "getData",
+          "callee": "dos.writeShort",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getData",
+          "callee": "new Short",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getData",
+          "callee": "e.printStackTrace",
+          "lineNumber": 137
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "Integer.toString",
+          "lineNumber": 152
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "outPattern.substring",
+          "lineNumber": 154
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "Math.max",
+          "lineNumber": 155
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "outPattern.length",
+          "lineNumber": 155
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "indexString.length",
+          "lineNumber": 155
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "new File(fileName).isFile",
+          "lineNumber": 158
+        },
+        {
+          "caller": "getNextFreeIndex",
+          "callee": "new File",
+          "lineNumber": 158
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 170
+        },
+        {
+          "caller": "initialize",
+          "callee": "new ByteArrayOutputStream",
+          "lineNumber": 173
+        },
+        {
+          "caller": "getTargetType",
+          "callee": "AudioSystem.getAudioFileTypes",
+          "lineNumber": 187
+        },
+        {
+          "caller": "getTargetType",
+          "callee": "aTypesSupported.getExtension().equals",
+          "lineNumber": 190
+        },
+        {
+          "caller": "getTargetType",
+          "callee": "aTypesSupported.getExtension",
+          "lineNumber": 190
+        },
+        {
+          "caller": "writeFile",
+          "callee": "new AudioFormat",
+          "lineNumber": 239
+        },
+        {
+          "caller": "writeFile",
+          "callee": "getTargetType",
+          "lineNumber": 240
+        },
+        {
+          "caller": "writeFile",
+          "callee": "baos.toByteArray",
+          "lineNumber": 242
+        },
+        {
+          "caller": "writeFile",
+          "callee": "new ByteArrayInputStream",
+          "lineNumber": 243
+        },
+        {
+          "caller": "writeFile",
+          "callee": "new AudioInputStream",
+          "lineNumber": 244
+        },
+        {
+          "caller": "writeFile",
+          "callee": "wavFormat.getFrameSize",
+          "lineNumber": 244
+        },
+        {
+          "caller": "writeFile",
+          "callee": "new File",
+          "lineNumber": 246
+        },
+        {
+          "caller": "writeFile",
+          "callee": "AudioSystem.isFileTypeSupported",
+          "lineNumber": 248
+        },
+        {
+          "caller": "writeFile",
+          "callee": "AudioSystem.write",
+          "lineNumber": 250
+        },
+        {
+          "caller": "writeFile",
+          "callee": "e.printStackTrace",
+          "lineNumber": 252
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 13,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 186,
+      "nonEmptyLines": 153,
+      "functions": [
+        {
+          "name": "AccuracyTracker",
+          "startLine": 71,
+          "endLine": 85,
+          "params": [
+            "recognizer",
+            "showSummary",
+            "showDetails",
+            "showResults",
+            "showAlignedResults",
+            "showRawResults"
+          ]
+        },
+        {
+          "name": "AccuracyTracker",
+          "startLine": 87,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 95,
+          "endLine": 108,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initRecognizer",
+          "startLine": 110,
+          "endLine": 122,
+          "params": [
+            "newRecognizer"
+          ]
+        },
+        {
+          "name": "reset",
+          "startLine": 130,
+          "endLine": 132,
+          "params": []
+        },
+        {
+          "name": "getName",
+          "startLine": 140,
+          "endLine": 142,
+          "params": []
+        },
+        {
+          "name": "getAligner",
+          "startLine": 150,
+          "endLine": 152,
+          "params": []
+        },
+        {
+          "name": "showDetails",
+          "startLine": 160,
+          "endLine": 168,
+          "params": [
+            "rawText"
+          ]
+        },
+        {
+          "name": "newResult",
+          "startLine": 176,
+          "endLine": 176,
+          "params": [
+            "result"
+          ]
+        },
+        {
+          "name": "statusChanged",
+          "startLine": 178,
+          "endLine": 185,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AccuracyTracker",
+          "startLine": 24,
+          "endLine": 186,
+          "methods": [
+            "AccuracyTracker",
+            "AccuracyTracker",
+            "newProperties",
+            "initRecognizer",
+            "reset",
+            "getName",
+            "getAligner",
+            "showDetails",
+            "newResult",
+            "statusChanged"
+          ],
+          "properties": [
+            "PROP_RECOGNIZER",
+            "PROP_SHOW_SUMMARY",
+            "PROP_SHOW_DETAILS",
+            "PROP_SHOW_RESULTS",
+            "PROP_SHOW_ALIGNED_RESULTS",
+            "PROP_SHOW_RAW_RESULTS",
+            "name",
+            "recognizer",
+            "showSummary",
+            "showDetails",
+            "showResults",
+            "showAlignedResults",
+            "showRaw",
+            "aligner"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_RECOGNIZER",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_SUMMARY",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_DETAILS",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_RESULTS",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_ALIGNED_RESULTS",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SHOW_RAW_RESULTS",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "AccuracyTracker",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "AccuracyTracker",
+          "line": 87,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "reset",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "getAligner",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "newResult",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "statusChanged",
+          "line": 178,
+          "isDefault": false
+        },
+        {
+          "name": "AccuracyTracker",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AccuracyTracker",
+          "callee": "initRecognizer",
+          "lineNumber": 73
+        },
+        {
+          "caller": "AccuracyTracker",
+          "callee": "initLogger",
+          "lineNumber": 74
+        },
+        {
+          "caller": "AccuracyTracker",
+          "callee": "aligner.setShowResults",
+          "lineNumber": 83
+        },
+        {
+          "caller": "AccuracyTracker",
+          "callee": "aligner.setShowAlignedResults",
+          "lineNumber": 84
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 96
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initRecognizer",
+          "lineNumber": 97
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 97
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 99
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 100
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 101
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 102
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 104
+        },
+        {
+          "caller": "newProperties",
+          "callee": "aligner.setShowResults",
+          "lineNumber": 106
+        },
+        {
+          "caller": "newProperties",
+          "callee": "aligner.setShowAlignedResults",
+          "lineNumber": 107
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 113
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 114
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeResultListener",
+          "lineNumber": 116
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.removeStateListener",
+          "lineNumber": 117
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addResultListener",
+          "lineNumber": 119
+        },
+        {
+          "caller": "initRecognizer",
+          "callee": "recognizer.addStateListener",
+          "lineNumber": 120
+        },
+        {
+          "caller": "reset",
+          "callee": "aligner.resetTotals",
+          "lineNumber": 131
+        },
+        {
+          "caller": "showDetails",
+          "callee": "aligner.printSentenceSummary",
+          "lineNumber": 162
+        },
+        {
+          "caller": "showDetails",
+          "callee": "logger.info",
+          "lineNumber": 164
+        },
+        {
+          "caller": "showDetails",
+          "callee": "aligner.printTotalSummary",
+          "lineNumber": 166
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "logger.info",
+          "lineNumber": 181
+        },
+        {
+          "caller": "statusChanged",
+          "callee": "aligner.printTotalSummary",
+          "lineNumber": 182
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 15,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    }
+  ]
+}

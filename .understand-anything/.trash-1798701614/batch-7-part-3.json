@@ -1,0 +1,1572 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "type": "file",
+      "name": "GDLDumper.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "summary": "Dumps sentence HMM search graphs into AT&T Graphviz GDL format for debugging and visualization.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "debugging",
+        "dumper"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "type": "file",
+      "name": "TokenGraphDumper.java",
+      "filePath": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "summary": "Dumps decoder token histories and alternate predecessors as GDL graphs for debugging recognition paths.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "tokens",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "type": "file",
+      "name": "BatchNISTRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "summary": "Batch NIST recognition tool that decodes CTL lists of audio files and writes CTM hypotheses for evaluation.",
+      "tags": [
+        "batch",
+        "nist",
+        "cli",
+        "evaluation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "type": "file",
+      "name": "BuildTranscriptHMM.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "summary": "Builds transcript word, phoneme, HMM and model graphs used for acoustic model training.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "hmm",
+        "graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "type": "file",
+      "name": "TrainerDictionary.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "summary": "Dictionary specialized for training that builds word graphs for utterance transcripts.",
+      "tags": [
+        "dictionary",
+        "trainer",
+        "word-graph",
+        "lexicon"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java",
+      "type": "file",
+      "name": "TranscriptHMMGraph.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java",
+      "summary": "Graph node representing a transcript-level HMM training graph.",
+      "tags": [
+        "graph",
+        "hmm",
+        "trainer",
+        "model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "type": "file",
+      "name": "UtteranceHMMGraph.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "summary": "Graph implementation that assembles transcript HMM graphs for an utterance during training.",
+      "tags": [
+        "graph",
+        "hmm",
+        "trainer",
+        "utterance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "type": "file",
+      "name": "StreamFactory.java",
+      "filePath": "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "summary": "Resolves and opens input/output streams for files, resources, directories and zip archives.",
+      "tags": [
+        "utility",
+        "io",
+        "stream",
+        "resource-loader"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "file",
+      "name": "Utilities.java",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "summary": "General utility methods for array padding, memory dumps, numeric formatting, byte swapping and data normalization.",
+      "tags": [
+        "utility",
+        "memory",
+        "binary",
+        "formatting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "class",
+      "name": "GDLDumper",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        24,
+        313
+      ],
+      "summary": "LinguistDumper implementation writing search graphs in Graphviz GDL format.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "debugging",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "function",
+      "name": "GDLDumper",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        46,
+        56
+      ],
+      "summary": "Initializes the GDL dumper with layout and arc-label options.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        67,
+        76
+      ],
+      "summary": "Declares dumper properties for skipping HMMs, layout orientation and arc labels.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:startDump",
+      "type": "function",
+      "name": "startDump",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        94,
+        107
+      ],
+      "summary": "Writes the GDL file header with graph attributes and layout settings.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:startDumpNode",
+      "type": "function",
+      "name": "startDumpNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        128,
+        141
+      ],
+      "summary": "Writes a GDL node definition with label, color and shape.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:getColor",
+      "type": "function",
+      "name": "getColor",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        150,
+        162
+      ],
+      "summary": "Chooses a node color based on search state attributes.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:dumpArc",
+      "type": "function",
+      "name": "dumpArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        185,
+        218
+      ],
+      "summary": "Writes a GDL edge for a search state arc, optionally collapsing HMM chains.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:findNextNonHMMArc",
+      "type": "function",
+      "name": "findNextNonHMMArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        227,
+        242
+      ],
+      "summary": "Follows HMM arcs until reaching a non-HMM state for compact dumping.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:formatEdgeLabel",
+      "type": "function",
+      "name": "formatEdgeLabel",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        250,
+        263
+      ],
+      "summary": "Formats an edge label with transition scores and probabilities.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:getArcColor",
+      "type": "function",
+      "name": "getArcColor",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "lineRange": [
+        273,
+        289
+      ],
+      "summary": "Selects an edge color based on arc probability and type.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/TokenGraphDumper.java:TokenGraphDumper",
+      "type": "class",
+      "name": "TokenGraphDumper",
+      "filePath": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "lineRange": [
+        30,
+        180
+      ],
+      "summary": "Utility that renders decoder token histories as GDL graphs for visualization.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "tokens",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:dumpGDL",
+      "type": "function",
+      "name": "dumpGDL",
+      "filePath": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "lineRange": [
+        58,
+        67
+      ],
+      "summary": "Dumps the token graph for a result to a GDL file or writer.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:dumpTokenGDL",
+      "type": "function",
+      "name": "dumpTokenGDL",
+      "filePath": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "lineRange": [
+        96,
+        142
+      ],
+      "summary": "Recursively dumps a token and its predecessors as GDL nodes and edges.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:getColor",
+      "type": "function",
+      "name": "getColor",
+      "filePath": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "lineRange": [
+        151,
+        163
+      ],
+      "summary": "Picks a node color based on token state type.",
+      "tags": [
+        "visualization",
+        "graphviz",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "class",
+      "name": "BatchNISTRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        55,
+        466
+      ],
+      "summary": "Batch-mode recognizer that processes CTL file lists and produces NIST CTM output.",
+      "tags": [
+        "batch",
+        "nist",
+        "cli",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "function",
+      "name": "BatchNISTRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        104,
+        139
+      ],
+      "summary": "Initializes the batch recognizer with input stream and configuration.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        150,
+        175
+      ],
+      "summary": "Declares properties for data directory, CTL/reference files, CTM output and audio format.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:setInputStream",
+      "type": "function",
+      "name": "setInputStream",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        306,
+        319
+      ],
+      "summary": "Sets the input stream used for audio data.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:decode",
+      "type": "function",
+      "name": "decode",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        322,
+        347
+      ],
+      "summary": "Decodes one audio utterance and collects the recognition result.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:dumpBestPath",
+      "type": "function",
+      "name": "dumpBestPath",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        355,
+        378
+      ],
+      "summary": "Writes the best-path hypothesis in CTM format.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:hexToByte",
+      "type": "function",
+      "name": "hexToByte",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        392,
+        430
+      ],
+      "summary": "Decodes a hexadecimal CTM checksum string into bytes.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "lineRange": [
+        433,
+        465
+      ],
+      "summary": "CLI entry point parsing arguments and running batch NIST recognition.",
+      "tags": [
+        "batch",
+        "nist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "class",
+      "name": "BuildTranscriptHMM",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        26,
+        274
+      ],
+      "summary": "Builder that composes word, phoneme, HMM and model graphs for transcript-based acoustic model training.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "hmm",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "function",
+      "name": "BuildTranscriptHMM",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        46,
+        62
+      ],
+      "summary": "Initializes the transcript HMM builder with dictionary, acoustic model and unit manager.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildWordGraph",
+      "type": "function",
+      "name": "buildWordGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        78,
+        162
+      ],
+      "summary": "Builds the transcript word-level graph from transcript tokens using the dictionary.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildPhonemeGraph",
+      "type": "function",
+      "name": "buildPhonemeGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        166,
+        180
+      ],
+      "summary": "Builds a phoneme graph from the word graph using pronunciations.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildHMMGraph",
+      "type": "function",
+      "name": "buildHMMGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        204,
+        227
+      ],
+      "summary": "Builds an HMM graph from the phoneme graph and acoustic model.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildModelGraph",
+      "type": "function",
+      "name": "buildModelGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "lineRange": [
+        237,
+        273
+      ],
+      "summary": "Constructs the full model graph from the composed word, phoneme and HMM graphs.",
+      "tags": [
+        "trainer",
+        "transcript",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:TrainerDictionary",
+      "type": "class",
+      "name": "TrainerDictionary",
+      "filePath": "src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "lineRange": [
+        20,
+        108
+      ],
+      "summary": "TextDictionary subclass creating synthetic word graphs for trainer transcripts.",
+      "tags": [
+        "dictionary",
+        "trainer",
+        "word-graph",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:getWordGraph",
+      "type": "function",
+      "name": "getWordGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "lineRange": [
+        34,
+        100
+      ],
+      "summary": "Builds a word graph for a transcript utterance using dictionary pronunciations.",
+      "tags": [
+        "dictionary",
+        "trainer",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "class",
+      "name": "UtteranceHMMGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "lineRange": [
+        19,
+        47
+      ],
+      "summary": "Graph assembling per-transcript HMM graphs for an utterance during training.",
+      "tags": [
+        "graph",
+        "hmm",
+        "trainer",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "function",
+      "name": "UtteranceHMMGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "lineRange": [
+        21,
+        32
+      ],
+      "summary": "Creates an utterance HMM graph for the given utterance ID.",
+      "tags": [
+        "graph",
+        "hmm",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/StreamFactory.java:StreamFactory",
+      "type": "class",
+      "name": "StreamFactory",
+      "filePath": "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "lineRange": [
+        27,
+        342
+      ],
+      "summary": "Factory opening input/output streams from files, resources, directories and zip archives.",
+      "tags": [
+        "utility",
+        "io",
+        "stream",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getInputStream",
+      "type": "function",
+      "name": "getInputStream",
+      "filePath": "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "lineRange": [
+        58,
+        68
+      ],
+      "summary": "Opens an input stream for a file, resource, directory or zip entry based on the URI scheme.",
+      "tags": [
+        "utility",
+        "io",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getOutputStream",
+      "type": "function",
+      "name": "getOutputStream",
+      "filePath": "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "lineRange": [
+        170,
+        181
+      ],
+      "summary": "Opens an output stream for a file path or URI.",
+      "tags": [
+        "utility",
+        "io",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/Utilities.java:Utilities",
+      "type": "class",
+      "name": "Utilities",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        21,
+        331
+      ],
+      "summary": "Static utility helpers for padding, memory reporting, numeric formatting, byte swapping and data normalization.",
+      "tags": [
+        "utility",
+        "memory",
+        "binary",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Utilities.java:pad",
+      "type": "function",
+      "name": "pad",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        35,
+        45
+      ],
+      "summary": "Returns a space-padded string of the specified width.",
+      "tags": [
+        "utility",
+        "memory",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Utilities.java:dumpMemoryInfo",
+      "type": "function",
+      "name": "dumpMemoryInfo",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        120,
+        140
+      ],
+      "summary": "Dumps current JVM memory usage statistics to the logger.",
+      "tags": [
+        "utility",
+        "memory",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Utilities.java:doubleToScientificString",
+      "type": "function",
+      "name": "doubleToScientificString",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        152,
+        172
+      ],
+      "summary": "Formats a double in scientific notation with fixed precision.",
+      "tags": [
+        "utility",
+        "memory",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Utilities.java:isCepstraFileBigEndian",
+      "type": "function",
+      "name": "isCepstraFileBigEndian",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        182,
+        191
+      ],
+      "summary": "Detects whether a cepstra file is big-endian from its header.",
+      "tags": [
+        "utility",
+        "memory",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Utilities.java:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "src/edu/cmu/sphinx/util/Utilities.java",
+      "lineRange": [
+        282,
+        292
+      ],
+      "summary": "Normalizes a vector of values to unit length.",
+      "tags": [
+        "utility",
+        "memory",
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:startDump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:startDumpNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:getColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:dumpArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:findNextNonHMMArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:formatEdgeLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:getArcColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "class:src/edu/cmu/sphinx/result/TokenGraphDumper.java:TokenGraphDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "class:src/edu/cmu/sphinx/result/TokenGraphDumper.java:TokenGraphDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:dumpGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:dumpGDL",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:dumpTokenGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "function:src/edu/cmu/sphinx/result/TokenGraphDumper.java:getColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:setInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:decode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:decode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:dumpBestPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:hexToByte",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:BuildTranscriptHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildWordGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildPhonemeGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildHMMGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildHMMGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java:buildModelGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:TrainerDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:TrainerDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:getWordGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:getWordGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "class:src/edu/cmu/sphinx/util/StreamFactory.java:StreamFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "class:src/edu/cmu/sphinx/util/StreamFactory.java:StreamFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getInputStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getOutputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StreamFactory.java",
+      "target": "function:src/edu/cmu/sphinx/util/StreamFactory.java:getOutputStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "class:src/edu/cmu/sphinx/util/Utilities.java:Utilities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "class:src/edu/cmu/sphinx/util/Utilities.java:Utilities",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:pad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:pad",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:dumpMemoryInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:dumpMemoryInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:doubleToScientificString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:doubleToScientificString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:isCepstraFileBigEndian",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:isCepstraFileBigEndian",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:normalize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/util/GDLDumper.java:GDLDumper",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:LinguistDumper",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java:BatchNISTRecognizer",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/TrainerDictionary.java:TrainerDictionary",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "target": "class:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java:UtteranceHMMGraph",
+      "target": "class:src/edu/cmu/sphinx/trainer/UtteranceGraph.java:UtteranceGraph",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

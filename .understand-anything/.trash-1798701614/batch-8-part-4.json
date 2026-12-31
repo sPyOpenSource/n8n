@@ -1,0 +1,922 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "type": "file",
+      "name": "Aligner.java",
+      "filePath": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "summary": "Command-line alignment tool that splits an audio stream into utterance chunks and dumps each chunk as a separate audio file.",
+      "tags": [
+        "tool",
+        "cli",
+        "alignment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/aligner/Aligner.java:Aligner",
+      "type": "class",
+      "name": "Aligner",
+      "filePath": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "lineRange": [
+        35,
+        120
+      ],
+      "summary": "Splits aligned audio streams into utterance chunks for downstream processing.",
+      "tags": [
+        "tool",
+        "cli"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "lineRange": [
+        43,
+        47
+      ],
+      "summary": "Entry point creating a SpeechAligner, splitting the stream, and aligning.",
+      "tags": [
+        "entry-point",
+        "main",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:splitStream",
+      "type": "function",
+      "name": "splitStream",
+      "filePath": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "lineRange": [
+        49,
+        101
+      ],
+      "summary": "Splits alignment results into utterance chunks at filler boundaries.",
+      "tags": [
+        "tool",
+        "alignment",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:dumpStreamChunk",
+      "type": "function",
+      "name": "dumpStreamChunk",
+      "filePath": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "lineRange": [
+        103,
+        119
+      ],
+      "summary": "Writes an audio chunk from an input file to a destination path.",
+      "tags": [
+        "tool",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "type": "file",
+      "name": "Transcriber.java",
+      "filePath": "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "summary": "Command-line tool that transcribes an audio file into text using StreamSpeechRecognizer and prints the hypothesis.",
+      "tags": [
+        "tool",
+        "cli",
+        "transcription"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:Transcriber",
+      "type": "class",
+      "name": "Transcriber",
+      "filePath": "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "lineRange": [
+        22,
+        47
+      ],
+      "summary": "Transcribes a single audio file to text.",
+      "tags": [
+        "tool",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "lineRange": [
+        24,
+        46
+      ],
+      "summary": "Entry point configuring and running transcription on an audio file.",
+      "tags": [
+        "entry-point",
+        "main",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/Range.java",
+      "type": "file",
+      "name": "Range.java",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "summary": "Immutable numeric range with start and end endpoints and a containment check.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "class",
+      "name": "Range",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        3,
+        28
+      ],
+      "summary": "Represents an integer interval with containment and endpoint accessors.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "function",
+      "name": "Range",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        8,
+        11
+      ],
+      "summary": "Constructs a range with start and end endpoints.",
+      "tags": [
+        "constructor",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Range.java:contains",
+      "type": "function",
+      "name": "contains",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Returns whether the range contains the given shift.",
+      "tags": [
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Range.java:lowerEndpoint",
+      "type": "function",
+      "name": "lowerEndpoint",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "Returns the lower endpoint of the range.",
+      "tags": [
+        "accessor",
+        "getter",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Range.java:upperEndpoint",
+      "type": "function",
+      "name": "upperEndpoint",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "Returns the upper endpoint of the range.",
+      "tags": [
+        "accessor",
+        "getter",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/Range.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/util/Range.java",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "Returns a string representation of the range.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "file",
+      "name": "TimeFrame.java",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "summary": "Time interval with start and end frames, duration, and predefined NULL and INFINITE frames.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame",
+      "type": "class",
+      "name": "TimeFrame",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        15,
+        48
+      ],
+      "summary": "Represents an audio time frame with special NULL and INFINITE instances.",
+      "tags": [
+        "utility",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@23",
+      "type": "function",
+      "name": "TimeFrame",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        23,
+        25
+      ],
+      "summary": "Constructs a time frame starting at zero with a duration.",
+      "tags": [
+        "constructor",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@27",
+      "type": "function",
+      "name": "TimeFrame",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "Constructs a time frame with start and end.",
+      "tags": [
+        "constructor",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getStart",
+      "type": "function",
+      "name": "getStart",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Returns the start frame.",
+      "tags": [
+        "accessor",
+        "getter",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getEnd",
+      "type": "function",
+      "name": "getEnd",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        36,
+        38
+      ],
+      "summary": "Returns the end frame.",
+      "tags": [
+        "accessor",
+        "getter",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:length",
+      "type": "function",
+      "name": "length",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        40,
+        42
+      ],
+      "summary": "Returns the frame duration.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/TimeFrame.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "lineRange": [
+        44,
+        47
+      ],
+      "summary": "Returns a string representation of the time frame.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "type": "file",
+      "name": "ConfigHandler.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "summary": "SAX XML handler that parses Sphinx configuration XML into raw property data and global properties.",
+      "tags": [
+        "xml",
+        "parsing",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler",
+      "type": "class",
+      "name": "ConfigHandler",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        21,
+        149
+      ],
+      "summary": "Parses configuration XML elements into named property items using SAX callbacks.",
+      "tags": [
+        "xml",
+        "parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@35",
+      "type": "function",
+      "name": "ConfigHandler",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        35,
+        41
+      ],
+      "summary": "Constructs the handler with property maps and settings.",
+      "tags": [
+        "constructor",
+        "xml",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@43",
+      "type": "function",
+      "name": "ConfigHandler",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        43,
+        45
+      ],
+      "summary": "Constructs the handler with core property maps.",
+      "tags": [
+        "constructor",
+        "xml",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:startElement",
+      "type": "function",
+      "name": "startElement",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        47,
+        99
+      ],
+      "summary": "Handles SAX start elements, parsing item and property definitions.",
+      "tags": [
+        "xml",
+        "parsing",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:characters",
+      "type": "function",
+      "name": "characters",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        101,
+        106
+      ],
+      "summary": "Accumulates character data into the current item.",
+      "tags": [
+        "xml",
+        "parsing",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:endElement",
+      "type": "function",
+      "name": "endElement",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        108,
+        126
+      ],
+      "summary": "Handles SAX end elements, finalizing items and properties.",
+      "tags": [
+        "xml",
+        "parsing",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:setDocumentLocator",
+      "type": "function",
+      "name": "setDocumentLocator",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        128,
+        131
+      ],
+      "summary": "Sets the SAX document locator.",
+      "tags": [
+        "xml",
+        "parsing",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:mergeConfigs",
+      "type": "function",
+      "name": "mergeConfigs",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "lineRange": [
+        133,
+        148
+      ],
+      "summary": "Merges a configuration file by loading it through a SAX loader.",
+      "tags": [
+        "xml",
+        "configuration",
+        "api"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "class:src/edu/cmu/sphinx/tools/aligner/Aligner.java:Aligner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "class:src/edu/cmu/sphinx/tools/aligner/Aligner.java:Aligner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:splitStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "function:src/edu/cmu/sphinx/tools/aligner/Aligner.java:dumpStreamChunk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "class:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:Transcriber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "class:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:Transcriber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "function:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "function:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "class:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "class:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:Range",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:contains",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:contains",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:lowerEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:lowerEndpoint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:upperEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:upperEndpoint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Range.java",
+      "target": "function:src/edu/cmu/sphinx/util/Range.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "class:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "class:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@23",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@23",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:TimeFrame@27",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:getEnd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:length",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:length",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "target": "function:src/edu/cmu/sphinx/util/TimeFrame.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@35",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:ConfigHandler@43",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:startElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:startElement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:characters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:characters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:endElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:endElement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:setDocumentLocator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:setDocumentLocator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigHandler.java:mergeConfigs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "target": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

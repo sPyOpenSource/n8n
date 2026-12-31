@@ -1,0 +1,1914 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "type": "file",
+      "name": "LongTextAligner.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "summary": "Aligns a query word sequence against a reference word database using tuple-based dynamic-programming search, producing word-level text alignments.",
+      "tags": [
+        "alignment",
+        "algorithm",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "class",
+      "name": "LongTextAligner",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        27,
+        351
+      ],
+      "summary": "Implements tuple-based text alignment between query and reference word sequences, maintaining tuple indexes and reference word lists.",
+      "tags": [
+        "alignment",
+        "data-model",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "function",
+      "name": "LongTextAligner",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        216,
+        235
+      ],
+      "summary": "Constructs the aligner with a reference word list and tuple size.",
+      "tags": [
+        "constructor",
+        "alignment",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@243",
+      "type": "function",
+      "name": "align",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        243,
+        245
+      ],
+      "summary": "Aligns a single query word sequence against the reference database.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@254",
+      "type": "function",
+      "name": "align",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        254,
+        272
+      ],
+      "summary": "Aligns a word range against the reference, delegating to alignTextSimple.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:getTuples",
+      "type": "function",
+      "name": "getTuples",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        280,
+        294
+      ],
+      "summary": "Builds overlapping word tuples from a word list for indexing.",
+      "tags": [
+        "utility",
+        "alignment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:alignTextSimple",
+      "type": "function",
+      "name": "alignTextSimple",
+      "filePath": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "lineRange": [
+        296,
+        350
+      ],
+      "summary": "Performs simple dynamic-programming alignment of query text against the reference database.",
+      "tags": [
+        "alignment",
+        "algorithm",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "type": "file",
+      "name": "SimpleTokenizer.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "summary": "Tokenizes text by expanding punctuation and whitespace into a list of word tokens; implements the TextTokenizer interface.",
+      "tags": [
+        "tokenizer",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:SimpleTokenizer",
+      "type": "class",
+      "name": "SimpleTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "lineRange": [
+        15,
+        37
+      ],
+      "summary": "Expands raw text into token lists by normalizing punctuation, case, and whitespace.",
+      "tags": [
+        "tokenizer",
+        "interface-implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:expand",
+      "type": "function",
+      "name": "expand",
+      "filePath": "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "lineRange": [
+        16,
+        36
+      ],
+      "summary": "Expands text into a lowercase, whitespace-split list of word tokens.",
+      "tags": [
+        "tokenizer",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "type": "file",
+      "name": "TextTokenizer.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "summary": "Defines the text tokenizer contract used by alignment components to expand text into tokens.",
+      "tags": [
+        "tokenizer",
+        "interface",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/TextTokenizer.java:TextTokenizer",
+      "type": "class",
+      "name": "TextTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "lineRange": [
+        15,
+        25
+      ],
+      "summary": "Declares the expand method that converts text into token lists.",
+      "tags": [
+        "tokenizer",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "file",
+      "name": "Configuration.java",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "summary": "Holds speech recognition configuration: acoustic model, dictionary, grammar, language model paths, grammar name/usage, and sample rate.",
+      "tags": [
+        "config",
+        "data-model",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/Configuration.java:Configuration",
+      "type": "class",
+      "name": "Configuration",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        24,
+        140
+      ],
+      "summary": "Stores and exposes recognition configuration properties through getters and setters.",
+      "tags": [
+        "config",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getAcousticModelPath",
+      "type": "function",
+      "name": "getAcousticModelPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Returns the acoustic model path.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setAcousticModelPath",
+      "type": "function",
+      "name": "setAcousticModelPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        46,
+        48
+      ],
+      "summary": "Sets the acoustic model path.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getDictionaryPath",
+      "type": "function",
+      "name": "getDictionaryPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        53,
+        55
+      ],
+      "summary": "Returns the dictionary path.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setDictionaryPath",
+      "type": "function",
+      "name": "setDictionaryPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Sets the dictionary path.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getLanguageModelPath",
+      "type": "function",
+      "name": "getLanguageModelPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        68,
+        70
+      ],
+      "summary": "Returns the language model path.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setLanguageModelPath",
+      "type": "function",
+      "name": "setLanguageModelPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        76,
+        78
+      ],
+      "summary": "Sets the language model path.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarPath",
+      "type": "function",
+      "name": "getGrammarPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        83,
+        85
+      ],
+      "summary": "Returns the grammar path.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarPath",
+      "type": "function",
+      "name": "setGrammarPath",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        91,
+        93
+      ],
+      "summary": "Sets the grammar path.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarName",
+      "type": "function",
+      "name": "getGrammarName",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        98,
+        100
+      ],
+      "summary": "Returns the grammar name.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarName",
+      "type": "function",
+      "name": "setGrammarName",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        106,
+        108
+      ],
+      "summary": "Sets the grammar name.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getUseGrammar",
+      "type": "function",
+      "name": "getUseGrammar",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        113,
+        115
+      ],
+      "summary": "Returns whether grammar mode is enabled.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setUseGrammar",
+      "type": "function",
+      "name": "setUseGrammar",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        121,
+        123
+      ],
+      "summary": "Enables or disables grammar mode.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:getSampleRate",
+      "type": "function",
+      "name": "getSampleRate",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        128,
+        130
+      ],
+      "summary": "Returns the audio sample rate.",
+      "tags": [
+        "accessor",
+        "getter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Configuration.java:setSampleRate",
+      "type": "function",
+      "name": "setSampleRate",
+      "filePath": "src/edu/cmu/sphinx/api/Configuration.java",
+      "lineRange": [
+        136,
+        138
+      ],
+      "summary": "Sets the audio sample rate.",
+      "tags": [
+        "accessor",
+        "setter",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/api/Context.java",
+      "type": "file",
+      "name": "Context.java",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "summary": "Central recognition context that wraps a ConfigurationManager and provides component lookup, property setting, and speech-source configuration for recognizers.",
+      "tags": [
+        "service",
+        "facade",
+        "configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/Context.java:Context",
+      "type": "class",
+      "name": "Context",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        32,
+        225
+      ],
+      "summary": "Manages the configuration manager lifecycle and ties recognizer components to configuration properties.",
+      "tags": [
+        "service",
+        "facade"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:Context@40",
+      "type": "function",
+      "name": "Context",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        40,
+        44
+      ],
+      "summary": "Constructs a context from an existing Configuration.",
+      "tags": [
+        "constructor",
+        "service",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:Context@54",
+      "type": "function",
+      "name": "Context",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        54,
+        72
+      ],
+      "summary": "Constructs a context by loading a configuration from a resource path.",
+      "tags": [
+        "constructor",
+        "service",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setAcousticModel",
+      "type": "function",
+      "name": "setAcousticModel",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        85,
+        88
+      ],
+      "summary": "Sets the acoustic model property on the configuration manager.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setDictionary",
+      "type": "function",
+      "name": "setDictionary",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        95,
+        97
+      ],
+      "summary": "Sets the dictionary property.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setSampleRate",
+      "type": "function",
+      "name": "setSampleRate",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        104,
+        106
+      ],
+      "summary": "Sets the sample rate property.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setGrammar",
+      "type": "function",
+      "name": "setGrammar",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        118,
+        129
+      ],
+      "summary": "Sets grammar path and name properties on the configuration manager.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setLanguageModel",
+      "type": "function",
+      "name": "setLanguageModel",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        142,
+        160
+      ],
+      "summary": "Sets the language model property with format validation.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@163",
+      "type": "function",
+      "name": "setSpeechSource",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        163,
+        166
+      ],
+      "summary": "Sets the speech source from a stream and time frame.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@173",
+      "type": "function",
+      "name": "setSpeechSource",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        173,
+        176
+      ],
+      "summary": "Sets the speech source from a stream.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setLocalProperty",
+      "type": "function",
+      "name": "setLocalProperty",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        188,
+        190
+      ],
+      "summary": "Sets a local configuration property.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:setGlobalProperty",
+      "type": "function",
+      "name": "setGlobalProperty",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        202,
+        204
+      ],
+      "summary": "Sets a global configuration property.",
+      "tags": [
+        "service",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:getInstance",
+      "type": "function",
+      "name": "getInstance",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        213,
+        215
+      ],
+      "summary": "Looks up a configured component instance by class.",
+      "tags": [
+        "service",
+        "accessor",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/Context.java:getLoader",
+      "type": "function",
+      "name": "getLoader",
+      "filePath": "src/edu/cmu/sphinx/api/Context.java",
+      "lineRange": [
+        222,
+        224
+      ],
+      "summary": "Returns the underlying configuration manager loader.",
+      "tags": [
+        "service",
+        "accessor",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "type": "file",
+      "name": "LiveSpeechRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "summary": "High-level API for live microphone-based speech recognition: allocates the recognizer, streams microphone audio, and retrieves results.",
+      "tags": [
+        "api-handler",
+        "entry-point",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "class",
+      "name": "LiveSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "lineRange": [
+        22,
+        76
+      ],
+      "summary": "Extends AbstractSpeechRecognizer to recognize speech from a live microphone stream.",
+      "tags": [
+        "api-handler",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "function",
+      "name": "LiveSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "lineRange": [
+        32,
+        38
+      ],
+      "summary": "Constructs the recognizer from a configuration and opens the microphone stream.",
+      "tags": [
+        "constructor",
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:startRecognition",
+      "type": "function",
+      "name": "startRecognition",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "lineRange": [
+        46,
+        49
+      ],
+      "summary": "Allocates the recognizer and starts microphone recording.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:stopRecognition",
+      "type": "function",
+      "name": "stopRecognition",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "lineRange": [
+        58,
+        61
+      ],
+      "summary": "Stops recording and deallocates the recognizer.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:closeRecognizer",
+      "type": "function",
+      "name": "closeRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "lineRange": [
+        70,
+        74
+      ],
+      "summary": "Closes the microphone connection after deallocating the recognizer.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "type": "file",
+      "name": "SpeechAligner.java",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "summary": "Performs forced alignment of audio to a transcript, combining a recognizer, grammar, LongTextAligner, and tokenizer to produce word-level alignments.",
+      "tags": [
+        "api-handler",
+        "alignment",
+        "speech-recognition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "class",
+      "name": "SpeechAligner",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        36,
+        266
+      ],
+      "summary": "Orchestrates forced alignment by decoding audio against a grammar-built language model and aligning the hypothesis to the reference text.",
+      "tags": [
+        "api-handler",
+        "alignment"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "function",
+      "name": "SpeechAligner",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        48,
+        63
+      ],
+      "summary": "Constructs the aligner, building configuration, context, recognizer, grammar, and tokenizer.",
+      "tags": [
+        "constructor",
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@65",
+      "type": "function",
+      "name": "align",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        65,
+        67
+      ],
+      "summary": "Aligns audio at a URL to a transcript string.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@77",
+      "type": "function",
+      "name": "align",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        77,
+        160
+      ],
+      "summary": "Aligns audio to a sentence transcript, decoding and scheduling alignments across time ranges.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:sentenceToWords",
+      "type": "function",
+      "name": "sentenceToWords",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        162,
+        172
+      ],
+      "summary": "Splits a sentence transcript into a word list.",
+      "tags": [
+        "utility",
+        "alignment",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:dumpAlignmentStats",
+      "type": "function",
+      "name": "dumpAlignmentStats",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        174,
+        197
+      ],
+      "summary": "Logs alignment accuracy statistics comparing the transcript to the results.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:scheduleNextAlignment",
+      "type": "function",
+      "name": "scheduleNextAlignment",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        199,
+        214
+      ],
+      "summary": "Schedules the next alignment range based on aligned word timing.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:dumpAlignment",
+      "type": "function",
+      "name": "dumpAlignment",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        216,
+        240
+      ],
+      "summary": "Logs detailed per-word alignment results with timestamps.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:checkedOffer",
+      "type": "function",
+      "name": "checkedOffer",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        242,
+        257
+      ],
+      "summary": "Offers alignment results to queues while tracking timing ranges.",
+      "tags": [
+        "alignment",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:getTokenizer",
+      "type": "function",
+      "name": "getTokenizer",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        259,
+        261
+      ],
+      "summary": "Returns the configured tokenizer.",
+      "tags": [
+        "accessor",
+        "getter",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:setTokenizer",
+      "type": "function",
+      "name": "setTokenizer",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "lineRange": [
+        263,
+        265
+      ],
+      "summary": "Sets the tokenizer (word expander).",
+      "tags": [
+        "accessor",
+        "setter",
+        "api"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:LongTextAligner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@243",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@243",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@254",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:align@254",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:getTuples",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:alignTextSimple",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:SimpleTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:SimpleTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:expand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:expand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/TextTokenizer.java:TextTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/TextTokenizer.java:TextTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "class:src/edu/cmu/sphinx/api/Configuration.java:Configuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "class:src/edu/cmu/sphinx/api/Configuration.java:Configuration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getAcousticModelPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getAcousticModelPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setAcousticModelPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setAcousticModelPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getDictionaryPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getDictionaryPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setDictionaryPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setDictionaryPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getLanguageModelPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getLanguageModelPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setLanguageModelPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setLanguageModelPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getGrammarName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setGrammarName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getUseGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getUseGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setUseGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setUseGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getSampleRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:getSampleRate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setSampleRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "target": "function:src/edu/cmu/sphinx/api/Configuration.java:setSampleRate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "class:src/edu/cmu/sphinx/api/Context.java:Context",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "class:src/edu/cmu/sphinx/api/Context.java:Context",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:Context@40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:Context@40",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:Context@54",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:Context@54",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setAcousticModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setAcousticModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSampleRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSampleRate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setLanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setLanguageModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@163",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@163",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@173",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@173",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setLocalProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setLocalProperty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setGlobalProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:setGlobalProperty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:getInstance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:getInstance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:getLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "function:src/edu/cmu/sphinx/api/Context.java:getLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:LiveSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:startRecognition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:startRecognition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:stopRecognition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:stopRecognition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:closeRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java:closeRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "class:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "class:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:SpeechAligner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@65",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@65",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@77",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:align@77",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:sentenceToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:sentenceToWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:dumpAlignmentStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:scheduleNextAlignment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:dumpAlignment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:dumpAlignment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:checkedOffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:getTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:getTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:setTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechAligner.java:setTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "file:src/edu/cmu/sphinx/util/Range.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/Context.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/util/Range.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:getTuples",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:join",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:setAcousticModel",
+      "target": "function:src/edu/cmu/sphinx/util/Utilities.java:pathJoin",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:Context@54",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:setLanguageModel",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:setGlobalProperty",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:getInstance",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:getLoader",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@163",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:setInputStream",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java:SimpleTokenizer",
+      "target": "class:src/edu/cmu/sphinx/alignment/TextTokenizer.java:TextTokenizer",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

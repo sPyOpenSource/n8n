@@ -1,0 +1,5408 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 27,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "Decoder",
+          "startLine": 25,
+          "endLine": 27,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 34,
+          "endLine": 38,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "Decoder",
+          "startLine": 49,
+          "endLine": 52,
+          "params": [
+            "searchManager",
+            "fireNonFinalResults",
+            "autoAllocate",
+            "resultListeners",
+            "featureBlockSize"
+          ]
+        },
+        {
+          "name": "decode",
+          "startLine": 60,
+          "endLine": 73,
+          "params": [
+            "referenceText"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Decoder",
+          "startLine": 23,
+          "endLine": 74,
+          "methods": [
+            "Decoder",
+            "newProperties",
+            "Decoder",
+            "decode"
+          ],
+          "properties": [
+            "PROP_FEATURE_BLOCK_SIZE",
+            "featureBlockSize"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Decoder",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_FEATURE_BLOCK_SIZE",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "Decoder",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "decode",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "Decoder",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 36
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 37
+        },
+        {
+          "caller": "decode",
+          "callee": "searchManager.startRecognition",
+          "lineNumber": 62
+        },
+        {
+          "caller": "decode",
+          "callee": "searchManager.recognize",
+          "lineNumber": 65
+        },
+        {
+          "caller": "decode",
+          "callee": "result.setReferenceText",
+          "lineNumber": 67
+        },
+        {
+          "caller": "decode",
+          "callee": "fireResultListeners",
+          "lineNumber": 68
+        },
+        {
+          "caller": "decode",
+          "callee": "result.isFinal",
+          "lineNumber": 70
+        },
+        {
+          "caller": "decode",
+          "callee": "searchManager.stopRecognition",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 6,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "newProperties",
+          "startLine": 26,
+          "endLine": 27,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "NullPruner",
+          "startLine": 31,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "startRecognition",
+          "startLine": 36,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "prune",
+          "startLine": 46,
+          "endLine": 48,
+          "params": [
+            "activeList"
+          ]
+        },
+        {
+          "name": "stopRecognition",
+          "startLine": 52,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "allocate",
+          "startLine": 59,
+          "endLine": 61,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 67,
+          "endLine": 69,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "NullPruner",
+          "startLine": 20,
+          "endLine": 71,
+          "methods": [
+            "newProperties",
+            "NullPruner",
+            "startRecognition",
+            "prune",
+            "stopRecognition",
+            "allocate",
+            "deallocate"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "newProperties",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "NullPruner",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "startRecognition",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "prune",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecognition",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "NullPruner",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 56,
+      "functions": [
+        {
+          "name": "newProperties",
+          "startLine": 28,
+          "endLine": 29,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "SimplePruner",
+          "startLine": 32,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "getName",
+          "startLine": 38,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "startRecognition",
+          "startLine": 44,
+          "endLine": 45,
+          "params": []
+        },
+        {
+          "name": "prune",
+          "startLine": 53,
+          "endLine": 55,
+          "params": [
+            "activeList"
+          ]
+        },
+        {
+          "name": "stopRecognition",
+          "startLine": 59,
+          "endLine": 60,
+          "params": []
+        },
+        {
+          "name": "allocate",
+          "startLine": 66,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 73,
+          "endLine": 75,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimplePruner",
+          "startLine": 20,
+          "endLine": 78,
+          "methods": [
+            "newProperties",
+            "SimplePruner",
+            "getName",
+            "startRecognition",
+            "prune",
+            "stopRecognition",
+            "allocate",
+            "deallocate"
+          ],
+          "properties": [
+            "name"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "newProperties",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "SimplePruner",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "startRecognition",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "prune",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecognition",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "SimplePruner",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "prune",
+          "callee": "activeList.purge",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 9,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "BackgroundModelNormalizer",
+          "startLine": 29,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 32,
+          "endLine": 37,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "BackgroundModelNormalizer",
+          "startLine": 43,
+          "endLine": 48,
+          "params": [
+            "activeListProvider"
+          ]
+        },
+        {
+          "name": "normalize",
+          "startLine": 50,
+          "endLine": 66,
+          "params": [
+            "scoreableList",
+            "bestToken"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BackgroundModelNormalizer",
+          "startLine": 17,
+          "endLine": 67,
+          "methods": [
+            "BackgroundModelNormalizer",
+            "newProperties",
+            "BackgroundModelNormalizer",
+            "normalize"
+          ],
+          "properties": [
+            "ACTIVE_LIST_PROVIDER",
+            "activeListProvider",
+            "logger"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ACTIVE_LIST_PROVIDER",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "BackgroundModelNormalizer",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "BackgroundModelNormalizer",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "normalize",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "BackgroundModelNormalizer",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 33
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 34
+        },
+        {
+          "caller": "newProperties",
+          "callee": "logger.warning",
+          "lineNumber": 36
+        },
+        {
+          "caller": "BackgroundModelNormalizer",
+          "callee": "Logger.getLogger",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BackgroundModelNormalizer",
+          "callee": "getClass().getName",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BackgroundModelNormalizer",
+          "callee": "getClass",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BackgroundModelNormalizer",
+          "callee": "logger.warning",
+          "lineNumber": 47
+        },
+        {
+          "caller": "normalize",
+          "callee": "activeListProvider.getActiveList().getBestToken",
+          "lineNumber": 55
+        },
+        {
+          "caller": "normalize",
+          "callee": "activeListProvider.getActiveList",
+          "lineNumber": 55
+        },
+        {
+          "caller": "normalize",
+          "callee": "normToken.getScore",
+          "lineNumber": 57
+        },
+        {
+          "caller": "normalize",
+          "callee": "scoreable.normalizeScore",
+          "lineNumber": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 6,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 21,
+      "functions": [
+        {
+          "name": "newProperties",
+          "startLine": 16,
+          "endLine": 17,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "MaxScoreNormalizer",
+          "startLine": 19,
+          "endLine": 20,
+          "params": []
+        },
+        {
+          "name": "normalize",
+          "startLine": 23,
+          "endLine": 29,
+          "params": [
+            "scoreableList",
+            "bestToken"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MaxScoreNormalizer",
+          "startLine": 13,
+          "endLine": 30,
+          "methods": [
+            "newProperties",
+            "MaxScoreNormalizer",
+            "normalize"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "newProperties",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "MaxScoreNormalizer",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "normalize",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "MaxScoreNormalizer",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "normalize",
+          "callee": "scoreable.normalizeScore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "normalize",
+          "callee": "bestToken.getScore",
+          "lineNumber": 25
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 57,
+      "classes": [
+        {
+          "name": "Scoreable",
+          "startLine": 20,
+          "endLine": 68,
+          "methods": [
+            "calculateScore",
+            "getScore",
+            "normalizeScore"
+          ],
+          "properties": [
+            "COMPARATOR"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Scoreable",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "compare",
+          "callee": "t1.getScore",
+          "lineNumber": 33
+        },
+        {
+          "caller": "compare",
+          "callee": "t2.getScore",
+          "lineNumber": 33
+        },
+        {
+          "caller": "compare",
+          "callee": "t1.getScore",
+          "lineNumber": 35
+        },
+        {
+          "caller": "compare",
+          "callee": "t2.getScore",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 194,
+      "nonEmptyLines": 164,
+      "functions": [
+        {
+          "name": "newProperties",
+          "startLine": 44,
+          "endLine": 50,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "SimpleAcousticScorer",
+          "startLine": 60,
+          "endLine": 65,
+          "params": [
+            "frontEnd",
+            "scoreNormalizer"
+          ]
+        },
+        {
+          "name": "SimpleAcousticScorer",
+          "startLine": 67,
+          "endLine": 68,
+          "params": []
+        },
+        {
+          "name": "calculateScores",
+          "startLine": 78,
+          "endLine": 100,
+          "params": [
+            "scoreableList"
+          ]
+        },
+        {
+          "name": "calculateScoresAndStoreData",
+          "startLine": 102,
+          "endLine": 122,
+          "params": [
+            "scoreableList"
+          ]
+        },
+        {
+          "name": "calculateScoresForData",
+          "startLine": 124,
+          "endLine": 143,
+          "params": [
+            "scoreableList",
+            "data"
+          ]
+        },
+        {
+          "name": "getNextData",
+          "startLine": 145,
+          "endLine": 148,
+          "params": []
+        },
+        {
+          "name": "startRecognition",
+          "startLine": 150,
+          "endLine": 152,
+          "params": []
+        },
+        {
+          "name": "stopRecognition",
+          "startLine": 154,
+          "endLine": 156,
+          "params": []
+        },
+        {
+          "name": "doScoring",
+          "startLine": 170,
+          "endLine": 183,
+          "params": [
+            "scoreableList",
+            "data"
+          ]
+        },
+        {
+          "name": "allocate",
+          "startLine": 188,
+          "endLine": 189,
+          "params": []
+        },
+        {
+          "name": "deallocate",
+          "startLine": 191,
+          "endLine": 192,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleAcousticScorer",
+          "startLine": 25,
+          "endLine": 194,
+          "methods": [
+            "newProperties",
+            "SimpleAcousticScorer",
+            "SimpleAcousticScorer",
+            "calculateScores",
+            "calculateScoresAndStoreData",
+            "calculateScoresForData",
+            "getNextData",
+            "startRecognition",
+            "stopRecognition",
+            "doScoring",
+            "allocate",
+            "deallocate"
+          ],
+          "properties": [
+            "FEATURE_FRONTEND",
+            "frontEnd",
+            "SCORE_NORMALIZER",
+            "scoreNormalizer",
+            "storedData",
+            "seenEnd"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FEATURE_FRONTEND",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "SCORE_NORMALIZER",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleAcousticScorer",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleAcousticScorer",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "calculateScores",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "calculateScoresAndStoreData",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "startRecognition",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "stopRecognition",
+          "line": 154,
+          "isDefault": false
+        },
+        {
+          "name": "allocate",
+          "line": 188,
+          "isDefault": false
+        },
+        {
+          "name": "deallocate",
+          "line": 191,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleAcousticScorer",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 46
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 47
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 48
+        },
+        {
+          "caller": "newProperties",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 49
+        },
+        {
+          "caller": "SimpleAcousticScorer",
+          "callee": "initLogger",
+          "lineNumber": 61
+        },
+        {
+          "caller": "SimpleAcousticScorer",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 64
+        },
+        {
+          "caller": "calculateScores",
+          "callee": "storedData.isEmpty",
+          "lineNumber": 80
+        },
+        {
+          "caller": "calculateScores",
+          "callee": "getNextData",
+          "lineNumber": 81
+        },
+        {
+          "caller": "calculateScores",
+          "callee": "storedData.poll",
+          "lineNumber": 96
+        },
+        {
+          "caller": "calculateScores",
+          "callee": "calculateScoresForData",
+          "lineNumber": 99
+        },
+        {
+          "caller": "calculateScoresAndStoreData",
+          "callee": "getNextData",
+          "lineNumber": 104
+        },
+        {
+          "caller": "calculateScoresAndStoreData",
+          "callee": "storedData.add",
+          "lineNumber": 119
+        },
+        {
+          "caller": "calculateScoresAndStoreData",
+          "callee": "calculateScoresForData",
+          "lineNumber": 121
+        },
+        {
+          "caller": "calculateScoresForData",
+          "callee": "scoreableList.isEmpty",
+          "lineNumber": 129
+        },
+        {
+          "caller": "calculateScoresForData",
+          "callee": "DataUtil.DoubleData2FloatData",
+          "lineNumber": 134
+        },
+        {
+          "caller": "calculateScoresForData",
+          "callee": "doScoring",
+          "lineNumber": 136
+        },
+        {
+          "caller": "calculateScoresForData",
+          "callee": "scoreNormalizer.normalize",
+          "lineNumber": 140
+        },
+        {
+          "caller": "getNextData",
+          "callee": "frontEnd.getData",
+          "lineNumber": 146
+        },
+        {
+          "caller": "startRecognition",
+          "callee": "storedData.clear",
+          "lineNumber": 151
+        },
+        {
+          "caller": "doScoring",
+          "callee": "item.calculateScore",
+          "lineNumber": 176
+        },
+        {
+          "caller": "doScoring",
+          "callee": "item.getScore",
+          "lineNumber": 177
+        },
+        {
+          "caller": "doScoring",
+          "callee": "item.getScore",
+          "lineNumber": 178
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 12,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 58,
+      "classes": [
+        {
+          "name": "ActiveListManager",
+          "startLine": 22,
+          "endLine": 76,
+          "methods": [
+            "add",
+            "getNonEmittingListIterator",
+            "getEmittingList",
+            "clearEmittingList",
+            "dump",
+            "setNumStateOrder"
+          ],
+          "properties": [
+            "PROP_ABSOLUTE_WORD_BEAM_WIDTH",
+            "PROP_RELATIVE_WORD_BEAM_WIDTH"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ActiveListManager",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 68,
+      "functions": [
+        {
+          "name": "AlternateHypothesisManager",
+          "startLine": 36,
+          "endLine": 38,
+          "params": [
+            "maxEdges"
+          ]
+        },
+        {
+          "name": "addAlternatePredecessor",
+          "startLine": 48,
+          "endLine": 56,
+          "params": [
+            "token",
+            "predecessor"
+          ]
+        },
+        {
+          "name": "getAlternatePredecessors",
+          "startLine": 65,
+          "endLine": 67,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "purge",
+          "startLine": 71,
+          "endLine": 81,
+          "params": []
+        },
+        {
+          "name": "hasAlternatePredecessors",
+          "startLine": 83,
+          "endLine": 85,
+          "params": [
+            "token"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AlternateHypothesisManager",
+          "startLine": 25,
+          "endLine": 86,
+          "methods": [
+            "AlternateHypothesisManager",
+            "addAlternatePredecessor",
+            "getAlternatePredecessors",
+            "purge",
+            "hasAlternatePredecessors"
+          ],
+          "properties": [
+            "viterbiLoserMap",
+            "maxEdges"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AlternateHypothesisManager",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "addAlternatePredecessor",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "getAlternatePredecessors",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "purge",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "hasAlternatePredecessors",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "AlternateHypothesisManager",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addAlternatePredecessor",
+          "callee": "token.getPredecessor",
+          "lineNumber": 49
+        },
+        {
+          "caller": "addAlternatePredecessor",
+          "callee": "viterbiLoserMap.get",
+          "lineNumber": 50
+        },
+        {
+          "caller": "addAlternatePredecessor",
+          "callee": "new ArrayList<Token>",
+          "lineNumber": 52
+        },
+        {
+          "caller": "addAlternatePredecessor",
+          "callee": "viterbiLoserMap.put",
+          "lineNumber": 53
+        },
+        {
+          "caller": "addAlternatePredecessor",
+          "callee": "list.add",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getAlternatePredecessors",
+          "callee": "viterbiLoserMap.get",
+          "lineNumber": 66
+        },
+        {
+          "caller": "purge",
+          "callee": "viterbiLoserMap.entrySet",
+          "lineNumber": 75
+        },
+        {
+          "caller": "purge",
+          "callee": "entry.getValue",
+          "lineNumber": 76
+        },
+        {
+          "caller": "purge",
+          "callee": "Collections.sort",
+          "lineNumber": 77
+        },
+        {
+          "caller": "purge",
+          "callee": "list.subList",
+          "lineNumber": 78
+        },
+        {
+          "caller": "purge",
+          "callee": "list.size",
+          "lineNumber": 78
+        },
+        {
+          "caller": "purge",
+          "callee": "list.size",
+          "lineNumber": 78
+        },
+        {
+          "caller": "purge",
+          "callee": "viterbiLoserMap.put",
+          "lineNumber": 79
+        },
+        {
+          "caller": "purge",
+          "callee": "entry.getKey",
+          "lineNumber": 79
+        },
+        {
+          "caller": "hasAlternatePredecessors",
+          "callee": "viterbiLoserMap.containsKey",
+          "lineNumber": 84
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 225,
+      "functions": [
+        {
+          "name": "PartitionActiveListFactory",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "absoluteBeamWidth",
+            "relativeBeamWidth"
+          ]
+        },
+        {
+          "name": "PartitionActiveListFactory",
+          "startLine": 35,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 44,
+          "endLine": 47,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "newInstance",
+          "startLine": 55,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "TokenArrayIterator",
+          "startLine": 244,
+          "endLine": 248,
+          "params": [
+            "tokenArray",
+            "size"
+          ]
+        },
+        {
+          "name": "hasNext",
+          "startLine": 252,
+          "endLine": 254,
+          "params": []
+        },
+        {
+          "name": "next",
+          "startLine": 258,
+          "endLine": 263,
+          "params": []
+        },
+        {
+          "name": "remove",
+          "startLine": 267,
+          "endLine": 269,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PartitionActiveListFactory",
+          "startLine": 24,
+          "endLine": 235,
+          "methods": [
+            "PartitionActiveListFactory",
+            "PartitionActiveListFactory",
+            "newProperties",
+            "newInstance"
+          ],
+          "properties": []
+        },
+        {
+          "name": "TokenArrayIterator",
+          "startLine": 237,
+          "endLine": 270,
+          "methods": [
+            "TokenArrayIterator",
+            "hasNext",
+            "next",
+            "remove"
+          ],
+          "properties": [
+            "tokenArray",
+            "size",
+            "pos"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PartitionActiveListFactory",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "PartitionActiveListFactory",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "newInstance",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "PartitionActiveListFactory",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "hasNext",
+          "line": 252,
+          "isDefault": false
+        },
+        {
+          "name": "next",
+          "line": 258,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 267,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 46
+        },
+        {
+          "caller": "newInstance",
+          "callee": "new PartitionActiveList",
+          "lineNumber": 57
+        },
+        {
+          "caller": "add",
+          "callee": "doubleCapacity",
+          "lineNumber": 111
+        },
+        {
+          "caller": "add",
+          "callee": "add",
+          "lineNumber": 112
+        },
+        {
+          "caller": "add",
+          "callee": "token.getScore",
+          "lineNumber": 114
+        },
+        {
+          "caller": "add",
+          "callee": "bestToken.getScore",
+          "lineNumber": 114
+        },
+        {
+          "caller": "doubleCapacity",
+          "callee": "Arrays.copyOf",
+          "lineNumber": 122
+        },
+        {
+          "caller": "purge",
+          "callee": "partitioner.partition",
+          "lineNumber": 140
+        },
+        {
+          "caller": "getBeamThreshold",
+          "callee": "getBestScore",
+          "lineNumber": 154
+        },
+        {
+          "caller": "getBestScore",
+          "callee": "bestToken.getScore",
+          "lineNumber": 166
+        },
+        {
+          "caller": "iterator",
+          "callee": "new TokenArrayIterator",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getTokens",
+          "callee": "Arrays.asList(tokenList).subList",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getTokens",
+          "callee": "Arrays.asList",
+          "lineNumber": 215
+        },
+        {
+          "caller": "newInstance",
+          "callee": "PartitionActiveListFactory.this.newInstance",
+          "lineNumber": 232
+        },
+        {
+          "caller": "next",
+          "callee": "new NoSuchElementException",
+          "lineNumber": 260
+        },
+        {
+          "caller": "remove",
+          "callee": "new Error",
+          "lineNumber": 268
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 180,
+      "nonEmptyLines": 156,
+      "functions": [
+        {
+          "name": "endPointPartition",
+          "startLine": 39,
+          "endLine": 64,
+          "params": [
+            "tokens",
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "midPointPartition",
+          "startLine": 76,
+          "endLine": 82,
+          "params": [
+            "tokens",
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "partition",
+          "startLine": 94,
+          "endLine": 100,
+          "params": [
+            "tokens",
+            "size",
+            "n"
+          ]
+        },
+        {
+          "name": "findBest",
+          "startLine": 109,
+          "endLine": 131,
+          "params": [
+            "tokens",
+            "size"
+          ]
+        },
+        {
+          "name": "setToken",
+          "startLine": 134,
+          "endLine": 136,
+          "params": [
+            "list",
+            "index",
+            "token"
+          ]
+        },
+        {
+          "name": "midPointSelect",
+          "startLine": 148,
+          "endLine": 164,
+          "params": [
+            "tokens",
+            "start",
+            "end",
+            "targetSize",
+            "depth"
+          ]
+        },
+        {
+          "name": "simplePointSelect",
+          "startLine": 175,
+          "endLine": 178,
+          "params": [
+            "tokens",
+            "start",
+            "end",
+            "targetSize"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Partitioner",
+          "startLine": 23,
+          "endLine": 180,
+          "methods": [
+            "endPointPartition",
+            "midPointPartition",
+            "partition",
+            "findBest",
+            "setToken",
+            "midPointSelect",
+            "simplePointSelect"
+          ],
+          "properties": [
+            "MAX_DEPTH"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "partition",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "Partitioner",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "endPointPartition",
+          "callee": "pivot.getScore",
+          "lineNumber": 41
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "tokens[i].getScore",
+          "lineNumber": 48
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "tokens[j].getScore",
+          "lineNumber": 50
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "setToken",
+          "lineNumber": 57
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "setToken",
+          "lineNumber": 58
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "setToken",
+          "lineNumber": 61
+        },
+        {
+          "caller": "endPointPartition",
+          "callee": "setToken",
+          "lineNumber": 62
+        },
+        {
+          "caller": "midPointPartition",
+          "callee": "setToken",
+          "lineNumber": 79
+        },
+        {
+          "caller": "midPointPartition",
+          "callee": "setToken",
+          "lineNumber": 80
+        },
+        {
+          "caller": "midPointPartition",
+          "callee": "endPointPartition",
+          "lineNumber": 81
+        },
+        {
+          "caller": "partition",
+          "callee": "midPointSelect",
+          "lineNumber": 96
+        },
+        {
+          "caller": "partition",
+          "callee": "findBest",
+          "lineNumber": 98
+        },
+        {
+          "caller": "findBest",
+          "callee": "tokens[i].getScore",
+          "lineNumber": 113
+        },
+        {
+          "caller": "findBest",
+          "callee": "setToken",
+          "lineNumber": 125
+        },
+        {
+          "caller": "findBest",
+          "callee": "setToken",
+          "lineNumber": 126
+        },
+        {
+          "caller": "midPointSelect",
+          "callee": "simplePointSelect",
+          "lineNumber": 150
+        },
+        {
+          "caller": "midPointSelect",
+          "callee": "midPointPartition",
+          "lineNumber": 155
+        },
+        {
+          "caller": "midPointSelect",
+          "callee": "midPointSelect",
+          "lineNumber": 160
+        },
+        {
+          "caller": "midPointSelect",
+          "callee": "midPointSelect",
+          "lineNumber": 162
+        },
+        {
+          "caller": "simplePointSelect",
+          "callee": "Arrays.sort",
+          "lineNumber": 176
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 222,
+      "nonEmptyLines": 187,
+      "functions": [
+        {
+          "name": "SimpleActiveListFactory",
+          "startLine": 31,
+          "endLine": 35,
+          "params": [
+            "absoluteBeamWidth",
+            "relativeBeamWidth"
+          ]
+        },
+        {
+          "name": "SimpleActiveListFactory",
+          "startLine": 37,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 46,
+          "endLine": 49,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "newInstance",
+          "startLine": 57,
+          "endLine": 60,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleActiveListFactory",
+          "startLine": 24,
+          "endLine": 222,
+          "methods": [
+            "SimpleActiveListFactory",
+            "SimpleActiveListFactory",
+            "newProperties",
+            "newInstance"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SimpleActiveListFactory",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleActiveListFactory",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "newInstance",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleActiveListFactory",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 48
+        },
+        {
+          "caller": "newInstance",
+          "callee": "new SimpleActiveList",
+          "lineNumber": 59
+        },
+        {
+          "caller": "add",
+          "callee": "tokenList.add",
+          "lineNumber": 98
+        },
+        {
+          "caller": "add",
+          "callee": "token.getScore",
+          "lineNumber": 99
+        },
+        {
+          "caller": "add",
+          "callee": "bestToken.getScore",
+          "lineNumber": 99
+        },
+        {
+          "caller": "replace",
+          "callee": "add",
+          "lineNumber": 112
+        },
+        {
+          "caller": "replace",
+          "callee": "tokenList.remove",
+          "lineNumber": 114
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.size",
+          "lineNumber": 133
+        },
+        {
+          "caller": "purge",
+          "callee": "Collections.sort",
+          "lineNumber": 134
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.subList",
+          "lineNumber": 135
+        },
+        {
+          "caller": "iterator",
+          "callee": "tokenList.iterator",
+          "lineNumber": 147
+        },
+        {
+          "caller": "size",
+          "callee": "tokenList.size",
+          "lineNumber": 167
+        },
+        {
+          "caller": "getBeamThreshold",
+          "callee": "getBestScore",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getBestScore",
+          "callee": "bestToken.getScore",
+          "lineNumber": 189
+        },
+        {
+          "caller": "newInstance",
+          "callee": "SimpleActiveListFactory.this.newInstance",
+          "lineNumber": 219
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 244,
+      "nonEmptyLines": 196,
+      "functions": [
+        {
+          "name": "SimpleActiveListManager",
+          "startLine": 58,
+          "endLine": 63,
+          "params": [
+            "activeListFactories",
+            "checkPriorLists"
+          ]
+        },
+        {
+          "name": "SimpleActiveListManager",
+          "startLine": 65,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 74,
+          "endLine": 79,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "setNumStateOrder",
+          "startLine": 87,
+          "endLine": 102,
+          "params": [
+            "numStateOrder"
+          ]
+        },
+        {
+          "name": "createActiveLists",
+          "startLine": 109,
+          "endLine": 119,
+          "params": []
+        },
+        {
+          "name": "add",
+          "startLine": 127,
+          "endLine": 134,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "findListFor",
+          "startLine": 143,
+          "endLine": 145,
+          "params": [
+            "token"
+          ]
+        },
+        {
+          "name": "getEmittingList",
+          "startLine": 153,
+          "endLine": 156,
+          "params": []
+        },
+        {
+          "name": "clearEmittingList",
+          "startLine": 162,
+          "endLine": 165,
+          "params": []
+        },
+        {
+          "name": "getNonEmittingListIterator",
+          "startLine": 174,
+          "endLine": 176,
+          "params": []
+        },
+        {
+          "name": "dump",
+          "startLine": 227,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "dumpList",
+          "startLine": 240,
+          "endLine": 242,
+          "params": [
+            "al"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleActiveListManager",
+          "startLine": 30,
+          "endLine": 244,
+          "methods": [
+            "SimpleActiveListManager",
+            "SimpleActiveListManager",
+            "newProperties",
+            "setNumStateOrder",
+            "createActiveLists",
+            "add",
+            "findListFor",
+            "getEmittingList",
+            "clearEmittingList",
+            "getNonEmittingListIterator",
+            "dump",
+            "dumpList"
+          ],
+          "properties": [
+            "PROP_CHECK_PRIOR_LISTS_EMPTY",
+            "PROP_ACTIVE_LIST_FACTORIES",
+            "logger",
+            "checkPriorLists",
+            "activeListFactories",
+            "currentActiveLists"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_CHECK_PRIOR_LISTS_EMPTY",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ACTIVE_LIST_FACTORIES",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleActiveListManager",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleActiveListManager",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "setNumStateOrder",
+          "line": 87,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 127,
+          "isDefault": false
+        },
+        {
+          "name": "getEmittingList",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "clearEmittingList",
+          "line": 162,
+          "isDefault": false
+        },
+        {
+          "name": "getNonEmittingListIterator",
+          "line": 174,
+          "isDefault": false
+        },
+        {
+          "name": "dump",
+          "line": 227,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleActiveListManager",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SimpleActiveListManager",
+          "callee": "Logger.getLogger",
+          "lineNumber": 59
+        },
+        {
+          "caller": "SimpleActiveListManager",
+          "callee": "getClass().getName",
+          "lineNumber": 59
+        },
+        {
+          "caller": "SimpleActiveListManager",
+          "callee": "getClass",
+          "lineNumber": 59
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 75
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponentList",
+          "lineNumber": 77
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 78
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "activeListFactories.isEmpty",
+          "lineNumber": 92
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "logger.severe",
+          "lineNumber": 93
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "new Error",
+          "lineNumber": 94
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "activeListFactories.size",
+          "lineNumber": 96
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "logger.warning",
+          "lineNumber": 97
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "activeListFactories.size",
+          "lineNumber": 99
+        },
+        {
+          "caller": "setNumStateOrder",
+          "callee": "createActiveLists",
+          "lineNumber": 101
+        },
+        {
+          "caller": "createActiveLists",
+          "callee": "activeListFactories.size",
+          "lineNumber": 110
+        },
+        {
+          "caller": "createActiveLists",
+          "callee": "activeListFactories.get",
+          "lineNumber": 116
+        },
+        {
+          "caller": "createActiveLists",
+          "callee": "alf.newInstance",
+          "lineNumber": 117
+        },
+        {
+          "caller": "add",
+          "callee": "findListFor",
+          "lineNumber": 128
+        },
+        {
+          "caller": "add",
+          "callee": "new Error",
+          "lineNumber": 130
+        },
+        {
+          "caller": "add",
+          "callee": "token.getSearchState().getClass",
+          "lineNumber": 131
+        },
+        {
+          "caller": "add",
+          "callee": "token.getSearchState",
+          "lineNumber": 131
+        },
+        {
+          "caller": "add",
+          "callee": "activeList.add",
+          "lineNumber": 133
+        },
+        {
+          "caller": "findListFor",
+          "callee": "token.getSearchState().getOrder",
+          "lineNumber": 144
+        },
+        {
+          "caller": "findListFor",
+          "callee": "token.getSearchState",
+          "lineNumber": 144
+        },
+        {
+          "caller": "clearEmittingList",
+          "callee": "list.newInstance",
+          "lineNumber": 164
+        },
+        {
+          "caller": "getNonEmittingListIterator",
+          "callee": "new NonEmittingListIterator",
+          "lineNumber": 175
+        },
+        {
+          "caller": "next",
+          "callee": "new NoSuchElementException",
+          "lineNumber": 198
+        },
+        {
+          "caller": "next",
+          "callee": "checkPriorLists",
+          "lineNumber": 201
+        },
+        {
+          "caller": "checkPriorLists",
+          "callee": "activeList.size",
+          "lineNumber": 211
+        },
+        {
+          "caller": "checkPriorLists",
+          "callee": "new Error",
+          "lineNumber": 212
+        },
+        {
+          "caller": "remove",
+          "callee": "currentActiveLists[listPtr].newInstance",
+          "lineNumber": 221
+        },
+        {
+          "caller": "dump",
+          "callee": "System.out.println",
+          "lineNumber": 228
+        },
+        {
+          "caller": "dump",
+          "callee": "dumpList",
+          "lineNumber": 230
+        },
+        {
+          "caller": "dumpList",
+          "callee": "System.out.println",
+          "lineNumber": 241
+        },
+        {
+          "caller": "dumpList",
+          "callee": "al.size",
+          "lineNumber": 241
+        },
+        {
+          "caller": "dumpList",
+          "callee": "al.getBestToken",
+          "lineNumber": 241
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 12,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 207,
+      "nonEmptyLines": 175,
+      "functions": [
+        {
+          "name": "SortingActiveListFactory",
+          "startLine": 30,
+          "endLine": 34,
+          "params": [
+            "absoluteBeamWidth",
+            "relativeBeamWidth"
+          ]
+        },
+        {
+          "name": "SortingActiveListFactory",
+          "startLine": 36,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 45,
+          "endLine": 48,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "newInstance",
+          "startLine": 56,
+          "endLine": 59,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SortingActiveListFactory",
+          "startLine": 25,
+          "endLine": 207,
+          "methods": [
+            "SortingActiveListFactory",
+            "SortingActiveListFactory",
+            "newProperties",
+            "newInstance"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SortingActiveListFactory",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "SortingActiveListFactory",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "newInstance",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SortingActiveListFactory",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 47
+        },
+        {
+          "caller": "newInstance",
+          "callee": "new SortingActiveList",
+          "lineNumber": 58
+        },
+        {
+          "caller": "SortingActiveList",
+          "callee": "new ArrayList<Token>",
+          "lineNumber": 93
+        },
+        {
+          "caller": "add",
+          "callee": "tokenList.add",
+          "lineNumber": 103
+        },
+        {
+          "caller": "add",
+          "callee": "token.getScore",
+          "lineNumber": 104
+        },
+        {
+          "caller": "add",
+          "callee": "bestToken.getScore",
+          "lineNumber": 104
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.size",
+          "lineNumber": 119
+        },
+        {
+          "caller": "purge",
+          "callee": "Collections.sort",
+          "lineNumber": 120
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.subList",
+          "lineNumber": 121
+        },
+        {
+          "caller": "getBeamThreshold",
+          "callee": "getBestScore",
+          "lineNumber": 133
+        },
+        {
+          "caller": "getBestScore",
+          "callee": "bestToken.getScore",
+          "lineNumber": 145
+        },
+        {
+          "caller": "iterator",
+          "callee": "tokenList.iterator",
+          "lineNumber": 177
+        },
+        {
+          "caller": "size",
+          "callee": "tokenList.size",
+          "lineNumber": 196
+        },
+        {
+          "caller": "newInstance",
+          "callee": "SortingActiveListFactory.this.newInstance",
+          "lineNumber": 204
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 172,
+      "nonEmptyLines": 152,
+      "functions": [
+        {
+          "name": "createBestTokenMap",
+          "startLine": 32,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "setBestToken",
+          "startLine": 41,
+          "endLine": 49,
+          "params": [
+            "token",
+            "state"
+          ]
+        },
+        {
+          "name": "getBestToken",
+          "startLine": 51,
+          "endLine": 67,
+          "params": [
+            "state"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TokenHeapSearchManager",
+          "startLine": 26,
+          "endLine": 172,
+          "methods": [
+            "createBestTokenMap",
+            "setBestToken",
+            "getBestToken"
+          ],
+          "properties": [
+            "maxTokenHeapSize",
+            "bestTokenMap"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TokenHeapSearchManager",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createBestTokenMap",
+          "callee": "activeList.size",
+          "lineNumber": 34
+        },
+        {
+          "caller": "createBestTokenMap",
+          "callee": "new HashMap<Object, TokenHeap>",
+          "lineNumber": 38
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "bestTokenMap.get",
+          "lineNumber": 43
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "new TokenHeap",
+          "lineNumber": 45
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "bestTokenMap.put",
+          "lineNumber": 46
+        },
+        {
+          "caller": "setBestToken",
+          "callee": "th.add",
+          "lineNumber": 48
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "bestTokenMap.get",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "th.get",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "th.isFull",
+          "lineNumber": 62
+        },
+        {
+          "caller": "getBestToken",
+          "callee": "th.getSmallest",
+          "lineNumber": 65
+        },
+        {
+          "caller": "add",
+          "callee": "tryReplace",
+          "lineNumber": 100
+        },
+        {
+          "caller": "add",
+          "callee": "token.getScore",
+          "lineNumber": 103
+        },
+        {
+          "caller": "add",
+          "callee": "tokens[curSize - 1].getScore",
+          "lineNumber": 103
+        },
+        {
+          "caller": "add",
+          "callee": "fixupInsert",
+          "lineNumber": 107
+        },
+        {
+          "caller": "tryReplace",
+          "callee": "t.getSearchState().equals",
+          "lineNumber": 142
+        },
+        {
+          "caller": "tryReplace",
+          "callee": "t.getSearchState",
+          "lineNumber": 142
+        },
+        {
+          "caller": "tryReplace",
+          "callee": "tokens[i].getSearchState",
+          "lineNumber": 142
+        },
+        {
+          "caller": "tryReplace",
+          "callee": "t.getScore",
+          "lineNumber": 143
+        },
+        {
+          "caller": "tryReplace",
+          "callee": "tokens[i].getScore",
+          "lineNumber": 143
+        },
+        {
+          "caller": "fixupInsert",
+          "callee": "Arrays.sort",
+          "lineNumber": 153
+        },
+        {
+          "caller": "get",
+          "callee": "tokens[i].getSearchState().equals",
+          "lineNumber": 165
+        },
+        {
+          "caller": "get",
+          "callee": "tokens[i].getSearchState",
+          "lineNumber": 165
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "newProperties",
+          "startLine": 31,
+          "endLine": 34,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "getResultListPredecessor",
+          "startLine": 59,
+          "endLine": 84,
+          "params": [
+            "token"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TokenSearchManager",
+          "startLine": 7,
+          "endLine": 86,
+          "methods": [
+            "newProperties",
+            "getResultListPredecessor"
+          ],
+          "properties": [
+            "PROP_BUILD_WORD_LATTICE",
+            "PROP_KEEP_ALL_TOKENS",
+            "buildWordLattice",
+            "keepAllTokens"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_BUILD_WORD_LATTICE",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_KEEP_ALL_TOKENS",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "TokenSearchManager",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 32
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.isWord",
+          "lineNumber": 66
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getPredecessor",
+          "lineNumber": 69
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.isWord",
+          "lineNumber": 76
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getAcousticScore",
+          "lineNumber": 77
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getLanguageScore",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getInsertionScore",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getPredecessor",
+          "lineNumber": 80
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "new Token",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getResultListPredecessor",
+          "callee": "token.getScore",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 4,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 259,
+      "nonEmptyLines": 213,
+      "functions": [
+        {
+          "name": "WordActiveListFactory",
+          "startLine": 50,
+          "endLine": 56,
+          "params": [
+            "absoluteBeamWidth",
+            "relativeBeamWidth",
+            "maxPathsPerWord",
+            "maxFiller"
+          ]
+        },
+        {
+          "name": "WordActiveListFactory",
+          "startLine": 58,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 67,
+          "endLine": 73,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "newInstance",
+          "startLine": 81,
+          "endLine": 84,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "WordActiveListFactory",
+          "startLine": 30,
+          "endLine": 259,
+          "methods": [
+            "WordActiveListFactory",
+            "WordActiveListFactory",
+            "newProperties",
+            "newInstance"
+          ],
+          "properties": [
+            "PROP_MAX_PATHS_PER_WORD",
+            "PROP_MAX_FILLER_WORDS",
+            "maxPathsPerWord",
+            "maxFiller"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_MAX_PATHS_PER_WORD",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MAX_FILLER_WORDS",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "WordActiveListFactory",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "WordActiveListFactory",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "newInstance",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "WordActiveListFactory",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 69
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 71
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 72
+        },
+        {
+          "caller": "newInstance",
+          "callee": "new WordActiveList",
+          "lineNumber": 83
+        },
+        {
+          "caller": "add",
+          "callee": "tokenList.add",
+          "lineNumber": 105
+        },
+        {
+          "caller": "add",
+          "callee": "token.getScore",
+          "lineNumber": 106
+        },
+        {
+          "caller": "add",
+          "callee": "bestToken.getScore",
+          "lineNumber": 106
+        },
+        {
+          "caller": "replace",
+          "callee": "add",
+          "lineNumber": 119
+        },
+        {
+          "caller": "replace",
+          "callee": "tokenList.remove",
+          "lineNumber": 121
+        },
+        {
+          "caller": "purge",
+          "callee": "new HashMap<Word, Integer>",
+          "lineNumber": 134
+        },
+        {
+          "caller": "purge",
+          "callee": "Collections.sort",
+          "lineNumber": 135
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.iterator",
+          "lineNumber": 137
+        },
+        {
+          "caller": "purge",
+          "callee": "i.hasNext",
+          "lineNumber": 137
+        },
+        {
+          "caller": "purge",
+          "callee": "i.next",
+          "lineNumber": 138
+        },
+        {
+          "caller": "purge",
+          "callee": "token.getSearchState",
+          "lineNumber": 139
+        },
+        {
+          "caller": "purge",
+          "callee": "wordState.getPronunciation().getWord",
+          "lineNumber": 141
+        },
+        {
+          "caller": "purge",
+          "callee": "wordState.getPronunciation",
+          "lineNumber": 141
+        },
+        {
+          "caller": "purge",
+          "callee": "word.isFiller",
+          "lineNumber": 145
+        },
+        {
+          "caller": "purge",
+          "callee": "i.remove",
+          "lineNumber": 149
+        },
+        {
+          "caller": "purge",
+          "callee": "countMap.get",
+          "lineNumber": 156
+        },
+        {
+          "caller": "purge",
+          "callee": "countMap.put",
+          "lineNumber": 163
+        },
+        {
+          "caller": "purge",
+          "callee": "i.remove",
+          "lineNumber": 165
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.size",
+          "lineNumber": 170
+        },
+        {
+          "caller": "purge",
+          "callee": "tokenList.subList",
+          "lineNumber": 171
+        },
+        {
+          "caller": "iterator",
+          "callee": "tokenList.iterator",
+          "lineNumber": 184
+        },
+        {
+          "caller": "size",
+          "callee": "tokenList.size",
+          "lineNumber": 204
+        },
+        {
+          "caller": "getBeamThreshold",
+          "callee": "getBestScore",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getBestScore",
+          "callee": "bestToken.getScore",
+          "lineNumber": 226
+        },
+        {
+          "caller": "newInstance",
+          "callee": "WordActiveListFactory.this.newInstance",
+          "lineNumber": 256
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 7,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 81,
+      "functions": [
+        {
+          "name": "DataBlocker",
+          "startLine": 30,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "DataBlocker",
+          "startLine": 36,
+          "endLine": 39,
+          "params": [
+            "blockSizeMs"
+          ]
+        },
+        {
+          "name": "newProperties",
+          "startLine": 41,
+          "endLine": 45,
+          "params": [
+            "propertySheet"
+          ]
+        },
+        {
+          "name": "getBlockSizeMs",
+          "startLine": 48,
+          "endLine": 50,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 53,
+          "endLine": 111,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "DataBlocker",
+          "startLine": 13,
+          "endLine": 113,
+          "methods": [
+            "DataBlocker",
+            "DataBlocker",
+            "newProperties",
+            "getBlockSizeMs",
+            "getData"
+          ],
+          "properties": [
+            "PROP_BLOCK_SIZE_MS",
+            "blockSizeMs",
+            "blockSizeSamples",
+            "curFirstSamplePos",
+            "sampleRate",
+            "inBuffer",
+            "curInBufferSize"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_BLOCK_SIZE_MS",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "DataBlocker",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "DataBlocker",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getBlockSizeMs",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "DataBlocker",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataBlocker",
+          "callee": "initLogger",
+          "lineNumber": 37
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 43
+        },
+        {
+          "caller": "newProperties",
+          "callee": "propertySheet.getDouble",
+          "lineNumber": 44
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getData",
+          "callee": "((DataStartSignal) data).getSampleRate",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getData",
+          "callee": "Math.round",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.clear",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.add",
+          "lineNumber": 74
+        },
+        {
+          "caller": "getData",
+          "callee": "dd.getValues",
+          "lineNumber": 75
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.get(0).getFirstSampleNumber",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.get",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.isEmpty",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.remove",
+          "lineNumber": 86
+        },
+        {
+          "caller": "getData",
+          "callee": "dd.getValues",
+          "lineNumber": 87
+        },
+        {
+          "caller": "getData",
+          "callee": "Math.min",
+          "lineNumber": 88
+        },
+        {
+          "caller": "getData",
+          "callee": "System.arraycopy",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.isEmpty",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.add",
+          "lineNumber": 97
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.isEmpty",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.get(0).getValues",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getData",
+          "callee": "inBuffer.get",
+          "lineNumber": 105
+        },
+        {
+          "caller": "getData",
+          "callee": "new DoubleData",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 7,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "GainControlProcessor",
+          "startLine": 20,
+          "endLine": 23,
+          "params": [
+            "gainFactor"
+          ]
+        },
+        {
+          "name": "GainControlProcessor",
+          "startLine": 25,
+          "endLine": 26,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 33,
+          "endLine": 37,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 40,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "getGainFactor",
+          "startLine": 69,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "setGainFactor",
+          "startLine": 74,
+          "endLine": 76,
+          "params": [
+            "gainFactor"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GainControlProcessor",
+          "startLine": 13,
+          "endLine": 77,
+          "methods": [
+            "GainControlProcessor",
+            "GainControlProcessor",
+            "newProperties",
+            "getData",
+            "getGainFactor",
+            "setGainFactor"
+          ],
+          "properties": [
+            "GAIN_FACTOR",
+            "gainFactor"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GAIN_FACTOR",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "GainControlProcessor",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "GainControlProcessor",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getGainFactor",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "setGainFactor",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "GainControlProcessor",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "GainControlProcessor",
+          "callee": "initLogger",
+          "lineNumber": 21
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 35
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 36
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getData",
+          "callee": "((FloatData) data).getValues",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getData",
+          "callee": "((DoubleData) data).getValues",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 8,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 267,
+      "nonEmptyLines": 227,
+      "functions": [
+        {
+          "name": "SpeechClassifier",
+          "startLine": 83,
+          "endLine": 92,
+          "params": [
+            "frameLengthMs",
+            "adjustment",
+            "threshold",
+            "minSignal"
+          ]
+        },
+        {
+          "name": "SpeechClassifier",
+          "startLine": 94,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 97,
+          "endLine": 111,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 115,
+          "endLine": 119,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 123,
+          "endLine": 127,
+          "params": []
+        },
+        {
+          "name": "logRootMeanSquare",
+          "startLine": 136,
+          "endLine": 146,
+          "params": [
+            "samples"
+          ]
+        },
+        {
+          "name": "classify",
+          "startLine": 155,
+          "endLine": 185,
+          "params": [
+            "audio"
+          ]
+        },
+        {
+          "name": "resetStats",
+          "startLine": 190,
+          "endLine": 195,
+          "params": []
+        },
+        {
+          "name": "collectStats",
+          "startLine": 202,
+          "endLine": 210,
+          "params": [
+            "isSpeech"
+          ]
+        },
+        {
+          "name": "getData",
+          "startLine": 218,
+          "endLine": 230,
+          "params": []
+        },
+        {
+          "name": "isSpeech",
+          "startLine": 239,
+          "endLine": 242,
+          "params": []
+        },
+        {
+          "name": "getSNR",
+          "startLine": 249,
+          "endLine": 255,
+          "params": []
+        },
+        {
+          "name": "getNoisy",
+          "startLine": 264,
+          "endLine": 266,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeechClassifier",
+          "startLine": 42,
+          "endLine": 267,
+          "methods": [
+            "SpeechClassifier",
+            "SpeechClassifier",
+            "newProperties",
+            "initialize",
+            "reset",
+            "logRootMeanSquare",
+            "classify",
+            "resetStats",
+            "collectStats",
+            "getData",
+            "isSpeech",
+            "getSNR",
+            "getNoisy"
+          ],
+          "properties": [
+            "PROP_FRAME_LENGTH_MS",
+            "PROP_MIN_SIGNAL",
+            "PROP_THRESHOLD",
+            "PROP_ADJUSTMENT",
+            "averageNumber",
+            "adjustment",
+            "level",
+            "background",
+            "minSignal",
+            "threshold",
+            "frameLengthSec",
+            "isSpeech",
+            "speechFrames",
+            "backgroundFrames",
+            "totalBackgroundLevel",
+            "totalSpeechLevel"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_FRAME_LENGTH_MS",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MIN_SIGNAL",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_THRESHOLD",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_ADJUSTMENT",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechClassifier",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechClassifier",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "logRootMeanSquare",
+          "line": 136,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 218,
+          "isDefault": false
+        },
+        {
+          "name": "isSpeech",
+          "line": 239,
+          "isDefault": false
+        },
+        {
+          "name": "getSNR",
+          "line": 249,
+          "isDefault": false
+        },
+        {
+          "name": "getNoisy",
+          "line": 264,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechClassifier",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpeechClassifier",
+          "callee": "initLogger",
+          "lineNumber": 84
+        },
+        {
+          "caller": "SpeechClassifier",
+          "callee": "initialize",
+          "lineNumber": 91
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 99
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 100
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 103
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 104
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 105
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getLogger",
+          "lineNumber": 107
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initialize",
+          "lineNumber": 110
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 117
+        },
+        {
+          "caller": "initialize",
+          "callee": "reset",
+          "lineNumber": 118
+        },
+        {
+          "caller": "reset",
+          "callee": "resetStats",
+          "lineNumber": 126
+        },
+        {
+          "caller": "logRootMeanSquare",
+          "callee": "Math.sqrt",
+          "lineNumber": 142
+        },
+        {
+          "caller": "logRootMeanSquare",
+          "callee": "Math.max",
+          "lineNumber": 144
+        },
+        {
+          "caller": "logRootMeanSquare",
+          "callee": "LogMath.log10",
+          "lineNumber": 145
+        },
+        {
+          "caller": "classify",
+          "callee": "logRootMeanSquare",
+          "lineNumber": 156
+        },
+        {
+          "caller": "classify",
+          "callee": "audio.getValues",
+          "lineNumber": 156
+        },
+        {
+          "caller": "classify",
+          "callee": "new SpeechClassifiedData",
+          "lineNumber": 171
+        },
+        {
+          "caller": "classify",
+          "callee": "logger.isLoggable",
+          "lineNumber": 173
+        },
+        {
+          "caller": "classify",
+          "callee": "labeledAudio.isSpeech",
+          "lineNumber": 175
+        },
+        {
+          "caller": "classify",
+          "callee": "logger.finest",
+          "lineNumber": 178
+        },
+        {
+          "caller": "classify",
+          "callee": "collectStats",
+          "lineNumber": 182
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 220
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 220
+        },
+        {
+          "caller": "getData",
+          "callee": "reset",
+          "lineNumber": 223
+        },
+        {
+          "caller": "getData",
+          "callee": "classify",
+          "lineNumber": 227
+        },
+        {
+          "caller": "getSNR",
+          "callee": "logger.fine",
+          "lineNumber": 251
+        },
+        {
+          "caller": "getSNR",
+          "callee": "logger.fine",
+          "lineNumber": 252
+        },
+        {
+          "caller": "getSNR",
+          "callee": "logger.fine",
+          "lineNumber": 253
+        },
+        {
+          "caller": "getNoisy",
+          "callee": "getSNR",
+          "lineNumber": 265
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 14,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 206,
+      "nonEmptyLines": 180,
+      "functions": [
+        {
+          "name": "SpeechMarker",
+          "startLine": 83,
+          "endLine": 88,
+          "params": [
+            "startSpeechTime",
+            "endSilenceTime",
+            "speechLeader"
+          ]
+        },
+        {
+          "name": "SpeechMarker",
+          "startLine": 90,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 93,
+          "endLine": 100,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 105,
+          "endLine": 109,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 114,
+          "endLine": 123,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 132,
+          "endLine": 201,
+          "params": []
+        },
+        {
+          "name": "inSpeech",
+          "startLine": 203,
+          "endLine": 205,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SpeechMarker",
+          "startLine": 48,
+          "endLine": 206,
+          "methods": [
+            "SpeechMarker",
+            "SpeechMarker",
+            "newProperties",
+            "initialize",
+            "reset",
+            "getData",
+            "inSpeech"
+          ],
+          "properties": [
+            "PROP_START_SPEECH",
+            "startSpeechTime",
+            "PROP_END_SILENCE",
+            "endSilenceTime",
+            "PROP_SPEECH_LEADER",
+            "speechLeader",
+            "inputQueue",
+            "outputQueue",
+            "inSpeech",
+            "speechCount",
+            "silenceCount",
+            "startSpeechFrames",
+            "endSilenceFrames",
+            "speechLeaderFrames"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_START_SPEECH",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_END_SILENCE",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_SPEECH_LEADER",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechMarker",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechMarker",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 105,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "inSpeech",
+          "line": 203,
+          "isDefault": false
+        },
+        {
+          "name": "SpeechMarker",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SpeechMarker",
+          "callee": "initLogger",
+          "lineNumber": 84
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 95
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 97
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 98
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 99
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 107
+        },
+        {
+          "caller": "initialize",
+          "callee": "reset",
+          "lineNumber": 108
+        },
+        {
+          "caller": "reset",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 121
+        },
+        {
+          "caller": "reset",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 122
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.isEmpty",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getData",
+          "callee": "reset",
+          "lineNumber": 142
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 143
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 149
+        },
+        {
+          "caller": "getData",
+          "callee": "new SpeechEndSignal",
+          "lineNumber": 149
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 151
+        },
+        {
+          "caller": "getData",
+          "callee": "cdata.isSpeech",
+          "lineNumber": 158
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 167
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.add",
+          "lineNumber": 169
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.size",
+          "lineNumber": 170
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.remove",
+          "lineNumber": 171
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getData",
+          "callee": "new SpeechStartSignal",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getData",
+          "callee": "cdata.getCollectTime",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.addAll",
+          "lineNumber": 178
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.subList",
+          "lineNumber": 178
+        },
+        {
+          "caller": "getData",
+          "callee": "Math.max",
+          "lineNumber": 179
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.size",
+          "lineNumber": 179
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.size",
+          "lineNumber": 179
+        },
+        {
+          "caller": "getData",
+          "callee": "inputQueue.clear",
+          "lineNumber": 180
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.add",
+          "lineNumber": 184
+        },
+        {
+          "caller": "getData",
+          "callee": "new SpeechEndSignal",
+          "lineNumber": 184
+        },
+        {
+          "caller": "getData",
+          "callee": "cdata.getCollectTime",
+          "lineNumber": 184
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.isEmpty",
+          "lineNumber": 190
+        },
+        {
+          "caller": "getData",
+          "callee": "outputQueue.remove",
+          "lineNumber": 191
+        },
+        {
+          "caller": "getData",
+          "callee": "data.getDoubleData",
+          "lineNumber": 194
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 10,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 96,
+      "functions": [
+        {
+          "name": "BatchAGC",
+          "startLine": 29,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 36,
+          "endLine": 39,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 42,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 54,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "readUtterance",
+          "startLine": 81,
+          "endLine": 105,
+          "params": []
+        },
+        {
+          "name": "normalizeList",
+          "startLine": 108,
+          "endLine": 114,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchAGC",
+          "startLine": 24,
+          "endLine": 115,
+          "methods": [
+            "BatchAGC",
+            "newProperties",
+            "initialize",
+            "getData",
+            "readUtterance",
+            "normalizeList"
+          ],
+          "properties": [
+            "cepstraList",
+            "agc"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BatchAGC",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "BatchAGC",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BatchAGC",
+          "callee": "initLogger",
+          "lineNumber": 30
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 38
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 44
+        },
+        {
+          "caller": "initialize",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.isEmpty",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 60
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.clear",
+          "lineNumber": 63
+        },
+        {
+          "caller": "getData",
+          "callee": "readUtterance",
+          "lineNumber": 65
+        },
+        {
+          "caller": "getData",
+          "callee": "normalizeList",
+          "lineNumber": 66
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 67
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 87
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor",
+          "lineNumber": 87
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 91
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 94
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "((DoubleData)input).getValues",
+          "lineNumber": 95
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 99
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "((DoubleData)data).getValues",
+          "lineNumber": 111
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 183,
+      "nonEmptyLines": 154,
+      "functions": [
+        {
+          "name": "BatchCMN",
+          "startLine": 56,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 63,
+          "endLine": 66,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 70,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 79,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 92,
+          "endLine": 110,
+          "params": []
+        },
+        {
+          "name": "readUtterance",
+          "startLine": 119,
+          "endLine": 158,
+          "params": []
+        },
+        {
+          "name": "normalizeList",
+          "startLine": 162,
+          "endLine": 180,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchCMN",
+          "startLine": 49,
+          "endLine": 183,
+          "methods": [
+            "BatchCMN",
+            "newProperties",
+            "initialize",
+            "reset",
+            "getData",
+            "readUtterance",
+            "normalizeList"
+          ],
+          "properties": [
+            "sums",
+            "cepstraList",
+            "numberDataCepstra",
+            "formatter"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BatchCMN",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "BatchCMN",
+          "line": 49,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BatchCMN",
+          "callee": "initLogger",
+          "lineNumber": 57
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 65
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 72
+        },
+        {
+          "caller": "initialize",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 74
+        },
+        {
+          "caller": "reset",
+          "callee": "cepstraList.clear",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.isEmpty",
+          "lineNumber": 97
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 98
+        },
+        {
+          "caller": "getData",
+          "callee": "reset",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getData",
+          "callee": "readUtterance",
+          "lineNumber": 103
+        },
+        {
+          "caller": "getData",
+          "callee": "normalizeList",
+          "lineNumber": 104
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 105
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 124
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor",
+          "lineNumber": 124
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "((DoubleData) input).getValues",
+          "lineNumber": 127
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "new Error",
+          "lineNumber": 132
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 146
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 149
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 152
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "new StringBuilder",
+          "lineNumber": 163
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "cmn.append",
+          "lineNumber": 167
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "formatter.format",
+          "lineNumber": 167
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "cmn.append",
+          "lineNumber": 168
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "logger.info",
+          "lineNumber": 170
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "cmn.toString",
+          "lineNumber": 170
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "((DoubleData)data).getValues",
+          "lineNumber": 174
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 129,
+      "functions": [
+        {
+          "name": "BatchVarNorm",
+          "startLine": 37,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 44,
+          "endLine": 47,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 51,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "reset",
+          "startLine": 60,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 73,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "readUtterance",
+          "startLine": 100,
+          "endLine": 136,
+          "params": []
+        },
+        {
+          "name": "normalizeList",
+          "startLine": 140,
+          "endLine": 155,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BatchVarNorm",
+          "startLine": 31,
+          "endLine": 156,
+          "methods": [
+            "BatchVarNorm",
+            "newProperties",
+            "initialize",
+            "reset",
+            "getData",
+            "readUtterance",
+            "normalizeList"
+          ],
+          "properties": [
+            "variances",
+            "cepstraList",
+            "numberDataCepstra"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BatchVarNorm",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "BatchVarNorm",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BatchVarNorm",
+          "callee": "initLogger",
+          "lineNumber": 38
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 46
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 53
+        },
+        {
+          "caller": "initialize",
+          "callee": "new LinkedList<Data>",
+          "lineNumber": 55
+        },
+        {
+          "caller": "reset",
+          "callee": "cepstraList.clear",
+          "lineNumber": 62
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.isEmpty",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getData",
+          "callee": "reset",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getData",
+          "callee": "readUtterance",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getData",
+          "callee": "normalizeList",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getData",
+          "callee": "cepstraList.remove",
+          "lineNumber": 86
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 105
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "getPredecessor",
+          "lineNumber": 105
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "((DoubleData) input).getValues",
+          "lineNumber": 109
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "new Error",
+          "lineNumber": 114
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 124
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 127
+        },
+        {
+          "caller": "readUtterance",
+          "callee": "cepstraList.add",
+          "lineNumber": 130
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "Math.sqrt",
+          "lineNumber": 144
+        },
+        {
+          "caller": "normalizeList",
+          "callee": "((DoubleData)data).getValues",
+          "lineNumber": 149
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 155,
+      "nonEmptyLines": 138,
+      "functions": [
+        {
+          "name": "FrameDropper",
+          "startLine": 50,
+          "endLine": 53,
+          "params": [
+            "dropEveryNthFrame",
+            "replaceNthWithPrevious"
+          ]
+        },
+        {
+          "name": "FrameDropper",
+          "startLine": 55,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 63,
+          "endLine": 67,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initVars",
+          "startLine": 69,
+          "endLine": 77,
+          "params": [
+            "dropEveryNthFrame",
+            "replaceNthWithPrevious"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 80,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 94,
+          "endLine": 139,
+          "params": []
+        },
+        {
+          "name": "readData",
+          "startLine": 148,
+          "endLine": 154,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "FrameDropper",
+          "startLine": 26,
+          "endLine": 155,
+          "methods": [
+            "FrameDropper",
+            "FrameDropper",
+            "newProperties",
+            "initVars",
+            "initialize",
+            "getData",
+            "readData"
+          ],
+          "properties": [
+            "PROP_DROP_EVERY_NTH_FRAME",
+            "PROP_REPLACE_NTH_WITH_PREVIOUS",
+            "lastFeature",
+            "replaceNthWithPrevious",
+            "dropEveryNthFrame",
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_DROP_EVERY_NTH_FRAME",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_REPLACE_NTH_WITH_PREVIOUS",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "FrameDropper",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "FrameDropper",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "FrameDropper",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FrameDropper",
+          "callee": "initLogger",
+          "lineNumber": 51
+        },
+        {
+          "caller": "FrameDropper",
+          "callee": "initVars",
+          "lineNumber": 52
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 65
+        },
+        {
+          "caller": "newProperties",
+          "callee": "initVars",
+          "lineNumber": 66
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 66
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 66
+        },
+        {
+          "caller": "initVars",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 72
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getData",
+          "callee": "readData",
+          "lineNumber": 96
+        },
+        {
+          "caller": "getData",
+          "callee": "new FloatData",
+          "lineNumber": 106
+        },
+        {
+          "caller": "getData",
+          "callee": "floatLastFeature.getValues",
+          "lineNumber": 107
+        },
+        {
+          "caller": "getData",
+          "callee": "floatLastFeature.getSampleRate",
+          "lineNumber": 108
+        },
+        {
+          "caller": "getData",
+          "callee": "floatLastFeature.getFirstSampleNumber",
+          "lineNumber": 109
+        },
+        {
+          "caller": "getData",
+          "callee": "new DoubleData",
+          "lineNumber": 113
+        },
+        {
+          "caller": "getData",
+          "callee": "doubleLastFeature.getValues",
+          "lineNumber": 114
+        },
+        {
+          "caller": "getData",
+          "callee": "doubleLastFeature.getSampleRate",
+          "lineNumber": 115
+        },
+        {
+          "caller": "getData",
+          "callee": "doubleLastFeature.getFirstSampleNumber",
+          "lineNumber": 116
+        },
+        {
+          "caller": "getData",
+          "callee": "readData",
+          "lineNumber": 120
+        },
+        {
+          "caller": "readData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 149
+        },
+        {
+          "caller": "readData",
+          "callee": "getPredecessor",
+          "lineNumber": 149
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 8,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 264,
+      "nonEmptyLines": 223,
+      "functions": [
+        {
+          "name": "LiveCMN",
+          "startLine": 83,
+          "endLine": 88,
+          "params": [
+            "initialMean",
+            "cmnWindow",
+            "cmnShiftWindow",
+            "initialCmnWindow"
+          ]
+        },
+        {
+          "name": "LiveCMN",
+          "startLine": 90,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 94,
+          "endLine": 100,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 103,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "initMeansSums",
+          "startLine": 112,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 156,
+          "endLine": 182,
+          "params": []
+        },
+        {
+          "name": "normalize",
+          "startLine": 191,
+          "endLine": 228,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "updateMeanSumBuffers",
+          "startLine": 235,
+          "endLine": 249,
+          "params": []
+        },
+        {
+          "name": "multiplyArray",
+          "startLine": 259,
+          "endLine": 263,
+          "params": [
+            "array",
+            "multiplier"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LiveCMN",
+          "startLine": 55,
+          "endLine": 264,
+          "methods": [
+            "LiveCMN",
+            "LiveCMN",
+            "newProperties",
+            "initialize",
+            "initMeansSums",
+            "getData",
+            "normalize",
+            "updateMeanSumBuffers",
+            "multiplyArray"
+          ],
+          "properties": [
+            "formatter",
+            "PROP_INITIAL_CMN_WINDOW",
+            "initialCmnWindow",
+            "PROP_CMN_WINDOW",
+            "cmnWindow",
+            "PROP_CMN_SHIFT_WINDOW",
+            "cmnShiftWindow",
+            "currentMean",
+            "sum",
+            "numberFrame",
+            "initialList"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_INITIAL_CMN_WINDOW",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_CMN_WINDOW",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_CMN_SHIFT_WINDOW",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "LiveCMN",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "LiveCMN",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 103,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 156,
+          "isDefault": false
+        },
+        {
+          "name": "LiveCMN",
+          "line": 55,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LiveCMN",
+          "callee": "initLogger",
+          "lineNumber": 84
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 96
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 97
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 98
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getInt",
+          "lineNumber": 99
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 105
+        },
+        {
+          "caller": "initMeansSums",
+          "callee": "((DoubleData) data).getValues",
+          "lineNumber": 119
+        },
+        {
+          "caller": "getData",
+          "callee": "initialList.size",
+          "lineNumber": 163
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 164
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 164
+        },
+        {
+          "caller": "getData",
+          "callee": "initialList.add",
+          "lineNumber": 165
+        },
+        {
+          "caller": "getData",
+          "callee": "initMeansSums",
+          "lineNumber": 170
+        },
+        {
+          "caller": "getData",
+          "callee": "initialList.remove",
+          "lineNumber": 171
+        },
+        {
+          "caller": "getData",
+          "callee": "initialList.isEmpty",
+          "lineNumber": 172
+        },
+        {
+          "caller": "getData",
+          "callee": "initialList.remove",
+          "lineNumber": 174
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 177
+        },
+        {
+          "caller": "getData",
+          "callee": "normalize",
+          "lineNumber": 180
+        },
+        {
+          "caller": "normalize",
+          "callee": "((DoubleData) data).getValues",
+          "lineNumber": 196
+        },
+        {
+          "caller": "normalize",
+          "callee": "new Error",
+          "lineNumber": 199
+        },
+        {
+          "caller": "normalize",
+          "callee": "new StringBuilder",
+          "lineNumber": 218
+        },
+        {
+          "caller": "normalize",
+          "callee": "cmn.append",
+          "lineNumber": 221
+        },
+        {
+          "caller": "normalize",
+          "callee": "formatter.format",
+          "lineNumber": 221
+        },
+        {
+          "caller": "normalize",
+          "callee": "cmn.append",
+          "lineNumber": 222
+        },
+        {
+          "caller": "normalize",
+          "callee": "logger.info",
+          "lineNumber": 224
+        },
+        {
+          "caller": "normalize",
+          "callee": "cmn.toString",
+          "lineNumber": 224
+        },
+        {
+          "caller": "normalize",
+          "callee": "updateMeanSumBuffers",
+          "lineNumber": 226
+        },
+        {
+          "caller": "updateMeanSumBuffers",
+          "callee": "System.arraycopy",
+          "lineNumber": 240
+        },
+        {
+          "caller": "updateMeanSumBuffers",
+          "callee": "multiplyArray",
+          "lineNumber": 242
+        },
+        {
+          "caller": "updateMeanSumBuffers",
+          "callee": "multiplyArray",
+          "lineNumber": 246
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 137,
+      "nonEmptyLines": 110,
+      "functions": [
+        {
+          "name": "Dither",
+          "startLine": 55,
+          "endLine": 64,
+          "params": [
+            "ditherMax",
+            "useRandSeed",
+            "maxValue",
+            "minValue"
+          ]
+        },
+        {
+          "name": "Dither",
+          "startLine": 66,
+          "endLine": 68,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 70,
+          "endLine": 79,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "initialize",
+          "startLine": 81,
+          "endLine": 88,
+          "params": []
+        },
+        {
+          "name": "getData",
+          "startLine": 98,
+          "endLine": 107,
+          "params": []
+        },
+        {
+          "name": "process",
+          "startLine": 117,
+          "endLine": 135,
+          "params": [
+            "input"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Dither",
+          "startLine": 31,
+          "endLine": 137,
+          "methods": [
+            "Dither",
+            "Dither",
+            "newProperties",
+            "initialize",
+            "getData",
+            "process"
+          ],
+          "properties": [
+            "PROP_MAX_DITHER",
+            "ditherMax",
+            "PROP_MAX_VAL",
+            "maxValue",
+            "PROP_MIN_VAL",
+            "minValue",
+            "PROP_USE_RANDSEED",
+            "useRandSeed",
+            "r"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_MAX_DITHER",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MAX_VAL",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_MIN_VAL",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "PROP_USE_RANDSEED",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "Dither",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "Dither",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "initialize",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "getData",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "Dither",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Dither",
+          "callee": "initLogger",
+          "lineNumber": 56
+        },
+        {
+          "caller": "Dither",
+          "callee": "initialize",
+          "lineNumber": 63
+        },
+        {
+          "caller": "newProperties",
+          "callee": "super.newProperties",
+          "lineNumber": 72
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 74
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getBoolean",
+          "lineNumber": 75
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 77
+        },
+        {
+          "caller": "newProperties",
+          "callee": "ps.getDouble",
+          "lineNumber": 78
+        },
+        {
+          "caller": "initialize",
+          "callee": "super.initialize",
+          "lineNumber": 83
+        },
+        {
+          "caller": "initialize",
+          "callee": "new Random",
+          "lineNumber": 85
+        },
+        {
+          "caller": "initialize",
+          "callee": "new Random",
+          "lineNumber": 87
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor().getData",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getData",
+          "callee": "getPredecessor",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getData",
+          "callee": "process",
+          "lineNumber": 103
+        },
+        {
+          "caller": "process",
+          "callee": "doubleData.getValues",
+          "lineNumber": 124
+        },
+        {
+          "caller": "process",
+          "callee": "r.nextFloat",
+          "lineNumber": 127
+        },
+        {
+          "caller": "process",
+          "callee": "max",
+          "lineNumber": 128
+        },
+        {
+          "caller": "process",
+          "callee": "min",
+          "lineNumber": 128
+        },
+        {
+          "caller": "process",
+          "callee": "new DoubleData",
+          "lineNumber": 131
+        },
+        {
+          "caller": "process",
+          "callee": "doubleData.getSampleRate",
+          "lineNumber": 131
+        },
+        {
+          "caller": "process",
+          "callee": "doubleData.getFirstSampleNumber",
+          "lineNumber": 132
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 10,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    }
+  ]
+}

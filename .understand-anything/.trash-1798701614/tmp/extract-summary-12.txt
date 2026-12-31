@@ -1,0 +1,1855 @@
+### src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java | nonEmpty=68 | imports=6
+   FUN AbstractSpeechRecognizer [40-44] params=configuration exported=true
+   FUN AbstractSpeechRecognizer [46-51] params=context exported=true
+   FUN getResult [59-62] params= exported=true
+   FUN createStats [64-67] params=numClasses exported=true
+   FUN setTransform [69-73] params=transform exported=true
+   FUN loadTransform [75-80] params=path,numClass exported=true
+   CLS AbstractSpeechRecognizer [26-82] methods=AbstractSpeechRecognizer,AbstractSpeechRecognizer,getResult,createStats,setTransform,loadTransform exported=true
+   CALL AbstractSpeechRecognizer -> new Context @43
+   CALL AbstractSpeechRecognizer -> context.setLocalProperty @48
+   CALL AbstractSpeechRecognizer -> context.getInstance @49
+   CALL AbstractSpeechRecognizer -> new SpeechSourceProvider @50
+   CALL getResult -> recognizer.recognize @60
+   CALL getResult -> new SpeechResult @61
+   CALL createStats -> new ClusteredDensityFileData @65
+   CALL createStats -> context.getLoader @65
+   CALL createStats -> new Stats @66
+   CALL createStats -> context.getLoader @66
+   CALL setTransform -> context.getLoader().update @71
+   CALL setTransform -> context.getLoader @71
+   CALL loadTransform -> new ClusteredDensityFileData @76
+   CALL loadTransform -> context.getLoader @76
+   CALL loadTransform -> new Transform @77
+   CALL loadTransform -> context.getLoader @77
+   CALL loadTransform -> transform.load @78
+   CALL loadTransform -> context.getLoader().update @79
+   CALL loadTransform -> context.getLoader @79
+### src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java | nonEmpty=140 | imports=2
+   FUN ClusteredDensityFileData [21-24] params=loader,numberOfClusters exported=true
+   FUN getNumberOfClusters [26-28] params= exported=true
+   FUN getClassIndex [37-39] params=gaussian exported=true
+   FUN euclidianDistance [50-59] params=a,b exported=false
+   FUN isEqual [70-82] params=a,b exported=false
+   FUN kMeansClustering [90-170] params=loader,maxIterations exported=false
+   CLS ClusteredDensityFileData [16-172] methods=ClusteredDensityFileData,getNumberOfClusters,getClassIndex,euclidianDistance,isEqual,kMeansClustering exported=true
+   CALL ClusteredDensityFileData -> kMeansClustering @23
+   CALL euclidianDistance -> Math.sqrt @58
+   CALL kMeansClustering -> loader.getMeansPool @91
+   CALL kMeansClustering -> new ArrayList<float[]> @92
+   CALL kMeansClustering -> new ArrayList<float[]> @94
+   CALL kMeansClustering -> initialData.size @95
+   CALL kMeansClustering -> new Random @101
+   CALL kMeansClustering -> randomGenerator.nextInt @104
+   CALL kMeansClustering -> centroids.add @105
+   CALL kMeansClustering -> initialData.get @105
+   CALL kMeansClustering -> oldCentroids.add @106
+   CALL kMeansClustering -> initialData.get @106
+   CALL kMeansClustering -> initialData.size @113
+   CALL kMeansClustering -> oldCentroids.set @117
+   CALL kMeansClustering -> centroids.get @117
+   CALL kMeansClustering -> initialData.size @121
+   CALL kMeansClustering -> initialData.get @122
+   CALL kMeansClustering -> this.euclidianDistance @123
+   CALL kMeansClustering -> oldCentroids.get @123
+   CALL kMeansClustering -> this.euclidianDistance @127
+   CALL kMeansClustering -> oldCentroids.get @127
+   CALL kMeansClustering -> initialData.get @143
+   CALL kMeansClustering -> initialData.get @148
+   CALL kMeansClustering -> initialData.get @153
+   CALL kMeansClustering -> centroids.set @157
+   CALL kMeansClustering -> this.isEqual @165
+   CALL kMeansClustering -> centroids.get @165
+   CALL kMeansClustering -> oldCentroids.get @165
+### src/edu/cmu/sphinx/decoder/adaptation/Stats.java | nonEmpty=198 | imports=8
+   FUN Stats [31-39] params=loader,means exported=true
+   FUN init [41-56] params= exported=false
+   FUN getClusteredData [58-60] params= exported=true
+   FUN getRegLs [62-64] params= exported=true
+   FUN getRegRs [66-68] params= exported=true
+   FUN invertVariances [73-89] params= exported=false
+   FUN computePosterios [100-120] params=componentScores,numStreams exported=false
+   FUN collect [131-197] params=result exported=true
+   FUN fillRegLowerPart [202-214] params= exported=true
+   FUN createTransform [216-223] params= exported=true
+   FUN getFrames [225-227] params= exported=true
+   CLS Stats [17-228] methods=Stats,init,getClusteredData,getRegLs,getRegRs,invertVariances,computePosterios,collect,fillRegLowerPart,createTransform,getFrames exported=true
+   CALL Stats -> means.getNumberOfClusters @33
+   CALL Stats -> this.invertVariances @36
+   CALL Stats -> this.init @37
+   CALL init -> loader.getVectorLength @42
+   CALL init -> loader.getNumStreams @47
+   CALL init -> loader.getNumStreams @48
+   CALL init -> loader.getNumStreams @50
+   CALL init -> loader.getVectorLength @51
+   CALL invertVariances -> loader.getNumStates @75
+   CALL invertVariances -> loader.getNumGaussiansPerState @76
+   CALL invertVariances -> loader.getVectorLength @77
+   CALL invertVariances -> loader.getVariancePool().get @78
+   CALL invertVariances -> loader.getVariancePool @78
+   CALL invertVariances -> loader.getNumGaussiansPerState @78
+   CALL invertVariances -> this.loader.getVariancePool().get @79
+   CALL invertVariances -> this.loader.getVariancePool @79
+   CALL invertVariances -> loader.getNumGaussiansPerState @79
+   CALL invertVariances -> loader.getVariancePool().get @80
+   CALL invertVariances -> loader.getVariancePool @80
+   CALL invertVariances -> loader.getNumGaussiansPerState @80
+   CALL invertVariances -> this.loader.getVariancePool().get @81
+   CALL invertVariances -> this.loader.getVariancePool @81
+   CALL invertVariances -> loader.getNumGaussiansPerState @81
+   CALL invertVariances -> this.loader.getVariancePool().get @83
+   CALL invertVariances -> this.loader.getVariancePool @83
+   CALL invertVariances -> loader.getNumGaussiansPerState @83
+   CALL invertVariances -> loader
+                                .getVariancePool().get @83
+   CALL invertVariances -> loader.getVariancePool @83
+   CALL invertVariances -> loader.getNumGaussiansPerState @84
+   CALL computePosterios -> logMath.logToLinear @114
+   CALL collect -> result.getResult().getBestToken @132
+   CALL collect -> result.getResult @132
+   CALL collect -> new Exception @140
+   CALL collect -> token.getData @143
+   CALL collect -> token.getSearchState @144
+   CALL collect -> ss.isEmitting @146
+   CALL collect -> token.getPredecessor @147
+   CALL collect -> token.calculateComponentScore @152
+   CALL collect -> FloatData.toFloatData(feature).getValues @153
+   CALL collect -> FloatData.toFloatData @153
+   CALL collect -> ((HMMSearchState) token.getSearchState()).getHMMState().getMixtureId @154
+   CALL collect -> ((HMMSearchState) token.getSearchState()).getHMMState @154
+   CALL collect -> token.getSearchState @154
+   CALL collect -> ((Sphinx3Loader) loader).hasTiedMixtures @155
+   CALL collect -> ((Sphinx3Loader) loader).getSenone2Ci @157
+   CALL collect -> loader.getVectorLength @158
+   CALL collect -> loader.getNumStreams @159
+   CALL collect -> loader.getNumGaussiansPerState @160
+   CALL collect -> this.computePosterios @161
+   CALL collect -> means.getClassIndex @167
+   CALL collect -> loader.getMeansPool().get @170
+   CALL collect -> loader.getMeansPool @170
+   CALL collect -> loader.getVariancePool().get @175
+   CALL collect -> loader.getVariancePool @175
+   CALL collect -> loader.getVariancePool().get @177
+   CALL collect -> loader.getVariancePool @177
+   CALL collect -> token.getPredecessor @195
+   CALL fillRegLowerPart -> loader.getNumStreams @204
+   CALL fillRegLowerPart -> loader.getVectorLength @205
+   CALL fillRegLowerPart -> loader.getVectorLength @206
+   CALL fillRegLowerPart -> loader.getVectorLength @207
+   CALL createTransform -> new Transform @220
+   CALL createTransform -> transform.update @221
+### src/edu/cmu/sphinx/decoder/adaptation/Transform.java | nonEmpty=151 | imports=1
+   FUN Transform [23-26] params=loader,nrOfClusters exported=true
+   FUN getAs [33-35] params= exported=true
+   FUN getBs [42-44] params= exported=true
+   FUN store [57-89] params=filePath,index exported=true
+   FUN computeMllrTransforms [95-124] params=regLs,regRs exported=false
+   FUN load [134-167] params=filePath exported=true
+   FUN update [176-181] params=stats exported=true
+   CLS Transform [16-182] methods=Transform,getAs,getBs,store,computeMllrTransforms,load,update exported=true
+   CALL store -> new PrintWriter @58
+   CALL store -> writer.println @61
+   CALL store -> writer.println @62
+   CALL store -> loader.getNumStreams @62
+   CALL store -> loader.getNumStreams @64
+   CALL store -> writer.println @65
+   CALL store -> loader.getVectorLength @65
+   CALL store -> loader.getVectorLength @67
+   CALL store -> loader.getVectorLength @68
+   CALL store -> writer.print @69
+   CALL store -> writer.print @70
+   CALL store -> writer.println @72
+   CALL store -> loader.getVectorLength @75
+   CALL store -> writer.print @76
+   CALL store -> writer.print @77
+   CALL store -> writer.println @80
+   CALL store -> loader.getVectorLength @82
+   CALL store -> writer.print @83
+   CALL store -> writer.println @86
+   CALL store -> writer.close @88
+   CALL computeMllrTransforms -> loader.getNumStreams @102
+   CALL computeMllrTransforms -> loader.getNumStreams @103
+   CALL computeMllrTransforms -> loader.getNumStreams @105
+   CALL computeMllrTransforms -> loader.getVectorLength @106
+   CALL computeMllrTransforms -> new Array2DRowRealMatrix @111
+   CALL computeMllrTransforms -> new LUDecomposition(coef).getSolver @112
+   CALL computeMllrTransforms -> new LUDecomposition @112
+   CALL computeMllrTransforms -> new ArrayRealVector @113
+   CALL computeMllrTransforms -> solver.solve @114
+   CALL computeMllrTransforms -> ABloc.getEntry @117
+   CALL computeMllrTransforms -> ABloc.getEntry @120
+   CALL load -> new Scanner @135
+   CALL load -> new File @135
+   CALL load -> input.nextInt @138
+   CALL load -> input.nextInt @142
+   CALL load -> input.nextInt @148
+   CALL load -> input.nextFloat @155
+   CALL load -> input.nextFloat @159
+   CALL load -> input.nextFloat @163
+   CALL load -> input.close @166
+   CALL update -> stats.fillRegLowerPart @177
+   CALL update -> this.computeMllrTransforms @180
+   CALL update -> stats.getRegLs @180
+   CALL update -> stats.getRegRs @180
+### src/edu/cmu/sphinx/frontend/AutoCepstrum.java | nonEmpty=247 | imports=5
+   FUN AutoCepstrum [96-101] params=loader exported=true
+   FUN AutoCepstrum [103-104] params= exported=true
+   FUN newProperties [112-122] params=ps exported=true
+   FUN initDataProcessors [124-215] params= exported=false
+   FUN initialize [223-229] params= exported=true
+   FUN getData [238-243] params= exported=true
+   FUN setPredecessor [251-254] params=predecessor exported=true
+   FUN toString [263-271] params= exported=true
+   CLS AutoCepstrum [41-273] methods=AutoCepstrum,AutoCepstrum,newProperties,initDataProcessors,initialize,getData,setPredecessor,toString exported=true
+   CALL AutoCepstrum -> initLogger @97
+   CALL AutoCepstrum -> loader.load @99
+   CALL AutoCepstrum -> initDataProcessors @100
+   CALL newProperties -> super.newProperties @114
+   CALL newProperties -> ps.getComponent @115
+   CALL newProperties -> loader.load @117
+   CALL newProperties -> new PropertyException @119
+   CALL newProperties -> initDataProcessors @121
+   CALL initDataProcessors -> loader.getProperties @126
+   CALL initDataProcessors -> new ArrayList<> @127
+   CALL initDataProcessors -> parseDouble @129
+   CALL initDataProcessors -> featParams.getProperty @129
+   CALL initDataProcessors -> parseDouble @130
+   CALL initDataProcessors -> featParams.getProperty @130
+   CALL initDataProcessors -> parseInt @131
+   CALL initDataProcessors -> featParams.getProperty @131
+   CALL initDataProcessors -> new MelFrequencyFilterBank2 @136
+   CALL initDataProcessors -> new MelFrequencyFilterBank @140
+   CALL initDataProcessors -> selectedDataProcessors.add @144
+   CALL initDataProcessors -> featParams.get @146
+   CALL initDataProcessors -> featParams.get("-remove_noise").equals @147
+   CALL initDataProcessors -> featParams.get @147
+   CALL initDataProcessors -> new Denoise @148
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_POWER")
+                                              .getAnnotation(S4Double.class).defaultValue @148
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_POWER").getAnnotation @148
+   CALL initDataProcessors -> Denoise.class.getField @148
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_A")
+                                              .getAnnotation(S4Double.class).defaultValue @151
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_A").getAnnotation @151
+   CALL initDataProcessors -> Denoise.class.getField @151
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_B")
+                                              .getAnnotation(S4Double.class).defaultValue @154
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_B").getAnnotation @154
+   CALL initDataProcessors -> Denoise.class.getField @154
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_T")
+                                              .getAnnotation(S4Double.class).defaultValue @157
+   CALL initDataProcessors -> Denoise.class.getField("LAMBDA_T").getAnnotation @157
+   CALL initDataProcessors -> Denoise.class.getField @157
+   CALL initDataProcessors -> Denoise.class.getField("MU_T")
+                                              .getAnnotation(S4Double.class).defaultValue @160
+   CALL initDataProcessors -> Denoise.class.getField("MU_T").getAnnotation @160
+   CALL initDataProcessors -> Denoise.class.getField @160
+   CALL initDataProcessors -> Denoise.class.getField("MAX_GAIN")
+                                              .getAnnotation(S4Double.class).defaultValue @163
+   CALL initDataProcessors -> Denoise.class.getField("MAX_GAIN").getAnnotation @163
+   CALL initDataProcessors -> Denoise.class.getField @163
+   CALL initDataProcessors -> Denoise.class.getField("SMOOTH_WINDOW")
+                                              .getAnnotation(S4Integer.class).defaultValue @166
+   CALL initDataProcessors -> Denoise.class.getField("SMOOTH_WINDOW").getAnnotation @166
+   CALL initDataProcessors -> Denoise.class.getField @166
+   CALL initDataProcessors -> denoise.setPredecessor @170
+   CALL initDataProcessors -> selectedDataProcessors.get @170
+   CALL initDataProcessors -> selectedDataProcessors.size @171
+   CALL initDataProcessors -> selectedDataProcessors.add @172
+   CALL initDataProcessors -> featParams.get @175
+   CALL initDataProcessors -> featParams.get("-transform").equals @176
+   CALL initDataProcessors -> featParams.get @176
+   CALL initDataProcessors -> new DiscreteCosineTransform2 @177
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                           .getField("PROP_CEPSTRUM_LENGTH")
+                                                           .getAnnotation(S4Integer.class).defaultValue @179
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                           .getField("PROP_CEPSTRUM_LENGTH").getAnnotation @179
+   CALL initDataProcessors -> DiscreteCosineTransform.class.getField @179
+   CALL initDataProcessors -> featParams.get @183
+   CALL initDataProcessors -> featParams.get("-transform").equals @184
+   CALL initDataProcessors -> featParams.get @184
+   CALL initDataProcessors -> new KaldiDiscreteCosineTransform @186
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                               .getField("PROP_CEPSTRUM_LENGTH")
+                                                               .getAnnotation(S4Integer.class).defaultValue @188
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                               .getField("PROP_CEPSTRUM_LENGTH").getAnnotation @188
+   CALL initDataProcessors -> DiscreteCosineTransform.class.getField @188
+   CALL initDataProcessors -> new DiscreteCosineTransform @193
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                          .getField("PROP_CEPSTRUM_LENGTH")
+                                                          .getAnnotation(S4Integer.class).defaultValue @194
+   CALL initDataProcessors -> DiscreteCosineTransform.class
+                                                          .getField("PROP_CEPSTRUM_LENGTH").getAnnotation @194
+   CALL initDataProcessors -> DiscreteCosineTransform.class.getField @194
+   CALL initDataProcessors -> dct.setPredecessor @199
+   CALL initDataProcessors -> selectedDataProcessors.get @199
+   CALL initDataProcessors -> selectedDataProcessors.size @200
+   CALL initDataProcessors -> selectedDataProcessors.add @201
+   CALL initDataProcessors -> featParams.get @203
+   CALL initDataProcessors -> new Lifter @204
+   CALL initDataProcessors -> Integer.parseInt @204
+   CALL initDataProcessors -> featParams.get @204
+   CALL initDataProcessors -> lifter.setPredecessor @206
+   CALL initDataProcessors -> selectedDataProcessors.get @206
+   CALL initDataProcessors -> selectedDataProcessors.size @207
+   CALL initDataProcessors -> selectedDataProcessors.add @208
+   CALL initDataProcessors -> logger.info @210
+   CALL initDataProcessors -> toString @211
+   CALL initDataProcessors -> new RuntimeException @213
+   CALL initialize -> super.initialize @225
+   CALL initialize -> dataProcessor.initialize @228
+   CALL getData -> selectedDataProcessors.get @241
+   CALL getData -> selectedDataProcessors.size @241
+   CALL getData -> dp.getData @242
+   CALL setPredecessor -> filterBank.setPredecessor @253
+   CALL toString -> new StringBuilder(super.toString()).append @265
+   CALL toString -> new StringBuilder @265
+   CALL toString -> super.toString @265
+   CALL toString -> description.append(dp).append @268
+   CALL toString -> description.append @268
+   CALL toString -> description.setLength @269
+   CALL toString -> description.length @269
+   CALL toString -> description.append('}').toString @270
+   CALL toString -> description.append @270
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java | nonEmpty=512 | imports=1
+   FUN GMMDiag [41-42] params= exported=true
+   FUN GMMDiag [44-48] params=ng,nc exported=true
+   FUN getNgauss [50-52] params= exported=true
+   FUN getWeight [54-56] params=i exported=true
+   FUN getVar [58-60] params=i,j exported=true
+   FUN setWeight [62-66] params=i,w exported=true
+   FUN setVar [68-75] params=i,j,v exported=true
+   FUN setMean [77-79] params=i,j,v exported=true
+   FUN getMean [81-83] params=i,j exported=true
+   FUN save [89-107] params=name exported=true
+   FUN load [113-153] params=name exported=true
+   FUN saveHTK [155-157] params=nomFich,nomHMM exported=true
+   FUN saveHTKheader [159-175] params=nomFich,parmKind exported=true
+   FUN saveHTKState [177-193] params=fout exported=true
+   FUN saveHTKtailer [195-211] params=nstates,fout exported=true
+   FUN saveHTK [213-252] params=nomFich,nomHMM,parmKind exported=true
+   FUN loadHTK [254-307] params=nom exported=true
+   FUN loadScaleKMeans [309-352] params=nom exported=true
+   FUN allocateWeights [354-360] params= exported=false
+   FUN precomputeDistance [362-371] params= exported=true
+   FUN allocate [373-382] params= exported=false
+   FUN computeLogLikes [390-411] params=data exported=true
+   FUN getLogLike [419-425] params= exported=true
+   FUN getWinningGauss [432-439] params= exported=true
+   FUN getNcoefs [441-443] params= exported=true
+   FUN getMarginal [449-470] params=mask exported=true
+   FUN merge [478-494] params=g,w1 exported=true
+   FUN getGauss [502-509] params=i exported=true
+   FUN setNom [511-513] params=s exported=true
+   FUN isEqual [521-537] params=g exported=true
+   FUN isDiff [539-541] params=a,b exported=false
+   FUN toString [543-551] params= exported=true
+   CLS GMMDiag [28-552] methods=GMMDiag,GMMDiag,getNgauss,getWeight,getVar,setWeight,setVar,setMean,getMean,save,load,saveHTK,saveHTKheader,saveHTKState,saveHTKtailer,saveHTK,loadHTK,loadScaleKMeans,allocateWeights,precomputeDistance,allocate,computeLogLikes,getLogLike,getWinningGauss,getNcoefs,getMarginal,merge,getGauss,setNom,isEqual,isDiff,toString exported=true
+   CALL GMMDiag -> allocate @47
+   CALL getWeight -> logMath.logToLinear @55
+   CALL setWeight -> logMath.linearToLog @65
+   CALL setVar -> System.err.println @73
+   CALL save -> new PrintWriter @91
+   CALL save -> new FileWriter @91
+   CALL save -> fout.println @92
+   CALL save -> fout.println @94
+   CALL save -> getWeight @94
+   CALL save -> fout.print @96
+   CALL save -> fout.println @97
+   CALL save -> fout.print @99
+   CALL save -> getVar @99
+   CALL save -> fout.println @100
+   CALL save -> fout.println @102
+   CALL save -> fout.close @103
+   CALL save -> e.printStackTrace @105
+   CALL load -> new BufferedReader @115
+   CALL load -> new FileReader @115
+   CALL load -> fin.readLine @116
+   CALL load -> s.split @117
+   CALL load -> Integer.parseInt @118
+   CALL load -> Integer.parseInt @119
+   CALL load -> allocate @120
+   CALL load -> fin.readLine @122
+   CALL load -> s.split @123
+   CALL load -> ss[0].equals @124
+   CALL load -> Integer.parseInt @124
+   CALL load -> System.err.println @125
+   CALL load -> System.exit @126
+   CALL load -> setWeight @128
+   CALL load -> Float.parseFloat @128
+   CALL load -> fin.readLine @130
+   CALL load -> s.split @131
+   CALL load -> setMean @133
+   CALL load -> Float.parseFloat @133
+   CALL load -> fin.readLine @136
+   CALL load -> s.split @137
+   CALL load -> setVar @139
+   CALL load -> Float.parseFloat @139
+   CALL load -> fin.readLine @142
+   CALL load -> Integer.parseInt @146
+   CALL load -> fin.close @148
+   CALL load -> precomputeDistance @149
+   CALL load -> e.printStackTrace @151
+   CALL saveHTK -> saveHTK @156
+   CALL saveHTKheader -> new PrintWriter @161
+   CALL saveHTKheader -> new FileWriter @161
+   CALL saveHTKheader -> fout.println @162
+   CALL saveHTKheader -> fout.println @163
+   CALL saveHTKheader -> fout.println @164
+   CALL saveHTKheader -> getNcoefs @164
+   CALL saveHTKheader -> fout.println @165
+   CALL saveHTKheader -> getNcoefs @165
+   CALL saveHTKheader -> fout.println @167
+   CALL saveHTKheader -> fout.println @168
+   CALL saveHTKheader -> fout.println @169
+   CALL saveHTKheader -> getNgauss @169
+   CALL saveHTKheader -> e.printStackTrace @172
+   CALL saveHTKState -> fout.println @178
+   CALL saveHTKState -> getNgauss @178
+   CALL saveHTKState -> getNgauss @179
+   CALL saveHTKState -> fout.println @180
+   CALL saveHTKState -> getWeight @180
+   CALL saveHTKState -> fout.println @181
+   CALL saveHTKState -> fout.println @182
+   CALL saveHTKState -> getNcoefs @182
+   CALL saveHTKState -> getNcoefs @183
+   CALL saveHTKState -> fout.print @184
+   CALL saveHTKState -> getMean @184
+   CALL saveHTKState -> fout.println @186
+   CALL saveHTKState -> fout.println @187
+   CALL saveHTKState -> getNcoefs @187
+   CALL saveHTKState -> getNcoefs @188
+   CALL saveHTKState -> fout.print @189
+   CALL saveHTKState -> getVar @189
+   CALL saveHTKState -> fout.println @191
+   CALL saveHTKtailer -> fout.println @196
+   CALL saveHTKtailer -> fout.print @199
+   CALL saveHTKtailer -> fout.println @200
+   CALL saveHTKtailer -> fout.print @203
+   CALL saveHTKtailer -> fout.print @204
+   CALL saveHTKtailer -> fout.print @206
+   CALL saveHTKtailer -> fout.println @208
+   CALL saveHTKtailer -> fout.println @209
+   CALL saveHTKtailer -> fout.println @210
+   CALL saveHTK -> new PrintWriter @215
+   CALL saveHTK -> new FileWriter @215
+   CALL saveHTK -> fout.println @216
+   CALL saveHTK -> fout.println @217
+   CALL saveHTK -> fout.println @218
+   CALL saveHTK -> getNcoefs @218
+   CALL saveHTK -> fout.println @219
+   CALL saveHTK -> getNcoefs @219
+   CALL saveHTK -> fout.println @221
+   CALL saveHTK -> fout.println @222
+   CALL saveHTK -> fout.println @223
+   CALL saveHTK -> getNgauss @223
+   CALL saveHTK -> fout.println @224
+   CALL saveHTK -> fout.println @225
+   CALL saveHTK -> fout.println @226
+   CALL saveHTK -> fout.println @227
+   CALL saveHTK -> fout.println @228
+   CALL saveHTK -> getNgauss @228
+   CALL saveHTK -> getNgauss @229
+   CALL saveHTK -> fout.println @230
+   CALL saveHTK -> getWeight @230
+   CALL saveHTK -> fout.println @231
+   CALL saveHTK -> fout.println @232
+   CALL saveHTK -> getNcoefs @232
+   CALL saveHTK -> getNcoefs @233
+   CALL saveHTK -> fout.print @234
+   CALL saveHTK -> getMean @234
+   CALL saveHTK -> fout.println @236
+   CALL saveHTK -> fout.println @237
+   CALL saveHTK -> getNcoefs @237
+   CALL saveHTK -> getNcoefs @238
+   CALL saveHTK -> fout.print @239
+   CALL saveHTK -> getVar @239
+   CALL saveHTK -> fout.println @241
+   CALL saveHTK -> fout.println @243
+   CALL saveHTK -> fout.println @244
+   CALL saveHTK -> fout.println @245
+   CALL saveHTK -> fout.println @246
+   CALL saveHTK -> fout.println @247
+   CALL saveHTK -> fout.close @248
+   CALL saveHTK -> e.printStackTrace @250
+   CALL loadHTK -> new BufferedReader @256
+   CALL loadHTK -> new FileReader @256
+   CALL loadHTK -> fin.readLine @262
+   CALL loadHTK -> s.contains @265
+   CALL loadHTK -> new StringTokenizer @268
+   CALL loadHTK -> st.nextToken @269
+   CALL loadHTK -> Integer.parseInt @270
+   CALL loadHTK -> st.nextToken @270
+   CALL loadHTK -> fin.close @274
+   CALL loadHTK -> allocate @275
+   CALL loadHTK -> new BufferedReader @276
+   CALL loadHTK -> new FileReader @276
+   CALL loadHTK -> fin.readLine @278
+   CALL loadHTK -> s.contains @281
+   CALL loadHTK -> fin.readLine @282
+   CALL loadHTK -> new StringTokenizer @283
+   CALL loadHTK -> st.hasMoreTokens @284
+   CALL loadHTK -> st.nextToken @285
+   CALL loadHTK -> setMean @286
+   CALL loadHTK -> Float.parseFloat @286
+   CALL loadHTK -> fin.readLine @288
+   CALL loadHTK -> s.contains @289
+   CALL loadHTK -> fin.close @290
+   CALL loadHTK -> new IOException @291
+   CALL loadHTK -> fin.readLine @293
+   CALL loadHTK -> new StringTokenizer @294
+   CALL loadHTK -> st.hasMoreTokens @295
+   CALL loadHTK -> st.nextToken @296
+   CALL loadHTK -> setVar @297
+   CALL loadHTK -> Float.parseFloat @297
+   CALL loadHTK -> fin.close @302
+   CALL loadHTK -> precomputeDistance @303
+   CALL loadHTK -> e.printStackTrace @305
+   CALL loadScaleKMeans -> new BufferedReader @314
+   CALL loadScaleKMeans -> new FileReader @314
+   CALL loadScaleKMeans -> fin.readLine @316
+   CALL loadScaleKMeans -> fin.close @321
+   CALL loadScaleKMeans -> new BufferedReader @322
+   CALL loadScaleKMeans -> new FileReader @322
+   CALL loadScaleKMeans -> fin.readLine @323
+   CALL loadScaleKMeans -> s.split @324
+   CALL loadScaleKMeans -> fin.close @326
+   CALL loadScaleKMeans -> new BufferedReader @327
+   CALL loadScaleKMeans -> new FileReader @327
+   CALL loadScaleKMeans -> allocate @328
+   CALL loadScaleKMeans -> fin.readLine @331
+   CALL loadScaleKMeans -> s.split @332
+   CALL loadScaleKMeans -> Float.parseFloat @333
+   CALL loadScaleKMeans -> setMean @336
+   CALL loadScaleKMeans -> Float.parseFloat @336
+   CALL loadScaleKMeans -> fin.readLine @338
+   CALL loadScaleKMeans -> s.split @339
+   CALL loadScaleKMeans -> setVar @341
+   CALL loadScaleKMeans -> Float.parseFloat @341
+   CALL loadScaleKMeans -> setWeight @345
+   CALL loadScaleKMeans -> fin.close @347
+   CALL loadScaleKMeans -> precomputeDistance @348
+   CALL loadScaleKMeans -> e.printStackTrace @350
+   CALL allocateWeights -> LogMath.getLogMath @355
+   CALL allocateWeights -> setWeight @358
+   CALL precomputeDistance -> logMath.linearToLog @366
+   CALL precomputeDistance -> getVar @366
+   CALL precomputeDistance -> logMath.linearToLog @368
+   CALL allocate -> allocateWeights @375
+   CALL computeLogLikes -> Float.isNaN @399
+   CALL computeLogLikes -> System.err.println @400
+   CALL getLogLike -> logMath.addAsLinear @422
+   CALL getMarginal -> new GMMDiag @454
+   CALL getMarginal -> getNgauss @454
+   CALL getMarginal -> g.setMean @459
+   CALL getMarginal -> getMean @459
+   CALL getMarginal -> g.setVar @460
+   CALL getMarginal -> getVar @460
+   CALL getMarginal -> g.setWeight @466
+   CALL getMarginal -> getWeight @466
+   CALL getMarginal -> g.precomputeDistance @468
+   CALL merge -> new GMMDiag @479
+   CALL merge -> getNgauss @479
+   CALL merge -> g.getNgauss @479
+   CALL merge -> getNcoefs @479
+   CALL merge -> getNgauss @480
+   CALL merge -> System.arraycopy @481
+   CALL merge -> getNcoefs @481
+   CALL merge -> System.arraycopy @482
+   CALL merge -> getNcoefs @482
+   CALL merge -> res.setWeight @483
+   CALL merge -> getWeight @483
+   CALL merge -> g.getNgauss @485
+   CALL merge -> System.arraycopy @486
+   CALL merge -> getNcoefs @487
+   CALL merge -> System.arraycopy @488
+   CALL merge -> getNcoefs @489
+   CALL merge -> res.setWeight @490
+   CALL merge -> g.getWeight @490
+   CALL merge -> res.precomputeDistance @492
+   CALL getGauss -> new GMMDiag @503
+   CALL getGauss -> getNcoefs @503
+   CALL getGauss -> System.arraycopy @504
+   CALL getGauss -> getNcoefs @504
+   CALL getGauss -> System.arraycopy @505
+   CALL getGauss -> getNcoefs @505
+   CALL getGauss -> res.setWeight @506
+   CALL getGauss -> res.precomputeDistance @507
+   CALL isEqual -> getNgauss @522
+   CALL isEqual -> g.getNgauss @522
+   CALL isEqual -> getNgauss @524
+   CALL isEqual -> g.getNcoefs @524
+   CALL isEqual -> getNgauss @526
+   CALL isEqual -> isDiff @527
+   CALL isEqual -> getWeight @527
+   CALL isEqual -> g.getWeight @527
+   CALL isEqual -> getNcoefs @529
+   CALL isEqual -> isDiff @530
+   CALL isEqual -> getMean @530
+   CALL isEqual -> g.getMean @530
+   CALL isEqual -> isDiff @532
+   CALL isEqual -> getVar @532
+   CALL isEqual -> g.getVar @532
+   CALL isDiff -> Math.abs @540
+   CALL toString -> new StringBuilder @545
+   CALL toString -> getNgauss @546
+   CALL toString -> sb.append(getMean(i, 0)).append(' ').append(getVar(i, 0)).append @547
+   CALL toString -> sb.append(getMean(i, 0)).append(' ').append @547
+   CALL toString -> sb.append(getMean(i, 0)).append @547
+   CALL toString -> sb.append @547
+   CALL toString -> getMean @547
+   CALL toString -> getVar @547
+   CALL toString -> sb.toString @550
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java | nonEmpty=480 | imports=0
+   FUN get1phIt [32-56] params= exported=true
+   FUN get3phIt [58-82] params= exported=true
+   FUN getStateIdx [84-86] params=st exported=true
+   FUN getHMMidx [88-95] params=hmm exported=true
+   FUN getNstates [97-99] params= exported=true
+   FUN getHMMnames [101-108] params= exported=true
+   FUN getNhmms [119-121] params= exported=true
+   FUN getNhmmsMono [123-130] params= exported=true
+   FUN getNhmmsTri [132-140] params= exported=true
+   FUN getHMMIndex [142-144] params=h exported=true
+   FUN getStateIdx [151-169] params=hmmidx,stateidx exported=true
+   FUN getHMM [171-173] params=idx exported=true
+   FUN getHMM [175-183] params=nom exported=true
+   FUN HMMSet [185-189] params= exported=true
+   FUN loadHTK [191-223] params=nomFich exported=true
+   FUN loadTiedList [227-261] params=nomFich exported=true
+   FUN loadHMM [273-346] params=f,n,autresEtats exported=false
+   FUN loadTrans [348-385] params=f,nomEtat,prem exported=false
+   FUN getTrans [387-390] params=trnom exported=false
+   FUN loadState [392-435] params=f,nomEtat,prem exported=false
+   FUN loadHTKGauss [442-487] params=f,n,prem exported=false
+   FUN findState [489-517] params=l exported=true
+   CLS HMMSet [21-518] methods=get1phIt,get3phIt,getStateIdx,getHMMidx,getNstates,getHMMnames,getNhmms,getNhmmsMono,getNhmmsTri,getHMMIndex,getStateIdx,getHMM,getHMM,HMMSet,loadHTK,loadTiedList,loadHMM,loadTrans,getTrans,loadState,loadHTKGauss,findState exported=true
+   CALL get1phIt -> new Iterator<SingleHMM> @33
+   CALL next -> hmms.size @41
+   CALL next -> hmms.get @43
+   CALL next -> hmm.getName().indexOf @44
+   CALL next -> hmm.getName @44
+   CALL next -> hmm.getName().indexOf @45
+   CALL next -> hmm.getName @45
+   CALL get3phIt -> new Iterator<SingleHMM> @59
+   CALL next -> hmms.size @67
+   CALL next -> hmms.get @69
+   CALL next -> hmm.getName().indexOf @70
+   CALL next -> hmm.getName @70
+   CALL next -> hmm.getName().indexOf @70
+   CALL next -> hmm.getName @70
+   CALL getHMMidx -> hmms.size @89
+   CALL getHMMidx -> hmms.get @90
+   CALL getNstates -> gmms.size @98
+   CALL getHMMnames -> hmms.size @102
+   CALL getHMMnames -> hmms.get @104
+   CALL getHMMnames -> h.getName @105
+   CALL getNhmms -> hmms.size @120
+   CALL getNhmmsMono -> hmm.getName().indexOf @126
+   CALL getNhmmsMono -> hmm.getName @126
+   CALL getNhmmsMono -> hmm.getName().indexOf @126
+   CALL getNhmmsMono -> hmm.getName @126
+   CALL getNhmmsTri -> hmm.getName().indexOf @135
+   CALL getNhmmsTri -> hmm.getName @135
+   CALL getNhmmsTri -> hmm.getName().indexOf @136
+   CALL getNhmmsTri -> hmm.getName @136
+   CALL getHMMIndex -> hmms.indexOf @143
+   CALL getStateIdx -> hmms.get @156
+   CALL getStateIdx -> hmm.getNbEmittingStates @157
+   CALL getStateIdx -> hmms.get @159
+   CALL getStateIdx -> hmm.isEmitting @161
+   CALL getStateIdx -> hmm.isEmitting @164
+   CALL getHMM -> hmms.get @172
+   CALL getHMM -> h.getName().equals @179
+   CALL getHMM -> h.getName @179
+   CALL HMMSet -> new ArrayList<HMMState> @186
+   CALL HMMSet -> new ArrayList<SingleHMM> @187
+   CALL HMMSet -> new ArrayList<GMMDiag> @188
+   CALL loadHTK -> new BufferedReader @193
+   CALL loadHTK -> new FileReader @193
+   CALL loadHTK -> f.readLine @196
+   CALL loadHTK -> s.startsWith @199
+   CALL loadHTK -> s.substring @200
+   CALL loadHTK -> s.indexOf @200
+   CALL loadHTK -> s.lastIndexOf @200
+   CALL loadHTK -> loadState @202
+   CALL loadHTK -> s.startsWith @203
+   CALL loadHTK -> s.startsWith @205
+   CALL loadHTK -> s.substring @206
+   CALL loadHTK -> s.indexOf @206
+   CALL loadHTK -> s.lastIndexOf @206
+   CALL loadHTK -> loadTrans @208
+   CALL loadHTK -> s.startsWith @209
+   CALL loadHTK -> s.substring @210
+   CALL loadHTK -> s.indexOf @210
+   CALL loadHTK -> s.lastIndexOf @210
+   CALL loadHTK -> nomHMM.toUpperCase().equals @212
+   CALL loadHTK -> nomHMM.toUpperCase @212
+   CALL loadHTK -> System.out.println @213
+   CALL loadHTK -> hmms.add @216
+   CALL loadHTK -> loadHMM @216
+   CALL loadHTK -> nomHMM.toUpperCase @216
+   CALL loadHTK -> f.close @219
+   CALL loadHTK -> e.printStackTrace @221
+   CALL loadTiedList -> new BufferedReader @229
+   CALL loadTiedList -> new FileReader @229
+   CALL loadTiedList -> f.readLine @234
+   CALL loadTiedList -> s.split @237
+   CALL loadTiedList -> f.close @244
+   CALL loadTiedList -> new BufferedReader @245
+   CALL loadTiedList -> new FileReader @245
+   CALL loadTiedList -> f.readLine @247
+   CALL loadTiedList -> s.split @250
+   CALL loadTiedList -> f.close @257
+   CALL loadTiedList -> e.printStackTrace @259
+   CALL loadHMM -> s.startsWith @280
+   CALL loadHMM -> f.readLine @281
+   CALL loadHMM -> Integer.parseInt @283
+   CALL loadHMM -> s.substring @283
+   CALL loadHMM -> s.indexOf @283
+   CALL loadHMM -> new SingleHMM @286
+   CALL loadHMM -> theHMM.setName @287
+   CALL loadHMM -> s.startsWith @289
+   CALL loadHMM -> f.readLine @290
+   CALL loadHMM -> s.startsWith @291
+   CALL loadHMM -> Integer.parseInt @292
+   CALL loadHMM -> s.substring @292
+   CALL loadHMM -> s.indexOf @292
+   CALL loadHMM -> f.readLine @295
+   CALL loadHMM -> s.startsWith @297
+   CALL loadHMM -> s.substring @298
+   CALL loadHMM -> s.indexOf @298
+   CALL loadHMM -> s.lastIndexOf @298
+   CALL loadHMM -> autresEtats.size @301
+   CALL loadHMM -> autresEtats.get @302
+   CALL loadHMM -> e.nom.equals @303
+   CALL loadHMM -> autresEtats.size @307
+   CALL loadHMM -> System.err.println @308
+   CALL loadHMM -> System.exit @309
+   CALL loadHMM -> loadState @312
+   CALL loadHMM -> gmms.size @313
+   CALL loadHMM -> gmms.get @314
+   CALL loadHMM -> gmms.size @314
+   CALL loadHMM -> new HMMState @316
+   CALL loadHMM -> new Lab @316
+   CALL loadHMM -> states.add @318
+   CALL loadHMM -> theHMM.setState @319
+   CALL loadHMM -> f.readLine @320
+   CALL loadHMM -> s.startsWith @322
+   CALL loadHMM -> f.readLine @323
+   CALL loadHMM -> s.startsWith @325
+   CALL loadHMM -> s.substring @327
+   CALL loadHMM -> s.indexOf @327
+   CALL loadHMM -> s.lastIndexOf @327
+   CALL loadHMM -> getTrans @329
+   CALL loadHMM -> theHMM.setTrans @330
+   CALL loadHMM -> s.startsWith @333
+   CALL loadHMM -> System.err.println @334
+   CALL loadHMM -> System.exit @335
+   CALL loadHMM -> loadTrans @337
+   CALL loadHMM -> theHMM.setTrans @338
+   CALL loadHMM -> f.readLine @340
+   CALL loadHMM -> s.startsWith @341
+   CALL loadHMM -> System.err.println @342
+   CALL loadHMM -> System.exit @343
+   CALL loadTrans -> f.readLine().trim @355
+   CALL loadTrans -> f.readLine @355
+   CALL loadTrans -> s.startsWith @356
+   CALL loadTrans -> Integer.parseInt @357
+   CALL loadTrans -> s.substring @357
+   CALL loadTrans -> s.indexOf @357
+   CALL loadTrans -> System.err.println @361
+   CALL loadTrans -> System.exit @362
+   CALL loadTrans -> f.readLine @367
+   CALL loadTrans -> f.readLine().trim @369
+   CALL loadTrans -> f.readLine @369
+   CALL loadTrans -> s.split @370
+   CALL loadTrans -> Float.parseFloat @373
+   CALL loadTrans -> transitions.size @377
+   CALL loadTrans -> transNames.put @378
+   CALL loadTrans -> transitions.add @379
+   CALL getTrans -> transNames.get @388
+   CALL loadState -> f.readLine().trim @399
+   CALL loadState -> f.readLine @399
+   CALL loadState -> s.startsWith @400
+   CALL loadState -> Integer.parseInt @401
+   CALL loadState -> s.substring @401
+   CALL loadState -> s.indexOf @401
+   CALL loadState -> f.readLine().trim @402
+   CALL loadState -> f.readLine @402
+   CALL loadState -> s.startsWith @405
+   CALL loadState -> System.err.println @408
+   CALL loadState -> System.exit @410
+   CALL loadState -> loadHTKGauss @412
+   CALL loadState -> g.setWeight @413
+   CALL loadState -> f.readLine().trim @418
+   CALL loadState -> f.readLine @418
+   CALL loadState -> s.startsWith @420
+   CALL loadState -> f.readLine().trim @421
+   CALL loadState -> f.readLine @421
+   CALL loadState -> s.split @422
+   CALL loadState -> Integer.parseInt @423
+   CALL loadState -> System.err.println @424
+   CALL loadState -> System.exit @426
+   CALL loadState -> loadHTKGauss @428
+   CALL loadState -> g.setWeight @429
+   CALL loadState -> Float.parseFloat @429
+   CALL loadState -> g.precomputeDistance @432
+   CALL loadState -> g.setNom @433
+   CALL loadState -> gmms.add @434
+   CALL loadHTKGauss -> f.readLine().trim @450
+   CALL loadHTKGauss -> f.readLine @450
+   CALL loadHTKGauss -> s.startsWith @451
+   CALL loadHTKGauss -> f.readLine().trim @452
+   CALL loadHTKGauss -> f.readLine @452
+   CALL loadHTKGauss -> s.startsWith @453
+   CALL loadHTKGauss -> f.readLine().trim @454
+   CALL loadHTKGauss -> f.readLine @454
+   CALL loadHTKGauss -> s.startsWith @455
+   CALL loadHTKGauss -> System.err.println @456
+   CALL loadHTKGauss -> System.exit @457
+   CALL loadHTKGauss -> Integer.parseInt @459
+   CALL loadHTKGauss -> s.substring @459
+   CALL loadHTKGauss -> s.indexOf @459
+   CALL loadHTKGauss -> new GMMDiag @461
+   CALL loadHTKGauss -> f.readLine().trim @462
+   CALL loadHTKGauss -> f.readLine @462
+   CALL loadHTKGauss -> s.split @463
+   CALL loadHTKGauss -> System.err.println @465
+   CALL loadHTKGauss -> System.exit @467
+   CALL loadHTKGauss -> g.setMean @470
+   CALL loadHTKGauss -> Float.parseFloat @470
+   CALL loadHTKGauss -> f.readLine().trim @472
+   CALL loadHTKGauss -> f.readLine @472
+   CALL loadHTKGauss -> s.startsWith @473
+   CALL loadHTKGauss -> System.err.println @474
+   CALL loadHTKGauss -> System.exit @475
+   CALL loadHTKGauss -> f.readLine().trim @477
+   CALL loadHTKGauss -> f.readLine @477
+   CALL loadHTKGauss -> s.split @478
+   CALL loadHTKGauss -> System.err.println @480
+   CALL loadHTKGauss -> System.exit @482
+   CALL loadHTKGauss -> g.setVar @485
+   CALL loadHTKGauss -> Float.parseFloat @485
+   CALL findState -> states.size @493
+   CALL findState -> states.get @494
+   CALL findState -> s.getLab().isEqual @495
+   CALL findState -> s.getLab @495
+   CALL findState -> states.size @498
+   CALL findState -> tiedHMMs[i][0].equals @504
+   CALL findState -> l.getName @504
+   CALL findState -> new Lab @509
+   CALL findState -> l.getState @509
+   CALL findState -> System.err.println @513
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java | nonEmpty=34 | imports=0
+   FUN getLogLike [21-23] params= exported=true
+   FUN HMMState [25-28] params=g,l exported=true
+   FUN setLab [30-32] params=l exported=true
+   FUN getLab [34-36] params= exported=true
+   CLS HMMState [18-40] methods=getLogLike,HMMState,setLab,getLab exported=true
+   CALL getLogLike -> gmm.getLogLike @22
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java | nonEmpty=91 | imports=0
+   FUN SingleHMM [23-27] params=nbStates exported=true
+   FUN setName [29-31] params=s exported=true
+   FUN getName [33-35] params= exported=true
+   FUN getBaseName [37-46] params= exported=true
+   FUN getLeft [48-53] params= exported=true
+   FUN getRight [55-60] params= exported=true
+   FUN setState [62-66] params=idx,st exported=true
+   FUN isEmitting [68-70] params=idx exported=true
+   FUN setTrans [72-74] params=tr exported=true
+   FUN setTrans [76-79] params=i exported=true
+   FUN getTransIdx [81-83] params= exported=true
+   FUN getTrans [85-90] params=i,j exported=true
+   FUN getState [97-99] params=idx exported=true
+   FUN getNstates [101-103] params= exported=true
+   FUN getNbEmittingStates [105-108] params= exported=true
+   CLS SingleHMM [12-109] methods=SingleHMM,setName,getName,getBaseName,getLeft,getRight,setState,isEmitting,setTrans,setTrans,getTransIdx,getTrans,getState,getNstates,getNbEmittingStates exported=true
+   CALL getBaseName -> name.indexOf @38
+   CALL getBaseName -> name.substring @41
+   CALL getBaseName -> b.indexOf @42
+   CALL getBaseName -> b.length @44
+   CALL getBaseName -> b.substring @45
+   CALL getLeft -> name.indexOf @49
+   CALL getLeft -> name.substring @52
+   CALL getRight -> name.indexOf @56
+   CALL getRight -> name.substring @59
+   CALL getTrans -> hmmset.transitions.get @87
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java | nonEmpty=821 | imports=6
+   FUN HTKLoader [160-177] params=propsFile,unitManager,isBinary,vectorLength,model,tie1ph,distFloor,mixtureWeightFloor,varianceFloor exported=true
+   FUN HTKLoader [179-181] params= exported=true
+   FUN newProperties [183-199] params=ps exported=true
+   FUN loadProperties [201-212] params= exported=false
+   FUN load [214-228] params= exported=true
+   FUN getName [230-232] params= exported=true
+   FUN getProperties [239-244] params= exported=true
+   FUN getLocation [251-253] params= exported=false
+   FUN loadModelFiles [264-282] params=MMFname exported=false
+   FUN getContextIndependentUnits [284-286] params= exported=true
+   FUN createSenonePool [296-346] params=distFloor,varianceFloor exported=false
+   FUN readWord [357-370] params=dis exported=false
+   FUN readChar [381-383] params=dis exported=false
+   FUN readInt [394-400] params=dis exported=false
+   FUN readFloat [411-419] params=dis exported=false
+   FUN readFloatArray [432-439] params=dis,size exported=false
+   FUN loadHMMPool [453-677] params=useCDUnits,htkModels,path exported=false
+   FUN sameSenoneSequence [687-698] params=ssid1,ssid2 exported=false
+   FUN getSenoneSequence [706-712] params=stateId exported=false
+   FUN getMeansPool [715-717] params= exported=true
+   FUN getMeansTransformationMatrixPool [719-721] params= exported=true
+   FUN getMeansTransformationVectorPool [723-725] params= exported=true
+   FUN getVariancePool [727-729] params= exported=true
+   FUN getVarianceTransformationMatrixPool [731-733] params= exported=true
+   FUN getVarianceTransformationVectorPool [735-737] params= exported=true
+   FUN getMixtureWeights [739-741] params= exported=true
+   FUN getTransitionMatrixPool [743-745] params= exported=true
+   FUN getTransformMatrix [747-749] params= exported=true
+   FUN getSenonePool [751-753] params= exported=true
+   FUN getLeftContextSize [755-757] params= exported=true
+   FUN getRightContextSize [759-761] params= exported=true
+   FUN getHMMManager [763-765] params= exported=true
+   FUN logInfo [767-787] params= exported=true
+   FUN update [938-940] params=transform,clusters exported=true
+   CLS HTKLoader [81-941] methods=HTKLoader,HTKLoader,newProperties,loadProperties,load,getName,getProperties,getLocation,loadModelFiles,getContextIndependentUnits,createSenonePool,readWord,readChar,readInt,readFloat,readFloatArray,loadHMMPool,sameSenoneSequence,getSenoneSequence,getMeansPool,getMeansTransformationMatrixPool,getMeansTransformationVectorPool,getVariancePool,getVarianceTransformationMatrixPool,getVarianceTransformationVectorPool,getMixtureWeights,getTransitionMatrixPool,getTransformMatrix,getSenonePool,getLeftContextSize,getRightContextSize,getHMMManager,logInfo,update exported=true
+   CALL HTKLoader -> Logger.getLogger @165
+   CALL HTKLoader -> getClass().getName @165
+   CALL HTKLoader -> getClass @165
+   CALL HTKLoader -> loadProperties @168
+   CALL HTKLoader -> LogMath.getLogMath @170
+   CALL newProperties -> ps.getLogger @184
+   CALL newProperties -> ps.getString @186
+   CALL newProperties -> loadProperties @187
+   CALL newProperties -> ps.getComponent @189
+   CALL newProperties -> properties.get @191
+   CALL newProperties -> ps.getString @192
+   CALL newProperties -> ps.getBoolean @194
+   CALL newProperties -> ps.getFloat @196
+   CALL newProperties -> ps.getFloat @197
+   CALL newProperties -> ps.getFloat @198
+   CALL loadProperties -> new Properties @203
+   CALL loadProperties -> getClass().getResource @205
+   CALL loadProperties -> getClass @205
+   CALL loadProperties -> properties.load @207
+   CALL loadProperties -> url.openStream @207
+   CALL loadProperties -> ioe.printStackTrace @209
+   CALL load -> new HMMManager @216
+   CALL load -> new LinkedHashMap<String, Unit> @217
+   CALL load -> loadModelFiles @224
+   CALL load -> System.err.println @225
+   CALL getProperties -> loadProperties @241
+   CALL loadModelFiles -> logger.config @266
+   CALL loadModelFiles -> logger.config @267
+   CALL loadModelFiles -> logger.config @268
+   CALL loadModelFiles -> logger.config @269
+   CALL loadModelFiles -> new HTKStruct @271
+   CALL loadModelFiles -> htkmods.load @272
+   CALL loadModelFiles -> htkmods.htkMeans @274
+   CALL loadModelFiles -> htkmods.htkVars @275
+   CALL loadModelFiles -> htkmods.htkWeights @276
+   CALL loadModelFiles -> htkmods.htkTrans @277
+   CALL loadModelFiles -> createSenonePool @280
+   CALL loadModelFiles -> loadHMMPool @281
+   CALL createSenonePool -> new Pool<Senone> @297
+   CALL createSenonePool -> meansPool.size @299
+   CALL createSenonePool -> variancePool.size @300
+   CALL createSenonePool -> mixtureWeights.getGauPerState @303
+   CALL createSenonePool -> mixtureWeights.getStatesNum @304
+   CALL createSenonePool -> logger.fine @307
+   CALL createSenonePool -> logger.fine @308
+   CALL createSenonePool -> logger.fine @309
+   CALL createSenonePool -> logger.fine @310
+   CALL createSenonePool -> meanTransformationMatrixPool.get @317
+   CALL createSenonePool -> meanTransformationVectorPool.get @319
+   CALL createSenonePool -> varianceTransformationMatrixPool.get @321
+   CALL createSenonePool -> varianceTransformationVectorPool.get @323
+   CALL createSenonePool -> new MixtureComponent @328
+   CALL createSenonePool -> meansPool.get @329
+   CALL createSenonePool -> variancePool.get @332
+   CALL createSenonePool -> new GaussianMixture @341
+   CALL createSenonePool -> pool.put @343
+   CALL readWord -> new StringBuilder @358
+   CALL readWord -> readChar @362
+   CALL readWord -> Character.isWhitespace @363
+   CALL readWord -> sb.append @366
+   CALL readWord -> readChar @367
+   CALL readWord -> Character.isWhitespace @368
+   CALL readWord -> sb.toString @369
+   CALL readChar -> dis.readByte @382
+   CALL readInt -> Utilities.readLittleEndianInt @396
+   CALL readInt -> dis.readInt @398
+   CALL readFloat -> Utilities.readLittleEndianFloat @414
+   CALL readFloat -> dis.readFloat @416
+   CALL readFloatArray -> readFloat @436
+   CALL loadHMMPool -> htkModels.hmmsHTK.get1phIt @470
+   CALL loadHMMPool -> monoPhones.hasNext @470
+   CALL loadHMMPool -> monoPhones.next @472
+   CALL loadHMMPool -> hmm.getName @475
+   CALL loadHMMPool -> name.equals @477
+   CALL loadHMMPool -> name.equals @477
+   CALL loadHMMPool -> name.equals @478
+   CALL loadHMMPool -> name.equals @478
+   CALL loadHMMPool -> name.equals @479
+   CALL loadHMMPool -> hmm.getNstates @487
+   CALL loadHMMPool -> hmm.getNbEmittingStates @488
+   CALL loadHMMPool -> hmm.isEmitting @493
+   CALL loadHMMPool -> hmm.getState @494
+   CALL loadHMMPool -> htkModels.hmmsHTK.getStateIdx @496
+   CALL loadHMMPool -> unitManager.getUnit @504
+   CALL loadHMMPool -> attribute.equals @504
+   CALL loadHMMPool -> contextIndependentUnits.put @505
+   CALL loadHMMPool -> unit.getName @505
+   CALL loadHMMPool -> logger.isLoggable @507
+   CALL loadHMMPool -> logger.fine @508
+   CALL loadHMMPool -> unit.isFiller @512
+   CALL loadHMMPool -> unit.getName().equals @512
+   CALL loadHMMPool -> unit.getName @512
+   CALL loadHMMPool -> matrixPool.get @516
+   CALL loadHMMPool -> getSenoneSequence @517
+   CALL loadHMMPool -> new SenoneHMM @519
+   CALL loadHMMPool -> HMMPosition.lookup @520
+   CALL loadHMMPool -> hmmManager.put @521
+   CALL loadHMMPool -> htkModels.hmmsHTK.getNhmms @525
+   CALL loadHMMPool -> htkModels.hmmsHTK.getHMM @526
+   CALL loadHMMPool -> hmm.getBaseName @529
+   CALL loadHMMPool -> contextIndependentUnits.containsKey @530
+   CALL loadHMMPool -> name.equals @533
+   CALL loadHMMPool -> name.equals @533
+   CALL loadHMMPool -> name.equals @534
+   CALL loadHMMPool -> name.equals @534
+   CALL loadHMMPool -> name.equals @535
+   CALL loadHMMPool -> hmm.getNstates @543
+   CALL loadHMMPool -> hmm.getNbEmittingStates @544
+   CALL loadHMMPool -> hmm.isEmitting @550
+   CALL loadHMMPool -> hmm.getState @551
+   CALL loadHMMPool -> htkModels.hmmsHTK.getStateIdx @553
+   CALL loadHMMPool -> unitManager.getUnit @561
+   CALL loadHMMPool -> attribute.equals @561
+   CALL loadHMMPool -> contextIndependentUnits.put @563
+   CALL loadHMMPool -> unit.getName @563
+   CALL loadHMMPool -> logger.isLoggable @565
+   CALL loadHMMPool -> logger.fine @566
+   CALL loadHMMPool -> unit.isFiller @570
+   CALL loadHMMPool -> unit.getName().equals @571
+   CALL loadHMMPool -> unit.getName @571
+   CALL loadHMMPool -> matrixPool.get @575
+   CALL loadHMMPool -> getSenoneSequence @576
+   CALL loadHMMPool -> new SenoneHMM @578
+   CALL loadHMMPool -> HMMPosition.lookup @579
+   CALL loadHMMPool -> hmmManager.put @580
+   CALL loadHMMPool -> new ArrayList<String> @593
+   CALL loadHMMPool -> htkModels.hmmsHTK.get3phIt @594
+   CALL loadHMMPool -> triPhones.hasNext @594
+   CALL loadHMMPool -> triPhones.next @596
+   CALL loadHMMPool -> hmm.getBaseName @599
+   CALL loadHMMPool -> hmm.getLeft @600
+   CALL loadHMMPool -> hmm.getRight @601
+   CALL loadHMMPool -> left.equals @607
+   CALL loadHMMPool -> right.equals @609
+   CALL loadHMMPool -> HMMdejavu.contains @612
+   CALL loadHMMPool -> HMMdejavu.add @617
+   CALL loadHMMPool -> hmm.getNstates @625
+   CALL loadHMMPool -> hmm.getNbEmittingStates @626
+   CALL loadHMMPool -> hmm.isEmitting @630
+   CALL loadHMMPool -> hmm.getState @631
+   CALL loadHMMPool -> htkModels.hmmsHTK.getStateIdx @632
+   CALL loadHMMPool -> unitName.equals @643
+   CALL loadHMMPool -> contextIndependentUnits.get @647
+   CALL loadHMMPool -> contextIndependentUnits.get @650
+   CALL loadHMMPool -> LeftRightContext.get @652
+   CALL loadHMMPool -> unitManager.getUnit @654
+   CALL loadHMMPool -> logger.isLoggable @659
+   CALL loadHMMPool -> logger.fine @660
+   CALL loadHMMPool -> matrixPool.get @663
+   CALL loadHMMPool -> sameSenoneSequence @666
+   CALL loadHMMPool -> getSenoneSequence @667
+   CALL loadHMMPool -> new SenoneHMM @672
+   CALL loadHMMPool -> HMMPosition.lookup @673
+   CALL loadHMMPool -> hmmManager.put @674
+   CALL getSenoneSequence -> senonePool.get @709
+   CALL getSenoneSequence -> new SenoneSequence @711
+   CALL logInfo -> logger.info @768
+   CALL logInfo -> meansPool.logInfo @769
+   CALL logInfo -> variancePool.logInfo @770
+   CALL logInfo -> matrixPool.logInfo @771
+   CALL logInfo -> senonePool.logInfo @772
+   CALL logInfo -> meanTransformationMatrixPool.logInfo @775
+   CALL logInfo -> meanTransformationVectorPool.logInfo @777
+   CALL logInfo -> varianceTransformationMatrixPool.logInfo @779
+   CALL logInfo -> varianceTransformationVectorPool.logInfo @781
+   CALL logInfo -> senonePool.logInfo @783
+   CALL logInfo -> logger.info @784
+   CALL logInfo -> contextIndependentUnits.size @785
+   CALL logInfo -> hmmManager.logInfo @786
+   CALL load -> System.err.println @794
+   CALL load -> new HMMSet @795
+   CALL load -> hmmsHTK.loadHTK @796
+   CALL load -> System.err.println @799
+   CALL getNumStates -> hmmsHTK.getNstates @803
+   CALL getGMMSize -> hmmsHTK.gmms.get @807
+   CALL getGMMSize -> gmm.getNgauss @808
+   CALL getNcoefs -> hmmsHTK.gmms.get @812
+   CALL getNcoefs -> gmm.getNcoefs @813
+   CALL getNumHMMs -> hmmsHTK.getNhmms @817
+   CALL htkMeans -> new Pool<float[]> @821
+   CALL htkMeans -> getNumStates @823
+   CALL htkMeans -> getGMMSize @825
+   CALL htkMeans -> pool.setFeature @826
+   CALL htkMeans -> pool.setFeature @827
+   CALL htkMeans -> pool.setFeature @828
+   CALL htkMeans -> getNcoefs @829
+   CALL htkMeans -> hmmsHTK.gmms.get @831
+   CALL htkMeans -> gmm.getMean @835
+   CALL htkMeans -> pool.put @840
+   CALL htkVars -> new Pool<float[]> @847
+   CALL htkVars -> getNumStates @848
+   CALL htkVars -> getGMMSize @850
+   CALL htkVars -> pool.setFeature @851
+   CALL htkVars -> pool.setFeature @852
+   CALL htkVars -> pool.setFeature @853
+   CALL htkVars -> getNcoefs @854
+   CALL htkVars -> hmmsHTK.gmms.get @856
+   CALL htkVars -> gmm.getVar @861
+   CALL htkVars -> Utilities.floorData @863
+   CALL htkVars -> pool.put @867
+   CALL htkWeights -> getNumStates @874
+   CALL htkWeights -> getGMMSize @876
+   CALL htkWeights -> new GaussianWeights @877
+   CALL htkWeights -> hmmsHTK.gmms.get @879
+   CALL htkWeights -> gmm.getWeight @882
+   CALL htkWeights -> Utilities.floorData @884
+   CALL htkWeights -> logMath.linearToLog @885
+   CALL htkWeights -> mixtureWeights.put @888
+   CALL htkTrans -> new Pool<float[][]> @894
+   CALL htkTrans -> getNumHMMs @895
+   CALL htkTrans -> hmmsHTK.transitions.size @906
+   CALL htkTrans -> hmmsHTK.transitions.get @907
+   CALL htkTrans -> logMath.linearToLog @911
+   CALL htkTrans -> pool.put @913
+   CALL htkTrans -> hmmsHTK.getHMM @918
+   CALL htkTrans -> logMath.linearToLog @924
+   CALL htkTrans -> pool.put @927
+   CALL htkTrans -> hmm.getTransIdx @931
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java | nonEmpty=248 | imports=12
+   FUN KaldiLoader [63-64] params= exported=true
+   FUN KaldiLoader [66-68] params=location,unitManager exported=true
+   FUN init [70-73] params=location,unitManager exported=true
+   FUN newProperties [75-78] params=ps exported=true
+   FUN load [85-116] params= exported=true
+   FUN loadTransform [118-151] params= exported=false
+   FUN loadProperties [153-165] params= exported=false
+   FUN getSenonePool [172-174] params= exported=true
+   FUN getHMMManager [181-183] params= exported=true
+   FUN getContextIndependentUnits [192-194] params= exported=true
+   FUN getLeftContextSize [201-203] params= exported=true
+   FUN getRightContextSize [210-212] params= exported=true
+   FUN getProperties [217-219] params= exported=true
+   FUN logInfo [224-225] params= exported=true
+   FUN getMeansPool [230-232] params= exported=true
+   FUN getMeansTransformationMatrixPool [237-239] params= exported=true
+   FUN getMeansTransformationVectorPool [244-246] params= exported=true
+   FUN getVariancePool [251-253] params= exported=true
+   FUN getVarianceTransformationMatrixPool [258-260] params= exported=true
+   FUN getVarianceTransformationVectorPool [265-267] params= exported=true
+   FUN getMixtureWeights [272-274] params= exported=true
+   FUN getTransitionMatrixPool [279-281] params= exported=true
+   FUN getTransformMatrix [286-288] params= exported=true
+   FUN update [290-292] params=transform,clusters exported=true
+   CLS KaldiLoader [42-293] methods=KaldiLoader,KaldiLoader,init,newProperties,load,loadTransform,loadProperties,getSenonePool,getHMMManager,getContextIndependentUnits,getLeftContextSize,getRightContextSize,getProperties,logInfo,getMeansPool,getMeansTransformationMatrixPool,getMeansTransformationVectorPool,getVariancePool,getVarianceTransformationMatrixPool,getVarianceTransformationVectorPool,getMixtureWeights,getTransitionMatrixPool,getTransformMatrix,update exported=true
+   CALL KaldiLoader -> init @67
+   CALL newProperties -> init @76
+   CALL newProperties -> ps.getString @76
+   CALL newProperties -> ps.getComponent @77
+   CALL load -> new KaldiTextParser @86
+   CALL load -> new TransitionModel @87
+   CALL load -> new KaldiGmmPool @88
+   CALL load -> new File @90
+   CALL load -> new URL(file.getPath()).openStream @91
+   CALL load -> new URL @91
+   CALL load -> file.getPath @91
+   CALL load -> new InputStreamReader @92
+   CALL load -> new BufferedReader @93
+   CALL load -> new HashMap<String, Integer> @94
+   CALL load -> br.readLine @97
+   CALL load -> line.split @98
+   CALL load -> Character.isLetter @99
+   CALL load -> fields[0].charAt @99
+   CALL load -> symbolTable.put @100
+   CALL load -> Integer.parseInt @100
+   CALL load -> new HashMap<String, Unit> @103
+   CALL load -> new LazyHmmManager @104
+   CALL load -> symbolTable.keySet @107
+   CALL load -> unitManager.getUnit @108
+   CALL load -> "SIL".equals @108
+   CALL load -> contextIndependentUnits.put @109
+   CALL load -> unit.getName @109
+   CALL load -> hmmManager.get @111
+   CALL load -> loadTransform @114
+   CALL load -> loadProperties @115
+   CALL loadTransform -> new URL @119
+   CALL loadTransform -> new File(location, "final.mat").getPath @119
+   CALL loadTransform -> new File @119
+   CALL loadTransform -> new InputStreamReader @120
+   CALL loadTransform -> transformUrl.openStream @120
+   CALL loadTransform -> new BufferedReader @121
+   CALL loadTransform -> new ArrayList<Float> @122
+   CALL loadTransform -> br.readLine @127
+   CALL loadTransform -> line.split @130
+   CALL loadTransform -> word.isEmpty @131
+   CALL loadTransform -> "[".equals @131
+   CALL loadTransform -> "]".equals @131
+   CALL loadTransform -> values.add @134
+   CALL loadTransform -> Float.parseFloat @134
+   CALL loadTransform -> values.iterator @145
+   CALL loadTransform -> valueIterator.next @149
+   CALL loadProperties -> new File @154
+   CALL loadProperties -> new URL(file.getPath()).openStream @155
+   CALL loadProperties -> new URL @155
+   CALL loadProperties -> file.getPath @155
+   CALL loadProperties -> new InputStreamReader @156
+   CALL loadProperties -> new BufferedReader @157
+   CALL loadProperties -> new Properties @158
+   CALL loadProperties -> br.readLine @161
+   CALL loadProperties -> line.split @162
+   CALL loadProperties -> modelProperties.put @163
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java | nonEmpty=108 | imports=10
+   FUN LazyHmmManager [32-47] params=parser,transitionModel,senonePool,symbolTable exported=true
+   FUN parseEventMap [49-65] params=parser exported=false
+   FUN parseSplitEventMap [67-81] params=parser exported=false
+   FUN parseTableEventMap [83-95] params=parser exported=false
+   FUN get [97-133] params=position,unit exported=true
+   CLS LazyHmmManager [25-134] methods=LazyHmmManager,parseEventMap,parseSplitEventMap,parseTableEventMap,get exported=true
+   CALL LazyHmmManager -> parser.expectToken @41
+   CALL LazyHmmManager -> parser.getInt @42
+   CALL LazyHmmManager -> parser.getInt @43
+   CALL LazyHmmManager -> parser.expectToken @44
+   CALL LazyHmmManager -> parseEventMap @45
+   CALL LazyHmmManager -> parser.expectToken @46
+   CALL parseEventMap -> parser.getToken @50
+   CALL parseEventMap -> "CE".equals @52
+   CALL parseEventMap -> new ConstantEventMap @53
+   CALL parseEventMap -> parser.getInt @53
+   CALL parseEventMap -> "SE".equals @55
+   CALL parseEventMap -> parseSplitEventMap @56
+   CALL parseEventMap -> "TE".equals @58
+   CALL parseEventMap -> parseTableEventMap @59
+   CALL parseEventMap -> "NULL".equals @61
+   CALL parseEventMap -> new InputMismatchException @64
+   CALL parseSplitEventMap -> parser.getInt @68
+   CALL parseSplitEventMap -> new ArrayList<Integer> @70
+   CALL parseSplitEventMap -> parser.getIntArray @71
+   CALL parseSplitEventMap -> values.add @72
+   CALL parseSplitEventMap -> parser.expectToken @74
+   CALL parseSplitEventMap -> parseEventMap @75
+   CALL parseSplitEventMap -> parseEventMap @76
+   CALL parseSplitEventMap -> new SplitEventMap @77
+   CALL parseSplitEventMap -> parser.expectToken @78
+   CALL parseTableEventMap -> parser.getInt @84
+   CALL parseTableEventMap -> parser.getInt @85
+   CALL parseTableEventMap -> new ArrayList<EventMap> @86
+   CALL parseTableEventMap -> parser.expectToken @88
+   CALL parseTableEventMap -> table.add @91
+   CALL parseTableEventMap -> parseEventMap @91
+   CALL parseTableEventMap -> parser.expectToken @93
+   CALL parseTableEventMap -> new TableEventMap @94
+   CALL get -> super.get @99
+   CALL get -> symbolTable.get @103
+   CALL get -> unit.getName @103
+   CALL get -> unit.isContextDependent @105
+   CALL get -> unit.getContext @106
+   CALL get -> context.getLeftContext @107
+   CALL get -> context.getRightContext @108
+   CALL get -> symbolTable.get @109
+   CALL get -> left.getName @109
+   CALL get -> symbolTable.get @110
+   CALL get -> right.getName @110
+   CALL get -> symbolTable.get @112
+   CALL get -> symbolTable.get @113
+   CALL get -> eventMap.map @117
+   CALL get -> eventMap.map @118
+   CALL get -> eventMap.map @119
+   CALL get -> senonePool.get @122
+   CALL get -> senonePool.get @123
+   CALL get -> senonePool.get @124
+   CALL get -> new SenoneSequence @125
+   CALL get -> transitionModel.getTransitionMatrix @128
+   CALL get -> new SenoneHMM @129
+   CALL get -> put @130
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java | nonEmpty=124 | imports=4
+   CLS Loader [25-146] methods=load,getMeansPool,getMeansTransformationMatrixPool,getMeansTransformationVectorPool,getVariancePool,getVarianceTransformationMatrixPool,getVarianceTransformationVectorPool,getMixtureWeights,getTransitionMatrixPool,getTransformMatrix,getSenonePool,getHMMManager,getContextIndependentUnits,logInfo,getLeftContextSize,getRightContextSize,getProperties,update exported=true
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java | nonEmpty=106 | imports=0
+   FUN Pool [33-36] params=name exported=true
+   FUN getName [43-45] params= exported=true
+   FUN get [54-56] params=id exported=true
+   FUN indexOf [64-66] params=object exported=true
+   FUN put [74-80] params=id,o exported=true
+   FUN size [87-89] params= exported=true
+   FUN logInfo [96-98] params=logger exported=true
+   FUN setFeature [106-108] params=feature,value exported=true
+   FUN getFeature [117-120] params=feature,defaultValue exported=true
+   CLS Pool [20-121] methods=Pool,getName,get,indexOf,put,size,logInfo,setFeature,getFeature exported=true
+   CALL Pool -> new ArrayList<T> @35
+   CALL get -> pool.get @55
+   CALL indexOf -> pool.indexOf @65
+   CALL put -> pool.size @75
+   CALL put -> pool.add @76
+   CALL put -> pool.set @78
+   CALL size -> pool.size @88
+   CALL logInfo -> logger.info @97
+   CALL logInfo -> size @97
+   CALL setFeature -> features.put @107
+   CALL getFeature -> features.get @118
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java | nonEmpty=54 | imports=1
+   CLS Senone [21-68] methods=getScore,calculateComponentScore,getID,dump,getMixtureComponents,getLogMixtureWeights exported=true
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java | nonEmpty=1064 | imports=10
+   FUN Sphinx3Loader [150-157] params=location,unitManager,distFloor,mixtureWeightFloor,varianceFloor,topGauNum,useCDUnits exported=true
+   FUN Sphinx3Loader [159-168] params=location,unitManager,distFloor,mixtureWeightFloor,varianceFloor,topGauNum,useCDUnits exported=true
+   FUN init [170-182] params=location,unitManager,distFloor,mixtureWeightFloor,varianceFloor,topGauNum,useCDUnits,logger exported=false
+   FUN Sphinx3Loader [184-186] params= exported=true
+   FUN getNumStates [188-190] params= exported=true
+   FUN getNumStreams [192-194] params= exported=true
+   FUN getNumGaussiansPerState [196-198] params= exported=true
+   FUN getVectorLength [200-202] params= exported=true
+   FUN getSenone2Ci [204-206] params= exported=true
+   FUN getLocation [208-210] params= exported=true
+   FUN hasTiedMixtures [212-215] params= exported=true
+   FUN newProperties [217-225] params=ps exported=true
+   FUN getDataStream [231-235] params=path exported=false
+   FUN load [237-263] params= exported=true
+   FUN getHmmManager [270-272] params= exported=false
+   FUN getMatrixPool [279-281] params= exported=false
+   FUN getMixtureWeightsPool [288-290] params= exported=false
+   FUN loadModelFiles [297-324] params= exported=false
+   FUN getContextIndependentUnits [326-329] params= exported=true
+   FUN getSenoneToCIPhone [334-387] params= exported=false
+   FUN createSenonePool [398-444] params=distFloor,varianceFloor exported=false
+   FUN createTiedSenonePool [455-506] params=distFloor,varianceFloor exported=false
+   FUN loadDensityFile [523-589] params=path,floor exported=true
+   FUN readS3BinaryHeader [604-637] params=path,props exported=true
+   FUN readWord [648-661] params=dis exported=false
+   FUN readChar [672-674] params=dis exported=false
+   FUN resetChecksum [682-684] params= exported=false
+   FUN validateChecksum [696-707] params=dis,doCheckSum exported=false
+   FUN readInt [718-727] params=dis exported=true
+   FUN readFloat [738-747] params=dis exported=true
+   FUN readFloatArray [761-768] params=dis,size exported=true
+   FUN loadHMMPool [783-933] params=useCDUnits,inputStream exported=false
+   FUN sameSenoneSequence [943-954] params=ssid1,ssid2 exported=false
+   FUN getSenoneSequence [963-969] params=stateid exported=false
+   FUN loadMixtureWeights [983-1028] params=path,floor exported=false
+   FUN loadTransitionMatrices [1040-1085] params=path exported=false
+   FUN loadTransformMatrix [1098-1138] params=path exported=false
+   FUN clearGauScores [1140-1145] params= exported=true
+   FUN setGauScoresQueueLength [1147-1152] params=scoresQueueLen exported=true
+   FUN getMeansPool [1154-1156] params= exported=true
+   FUN getMeansTransformationMatrixPool [1158-1160] params= exported=true
+   FUN getMeansTransformationVectorPool [1162-1164] params= exported=true
+   FUN getVariancePool [1166-1168] params= exported=true
+   FUN getVarianceTransformationMatrixPool [1170-1172] params= exported=true
+   FUN getVarianceTransformationVectorPool [1174-1176] params= exported=true
+   FUN getMixtureWeights [1178-1180] params= exported=true
+   FUN getTransitionMatrixPool [1182-1184] params= exported=true
+   FUN getTransformMatrix [1186-1188] params= exported=true
+   FUN getSenonePool [1190-1192] params= exported=true
+   FUN getLeftContextSize [1194-1196] params= exported=true
+   FUN getRightContextSize [1198-1200] params= exported=true
+   FUN getHMMManager [1202-1204] params= exported=true
+   FUN logInfo [1206-1227] params= exported=true
+   FUN getProperties [1229-1231] params= exported=true
+   FUN loadModelProps [1233-1244] params=path exported=false
+   FUN update [1246-1264] params=transform,clusters exported=true
+   CLS Sphinx3Loader [53-1265] methods=Sphinx3Loader,Sphinx3Loader,init,Sphinx3Loader,getNumStates,getNumStreams,getNumGaussiansPerState,getVectorLength,getSenone2Ci,getLocation,hasTiedMixtures,newProperties,getDataStream,load,getHmmManager,getMatrixPool,getMixtureWeightsPool,loadModelFiles,getContextIndependentUnits,getSenoneToCIPhone,createSenonePool,createTiedSenonePool,loadDensityFile,readS3BinaryHeader,readWord,readChar,resetChecksum,validateChecksum,readInt,readFloat,readFloatArray,loadHMMPool,sameSenoneSequence,getSenoneSequence,loadMixtureWeights,loadTransitionMatrices,loadTransformMatrix,clearGauScores,setGauScoresQueueLength,getMeansPool,getMeansTransformationMatrixPool,getMeansTransformationVectorPool,getVariancePool,getVarianceTransformationMatrixPool,getVarianceTransformationVectorPool,getMixtureWeights,getTransitionMatrixPool,getTransformMatrix,getSenonePool,getLeftContextSize,getRightContextSize,getHMMManager,logInfo,getProperties,loadModelProps,update exported=true
+   CALL Sphinx3Loader -> init @154
+   CALL Sphinx3Loader -> Logger.getLogger @156
+   CALL Sphinx3Loader -> getClass().getName @156
+   CALL Sphinx3Loader -> getClass @156
+   CALL Sphinx3Loader -> init @164
+   CALL Sphinx3Loader -> ConfigurationManagerUtils.resourceToURL @164
+   CALL Sphinx3Loader -> Logger.getLogger @167
+   CALL Sphinx3Loader -> getClass().getName @167
+   CALL Sphinx3Loader -> getClass @167
+   CALL init -> LogMath.getLogMath @173
+   CALL getLocation -> this.location.toString @209
+   CALL hasTiedMixtures -> modelProps.getProperty @213
+   CALL hasTiedMixtures -> modelType.equals @214
+   CALL newProperties -> init @219
+   CALL newProperties -> ConfigurationManagerUtils.getResource @219
+   CALL newProperties -> ps.getComponent @220
+   CALL newProperties -> ps.getFloat @221
+   CALL newProperties -> ps.getFloat @221
+   CALL newProperties -> ps.getFloat @222
+   CALL newProperties -> ps.getInt @223
+   CALL newProperties -> ps.getBoolean @224
+   CALL newProperties -> ps.getLogger @224
+   CALL getDataStream -> Configuration.class.getResourceAsStream @234
+   CALL load -> TimerPool.getTimer(this, "Load AM").start @240
+   CALL load -> TimerPool.getTimer @240
+   CALL load -> new HMMManager @242
+   CALL load -> new LinkedHashMap<> @243
+   CALL load -> loadModelFiles @254
+   CALL load -> new RuntimeException @256
+   CALL load -> TimerPool.getTimer(this, "Load AM").stop @261
+   CALL load -> TimerPool.getTimer @261
+   CALL loadModelFiles -> loadDensityFile @300
+   CALL loadModelFiles -> loadDensityFile @301
+   CALL loadModelFiles -> loadMixtureWeights @303
+   CALL loadModelFiles -> loadTransitionMatrices @304
+   CALL loadModelFiles -> loadTransformMatrix @305
+   CALL loadModelFiles -> loadModelProps @306
+   CALL loadModelFiles -> hasTiedMixtures @308
+   CALL loadModelFiles -> getSenoneToCIPhone @310
+   CALL loadModelFiles -> createTiedSenonePool @312
+   CALL loadModelFiles -> createSenonePool @315
+   CALL loadModelFiles -> getDataStream @319
+   CALL loadModelFiles -> new IOException @321
+   CALL loadModelFiles -> loadHMMPool @323
+   CALL getSenoneToCIPhone -> getDataStream @335
+   CALL getSenoneToCIPhone -> new IOException @337
+   CALL getSenoneToCIPhone -> new ExtendedStreamTokenizer @339
+   CALL getSenoneToCIPhone -> logger.fine @342
+   CALL getSenoneToCIPhone -> est.expectString @344
+   CALL getSenoneToCIPhone -> est.getInt @346
+   CALL getSenoneToCIPhone -> est.expectString @347
+   CALL getSenoneToCIPhone -> est.getInt @349
+   CALL getSenoneToCIPhone -> est.expectString @350
+   CALL getSenoneToCIPhone -> est.getInt @352
+   CALL getSenoneToCIPhone -> est.expectString @353
+   CALL getSenoneToCIPhone -> est.getInt @355
+   CALL getSenoneToCIPhone -> est.expectString @356
+   CALL getSenoneToCIPhone -> est.getInt @360
+   CALL getSenoneToCIPhone -> est.expectString @361
+   CALL getSenoneToCIPhone -> est.getInt @363
+   CALL getSenoneToCIPhone -> est.expectString @364
+   CALL getSenoneToCIPhone -> mixtureWeights.getStatesNum @368
+   CALL getSenoneToCIPhone -> transitionsPool.size @369
+   CALL getSenoneToCIPhone -> est.getString @375
+   CALL getSenoneToCIPhone -> est.getInt @376
+   CALL getSenoneToCIPhone -> est.getInt @379
+   CALL getSenoneToCIPhone -> est.expectString @381
+   CALL getSenoneToCIPhone -> est.close @386
+   CALL createSenonePool -> new Pool<> @399
+   CALL createSenonePool -> meansPool.size @401
+   CALL createSenonePool -> variancePool.size @402
+   CALL createSenonePool -> mixtureWeights.getGauPerState @403
+   CALL createSenonePool -> mixtureWeights.getStatesNum @404
+   CALL createSenonePool -> mixtureWeights.getStreamsNum @405
+   CALL createSenonePool -> logger.fine @408
+   CALL createSenonePool -> logger.fine @409
+   CALL createSenonePool -> logger.fine @410
+   CALL createSenonePool -> logger.fine @411
+   CALL createSenonePool -> meanTransformationMatrixPool.get @418
+   CALL createSenonePool -> meanTransformationVectorPool.get @420
+   CALL createSenonePool -> varianceTransformationMatrixPool.get @422
+   CALL createSenonePool -> varianceTransformationVectorPool.get @424
+   CALL createSenonePool -> new MixtureComponent @430
+   CALL createSenonePool -> meansPool.get @431
+   CALL createSenonePool -> variancePool.get @433
+   CALL createSenonePool -> new GaussianMixture @440
+   CALL createSenonePool -> pool.put @441
+   CALL createTiedSenonePool -> new Pool<> @456
+   CALL createTiedSenonePool -> meansPool.size @458
+   CALL createTiedSenonePool -> variancePool.size @459
+   CALL createTiedSenonePool -> mixtureWeights.getGauPerState @460
+   CALL createTiedSenonePool -> mixtureWeights.getStatesNum @461
+   CALL createTiedSenonePool -> mixtureWeights.getStreamsNum @462
+   CALL createTiedSenonePool -> logger.fine @464
+   CALL createTiedSenonePool -> logger.fine @465
+   CALL createTiedSenonePool -> logger.fine @466
+   CALL createTiedSenonePool -> logger.fine @467
+   CALL createTiedSenonePool -> meanTransformationMatrixPool.get @474
+   CALL createTiedSenonePool -> meanTransformationVectorPool.get @476
+   CALL createTiedSenonePool -> varianceTransformationMatrixPool.get @478
+   CALL createTiedSenonePool -> varianceTransformationVectorPool.get @480
+   CALL createTiedSenonePool -> new ArrayList<> @484
+   CALL createTiedSenonePool -> new PrunableMixtureComponent @489
+   CALL createTiedSenonePool -> meansPool.get @490
+   CALL createTiedSenonePool -> variancePool.get @492
+   CALL createTiedSenonePool -> mixtureComponents.add @496
+   CALL createTiedSenonePool -> new MixtureComponentSet @498
+   CALL createTiedSenonePool -> new SetBasedGaussianMixture @502
+   CALL createTiedSenonePool -> pool.put @503
+   CALL loadDensityFile -> new Properties @525
+   CALL loadDensityFile -> readS3BinaryHeader @528
+   CALL loadDensityFile -> props.getProperty @530
+   CALL loadDensityFile -> version.equals @532
+   CALL loadDensityFile -> new IOException @533
+   CALL loadDensityFile -> props.getProperty @536
+   CALL loadDensityFile -> checksum.equals @537
+   CALL loadDensityFile -> resetChecksum @538
+   CALL loadDensityFile -> readInt @540
+   CALL loadDensityFile -> readInt @541
+   CALL loadDensityFile -> readInt @542
+   CALL loadDensityFile -> readInt @546
+   CALL loadDensityFile -> readInt @549
+   CALL loadDensityFile -> logger.fine @551
+   CALL loadDensityFile -> logger.fine @552
+   CALL loadDensityFile -> logger.fine @553
+   CALL loadDensityFile -> logger.fine @554
+   CALL loadDensityFile -> logger.fine @555
+   CALL loadDensityFile -> new Pool<float[]> @563
+   CALL loadDensityFile -> pool.setFeature @564
+   CALL loadDensityFile -> pool.setFeature @565
+   CALL loadDensityFile -> pool.setFeature @566
+   CALL loadDensityFile -> readFloatArray @571
+   CALL loadDensityFile -> Utilities.floorData @572
+   CALL loadDensityFile -> pool.put @573
+   CALL loadDensityFile -> validateChecksum @579
+   CALL loadDensityFile -> dis.close @581
+   CALL readS3BinaryHeader -> getDataStream @607
+   CALL readS3BinaryHeader -> new IOException @610
+   CALL readS3BinaryHeader -> new DataInputStream @612
+   CALL readS3BinaryHeader -> new BufferedInputStream @612
+   CALL readS3BinaryHeader -> readWord @613
+   CALL readS3BinaryHeader -> id.equals @614
+   CALL readS3BinaryHeader -> new IOException @615
+   CALL readS3BinaryHeader -> readWord @618
+   CALL readS3BinaryHeader -> name.equals @619
+   CALL readS3BinaryHeader -> readWord @620
+   CALL readS3BinaryHeader -> props.setProperty @621
+   CALL readS3BinaryHeader -> dis.readInt @626
+   CALL readS3BinaryHeader -> logger.fine @628
+   CALL readS3BinaryHeader -> Utilities.swapInteger @630
+   CALL readS3BinaryHeader -> logger.fine @631
+   CALL readS3BinaryHeader -> new IOException @634
+   CALL readWord -> new StringBuilder @649
+   CALL readWord -> readChar @653
+   CALL readWord -> Character.isWhitespace @654
+   CALL readWord -> sb.append @657
+   CALL readWord -> readChar @658
+   CALL readWord -> Character.isWhitespace @659
+   CALL readWord -> sb.toString @660
+   CALL readChar -> dis.readByte @673
+   CALL validateChecksum -> readInt @701
+   CALL validateChecksum -> new IOException @703
+   CALL validateChecksum -> Long.toHexString @704
+   CALL validateChecksum -> Integer.toHexString @705
+   CALL readInt -> Utilities.readLittleEndianInt @721
+   CALL readInt -> dis.readInt @723
+   CALL readFloat -> Utilities.readLittleEndianInt @741
+   CALL readFloat -> dis.readInt @743
+   CALL readFloat -> Float.intBitsToFloat @746
+   CALL readFloatArray -> readFloat @765
+   CALL loadHMMPool -> new ExtendedStreamTokenizer @784
+   CALL loadHMMPool -> logger.fine @787
+   CALL loadHMMPool -> est.expectString @789
+   CALL loadHMMPool -> est.getInt @791
+   CALL loadHMMPool -> est.expectString @792
+   CALL loadHMMPool -> est.getInt @794
+   CALL loadHMMPool -> est.expectString @795
+   CALL loadHMMPool -> est.getInt @797
+   CALL loadHMMPool -> est.expectString @798
+   CALL loadHMMPool -> est.getInt @800
+   CALL loadHMMPool -> est.expectString @801
+   CALL loadHMMPool -> est.getInt @803
+   CALL loadHMMPool -> est.expectString @805
+   CALL loadHMMPool -> est.getInt @807
+   CALL loadHMMPool -> est.expectString @808
+   CALL loadHMMPool -> mixtureWeights.getStatesNum @812
+   CALL loadHMMPool -> transitionsPool.size @813
+   CALL loadHMMPool -> est.getString @817
+   CALL loadHMMPool -> est.getString @818
+   CALL loadHMMPool -> est.getString @819
+   CALL loadHMMPool -> est.getString @820
+   CALL loadHMMPool -> est.getString @821
+   CALL loadHMMPool -> est.getInt @822
+   CALL loadHMMPool -> est.getInt @827
+   CALL loadHMMPool -> est.expectString @830
+   CALL loadHMMPool -> left.equals @832
+   CALL loadHMMPool -> right.equals @833
+   CALL loadHMMPool -> position.equals @834
+   CALL loadHMMPool -> unitManager.getUnit @837
+   CALL loadHMMPool -> attribute.equals @837
+   CALL loadHMMPool -> contextIndependentUnits.put @838
+   CALL loadHMMPool -> unit.getName @838
+   CALL loadHMMPool -> logger.isLoggable @840
+   CALL loadHMMPool -> logger.fine @841
+   CALL loadHMMPool -> unit.isFiller @845
+   CALL loadHMMPool -> unit.getName().equals @845
+   CALL loadHMMPool -> unit.getName @845
+   CALL loadHMMPool -> transitionsPool.get @849
+   CALL loadHMMPool -> getSenoneSequence @850
+   CALL loadHMMPool -> new SenoneHMM @852
+   CALL loadHMMPool -> HMMPosition.lookup @853
+   CALL loadHMMPool -> hmmManager.put @854
+   CALL loadHMMPool -> hmmManager.get @857
+   CALL loadHMMPool -> new IOException @858
+   CALL loadHMMPool -> est.getString @871
+   CALL loadHMMPool -> est.getString @872
+   CALL loadHMMPool -> est.getString @873
+   CALL loadHMMPool -> est.getString @874
+   CALL loadHMMPool -> est.getString @875
+   CALL loadHMMPool -> est.getInt @876
+   CALL loadHMMPool -> est.getInt @881
+   CALL loadHMMPool -> est.expectString @885
+   CALL loadHMMPool -> left.equals @887
+   CALL loadHMMPool -> right.equals @888
+   CALL loadHMMPool -> position.equals @889
+   CALL loadHMMPool -> attribute.equals @890
+   CALL loadHMMPool -> unitName.equals @897
+   CALL loadHMMPool -> contextIndependentUnits.get @901
+   CALL loadHMMPool -> contextIndependentUnits.get @904
+   CALL loadHMMPool -> LeftRightContext.get @906
+   CALL loadHMMPool -> unitManager.getUnit @908
+   CALL loadHMMPool -> logger.isLoggable @913
+   CALL loadHMMPool -> logger.fine @914
+   CALL loadHMMPool -> transitionsPool.get @917
+   CALL loadHMMPool -> sameSenoneSequence @920
+   CALL loadHMMPool -> getSenoneSequence @921
+   CALL loadHMMPool -> new SenoneHMM @926
+   CALL loadHMMPool -> HMMPosition.lookup @927
+   CALL loadHMMPool -> hmmManager.put @928
+   CALL loadHMMPool -> est.close @932
+   CALL getSenoneSequence -> senonePool.get @966
+   CALL getSenoneSequence -> new SenoneSequence @968
+   CALL loadMixtureWeights -> logger.fine @985
+   CALL loadMixtureWeights -> new Properties @987
+   CALL loadMixtureWeights -> readS3BinaryHeader @989
+   CALL loadMixtureWeights -> props.getProperty @991
+   CALL loadMixtureWeights -> version.equals @993
+   CALL loadMixtureWeights -> new IOException @994
+   CALL loadMixtureWeights -> props.getProperty @997
+   CALL loadMixtureWeights -> checksum.equals @998
+   CALL loadMixtureWeights -> resetChecksum @999
+   CALL loadMixtureWeights -> readInt @1001
+   CALL loadMixtureWeights -> readInt @1002
+   CALL loadMixtureWeights -> readInt @1003
+   CALL loadMixtureWeights -> readInt @1004
+   CALL loadMixtureWeights -> new GaussianWeights @1005
+   CALL loadMixtureWeights -> logger.fine @1007
+   CALL loadMixtureWeights -> logger.fine @1008
+   CALL loadMixtureWeights -> logger.fine @1009
+   CALL loadMixtureWeights -> readFloatArray @1015
+   CALL loadMixtureWeights -> Utilities.normalize @1017
+   CALL loadMixtureWeights -> Utilities.floorData @1018
+   CALL loadMixtureWeights -> logMath.linearToLog @1019
+   CALL loadMixtureWeights -> mixtureWeights.put @1020
+   CALL loadMixtureWeights -> validateChecksum @1024
+   CALL loadMixtureWeights -> dis.close @1026
+   CALL loadTransitionMatrices -> logger.fine @1042
+   CALL loadTransitionMatrices -> new Properties @1044
+   CALL loadTransitionMatrices -> readS3BinaryHeader @1045
+   CALL loadTransitionMatrices -> props.getProperty @1047
+   CALL loadTransitionMatrices -> version.equals @1049
+   CALL loadTransitionMatrices -> new IOException @1050
+   CALL loadTransitionMatrices -> props.getProperty @1053
+   CALL loadTransitionMatrices -> checksum.equals @1054
+   CALL loadTransitionMatrices -> resetChecksum @1055
+   CALL loadTransitionMatrices -> new Pool<float[][]> @1057
+   CALL loadTransitionMatrices -> readInt @1059
+   CALL loadTransitionMatrices -> readInt @1060
+   CALL loadTransitionMatrices -> readInt @1061
+   CALL loadTransitionMatrices -> readInt @1062
+   CALL loadTransitionMatrices -> logMath.linearToLog @1070
+   CALL loadTransitionMatrices -> readFloatArray @1073
+   CALL loadTransitionMatrices -> Utilities.nonZeroFloor @1074
+   CALL loadTransitionMatrices -> Utilities.normalize @1075
+   CALL loadTransitionMatrices -> logMath.linearToLog @1076
+   CALL loadTransitionMatrices -> pool.put @1078
+   CALL loadTransitionMatrices -> validateChecksum @1081
+   CALL loadTransitionMatrices -> dis.close @1083
+   CALL loadTransformMatrix -> logger.fine @1099
+   CALL loadTransformMatrix -> new Properties @1101
+   CALL loadTransformMatrix -> readS3BinaryHeader @1105
+   CALL loadTransformMatrix -> new RuntimeException @1107
+   CALL loadTransformMatrix -> props.getProperty @1112
+   CALL loadTransformMatrix -> version.equals @1114
+   CALL loadTransformMatrix -> new IOException @1115
+   CALL loadTransformMatrix -> props.getProperty @1118
+   CALL loadTransformMatrix -> checksum.equals @1119
+   CALL loadTransformMatrix -> resetChecksum @1120
+   CALL loadTransformMatrix -> readInt @1122
+   CALL loadTransformMatrix -> readInt @1123
+   CALL loadTransformMatrix -> readInt @1124
+   CALL loadTransformMatrix -> readInt @1125
+   CALL loadTransformMatrix -> readFloatArray @1131
+   CALL loadTransformMatrix -> validateChecksum @1134
+   CALL loadTransformMatrix -> dis.close @1136
+   CALL clearGauScores -> mixture.clearStoredScores @1144
+   CALL setGauScoresQueueLength -> mixture.setScoreQueueLength @1151
+   CALL logInfo -> logger.info @1207
+   CALL logInfo -> meansPool.logInfo @1208
+   CALL logInfo -> variancePool.logInfo @1209
+   CALL logInfo -> transitionsPool.logInfo @1210
+   CALL logInfo -> senonePool.logInfo @1211
+   CALL logInfo -> meanTransformationMatrixPool.logInfo @1214
+   CALL logInfo -> meanTransformationVectorPool.logInfo @1216
+   CALL logInfo -> varianceTransformationMatrixPool.logInfo @1218
+   CALL logInfo -> varianceTransformationVectorPool.logInfo @1220
+   CALL logInfo -> mixtureWeights.logInfo @1222
+   CALL logInfo -> senonePool.logInfo @1223
+   CALL logInfo -> logger.info @1224
+   CALL logInfo -> contextIndependentUnits.size @1225
+   CALL logInfo -> hmmManager.logInfo @1226
+   CALL loadModelProps -> new Properties @1235
+   CALL loadModelProps -> new BufferedReader @1236
+   CALL loadModelProps -> new InputStreamReader @1236
+   CALL loadModelProps -> getDataStream @1237
+   CALL loadModelProps -> reader.readLine @1239
+   CALL loadModelProps -> line.split @1240
+   CALL loadModelProps -> props.put @1241
+   CALL update -> meansPool.size @1247
+   CALL update -> clusters.getClassIndex @1248
+   CALL update -> getVectorLength @1249
+   CALL update -> meansPool.get @1250
+   CALL update -> getVectorLength @1253
+   CALL update -> getVectorLength @1255
+   CALL update -> transform.getAs @1256
+   CALL update -> transform.getBs @1259
+   CALL update -> System.arraycopy @1261
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java | nonEmpty=26 | imports=0
+   FUN ConstantEventMap [18-20] params=value exported=true
+   FUN map [28-30] params=pdfClass,context exported=true
+   CLS ConstantEventMap [9-31] methods=ConstantEventMap,map exported=true
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java | nonEmpty=15 | imports=0
+   CLS EventMap [7-18] methods=map exported=true
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java | nonEmpty=22 | imports=2
+   FUN KaldiGmmPool [16-26] params=parser exported=true
+   CLS KaldiGmmPool [10-27] methods=KaldiGmmPool exported=true
+   CALL KaldiGmmPool -> parser.expectToken @18
+   CALL KaldiGmmPool -> parser.getInt @20
+   CALL KaldiGmmPool -> parser.expectToken @21
+   CALL KaldiGmmPool -> parser.getInt @22
+   CALL KaldiGmmPool -> put @25
+   CALL KaldiGmmPool -> new DiagGmm @25
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java | nonEmpty=71 | imports=0
+   FUN KaldiTextParser [19-30] params=path exported=true
+   FUN getToken [32-34] params= exported=true
+   FUN getInt [36-38] params= exported=true
+   FUN parseFloat [40-42] params= exported=true
+   FUN getIntArray [44-54] params= exported=true
+   FUN getFloatArray [56-66] params= exported=true
+   FUN getTokenList [68-77] params=openToken,closeToken exported=true
+   FUN expectToken [79-82] params=expected exported=true
+   FUN assertToken [84-91] params=expected,actual exported=true
+   CLS KaldiTextParser [15-92] methods=KaldiTextParser,getToken,getInt,parseFloat,getIntArray,getFloatArray,getTokenList,expectToken,assertToken exported=true
+   CALL KaldiTextParser -> new File @23
+   CALL KaldiTextParser -> new URL(modelFile.getPath()).openStream @24
+   CALL KaldiTextParser -> new URL @24
+   CALL KaldiTextParser -> modelFile.getPath @24
+   CALL KaldiTextParser -> new File @25
+   CALL KaldiTextParser -> new URL(treeFile.getPath()).openStream @26
+   CALL KaldiTextParser -> new URL @26
+   CALL KaldiTextParser -> treeFile.getPath @26
+   CALL KaldiTextParser -> new SequenceInputStream @28
+   CALL KaldiTextParser -> new Scanner @29
+   CALL getToken -> scanner.next @33
+   CALL getInt -> scanner.nextInt @37
+   CALL parseFloat -> scanner.nextFloat @41
+   CALL getIntArray -> new ArrayList<Integer> @45
+   CALL getIntArray -> getTokenList @46
+   CALL getIntArray -> ints.add @47
+   CALL getIntArray -> Integer.parseInt @47
+   CALL getIntArray -> ints.size @49
+   CALL getIntArray -> ints.get @51
+   CALL getFloatArray -> new ArrayList<Float> @57
+   CALL getFloatArray -> getTokenList @58
+   CALL getFloatArray -> floats.add @59
+   CALL getFloatArray -> Float.parseFloat @59
+   CALL getFloatArray -> floats.size @61
+   CALL getFloatArray -> floats.get @63
+   CALL getTokenList -> expectToken @69
+   CALL getTokenList -> new ArrayList<String> @70
+   CALL getTokenList -> closeToken.equals @73
+   CALL getTokenList -> scanner.next @73
+   CALL getTokenList -> tokens.add @74
+   CALL expectToken -> scanner.next @80
+   CALL expectToken -> assertToken @81
+   CALL assertToken -> actual.equals @85
+   CALL assertToken -> String.format @89
+   CALL assertToken -> new InputMismatchException @90
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java | nonEmpty=45 | imports=0
+   FUN SplitEventMap [30-38] params=key,values,yesMap,noMap exported=true
+   FUN map [47-50] params=pdfClass,context exported=true
+   CLS SplitEventMap [16-51] methods=SplitEventMap,map exported=true
+   CALL SplitEventMap -> new HashSet<Integer> @35
+   CALL map -> values.contains @48
+   CALL map -> getKeyValue @48
+   CALL map -> yesMap.map @49
+   CALL map -> noMap.map @49
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java | nonEmpty=23 | imports=0
+   FUN TableEventMap [17-20] params=key,table exported=true
+   FUN map [25-28] params=pdfClass,context exported=true
+   CLS TableEventMap [7-29] methods=TableEventMap,map exported=true
+   CALL TableEventMap -> new ArrayList<EventMap> @19
+   CALL map -> table.get @26
+   CALL map -> getKeyValue @26
+   CALL map -> eventMap.map @27
+### src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java | nonEmpty=156 | imports=1
+   FUN HmmState [18-22] params=id,pdfClass,transitions exported=true
+   FUN getId [24-26] params= exported=true
+   FUN getPdfClass [28-30] params= exported=true
+   FUN getTransitions [32-34] params= exported=true
+   FUN size [36-38] params= exported=true
+   FUN toString [40-44] params= exported=true
+   FUN Triple [53-57] params=phone,hmmState,pdf exported=true
+   FUN equals [59-69] params=object exported=true
+   FUN hashCode [71-74] params= exported=true
+   FUN toString [76-79] params= exported=true
+   FUN TransitionModel [96-124] params=parser exported=true
+   FUN parseTopology [126-165] params=parser exported=false
+   FUN getTransitionMatrix [177-193] params=phone,pdfs exported=true
+   CLS HmmState [12-45] methods=HmmState,getId,getPdfClass,getTransitions,size,toString exported=true
+   CLS Triple [47-80] methods=Triple,equals,hashCode,toString exported=true
+   CLS TransitionModel [85-194] methods=TransitionModel,parseTopology,getTransitionMatrix exported=true
+   CALL HmmState -> new ArrayList<Integer> @21
+   CALL size -> transitions.size @37
+   CALL toString -> String.format @42
+   CALL toString -> String.format @78
+   CALL TransitionModel -> parser.expectToken @97
+   CALL TransitionModel -> parseTopology @98
+   CALL TransitionModel -> parser.expectToken @100
+   CALL TransitionModel -> new HashMap<Triple, Integer> @101
+   CALL TransitionModel -> parser.getInt @102
+   CALL TransitionModel -> parser.getInt @106
+   CALL TransitionModel -> parser.getInt @107
+   CALL TransitionModel -> parser.getInt @108
+   CALL TransitionModel -> new Triple @109
+   CALL TransitionModel -> transitionStates.put @110
+   CALL TransitionModel -> phoneStates.get(phone).get(hmmState).getTransitions().size @112
+   CALL TransitionModel -> phoneStates.get(phone).get(hmmState).getTransitions @112
+   CALL TransitionModel -> phoneStates.get(phone).get @112
+   CALL TransitionModel -> phoneStates.get @112
+   CALL TransitionModel -> parser.expectToken @115
+   CALL TransitionModel -> parser.expectToken @116
+   CALL TransitionModel -> parser.getFloatArray @117
+   CALL TransitionModel -> parser.expectToken @118
+   CALL TransitionModel -> parser.expectToken @119
+   CALL TransitionModel -> LogMath.getLogMath @121
+   CALL TransitionModel -> logMath.lnToLog @123
+   CALL parseTopology -> parser.expectToken @127
+   CALL parseTopology -> new HashMap<Integer, List<HmmState>> @129
+   CALL parseTopology -> "<TopologyEntry>".equals @132
+   CALL parseTopology -> parser.getToken @132
+   CALL parseTopology -> parser.assertToken @133
+   CALL parseTopology -> parser.expectToken @134
+   CALL parseTopology -> new ArrayList<Integer> @136
+   CALL parseTopology -> "</ForPhones>".equals @137
+   CALL parseTopology -> parser.getToken @137
+   CALL parseTopology -> phones.add @138
+   CALL parseTopology -> Integer.parseInt @138
+   CALL parseTopology -> new ArrayList<HmmState> @140
+   CALL parseTopology -> "<State>".equals @141
+   CALL parseTopology -> parser.getToken @141
+   CALL parseTopology -> parser.getInt @143
+   CALL parseTopology -> parser.getToken @144
+   CALL parseTopology -> "<PdfClass>".equals @146
+   CALL parseTopology -> parser.getInt @147
+   CALL parseTopology -> new ArrayList<Integer> @148
+   CALL parseTopology -> "<Transition>".equals @149
+   CALL parseTopology -> parser.getToken @149
+   CALL parseTopology -> transitions.add @150
+   CALL parseTopology -> parser.getInt @150
+   CALL parseTopology -> parser.getToken @152
+   CALL parseTopology -> parser.assertToken @155
+   CALL parseTopology -> states.add @156
+   CALL parseTopology -> new HmmState @156
+   CALL parseTopology -> phoneStates.put @161
+   CALL parseTopology -> parser.assertToken @164
+   CALL getTransitionMatrix -> Arrays.fill @180
+   CALL getTransitionMatrix -> phoneStates.get @182
+   CALL getTransitionMatrix -> state.getId @183
+   CALL getTransitionMatrix -> Arrays.fill @184
+   CALL getTransitionMatrix -> new Triple @185
+   CALL getTransitionMatrix -> transitionStates.get @186
+   CALL getTransitionMatrix -> state.getTransitions @188

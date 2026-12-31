@@ -1,0 +1,1431 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "type": "file",
+      "name": "GrXMLGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "summary": "GrXML (W3C standard) grammar implementation that parses XML grammar documents via SAX and assembles a network of GrammarNodes from JSGF rules.",
+      "tags": [
+        "grammar",
+        "sax-parser",
+        "xml-grammar",
+        "grammar-node-builder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:GrXMLGrammar",
+      "type": "class",
+      "name": "GrXMLGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "lineRange": [
+        34,
+        108
+      ],
+      "summary": "Represents a GrXML grammar extending JSGFBaseGrammar; parses XML and builds public rule graphs of GrammarNodes.",
+      "tags": [
+        "grammar-model",
+        "sax-parser",
+        "grammar-node-builder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:loadXML",
+      "type": "function",
+      "name": "loadXML",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "lineRange": [
+        38,
+        59
+      ],
+      "summary": "Parses the GrXML document from baseURL using SAX, populating the rules map and wrapping parse errors as IOExceptions.",
+      "tags": [
+        "sax-parser",
+        "xml-parsing",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:commitChanges",
+      "type": "function",
+      "name": "commitChanges",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "lineRange": [
+        68,
+        106
+      ],
+      "summary": "Commits the loaded grammar by building GrammarNode networks for every rule and wiring start and final nodes.",
+      "tags": [
+        "grammar-builder",
+        "grammar-node",
+        "commit"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "type": "file",
+      "name": "GrXMLHandler.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "summary": "SAX content handler that translates GrXML elements (rule, item, one-of) into a tree of JSGFRule objects during grammar parsing.",
+      "tags": [
+        "sax-handler",
+        "grammar-builder",
+        "xml-callbacks"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "class",
+      "name": "GrXMLHandler",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        20,
+        111
+      ],
+      "summary": "Extends DefaultHandler to convert SAX XML events into JSGFRule tree structures held in a rule map.",
+      "tags": [
+        "sax-handler",
+        "grammar-builder",
+        "xml-callbacks"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "function",
+      "name": "GrXMLHandler",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        27,
+        31
+      ],
+      "summary": "Constructs the handler with the base URL input stream, rules map and logger.",
+      "tags": [
+        "constructor",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:startElement",
+      "type": "function",
+      "name": "startElement",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        33,
+        63
+      ],
+      "summary": "Handles rule/item/one-of start elements by instantiating the corresponding JSGFRule nodes.",
+      "tags": [
+        "sax-handler",
+        "grammar-builder",
+        "xml-callbacks"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:characters",
+      "type": "function",
+      "name": "characters",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        65,
+        78
+      ],
+      "summary": "Accumulates non-whitespace text as JSGFRuleToken leaves attached to the current rule.",
+      "tags": [
+        "sax-handler",
+        "grammar-builder",
+        "text-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:addToCurrent",
+      "type": "function",
+      "name": "addToCurrent",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        80,
+        101
+      ],
+      "summary": "Attaches a newly created rule to the current sequence or alternatives parent.",
+      "tags": [
+        "grammar-builder",
+        "tree-construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:endElement",
+      "type": "function",
+      "name": "endElement",
+      "filePath": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "lineRange": [
+        104,
+        110
+      ],
+      "summary": "Pops the current rule back to its parent when a rule/item/one-of element ends.",
+      "tags": [
+        "sax-handler",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "type": "file",
+      "name": "JSGFGrammarParseException.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "summary": "Checked exception for JSGF parse errors, carrying line number, character number, message and error details.",
+      "tags": [
+        "exception",
+        "error-handling",
+        "parse-error"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "class",
+      "name": "JSGFGrammarParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "lineRange": [
+        10,
+        27
+      ],
+      "summary": "Exception type capturing the location and details of a JSGF grammar parse failure.",
+      "tags": [
+        "exception",
+        "error-handling",
+        "parse-error"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "function",
+      "name": "JSGFGrammarParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "lineRange": [
+        18,
+        23
+      ],
+      "summary": "Constructs the exception with line number, character number, message and details.",
+      "tags": [
+        "constructor",
+        "exception",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException@24",
+      "type": "function",
+      "name": "JSGFGrammarParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "lineRange": [
+        24,
+        26
+      ],
+      "summary": "Constructs the exception with a detail message.",
+      "tags": [
+        "constructor",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "type": "file",
+      "name": "JSGFRuleGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "summary": "In-memory JSGF grammar model managing rules, imports, tags and documentation comments, with cross-grammar rule resolution and JSGF text serialization.",
+      "tags": [
+        "grammar-model",
+        "rule-management",
+        "jsfg-grammar",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "class",
+      "name": "JSGFRuleGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        37,
+        648
+      ],
+      "summary": "Central grammar model storing rules and imports, resolving rule references via a grammar manager and serializing to JSGF.",
+      "tags": [
+        "grammar-model",
+        "rule-management",
+        "jsfg-grammar",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "function",
+      "name": "JSGFRuleGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        84,
+        87
+      ],
+      "summary": "Constructs a grammar with a name and manager.",
+      "tags": [
+        "constructor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addGrammarDocComment",
+      "type": "function",
+      "name": "addGrammarDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        92,
+        94
+      ],
+      "summary": "Adds a documentation comment for the grammar.",
+      "tags": [
+        "accessor",
+        "documentation",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImport",
+      "type": "function",
+      "name": "addImport",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        102,
+        106
+      ],
+      "summary": "Registers an imported grammar name.",
+      "tags": [
+        "mutator",
+        "grammar-model",
+        "import"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImportDocComment",
+      "type": "function",
+      "name": "addImportDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        112,
+        114
+      ],
+      "summary": "Associates a documentation comment with an import.",
+      "tags": [
+        "accessor",
+        "documentation",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addRuleDocComment",
+      "type": "function",
+      "name": "addRuleDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        120,
+        122
+      ],
+      "summary": "Associates a documentation comment with a rule.",
+      "tags": [
+        "accessor",
+        "documentation",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addSampleSentence",
+      "type": "function",
+      "name": "addSampleSentence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        130,
+        136
+      ],
+      "summary": "Adds a sample sentence to a rule.",
+      "tags": [
+        "mutator",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:deleteRule",
+      "type": "function",
+      "name": "deleteRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        144,
+        146
+      ],
+      "summary": "Removes a rule by name after looking it up.",
+      "tags": [
+        "mutator",
+        "grammar-model",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getGrammarDocComment",
+      "type": "function",
+      "name": "getGrammarDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        151,
+        153
+      ],
+      "summary": "Returns the grammar's documentation comment.",
+      "tags": [
+        "accessor",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImportDocComment",
+      "type": "function",
+      "name": "getImportDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        159,
+        161
+      ],
+      "summary": "Returns the documentation comment for an import.",
+      "tags": [
+        "accessor",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getJSGFTags",
+      "type": "function",
+      "name": "getJSGFTags",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        169,
+        171
+      ],
+      "summary": "Returns the tags associated with a rule.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        187,
+        189
+      ],
+      "summary": "Returns the grammar name.",
+      "tags": [
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRule",
+      "type": "function",
+      "name": "getRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        198,
+        204
+      ],
+      "summary": "Returns the rule bound to a name.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleDocComment",
+      "type": "function",
+      "name": "getRuleDocComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        210,
+        212
+      ],
+      "summary": "Returns the documentation comment for a rule.",
+      "tags": [
+        "accessor",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRulePublic",
+      "type": "function",
+      "name": "isRulePublic",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        221,
+        227
+      ],
+      "summary": "Reports whether a rule is public.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImports",
+      "type": "function",
+      "name": "getImports",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        232,
+        234
+      ],
+      "summary": "Returns the list of imported grammars.",
+      "tags": [
+        "accessor",
+        "grammar-model",
+        "import"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleNames",
+      "type": "function",
+      "name": "getRuleNames",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        239,
+        241
+      ],
+      "summary": "Returns the names of all defined rules.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:removeImport",
+      "type": "function",
+      "name": "removeImport",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        249,
+        253
+      ],
+      "summary": "Removes an import if present.",
+      "tags": [
+        "mutator",
+        "grammar-model",
+        "import"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolve",
+      "type": "function",
+      "name": "resolve",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        263,
+        407
+      ],
+      "summary": "Resolves a rule reference against imported grammars, handling ambiguous references with warnings.",
+      "tags": [
+        "name-resolution",
+        "grammar-model",
+        "import"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveAllRules",
+      "type": "function",
+      "name": "resolveAllRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        412,
+        430
+      ],
+      "summary": "Validates all imported grammars and resolves every rule in this grammar.",
+      "tags": [
+        "name-resolution",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveRule",
+      "type": "function",
+      "name": "resolveRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        438,
+        497
+      ],
+      "summary": "Recursively resolves a rule tree, recording rule tags.",
+      "tags": [
+        "name-resolution",
+        "grammar-model",
+        "recursion"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled",
+      "type": "function",
+      "name": "setEnabled",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        505,
+        509
+      ],
+      "summary": "Sets the enabled flag on all rules.",
+      "tags": [
+        "mutator",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isEnabled",
+      "type": "function",
+      "name": "isEnabled",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        511,
+        517
+      ],
+      "summary": "Reports whether a rule is enabled.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled@527",
+      "type": "function",
+      "name": "setEnabled",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        527,
+        532
+      ],
+      "summary": "Sets the enabled flag on a single rule.",
+      "tags": [
+        "mutator",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRule",
+      "type": "function",
+      "name": "setRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        545,
+        548
+      ],
+      "summary": "Binds a JSGFRuleState rule under a name with public visibility.",
+      "tags": [
+        "mutator",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        555,
+        589
+      ],
+      "summary": "Serializes the grammar, imports and rules to JSGF text.",
+      "tags": [
+        "serialization",
+        "grammar-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:formatComment",
+      "type": "function",
+      "name": "formatComment",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        602,
+        618
+      ],
+      "summary": "Formats a documentation comment as a JSGF comment block.",
+      "tags": [
+        "serialization",
+        "documentation",
+        "text-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:saveJSGF",
+      "type": "function",
+      "name": "saveJSGF",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        632,
+        637
+      ],
+      "summary": "Writes the serialized grammar to a file via a print stream.",
+      "tags": [
+        "serialization",
+        "io",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRuleChanged",
+      "type": "function",
+      "name": "isRuleChanged",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        639,
+        642
+      ],
+      "summary": "Reports whether a rule has changed.",
+      "tags": [
+        "accessor",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRuleChanged",
+      "type": "function",
+      "name": "setRuleChanged",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "lineRange": [
+        644,
+        647
+      ],
+      "summary": "Marks a rule as changed or unchanged.",
+      "tags": [
+        "mutator",
+        "grammar-model"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:GrXMLGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:GrXMLGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:loadXML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:commitChanges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java:commitChanges",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:GrXMLHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:startElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:startElement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:characters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:characters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:addToCurrent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:endElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java:endElement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException@24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java:JSGFGrammarParseException@24",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:JSGFRuleGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addGrammarDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addGrammarDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImport",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImportDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addImportDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addRuleDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addRuleDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addSampleSentence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:addSampleSentence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:deleteRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:deleteRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getGrammarDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getGrammarDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImportDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImportDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getJSGFTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getJSGFTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleDocComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleDocComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRulePublic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRulePublic",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getImports",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:getRuleNames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:removeImport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:removeImport",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolve",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolve",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveAllRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveAllRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolveRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isEnabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled@527",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setEnabled@527",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:formatComment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:formatComment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:saveJSGF",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:saveJSGF",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRuleChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:isRuleChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRuleChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:setRuleChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java:resolve",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:retrieveGrammar",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

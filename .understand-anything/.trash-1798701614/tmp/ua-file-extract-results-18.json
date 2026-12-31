@@ -1,0 +1,3064 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 84,
+      "functions": [
+        {
+          "name": "NGramProbability",
+          "startLine": 41,
+          "endLine": 48,
+          "params": [
+            "which",
+            "wordID",
+            "probabilityID",
+            "backoffID",
+            "firstNPlus1GramEntry"
+          ]
+        },
+        {
+          "name": "getWhichFollower",
+          "startLine": 55,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "getWordID",
+          "startLine": 64,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "getProbabilityID",
+          "startLine": 73,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "getBackoffID",
+          "startLine": 82,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "getFirstNPlus1GramEntry",
+          "startLine": 91,
+          "endLine": 93,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "NGramProbability",
+          "startLine": 19,
+          "endLine": 94,
+          "methods": [
+            "NGramProbability",
+            "getWhichFollower",
+            "getWordID",
+            "getProbabilityID",
+            "getBackoffID",
+            "getFirstNPlus1GramEntry"
+          ],
+          "properties": [
+            "which",
+            "wordID",
+            "probabilityID",
+            "backoffID",
+            "firstNPlus1GramEntry"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NGramProbability",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getWhichFollower",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "getWordID",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "getProbabilityID",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "getBackoffID",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "getFirstNPlus1GramEntry",
+          "line": 91,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 107,
+      "nonEmptyLines": 86,
+      "functions": [
+        {
+          "name": "NMaxGramBuffer",
+          "startLine": 37,
+          "endLine": 39,
+          "params": [
+            "buffer",
+            "numberNGrams",
+            "bigEndian",
+            "is32bits",
+            "n",
+            "firstCurrentNGramEntry"
+          ]
+        },
+        {
+          "name": "getProbabilityID",
+          "startLine": 48,
+          "endLine": 56,
+          "params": [
+            "nthFollower"
+          ]
+        },
+        {
+          "name": "findNGram",
+          "startLine": 65,
+          "endLine": 85,
+          "params": [
+            "nthWordID"
+          ]
+        },
+        {
+          "name": "getNGramProbability",
+          "startLine": 94,
+          "endLine": 106,
+          "params": [
+            "nthFollower"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NMaxGramBuffer",
+          "startLine": 25,
+          "endLine": 107,
+          "methods": [
+            "NMaxGramBuffer",
+            "getProbabilityID",
+            "findNGram",
+            "getNGramProbability"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "NMaxGramBuffer",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "getProbabilityID",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "findNGram",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "getNGramProbability",
+          "line": 94,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getProbabilityID",
+          "callee": "is32bits",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getProbabilityID",
+          "callee": "setPosition",
+          "lineNumber": 53
+        },
+        {
+          "caller": "getProbabilityID",
+          "callee": "is32bits",
+          "lineNumber": 53
+        },
+        {
+          "caller": "getProbabilityID",
+          "callee": "readBytesAsInt",
+          "lineNumber": 55
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getNumberNGrams",
+          "lineNumber": 68
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getWordID",
+          "lineNumber": 73
+        },
+        {
+          "caller": "findNGram",
+          "callee": "getNGramProbability",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "is32bits",
+          "lineNumber": 98
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "setPosition",
+          "lineNumber": 100
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "readBytesAsInt",
+          "lineNumber": 103
+        },
+        {
+          "caller": "getNGramProbability",
+          "callee": "new NGramProbability",
+          "lineNumber": 105
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 117,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "UnigramProbability",
+          "startLine": 36,
+          "endLine": 42,
+          "params": [
+            "wordID",
+            "logProbability",
+            "logBackoff",
+            "firstBigramEntry"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 50,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getWordID",
+          "startLine": 61,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "getLogProbability",
+          "startLine": 71,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "getLogBackoff",
+          "startLine": 81,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "getFirstBigramEntry",
+          "startLine": 91,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "setLogProbability",
+          "startLine": 101,
+          "endLine": 103,
+          "params": [
+            "logProbability"
+          ]
+        },
+        {
+          "name": "setLogBackoff",
+          "startLine": 111,
+          "endLine": 113,
+          "params": [
+            "logBackoff"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UnigramProbability",
+          "startLine": 20,
+          "endLine": 114,
+          "methods": [
+            "UnigramProbability",
+            "toString",
+            "getWordID",
+            "getLogProbability",
+            "getLogBackoff",
+            "getFirstBigramEntry",
+            "setLogProbability",
+            "setLogBackoff"
+          ],
+          "properties": [
+            "wordID",
+            "logProbability",
+            "logBackoff",
+            "firstBigramEntry"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UnigramProbability",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "getWordID",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "getLogProbability",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "getLogBackoff",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "getFirstBigramEntry",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "setLogProbability",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "setLogBackoff",
+          "line": 111,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 247,
+      "nonEmptyLines": 223,
+      "functions": [
+        {
+          "name": "NgramTrie",
+          "startLine": 19,
+          "endLine": 56,
+          "params": [
+            "counts",
+            "quantProbBoLen",
+            "quantProbLen"
+          ]
+        },
+        {
+          "name": "getMem",
+          "startLine": 62,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "findNgram",
+          "startLine": 75,
+          "endLine": 86,
+          "params": [
+            "ngramSet",
+            "wordId",
+            "range"
+          ]
+        },
+        {
+          "name": "readNgramBackoff",
+          "startLine": 98,
+          "endLine": 104,
+          "params": [
+            "wordId",
+            "orderMinusTwo",
+            "range",
+            "quant"
+          ]
+        },
+        {
+          "name": "readNgramProb",
+          "startLine": 116,
+          "endLine": 122,
+          "params": [
+            "wordId",
+            "orderMinusTwo",
+            "range",
+            "quant"
+          ]
+        },
+        {
+          "name": "calculatePivot",
+          "startLine": 127,
+          "endLine": 129,
+          "params": [
+            "offset",
+            "range",
+            "width"
+          ]
+        },
+        {
+          "name": "uniformFind",
+          "startLine": 134,
+          "endLine": 150,
+          "params": [
+            "ngram",
+            "range",
+            "wordId"
+          ]
+        },
+        {
+          "name": "getNgram",
+          "startLine": 155,
+          "endLine": 159,
+          "params": [
+            "orderMinusTwo"
+          ]
+        },
+        {
+          "name": "requiredBits",
+          "startLine": 164,
+          "endLine": 169,
+          "params": [
+            "maxValue"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NgramTrie",
+          "startLine": 10,
+          "endLine": 247,
+          "methods": [
+            "NgramTrie",
+            "getMem",
+            "findNgram",
+            "readNgramBackoff",
+            "readNgramProb",
+            "calculatePivot",
+            "uniformFind",
+            "getNgram",
+            "requiredBits"
+          ],
+          "properties": [
+            "middles",
+            "longest",
+            "bitArr",
+            "ordersNum",
+            "quantProbBoLen",
+            "quantProbLen"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NgramTrie",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "getMem",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "readNgramBackoff",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "readNgramProb",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "NgramTrie",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NgramTrie",
+          "callee": "requiredBits",
+          "lineNumber": 23
+        },
+        {
+          "caller": "NgramTrie",
+          "callee": "requiredBits",
+          "lineNumber": 29
+        },
+        {
+          "caller": "NgramTrie",
+          "callee": "new NgramTrieBitarr",
+          "lineNumber": 40
+        },
+        {
+          "caller": "NgramTrie",
+          "callee": "new MiddleNgramSet",
+          "lineNumber": 52
+        },
+        {
+          "caller": "NgramTrie",
+          "callee": "new LongestNgramSet",
+          "lineNumber": 54
+        },
+        {
+          "caller": "getMem",
+          "callee": "bitArr.getArr",
+          "lineNumber": 63
+        },
+        {
+          "caller": "findNgram",
+          "callee": "uniformFind",
+          "lineNumber": 78
+        },
+        {
+          "caller": "findNgram",
+          "callee": "range.setFound",
+          "lineNumber": 79
+        },
+        {
+          "caller": "findNgram",
+          "callee": "((MiddleNgramSet)ngramSet).readNextRange",
+          "lineNumber": 84
+        },
+        {
+          "caller": "readNgramBackoff",
+          "callee": "getNgram",
+          "lineNumber": 100
+        },
+        {
+          "caller": "readNgramBackoff",
+          "callee": "findNgram",
+          "lineNumber": 101
+        },
+        {
+          "caller": "readNgramBackoff",
+          "callee": "quant.readBackoff",
+          "lineNumber": 103
+        },
+        {
+          "caller": "readNgramBackoff",
+          "callee": "ngram.getNgramWeightsOffset",
+          "lineNumber": 103
+        },
+        {
+          "caller": "readNgramProb",
+          "callee": "getNgram",
+          "lineNumber": 118
+        },
+        {
+          "caller": "readNgramProb",
+          "callee": "findNgram",
+          "lineNumber": 119
+        },
+        {
+          "caller": "readNgramProb",
+          "callee": "quant.readProb",
+          "lineNumber": 121
+        },
+        {
+          "caller": "readNgramProb",
+          "callee": "ngram.getNgramWeightsOffset",
+          "lineNumber": 121
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "new TrieRange",
+          "lineNumber": 135
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "range.getWidth",
+          "lineNumber": 136
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "calculatePivot",
+          "lineNumber": 137
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "vocabRange.getWidth",
+          "lineNumber": 137
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "range.getWidth",
+          "lineNumber": 137
+        },
+        {
+          "caller": "uniformFind",
+          "callee": "ngram.readNgramWord",
+          "lineNumber": 138
+        },
+        {
+          "caller": "NgramSet",
+          "callee": "requiredBits",
+          "lineNumber": 184
+        },
+        {
+          "caller": "NgramSet",
+          "callee": "new Error",
+          "lineNumber": 186
+        },
+        {
+          "caller": "readNgramWord",
+          "callee": "bitArr.readInt",
+          "lineNumber": 194
+        },
+        {
+          "caller": "MiddleNgramSet",
+          "callee": "requiredBits",
+          "lineNumber": 212
+        },
+        {
+          "caller": "MiddleNgramSet",
+          "callee": "requiredBits",
+          "lineNumber": 213
+        },
+        {
+          "caller": "MiddleNgramSet",
+          "callee": "new Error",
+          "lineNumber": 215
+        },
+        {
+          "caller": "readNextRange",
+          "callee": "getQuantBits",
+          "lineNumber": 221
+        },
+        {
+          "caller": "readNextRange",
+          "callee": "bitArr.readInt",
+          "lineNumber": 222
+        },
+        {
+          "caller": "readNextRange",
+          "callee": "bitArr.readInt",
+          "lineNumber": 224
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 60,
+      "functions": [
+        {
+          "name": "NgramTrieBitarr",
+          "startLine": 11,
+          "endLine": 13,
+          "params": [
+            "memLen"
+          ]
+        },
+        {
+          "name": "getArr",
+          "startLine": 19,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "readInt",
+          "startLine": 32,
+          "endLine": 41,
+          "params": [
+            "memPtr",
+            "bitOffset",
+            "mask"
+          ]
+        },
+        {
+          "name": "readNegativeFloat",
+          "startLine": 51,
+          "endLine": 54,
+          "params": [
+            "memPtr",
+            "bitOffset"
+          ]
+        },
+        {
+          "name": "readFloat",
+          "startLine": 64,
+          "endLine": 67,
+          "params": [
+            "memPtr",
+            "bitOffset"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NgramTrieBitarr",
+          "startLine": 7,
+          "endLine": 69,
+          "methods": [
+            "NgramTrieBitarr",
+            "getArr",
+            "readInt",
+            "readNegativeFloat",
+            "readFloat"
+          ],
+          "properties": [
+            "mem"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NgramTrieBitarr",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "getArr",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "readInt",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "readNegativeFloat",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "readFloat",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "NgramTrieBitarr",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 158,
+      "nonEmptyLines": 142,
+      "functions": [
+        {
+          "name": "NgramTrieQuant",
+          "startLine": 24,
+          "endLine": 39,
+          "params": [
+            "order",
+            "quantType"
+          ]
+        },
+        {
+          "name": "setTable",
+          "startLine": 47,
+          "endLine": 51,
+          "params": [
+            "table",
+            "order",
+            "isProb"
+          ]
+        },
+        {
+          "name": "getProbTableLen",
+          "startLine": 57,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "getBackoffTableLen",
+          "startLine": 65,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "getProbBoSize",
+          "startLine": 73,
+          "endLine": 83,
+          "params": []
+        },
+        {
+          "name": "getProbSize",
+          "startLine": 89,
+          "endLine": 99,
+          "params": []
+        },
+        {
+          "name": "binsDecode",
+          "startLine": 107,
+          "endLine": 109,
+          "params": [
+            "tableIdx",
+            "encodedVal"
+          ]
+        },
+        {
+          "name": "readProb",
+          "startLine": 120,
+          "endLine": 133,
+          "params": [
+            "bitArr",
+            "memPtr",
+            "bitOffset",
+            "orderMinusTwo"
+          ]
+        },
+        {
+          "name": "readBackoff",
+          "startLine": 144,
+          "endLine": 156,
+          "params": [
+            "bitArr",
+            "memPtr",
+            "bitOffset",
+            "orderMinusTwo"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NgramTrieQuant",
+          "startLine": 11,
+          "endLine": 158,
+          "methods": [
+            "NgramTrieQuant",
+            "setTable",
+            "getProbTableLen",
+            "getBackoffTableLen",
+            "getProbBoSize",
+            "getProbSize",
+            "binsDecode",
+            "readProb",
+            "readBackoff"
+          ],
+          "properties": [
+            "probBits",
+            "backoffBits",
+            "probMask",
+            "backoffMask",
+            "tables",
+            "quantType"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NgramTrieQuant",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "setTable",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "getProbTableLen",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "getBackoffTableLen",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "getProbBoSize",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "getProbSize",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "readProb",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "readBackoff",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "NgramTrieQuant",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NgramTrieQuant",
+          "callee": "new Error",
+          "lineNumber": 35
+        },
+        {
+          "caller": "getProbBoSize",
+          "callee": "new Error",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getProbSize",
+          "callee": "new Error",
+          "lineNumber": 97
+        },
+        {
+          "caller": "readProb",
+          "callee": "bitArr.readNegativeFloat",
+          "lineNumber": 123
+        },
+        {
+          "caller": "readProb",
+          "callee": "binsDecode",
+          "lineNumber": 128
+        },
+        {
+          "caller": "readProb",
+          "callee": "bitArr.readInt",
+          "lineNumber": 128
+        },
+        {
+          "caller": "readProb",
+          "callee": "new Error",
+          "lineNumber": 131
+        },
+        {
+          "caller": "readBackoff",
+          "callee": "bitArr.readFloat",
+          "lineNumber": 148
+        },
+        {
+          "caller": "readBackoff",
+          "callee": "binsDecode",
+          "lineNumber": 151
+        },
+        {
+          "caller": "readBackoff",
+          "callee": "bitArr.readInt",
+          "lineNumber": 151
+        },
+        {
+          "caller": "readBackoff",
+          "callee": "new Error",
+          "lineNumber": 154
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 54,
+      "functions": [
+        {
+          "name": "LinguistProcessor",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "linguist"
+          ]
+        },
+        {
+          "name": "LinguistProcessor",
+          "startLine": 35,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "newProperties",
+          "startLine": 41,
+          "endLine": 43,
+          "params": [
+            "ps"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 49,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 57,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "getLinguist",
+          "startLine": 67,
+          "endLine": 69,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "LinguistProcessor",
+          "startLine": 18,
+          "endLine": 70,
+          "methods": [
+            "LinguistProcessor",
+            "LinguistProcessor",
+            "newProperties",
+            "getName",
+            "run",
+            "getLinguist"
+          ],
+          "properties": [
+            "PROP_LINGUIST",
+            "name",
+            "linguist"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PROP_LINGUIST",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "LinguistProcessor",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "LinguistProcessor",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "newProperties",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "LinguistProcessor",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newProperties",
+          "callee": "ps.getComponent",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "LinguistStats",
+          "startLine": 23,
+          "endLine": 25,
+          "params": [
+            "linguist"
+          ]
+        },
+        {
+          "name": "LinguistStats",
+          "startLine": 27,
+          "endLine": 29,
+          "params": []
+        },
+        {
+          "name": "run",
+          "startLine": 32,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "incrementStateTypeCount",
+          "startLine": 70,
+          "endLine": 77,
+          "params": [
+            "state"
+          ]
+        },
+        {
+          "name": "dumpStateTypeCounts",
+          "startLine": 81,
+          "endLine": 84,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "LinguistStats",
+          "startLine": 19,
+          "endLine": 85,
+          "methods": [
+            "LinguistStats",
+            "LinguistStats",
+            "run",
+            "incrementStateTypeCount",
+            "dumpStateTypeCounts"
+          ],
+          "properties": [
+            "stateCountByType"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LinguistStats",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "LinguistStats",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "run",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "LinguistStats",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "run",
+          "callee": "getLinguist",
+          "lineNumber": 34
+        },
+        {
+          "caller": "run",
+          "callee": "new LinkedList<SearchState>",
+          "lineNumber": 35
+        },
+        {
+          "caller": "run",
+          "callee": "new HashSet<SearchState>",
+          "lineNumber": 36
+        },
+        {
+          "caller": "run",
+          "callee": "queue.add",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "linguist.getSearchGraph().getInitialState",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "linguist.getSearchGraph",
+          "lineNumber": 38
+        },
+        {
+          "caller": "run",
+          "callee": "queue.isEmpty",
+          "lineNumber": 39
+        },
+        {
+          "caller": "run",
+          "callee": "queue.remove",
+          "lineNumber": 40
+        },
+        {
+          "caller": "run",
+          "callee": "visitedStates.contains",
+          "lineNumber": 41
+        },
+        {
+          "caller": "run",
+          "callee": "incrementStateTypeCount",
+          "lineNumber": 43
+        },
+        {
+          "caller": "run",
+          "callee": "visitedStates.add",
+          "lineNumber": 44
+        },
+        {
+          "caller": "run",
+          "callee": "state.getSuccessors",
+          "lineNumber": 45
+        },
+        {
+          "caller": "run",
+          "callee": "arcs[i].getState",
+          "lineNumber": 47
+        },
+        {
+          "caller": "run",
+          "callee": "queue.add",
+          "lineNumber": 48
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 59
+        },
+        {
+          "caller": "run",
+          "callee": "System.out.println",
+          "lineNumber": 60
+        },
+        {
+          "caller": "run",
+          "callee": "dumpStateTypeCounts",
+          "lineNumber": 61
+        },
+        {
+          "caller": "incrementStateTypeCount",
+          "callee": "stateCountByType.get",
+          "lineNumber": 71
+        },
+        {
+          "caller": "incrementStateTypeCount",
+          "callee": "state.getClass",
+          "lineNumber": 71
+        },
+        {
+          "caller": "incrementStateTypeCount",
+          "callee": "stateCountByType.put",
+          "lineNumber": 76
+        },
+        {
+          "caller": "incrementStateTypeCount",
+          "callee": "state.getClass",
+          "lineNumber": 76
+        },
+        {
+          "caller": "dumpStateTypeCounts",
+          "callee": "stateCountByType.entrySet",
+          "lineNumber": 82
+        },
+        {
+          "caller": "dumpStateTypeCounts",
+          "callee": "System.out.println",
+          "lineNumber": 83
+        },
+        {
+          "caller": "dumpStateTypeCounts",
+          "callee": "entry.getKey",
+          "lineNumber": 83
+        },
+        {
+          "caller": "dumpStateTypeCounts",
+          "callee": "entry.getValue",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict",
+      "language": "dict",
+      "fileCategory": "code",
+      "totalLines": 133377,
+      "nonEmptyLines": 133377,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old",
+      "language": "old",
+      "fileCategory": "code",
+      "totalLines": 134782,
+      "nonEmptyLines": 134782,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us.lm.bin",
+      "language": "bin",
+      "fileCategory": "code",
+      "totalLines": 126901,
+      "nonEmptyLines": 126534,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/feat.params",
+      "language": "params",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/mdef",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 137105,
+      "nonEmptyLines": 137105,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/means",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 2779,
+      "nonEmptyLines": 2772,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 26219,
+      "nonEmptyLines": 26146,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/noisedict",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 5,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/README",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/sendump",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 206,
+      "nonEmptyLines": 197,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/variances",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 2775,
+      "nonEmptyLines": 2772,
+      "metrics": {}
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "BoundedPriorityQueue",
+          "startLine": 23,
+          "endLine": 26,
+          "params": [
+            "maxSize"
+          ]
+        },
+        {
+          "name": "add",
+          "startLine": 28,
+          "endLine": 32,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "size",
+          "startLine": 34,
+          "endLine": 36,
+          "params": []
+        },
+        {
+          "name": "poll",
+          "startLine": 38,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "iterator",
+          "startLine": 42,
+          "endLine": 44,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "BoundedPriorityQueue",
+          "startLine": 18,
+          "endLine": 45,
+          "methods": [
+            "BoundedPriorityQueue",
+            "add",
+            "size",
+            "poll",
+            "iterator"
+          ],
+          "properties": [
+            "items",
+            "maxSize"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BoundedPriorityQueue",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "size",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "poll",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "iterator",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "BoundedPriorityQueue",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BoundedPriorityQueue",
+          "callee": "new TreeSet<T>",
+          "lineNumber": 24
+        },
+        {
+          "caller": "add",
+          "callee": "items.add",
+          "lineNumber": 29
+        },
+        {
+          "caller": "add",
+          "callee": "items.size",
+          "lineNumber": 30
+        },
+        {
+          "caller": "add",
+          "callee": "items.pollFirst",
+          "lineNumber": 31
+        },
+        {
+          "caller": "size",
+          "callee": "items.size",
+          "lineNumber": 35
+        },
+        {
+          "caller": "poll",
+          "callee": "items.pollLast",
+          "lineNumber": 39
+        },
+        {
+          "caller": "iterator",
+          "callee": "items.iterator",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 425,
+      "nonEmptyLines": 369,
+      "functions": [
+        {
+          "name": "LatticeOptimizer",
+          "startLine": 32,
+          "endLine": 34,
+          "params": [
+            "lattice"
+          ]
+        },
+        {
+          "name": "optimize",
+          "startLine": 46,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "optimizeForward",
+          "startLine": 74,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "optimizeNodeForward",
+          "startLine": 105,
+          "endLine": 129,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "equivalentNodesForward",
+          "startLine": 140,
+          "endLine": 152,
+          "params": [
+            "n1",
+            "n2"
+          ]
+        },
+        {
+          "name": "mergeNodesAndEdgesForward",
+          "startLine": 166,
+          "endLine": 207,
+          "params": [
+            "e1",
+            "e2"
+          ]
+        },
+        {
+          "name": "optimizeBackward",
+          "startLine": 232,
+          "endLine": 249,
+          "params": []
+        },
+        {
+          "name": "optimizeNodeBackward",
+          "startLine": 260,
+          "endLine": 283,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "equivalentNodesBackward",
+          "startLine": 294,
+          "endLine": 305,
+          "params": [
+            "n1",
+            "n2"
+          ]
+        },
+        {
+          "name": "equivalentNodeLabels",
+          "startLine": 315,
+          "endLine": 319,
+          "params": [
+            "n1",
+            "n2"
+          ]
+        },
+        {
+          "name": "mergeNodesAndEdgesBackward",
+          "startLine": 333,
+          "endLine": 374,
+          "params": [
+            "e1",
+            "e2"
+          ]
+        },
+        {
+          "name": "removeHangingNodes",
+          "startLine": 378,
+          "endLine": 395,
+          "params": []
+        },
+        {
+          "name": "mergeAcousticScores",
+          "startLine": 406,
+          "endLine": 409,
+          "params": [
+            "score1",
+            "score2"
+          ]
+        },
+        {
+          "name": "mergeLanguageScores",
+          "startLine": 420,
+          "endLine": 423,
+          "params": [
+            "score1",
+            "score2"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LatticeOptimizer",
+          "startLine": 22,
+          "endLine": 425,
+          "methods": [
+            "LatticeOptimizer",
+            "optimize",
+            "optimizeForward",
+            "optimizeNodeForward",
+            "equivalentNodesForward",
+            "mergeNodesAndEdgesForward",
+            "optimizeBackward",
+            "optimizeNodeBackward",
+            "equivalentNodesBackward",
+            "equivalentNodeLabels",
+            "mergeNodesAndEdgesBackward",
+            "removeHangingNodes",
+            "mergeAcousticScores",
+            "mergeLanguageScores"
+          ],
+          "properties": [
+            "lattice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LatticeOptimizer",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "optimize",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "LatticeOptimizer",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "optimize",
+          "callee": "optimizeForward",
+          "lineNumber": 47
+        },
+        {
+          "caller": "optimize",
+          "callee": "optimizeBackward",
+          "lineNumber": 48
+        },
+        {
+          "caller": "optimizeForward",
+          "callee": "lattice.getCopyOfNodes",
+          "lineNumber": 82
+        },
+        {
+          "caller": "optimizeForward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 86
+        },
+        {
+          "caller": "optimizeForward",
+          "callee": "optimizeNodeForward",
+          "lineNumber": 87
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 106
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "new ArrayList<Edge>",
+          "lineNumber": 108
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "n.getLeavingEdges",
+          "lineNumber": 108
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "leavingEdges.size",
+          "lineNumber": 109
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "leavingEdges.get",
+          "lineNumber": 110
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "leavingEdges.size",
+          "lineNumber": 111
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "leavingEdges.get",
+          "lineNumber": 112
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "equivalentNodesForward",
+          "lineNumber": 119
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "e.getToNode",
+          "lineNumber": 119
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "e2.getToNode",
+          "lineNumber": 119
+        },
+        {
+          "caller": "optimizeNodeForward",
+          "callee": "mergeNodesAndEdgesForward",
+          "lineNumber": 120
+        },
+        {
+          "caller": "equivalentNodesForward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 142
+        },
+        {
+          "caller": "equivalentNodesForward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 143
+        },
+        {
+          "caller": "equivalentNodesForward",
+          "callee": "equivalentNodeLabels",
+          "lineNumber": 146
+        },
+        {
+          "caller": "equivalentNodesForward",
+          "callee": "n1.hasEquivalentEnteringEdges",
+          "lineNumber": 151
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "e1.getFromNode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "lattice.hasEdge",
+          "lineNumber": 168
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "lattice.hasEdge",
+          "lineNumber": 169
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "e1.getFromNode",
+          "lineNumber": 170
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "e2.getFromNode",
+          "lineNumber": 170
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "e1.getToNode",
+          "lineNumber": 172
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "e2.getToNode",
+          "lineNumber": 173
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n1.hasEquivalentEnteringEdges",
+          "lineNumber": 175
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n1.getWord().equals",
+          "lineNumber": 176
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n1.getWord",
+          "lineNumber": 176
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n2.getWord",
+          "lineNumber": 176
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n2.getEnteringEdges",
+          "lineNumber": 178
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n1.getEdgeFromNode",
+          "lineNumber": 179
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getFromNode",
+          "lineNumber": 179
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.setAcousticScore",
+          "lineNumber": 181
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "mergeAcousticScores",
+          "lineNumber": 182
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 182
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.getAcousticScore",
+          "lineNumber": 183
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.setLMScore",
+          "lineNumber": 184
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "mergeLanguageScores",
+          "lineNumber": 184
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 184
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.getLMScore",
+          "lineNumber": 185
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n2.getLeavingEdges",
+          "lineNumber": 189
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "n1.getEdgeToNode",
+          "lineNumber": 190
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getToNode",
+          "lineNumber": 190
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "lattice.addEdge",
+          "lineNumber": 192
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getToNode",
+          "lineNumber": 192
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 193
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 193
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.setAcousticScore",
+          "lineNumber": 197
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "mergeAcousticScores",
+          "lineNumber": 198
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 198
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.getAcousticScore",
+          "lineNumber": 199
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.setLMScore",
+          "lineNumber": 200
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "mergeLanguageScores",
+          "lineNumber": 200
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 200
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "anotherEdge.getLMScore",
+          "lineNumber": 201
+        },
+        {
+          "caller": "mergeNodesAndEdgesForward",
+          "callee": "lattice.removeNodeAndEdges",
+          "lineNumber": 206
+        },
+        {
+          "caller": "optimizeBackward",
+          "callee": "lattice.getCopyOfNodes",
+          "lineNumber": 240
+        },
+        {
+          "caller": "optimizeBackward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 244
+        },
+        {
+          "caller": "optimizeBackward",
+          "callee": "optimizeNodeBackward",
+          "lineNumber": 245
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "new ArrayList<Edge>",
+          "lineNumber": 261
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "n.getEnteringEdges",
+          "lineNumber": 261
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "enteringEdges.size",
+          "lineNumber": 262
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "enteringEdges.get",
+          "lineNumber": 263
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "n.getEnteringEdges().size",
+          "lineNumber": 264
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "n.getEnteringEdges",
+          "lineNumber": 264
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "enteringEdges.get",
+          "lineNumber": 265
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "equivalentNodesBackward",
+          "lineNumber": 272
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "e.getFromNode",
+          "lineNumber": 272
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "e2.getFromNode",
+          "lineNumber": 273
+        },
+        {
+          "caller": "optimizeNodeBackward",
+          "callee": "mergeNodesAndEdgesBackward",
+          "lineNumber": 274
+        },
+        {
+          "caller": "equivalentNodesBackward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 296
+        },
+        {
+          "caller": "equivalentNodesBackward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 297
+        },
+        {
+          "caller": "equivalentNodesBackward",
+          "callee": "equivalentNodeLabels",
+          "lineNumber": 300
+        },
+        {
+          "caller": "equivalentNodesBackward",
+          "callee": "n1.hasEquivalentLeavingEdges",
+          "lineNumber": 304
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n1.getWord().equals",
+          "lineNumber": 316
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n1.getWord",
+          "lineNumber": 316
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n2.getWord",
+          "lineNumber": 316
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n1.getBeginTime",
+          "lineNumber": 317
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n2.getBeginTime",
+          "lineNumber": 317
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n1.getEndTime",
+          "lineNumber": 318
+        },
+        {
+          "caller": "equivalentNodeLabels",
+          "callee": "n2.getEndTime",
+          "lineNumber": 318
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "lattice.hasNode",
+          "lineNumber": 334
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "e1.getToNode",
+          "lineNumber": 334
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "lattice.hasEdge",
+          "lineNumber": 335
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "lattice.hasEdge",
+          "lineNumber": 336
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "e1.getToNode",
+          "lineNumber": 337
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "e2.getToNode",
+          "lineNumber": 337
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "e1.getFromNode",
+          "lineNumber": 339
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "e2.getFromNode",
+          "lineNumber": 340
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n1.hasEquivalentLeavingEdges",
+          "lineNumber": 342
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n1.getWord().equals",
+          "lineNumber": 343
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n1.getWord",
+          "lineNumber": 343
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n2.getWord",
+          "lineNumber": 343
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n2.getLeavingEdges",
+          "lineNumber": 345
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n1.getEdgeToNode",
+          "lineNumber": 346
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getToNode",
+          "lineNumber": 346
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.setAcousticScore",
+          "lineNumber": 348
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "mergeAcousticScores",
+          "lineNumber": 349
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 349
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.getAcousticScore",
+          "lineNumber": 350
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.setLMScore",
+          "lineNumber": 351
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "mergeLanguageScores",
+          "lineNumber": 351
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 351
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.getLMScore",
+          "lineNumber": 352
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n2.getEnteringEdges",
+          "lineNumber": 356
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "n1.getEdgeFromNode",
+          "lineNumber": 357
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getFromNode",
+          "lineNumber": 357
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "lattice.addEdge",
+          "lineNumber": 359
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getFromNode",
+          "lineNumber": 359
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 360
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 360
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.setAcousticScore",
+          "lineNumber": 364
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "mergeAcousticScores",
+          "lineNumber": 365
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getAcousticScore",
+          "lineNumber": 365
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.getAcousticScore",
+          "lineNumber": 366
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.setLMScore",
+          "lineNumber": 367
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "mergeLanguageScores",
+          "lineNumber": 367
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "edge.getLMScore",
+          "lineNumber": 367
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "anotherEdge.getLMScore",
+          "lineNumber": 368
+        },
+        {
+          "caller": "mergeNodesAndEdgesBackward",
+          "callee": "lattice.removeNodeAndEdges",
+          "lineNumber": 373
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "lattice.getCopyOfNodes",
+          "lineNumber": 379
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "lattice.hasNode",
+          "lineNumber": 380
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "lattice.getInitialNode",
+          "lineNumber": 381
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "lattice.getTerminalNode",
+          "lineNumber": 383
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "n.getLeavingEdges().isEmpty",
+          "lineNumber": 386
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "n.getLeavingEdges",
+          "lineNumber": 386
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "n.getEnteringEdges().isEmpty",
+          "lineNumber": 387
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "n.getEnteringEdges",
+          "lineNumber": 387
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "lattice.removeNodeAndEdges",
+          "lineNumber": 388
+        },
+        {
+          "caller": "removeHangingNodes",
+          "callee": "removeHangingNodes",
+          "lineNumber": 389
+        },
+        {
+          "caller": "mergeAcousticScores",
+          "callee": "Math.max",
+          "lineNumber": 408
+        },
+        {
+          "caller": "mergeLanguageScores",
+          "callee": "Math.max",
+          "lineNumber": 422
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 14,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Nbest.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "Nbest",
+          "startLine": 25,
+          "endLine": 27,
+          "params": [
+            "lattice"
+          ]
+        },
+        {
+          "name": "getNbest",
+          "startLine": 54,
+          "endLine": 86,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "getNewPathString",
+          "startLine": 88,
+          "endLine": 97,
+          "params": [
+            "path",
+            "newNode"
+          ]
+        },
+        {
+          "name": "printQueue",
+          "startLine": 99,
+          "endLine": 105,
+          "params": [
+            "queue"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Nbest",
+          "startLine": 21,
+          "endLine": 106,
+          "methods": [
+            "Nbest",
+            "getNbest",
+            "getNewPathString",
+            "printQueue"
+          ],
+          "properties": [
+            "lattice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Nbest",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "getNbest",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "Nbest",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "compareTo",
+          "callee": "Double.compare",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getNbest",
+          "callee": "new HashSet<String>",
+          "lineNumber": 55
+        },
+        {
+          "caller": "getNbest",
+          "callee": "new BoundedPriorityQueue<Nbest.NBestPath>",
+          "lineNumber": 57
+        },
+        {
+          "caller": "getNbest",
+          "callee": "queue.add",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getNbest",
+          "callee": "new NBestPath",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getNbest",
+          "callee": "lattice.getInitialNode",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getNbest",
+          "callee": "result.size",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getNbest",
+          "callee": "queue.size",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getNbest",
+          "callee": "queue.poll",
+          "lineNumber": 62
+        },
+        {
+          "caller": "getNbest",
+          "callee": "path.node.equals",
+          "lineNumber": 63
+        },
+        {
+          "caller": "getNbest",
+          "callee": "result.add",
+          "lineNumber": 64
+        },
+        {
+          "caller": "getNbest",
+          "callee": "path.node.getLeavingEdges",
+          "lineNumber": 68
+        },
+        {
+          "caller": "getNbest",
+          "callee": "e.getToNode",
+          "lineNumber": 69
+        },
+        {
+          "caller": "getNbest",
+          "callee": "e.getAcousticScore",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getNbest",
+          "callee": "e.getLMScore",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getNbest",
+          "callee": "newNode.getBackwardScore",
+          "lineNumber": 74
+        },
+        {
+          "caller": "getNbest",
+          "callee": "getNewPathString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "getNbest",
+          "callee": "new NBestPath",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getNbest",
+          "callee": "queue.add",
+          "lineNumber": 80
+        },
+        {
+          "caller": "getNewPathString",
+          "callee": "newNode.getWord().isSentenceEndWord",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getNewPathString",
+          "callee": "newNode.getWord",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getNewPathString",
+          "callee": "newNode.getWord().isFiller",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getNewPathString",
+          "callee": "newNode.getWord",
+          "lineNumber": 92
+        },
+        {
+          "caller": "getNewPathString",
+          "callee": "newNode.getWord",
+          "lineNumber": 95
+        },
+        {
+          "caller": "printQueue",
+          "callee": "System.out.println",
+          "lineNumber": 101
+        },
+        {
+          "caller": "printQueue",
+          "callee": "System.out.println",
+          "lineNumber": 103
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Path.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 52,
+      "classes": [
+        {
+          "name": "Path",
+          "startLine": 21,
+          "endLine": 65,
+          "methods": [
+            "getScore",
+            "getConfidence",
+            "getWords",
+            "getTranscription",
+            "getTranscriptionNoFiller",
+            "toString"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Path",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 160,
+      "nonEmptyLines": 150,
+      "functions": [
+        {
+          "name": "generateDistinctSpeakers",
+          "startLine": 32,
+          "endLine": 49,
+          "params": [
+            "vectorSize",
+            "vectorsCount",
+            "speakersCount"
+          ]
+        },
+        {
+          "name": "time",
+          "startLine": 57,
+          "endLine": 59,
+          "params": [
+            "seconds"
+          ]
+        },
+        {
+          "name": "printIntervals",
+          "startLine": 66,
+          "endLine": 76,
+          "params": [
+            "speakers"
+          ]
+        },
+        {
+          "name": "printSpeakerIntervals",
+          "startLine": 86,
+          "endLine": 99,
+          "params": [
+            "speakers",
+            "fileName"
+          ]
+        },
+        {
+          "name": "testDistinctSpeakerIdentification",
+          "startLine": 112,
+          "endLine": 115,
+          "params": [
+            "vectorSize",
+            "vectorsCount",
+            "speakersCount"
+          ]
+        },
+        {
+          "name": "testRepeatedSpeakerIdentification",
+          "startLine": 130,
+          "endLine": 137,
+          "params": [
+            "vectorSize",
+            "vectorsCount",
+            "speakersCount",
+            "repeatFactor"
+          ]
+        },
+        {
+          "name": "testSpeakerIdentification",
+          "startLine": 146,
+          "endLine": 151,
+          "params": [
+            "inputFile"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 153,
+          "endLine": 159,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Tester",
+          "startLine": 19,
+          "endLine": 160,
+          "methods": [
+            "generateDistinctSpeakers",
+            "time",
+            "printIntervals",
+            "printSpeakerIntervals",
+            "testDistinctSpeakerIdentification",
+            "testRepeatedSpeakerIdentification",
+            "testSpeakerIdentification",
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "generateDistinctSpeakers",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "time",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "printIntervals",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "printSpeakerIntervals",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "testDistinctSpeakerIdentification",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "testRepeatedSpeakerIdentification",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "testSpeakerIdentification",
+          "line": 146,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "Tester",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "generateDistinctSpeakers",
+          "callee": "new Random",
+          "lineNumber": 34
+        },
+        {
+          "caller": "generateDistinctSpeakers",
+          "callee": "new ArrayList<>",
+          "lineNumber": 35
+        },
+        {
+          "caller": "generateDistinctSpeakers",
+          "callee": "rd.nextInt",
+          "lineNumber": 39
+        },
+        {
+          "caller": "generateDistinctSpeakers",
+          "callee": "rd.nextInt",
+          "lineNumber": 44
+        },
+        {
+          "caller": "generateDistinctSpeakers",
+          "callee": "ret.add",
+          "lineNumber": 45
+        },
+        {
+          "caller": "time",
+          "callee": "Math.round",
+          "lineNumber": 58
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "System.out.println",
+          "lineNumber": 67
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "speakers.size",
+          "lineNumber": 67
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "System.out.print",
+          "lineNumber": 70
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "spk.getSpeakerIntervals",
+          "lineNumber": 71
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "System.out.print",
+          "lineNumber": 73
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "time",
+          "lineNumber": 73
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "seg.getStartTime",
+          "lineNumber": 73
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "time",
+          "lineNumber": 73
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "seg.getLength",
+          "lineNumber": 73
+        },
+        {
+          "caller": "printIntervals",
+          "callee": "System.out.println",
+          "lineNumber": 74
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "fileName.substring",
+          "lineNumber": 88
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "fileName.indexOf",
+          "lineNumber": 88
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "new FileWriter",
+          "lineNumber": 89
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "spk.getSpeakerIntervals",
+          "lineNumber": 93
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "fr.write",
+          "lineNumber": 95
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "seg.getStartTime",
+          "lineNumber": 95
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "seg.getLength",
+          "lineNumber": 95
+        },
+        {
+          "caller": "printSpeakerIntervals",
+          "callee": "fr.close",
+          "lineNumber": 98
+        },
+        {
+          "caller": "testDistinctSpeakerIdentification",
+          "callee": "generateDistinctSpeakers",
+          "lineNumber": 113
+        },
+        {
+          "caller": "testDistinctSpeakerIdentification",
+          "callee": "printIntervals",
+          "lineNumber": 114
+        },
+        {
+          "caller": "testDistinctSpeakerIdentification",
+          "callee": "new SpeakerIdentification().cluster",
+          "lineNumber": 114
+        },
+        {
+          "caller": "testDistinctSpeakerIdentification",
+          "callee": "new SpeakerIdentification",
+          "lineNumber": 114
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "new ArrayList<>",
+          "lineNumber": 132
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "generateDistinctSpeakers",
+          "lineNumber": 133
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "lst.addAll",
+          "lineNumber": 135
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "printIntervals",
+          "lineNumber": 136
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "new SpeakerIdentification().cluster",
+          "lineNumber": 136
+        },
+        {
+          "caller": "testRepeatedSpeakerIdentification",
+          "callee": "new SpeakerIdentification",
+          "lineNumber": 136
+        },
+        {
+          "caller": "testSpeakerIdentification",
+          "callee": "new FileInputStream",
+          "lineNumber": 147
+        },
+        {
+          "caller": "testSpeakerIdentification",
+          "callee": "new SpeakerIdentification().cluster",
+          "lineNumber": 148
+        },
+        {
+          "caller": "testSpeakerIdentification",
+          "callee": "new SpeakerIdentification",
+          "lineNumber": 148
+        },
+        {
+          "caller": "testSpeakerIdentification",
+          "callee": "printIntervals",
+          "lineNumber": 149
+        },
+        {
+          "caller": "testSpeakerIdentification",
+          "callee": "printSpeakerIntervals",
+          "lineNumber": 150
+        },
+        {
+          "caller": "main",
+          "callee": "args[i].equals",
+          "lineNumber": 156
+        },
+        {
+          "caller": "main",
+          "callee": "testSpeakerIdentification",
+          "lineNumber": 158
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,2337 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "type": "file",
+      "name": "Token.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "summary": "Immutable token record holding word text plus whitespace, pre-punctuation, post-punctuation, position, and line-number metadata produced by the alignment tokenizer pipeline.",
+      "tags": [
+        "data-model",
+        "serialization",
+        "java-bean"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "type": "file",
+      "name": "USEnglishTokenizer.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "summary": "US English text tokenizer that normalizes raw text into utterance word items, expanding numbers, dates, times, money, ordinals, Roman numerals, and phone numbers using regex pattern sets and prefix/suffix FSM pronounceability checks.",
+      "tags": [
+        "text-processing",
+        "tokenizer",
+        "utility",
+        "number-formatting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "type": "file",
+      "name": "CharTokenizer.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "summary": "Character-based text tokenizer that segments input into tokens using whitespace, single-character, pre-punctuation, and post-punctuation symbol classes, emitting Token objects with position and line metadata.",
+      "tags": [
+        "text-processing",
+        "tokenizer",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "type": "file",
+      "name": "DecisionTree.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "summary": "CART decision tree implementation that parses tree definitions from an input stream and interprets items by traversing matching, comparison, and leaf nodes for data-driven classification.",
+      "tags": [
+        "machine-learning",
+        "data-model",
+        "utility",
+        "classification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "type": "file",
+      "name": "FeatureSet.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "summary": "Generic feature map storing name-value pairs of strings, integers, floats, and objects used to attach linguistic features to utterance items during tokenization.",
+      "tags": [
+        "data-model",
+        "utility",
+        "key-value-store"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getWhitespace",
+      "type": "function",
+      "name": "getWhitespace",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Returns the whitespace prefix associated with this token.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getPrepunctuation",
+      "type": "function",
+      "name": "getPrepunctuation",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Returns the pre-punctuation string associated with this token.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getPostpunctuation",
+      "type": "function",
+      "name": "getPostpunctuation",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Returns the post-punctuation string associated with this token.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getPosition",
+      "type": "function",
+      "name": "getPosition",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        60,
+        62
+      ],
+      "summary": "Returns the character position of this token within the source text.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getLineNumber",
+      "type": "function",
+      "name": "getLineNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        69,
+        71
+      ],
+      "summary": "Returns the line number on which this token occurs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setWhitespace",
+      "type": "function",
+      "name": "setWhitespace",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        78,
+        80
+      ],
+      "summary": "Sets the whitespace prefix for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setPrepunctuation",
+      "type": "function",
+      "name": "setPrepunctuation",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        87,
+        89
+      ],
+      "summary": "Sets the pre-punctuation string for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setPostpunctuation",
+      "type": "function",
+      "name": "setPostpunctuation",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        96,
+        98
+      ],
+      "summary": "Sets the post-punctuation string for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setPosition",
+      "type": "function",
+      "name": "setPosition",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        105,
+        107
+      ],
+      "summary": "Sets the character position for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setLineNumber",
+      "type": "function",
+      "name": "setLineNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        114,
+        116
+      ],
+      "summary": "Sets the line number for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:getWord",
+      "type": "function",
+      "name": "getWord",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        123,
+        125
+      ],
+      "summary": "Returns the word text of this token.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:setWord",
+      "type": "function",
+      "name": "setWord",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        132,
+        134
+      ],
+      "summary": "Sets the word text for this token.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/Token.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        141,
+        158
+      ],
+      "summary": "Produces a string representation of the token combining all its fields via StringBuilder.",
+      "tags": [
+        "toString",
+        "serialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/Token.java:Token",
+      "type": "class",
+      "name": "Token",
+      "filePath": "src/edu/cmu/sphinx/alignment/Token.java",
+      "lineRange": [
+        16,
+        160
+      ],
+      "summary": "Immutable data model class representing a single token with word text, whitespace, punctuation, position, and line-number fields, exposed through getters, setters, and toString.",
+      "tags": [
+        "data-model",
+        "java-bean",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "function",
+      "name": "USEnglishTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        358,
+        368
+      ],
+      "summary": "Constructs a US English tokenizer, initializing DecisionTree, PrefixFSM, and SuffixFSM components from classpath resources.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:getTokenItem",
+      "type": "function",
+      "name": "getTokenItem",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        375,
+        377
+      ],
+      "summary": "Returns the current token item being processed during tokenization.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "type": "function",
+      "name": "expand",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        385,
+        422
+      ],
+      "summary": "Tokenizes input text into an Utterance by configuring a CharTokenizer, creating word relations, and delegating to tokenToWords for number and text expansion.",
+      "tags": [
+        "text-processing",
+        "tokenizer",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:simplifyChars",
+      "type": "function",
+      "name": "simplifyChars",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        424,
+        436
+      ],
+      "summary": "Normalizes a text string by applying a sequence of character replacements.",
+      "tags": [
+        "text-processing",
+        "utility",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:matchesPartPhoneNumber",
+      "type": "function",
+      "name": "matchesPartPhoneNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        446,
+        464
+      ],
+      "summary": "Tests whether a token value matches part of a US phone number pattern using regex matching.",
+      "tags": [
+        "validation",
+        "regex",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "type": "function",
+      "name": "tokenToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        474,
+        634
+      ],
+      "summary": "Converts a token item into one or more word items, dispatching to number expansion, state name, money, digits, and other expansion strategies.",
+      "tags": [
+        "text-processing",
+        "number-expansion",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsDashToWords",
+      "type": "function",
+      "name": "digitsDashToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        642,
+        653
+      ],
+      "summary": "Expands a dash-separated digit sequence (e.g., phone number segments) into spoken words.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsToWords",
+      "type": "function",
+      "name": "digitsToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        660,
+        696
+      ],
+      "summary": "Expands a digit string into spoken words using the decision tree cart for digit-group interpretation.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:romanToWords",
+      "type": "function",
+      "name": "romanToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        704,
+        722
+      ],
+      "summary": "Expands a Roman numeral string into spoken words, handling kings, sections, and ordinary numbers.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:kingLike",
+      "type": "function",
+      "name": "kingLike",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        749,
+        759
+      ],
+      "summary": "Checks whether a token item is followed by a king-like name using a section-like map lookup.",
+      "tags": [
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:sectionLike",
+      "type": "function",
+      "name": "sectionLike",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        769,
+        773
+      ],
+      "summary": "Checks whether a token item is followed by a section-type keyword using a section-like map lookup.",
+      "tags": [
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:drStToWords",
+      "type": "function",
+      "name": "drStToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        781,
+        830
+      ],
+      "summary": "Expands abbreviated street or state names (Dr, St, etc.) into spoken words based on feature context.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:usMoneyToWords",
+      "type": "function",
+      "name": "usMoneyToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        837,
+        877
+      ],
+      "summary": "Expands a US monetary value into spoken words, handling dollars, cents, and real-number components.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsSlashDigitsToWords",
+      "type": "function",
+      "name": "digitsSlashDigitsToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        885,
+        913
+      ],
+      "summary": "Expands a slash-separated digit pair (e.g., fractions or dates) into spoken words.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:dashToWords",
+      "type": "function",
+      "name": "dashToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        921,
+        938
+      ],
+      "summary": "Expands a dash-separated numeric range into spoken words.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:notJustAlphasToWords",
+      "type": "function",
+      "name": "notJustAlphasToWords",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        946,
+        968
+      ],
+      "summary": "Expands an alphanumeric token into spoken words when it is not purely alphabetic.",
+      "tags": [
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isPronounceable",
+      "type": "function",
+      "name": "isPronounceable",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        978,
+        981
+      ],
+      "summary": "Tests whether a word is pronounceable using both prefix and suffix finite-state machines.",
+      "tags": [
+        "validation",
+        "finite-state-machine",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isStateName",
+      "type": "function",
+      "name": "isStateName",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        989,
+        1039
+      ],
+      "summary": "Determines whether a token item represents a US state name by examining surrounding context and features.",
+      "tags": [
+        "validation",
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:matches",
+      "type": "function",
+      "name": "matches",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        1050,
+        1053
+      ],
+      "summary": "Tests whether an input string fully matches a compiled regex pattern.",
+      "tags": [
+        "validation",
+        "regex",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isTextSplitable",
+      "type": "function",
+      "name": "isTextSplitable",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        1071,
+        1088
+      ],
+      "summary": "Determines whether text at a given index can be split based on letter and digit transitions.",
+      "tags": [
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:UsEnglish",
+      "type": "class",
+      "name": "UsEnglish",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        44,
+        169
+      ],
+      "summary": "Utility class holding all US English regex pattern constants (RX_*) and symbol sets used for text tokenization and classification.",
+      "tags": [
+        "type-definition",
+        "constants",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "class",
+      "name": "USEnglishTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "lineRange": [
+        182,
+        1089
+      ],
+      "summary": "Main tokenizer class encapsulating US English text normalization logic, including regex patterns, FSM instances, and expansion methods for numbers, dates, and money.",
+      "tags": [
+        "tokenizer",
+        "text-processing",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "function",
+      "name": "CharTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        75,
+        93
+      ],
+      "summary": "Constructs a character tokenizer, optionally from a string or file input, and initializes symbol classes.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setWhitespaceSymbols",
+      "type": "function",
+      "name": "setWhitespaceSymbols",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        100,
+        102
+      ],
+      "summary": "Sets the whitespace symbol characters used for token segmentation.",
+      "tags": [
+        "setter",
+        "configuration",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setSingleCharSymbols",
+      "type": "function",
+      "name": "setSingleCharSymbols",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        110,
+        112
+      ],
+      "summary": "Sets the single-character symbol characters used for token segmentation.",
+      "tags": [
+        "setter",
+        "configuration",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPrepunctuationSymbols",
+      "type": "function",
+      "name": "setPrepunctuationSymbols",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Sets the pre-punctuation symbol characters used for token segmentation.",
+      "tags": [
+        "setter",
+        "configuration",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPostpunctuationSymbols",
+      "type": "function",
+      "name": "setPostpunctuationSymbols",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        128,
+        130
+      ],
+      "summary": "Sets the post-punctuation symbol characters used for token segmentation.",
+      "tags": [
+        "setter",
+        "configuration",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputText",
+      "type": "function",
+      "name": "setInputText",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        137,
+        144
+      ],
+      "summary": "Sets the input text to tokenize and primes the character reader by reading the first character.",
+      "tags": [
+        "setter",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputReader",
+      "type": "function",
+      "name": "setInputReader",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        151,
+        154
+      ],
+      "summary": "Sets the character reader source and primes the first character.",
+      "tags": [
+        "setter",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "type": "function",
+      "name": "next",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        161,
+        190
+      ],
+      "summary": "Returns the next Token from the input, classifying characters into words, whitespace, and punctuation with position and line tracking.",
+      "tags": [
+        "tokenizer",
+        "iteration",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasNext",
+      "type": "function",
+      "name": "hasNext",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        199,
+        202
+      ],
+      "summary": "Returns whether more tokens are available in the input.",
+      "tags": [
+        "getter",
+        "iteration",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getNextChar",
+      "type": "function",
+      "name": "getNextChar",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        214,
+        241
+      ],
+      "summary": "Reads the next character from the input reader or text, handling end-of-input and IO errors.",
+      "tags": [
+        "tokenizer",
+        "utility",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getTokenByCharClass",
+      "type": "function",
+      "name": "getTokenByCharClass",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        293,
+        310
+      ],
+      "summary": "Extracts a token consisting of characters matching (or not matching) a given character class using a StringBuilder buffer.",
+      "tags": [
+        "tokenizer",
+        "utility",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:removeTokenPostpunctuation",
+      "type": "function",
+      "name": "removeTokenPostpunctuation",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        317,
+        341
+      ],
+      "summary": "Strips trailing post-punctuation from a token word and reattaches it as post-punctuation metadata.",
+      "tags": [
+        "tokenizer",
+        "utility",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasErrors",
+      "type": "function",
+      "name": "hasErrors",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        349,
+        351
+      ],
+      "summary": "Returns whether the tokenizer encountered any errors during processing.",
+      "tags": [
+        "getter",
+        "validation",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getErrorDescription",
+      "type": "function",
+      "name": "getErrorDescription",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        359,
+        361
+      ],
+      "summary": "Returns a human-readable description of the last tokenizer error, if any.",
+      "tags": [
+        "getter",
+        "validation",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:isSentenceSeparator",
+      "type": "function",
+      "name": "isSentenceSeparator",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        368,
+        405
+      ],
+      "summary": "Determines whether a token marks a sentence boundary based on whitespace, punctuation, and capitalization heuristics.",
+      "tags": [
+        "text-processing",
+        "validation",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "class",
+      "name": "CharTokenizer",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "lineRange": [
+        23,
+        406
+      ],
+      "summary": "Character-based tokenizer implementing the Iterator interface over Token objects, with configurable whitespace, single-character, pre-punctuation, and post-punctuation symbol sets.",
+      "tags": [
+        "tokenizer",
+        "iterator",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "function",
+      "name": "DecisionTree",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        126,
+        167
+      ],
+      "summary": "Constructs a decision tree from a URL, reader, or node count by parsing tree definitions and building the node cart.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:dumpDot",
+      "type": "function",
+      "name": "dumpDot",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        180,
+        205
+      ],
+      "summary": "Writes the decision tree structure to an output stream in Graphviz DOT format for visualization.",
+      "tags": [
+        "serialization",
+        "debugging",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:parseAndAdd",
+      "type": "function",
+      "name": "parseAndAdd",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        224,
+        237
+      ],
+      "summary": "Parses a single tree definition line and adds the corresponding node to the cart array.",
+      "tags": [
+        "parsing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:getNode",
+      "type": "function",
+      "name": "getNode",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        248,
+        267
+      ],
+      "summary": "Creates a matching, comparison, or leaf node from a tokenized definition line using the tokenizer.",
+      "tags": [
+        "parsing",
+        "factory",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:parseValue",
+      "type": "function",
+      "name": "parseValue",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        276,
+        299
+      ],
+      "summary": "Parses a typed value (float, integer, string list, or single string) from a definition line.",
+      "tags": [
+        "parsing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:interpret",
+      "type": "function",
+      "name": "interpret",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        308,
+        318
+      ],
+      "summary": "Traverses the decision tree for a given item, following next-node links until a leaf value is reached.",
+      "tags": [
+        "machine-learning",
+        "classification",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "class",
+      "name": "DecisionTree",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "lineRange": [
+        78,
+        608
+      ],
+      "summary": "CART decision tree implementation supporting TOTAL, NODE, LEAF, and OPERAND_MATCHES node types, with parsing from stream and item interpretation for data-driven classification.",
+      "tags": [
+        "machine-learning",
+        "classification",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "function",
+      "name": "FeatureSet",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Constructs a new feature set backed by a LinkedHashMap.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:isPresent",
+      "type": "function",
+      "name": "isPresent",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        39,
+        41
+      ],
+      "summary": "Returns whether a feature with the given name is present in the map.",
+      "tags": [
+        "getter",
+        "validation",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:remove",
+      "type": "function",
+      "name": "remove",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Removes the feature with the given name from the map.",
+      "tags": [
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getString",
+      "type": "function",
+      "name": "getString",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        62,
+        64
+      ],
+      "summary": "Returns the named feature as a String, delegating to getObject.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getInt",
+      "type": "function",
+      "name": "getInt",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        76,
+        78
+      ],
+      "summary": "Returns the named feature as an int by casting the stored Integer object.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getFloat",
+      "type": "function",
+      "name": "getFloat",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Returns the named feature as a float by casting the stored Float object.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getObject",
+      "type": "function",
+      "name": "getObject",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        102,
+        104
+      ],
+      "summary": "Returns the named feature object from the backing map.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setInt",
+      "type": "function",
+      "name": "setInt",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        112,
+        114
+      ],
+      "summary": "Stores an integer feature value by wrapping it in an Integer and delegating to setObject.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setFloat",
+      "type": "function",
+      "name": "setFloat",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        122,
+        124
+      ],
+      "summary": "Stores a float feature value by wrapping it in a Float and delegating to setObject.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setString",
+      "type": "function",
+      "name": "setString",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        132,
+        134
+      ],
+      "summary": "Stores a string feature value by delegating to setObject.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setObject",
+      "type": "function",
+      "name": "setObject",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        142,
+        144
+      ],
+      "summary": "Stores a named feature object in the backing LinkedHashMap.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "class",
+      "name": "FeatureSet",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "lineRange": [
+        20,
+        145
+      ],
+      "summary": "Generic feature map backed by a LinkedHashMap supporting string, integer, float, and object feature values with presence checks.",
+      "tags": [
+        "data-model",
+        "key-value-store",
+        "class"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getWhitespace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getWhitespace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPrepunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPrepunctuation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPostpunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPostpunctuation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getLineNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getLineNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWhitespace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWhitespace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPrepunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPrepunctuation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPostpunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPostpunctuation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setLineNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setLineNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:getWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/Token.java:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/Token.java:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:getTokenItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:getTokenItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:simplifyChars",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:matchesPartPhoneNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsDashToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:romanToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:kingLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:kingLike",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:sectionLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:sectionLike",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:drStToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:usMoneyToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsSlashDigitsToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:dashToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:notJustAlphasToWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isPronounceable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isPronounceable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isStateName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:matches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:isTextSplitable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:UsEnglish",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setWhitespaceSymbols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setWhitespaceSymbols",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setSingleCharSymbols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setSingleCharSymbols",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPrepunctuationSymbols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPrepunctuationSymbols",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPostpunctuationSymbols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setPostpunctuationSymbols",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputReader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:setInputReader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasNext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasNext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getNextChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getTokenByCharClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:removeTokenPostpunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasErrors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:hasErrors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getErrorDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:getErrorDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:isSentenceSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:isSentenceSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:dumpDot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:dumpDot",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:parseAndAdd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:getNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:parseValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:interpret",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:interpret",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:isPresent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:isPresent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:remove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getInt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getFloat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setInt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setFloat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setFloat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:setObject",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:FeatureSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:DecisionTree",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:USEnglishTokenizer",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java:SuffixFSM",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java:Utterance",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:expand",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java:createWordRelation",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLetters",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandReal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandDigits",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumber",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandID",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:tokenToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandOrdinal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java:digitsToWords",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java:interpret",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:CharTokenizer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "class:src/edu/cmu/sphinx/alignment/Token.java:Token",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWhitespace",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPrepunctuation",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setWord",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setPosition",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java:next",
+      "target": "function:src/edu/cmu/sphinx/alignment/Token.java:setLineNumber",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

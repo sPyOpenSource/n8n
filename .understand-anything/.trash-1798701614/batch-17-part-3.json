@@ -1,0 +1,1298 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "type": "file",
+      "name": "Lab.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "summary": "Represents an HTK label consisting of an HMM model name, state number, and start/end times, with a copy constructor and name/state equality check.",
+      "tags": [
+        "data-model",
+        "acoustic",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "function",
+      "name": "Lab",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        22,
+        23
+      ],
+      "summary": "Default constructor (four constructor overloads exist in this file).",
+      "tags": [
+        "constructor",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        42,
+        44
+      ],
+      "summary": "Returns the HMM model name of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getState",
+      "type": "function",
+      "name": "getState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        46,
+        48
+      ],
+      "summary": "Returns the state number of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getStart",
+      "type": "function",
+      "name": "getStart",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Returns the start time of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getEnd",
+      "type": "function",
+      "name": "getEnd",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "Returns the end time of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setName",
+      "type": "function",
+      "name": "setName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Sets the HMM model name of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setStateIdx",
+      "type": "function",
+      "name": "setStateIdx",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        62,
+        64
+      ],
+      "summary": "Sets the state number of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setDeb",
+      "type": "function",
+      "name": "setDeb",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        66,
+        68
+      ],
+      "summary": "Sets the start time of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setFin",
+      "type": "function",
+      "name": "setFin",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        70,
+        72
+      ],
+      "summary": "Sets the end time of this label.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:isEqual",
+      "type": "function",
+      "name": "isEqual",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        74,
+        80
+      ],
+      "summary": "Compares this label with another by name and, when both states are set, by state number.",
+      "tags": [
+        "acoustic",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        82,
+        91
+      ],
+      "summary": "Returns a string of the form 'start end name[state]'.",
+      "tags": [
+        "acoustic",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "class",
+      "name": "Lab",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "lineRange": [
+        17,
+        92
+      ],
+      "summary": "Holds nameHMM, numState, start, and end; isEqual compares two labels by name and state number.",
+      "tags": [
+        "data-model",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "type": "file",
+      "name": "NamesConversion.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "summary": "Converts case-sensitive HTK model names to upper-case Sphinx names while resolving conflicts, and applies the mapping to MMF, lexicon, and grammar files through a command-line tool.",
+      "tags": [
+        "cli",
+        "acoustic",
+        "conversion",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "function",
+      "name": "NamesConversion",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        34,
+        35
+      ],
+      "summary": "Default constructor for the conversion tool.",
+      "tags": [
+        "constructor",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:addInConv",
+      "type": "function",
+      "name": "addInConv",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        37,
+        47
+      ],
+      "summary": "Adds an item to a conversion map, appending _X to resolve upper-case conflicts.",
+      "tags": [
+        "conversion",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildPhoneConversion",
+      "type": "function",
+      "name": "buildPhoneConversion",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        49,
+        71
+      ],
+      "summary": "Reads an HTK MMF file and builds phone name conversions from ~h entries.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildWordConversion",
+      "type": "function",
+      "name": "buildWordConversion",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        72,
+        89
+      ],
+      "summary": "Reads a lexicon file and builds word name conversions.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:split3ph",
+      "type": "function",
+      "name": "split3ph",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        91,
+        102
+      ],
+      "summary": "Splits a triphone name into left context, base phone, and right context fields.",
+      "tags": [
+        "conversion",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv3ph",
+      "type": "function",
+      "name": "conv3ph",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        104,
+        118
+      ],
+      "summary": "Converts a triphone into its context-independent converted string form.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv1ph",
+      "type": "function",
+      "name": "conv1ph",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Looks up a single phone's converted name in the phone conversion map.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertMMF",
+      "type": "function",
+      "name": "convertMMF",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        123,
+        147
+      ],
+      "summary": "Converts phone names in an HTK MMF file and writes a .conv output file.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertWordGrammar",
+      "type": "function",
+      "name": "convertWordGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        149,
+        268
+      ],
+      "summary": "Converts words across 1-gram, 2-gram, and 3-gram sections of an ARPA grammar file.",
+      "tags": [
+        "conversion",
+        "cli"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertLexicon",
+      "type": "function",
+      "name": "convertLexicon",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        270,
+        305
+      ],
+      "summary": "Converts words and phones in a lexicon file, expanding bracket-enclosed pronunciations.",
+      "tags": [
+        "conversion",
+        "acoustic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        308,
+        353
+      ],
+      "summary": "Command-line entry point parsing -mmf, -lex, -gram, and -filler arguments to drive the conversions.",
+      "tags": [
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "class",
+      "name": "NamesConversion",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "lineRange": [
+        29,
+        354
+      ],
+      "summary": "Maintains phoneConv and wordConv maps and converts phone names in MMF files, words in ARPA grammars, and phones in lexicons.",
+      "tags": [
+        "acoustic",
+        "cli"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "type": "file",
+      "name": "EventMapWithKey.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "summary": "Abstract event map for kaldi acoustic modeling that splits contexts on a key integer, returning the pdf class or the context value at the key.",
+      "tags": [
+        "acoustic",
+        "algorithm",
+        "abstract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "function",
+      "name": "EventMapWithKey",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "lineRange": [
+        16,
+        18
+      ],
+      "summary": "Protected constructor storing the split key.",
+      "tags": [
+        "constructor",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:getKeyValue",
+      "type": "function",
+      "name": "getKeyValue",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Returns pdfClass when the key is -1, otherwise context[key].",
+      "tags": [
+        "acoustic",
+        "algorithm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "class",
+      "name": "EventMapWithKey",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "lineRange": [
+        7,
+        34
+      ],
+      "summary": "Abstract class implementing EventMap with a protected final key field used to split context values.",
+      "tags": [
+        "acoustic",
+        "abstract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "type": "file",
+      "name": "MixtureComponentSetScores.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "summary": "Holds per-frame mixture component scores and Gaussian IDs per feature stream, used by fast match to avoid scoring Gaussians twice.",
+      "tags": [
+        "data-model",
+        "acoustic",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "function",
+      "name": "MixtureComponentSetScores",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "Allocates the score and id arrays for the given number of streams and Gaussians.",
+      "tags": [
+        "constructor",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setScore",
+      "type": "function",
+      "name": "setScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Sets the score for a feature stream and Gaussian index.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setGauId",
+      "type": "function",
+      "name": "setGauId",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Sets the Gaussian id for a feature stream and Gaussian index.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getScore",
+      "type": "function",
+      "name": "getScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Returns the score for a feature stream and Gaussian index.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getGauId",
+      "type": "function",
+      "name": "getGauId",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Returns the Gaussian id for a feature stream and Gaussian index.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getFrameStartSample",
+      "type": "function",
+      "name": "getFrameStartSample",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Returns the frame start sample of this score set.",
+      "tags": [
+        "acoustic",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "class",
+      "name": "MixtureComponentSetScores",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "lineRange": [
+        17,
+        50
+      ],
+      "summary": "Stores scores and ids arrays indexed by feature stream and Gaussian index plus the frame start sample.",
+      "tags": [
+        "data-model",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "type": "file",
+      "name": "BranchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "summary": "Represents a branching grammar node in the flat linguist, labeled 'B[left,right]' with state order 2.",
+      "tags": [
+        "data-model",
+        "linguist",
+        "grammar"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "function",
+      "name": "BranchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "lineRange": [
+        16,
+        19
+      ],
+      "summary": "Constructs a branch state with a label built from the left and right context and the node id.",
+      "tags": [
+        "constructor",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getTypeLabel",
+      "type": "function",
+      "name": "getTypeLabel",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "lineRange": [
+        28,
+        31
+      ],
+      "summary": "Returns the short type label 'Brnch'.",
+      "tags": [
+        "linguist",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getOrder",
+      "type": "function",
+      "name": "getOrder",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "Returns the state order value 2.",
+      "tags": [
+        "linguist",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "class",
+      "name": "BranchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "lineRange": [
+        6,
+        43
+      ],
+      "summary": "Extends SentenceHMMState; getTypeLabel returns 'Brnch' and getOrder returns 2.",
+      "tags": [
+        "data-model",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java",
+      "type": "file",
+      "name": "SentenceHMMStateVisitor.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java",
+      "summary": "Visitor interface for flat linguist states; visit(SentenceHMMState) returns true to terminate the visitation.",
+      "tags": [
+        "interface",
+        "linguist",
+        "design-pattern"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "type": "file",
+      "name": "PathComparator.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "summary": "Comparator for g2p Path objects ordered by their cost, used to sort recognition paths.",
+      "tags": [
+        "algorithm",
+        "g2p",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:compare",
+      "type": "function",
+      "name": "compare",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "lineRange": [
+        28,
+        35
+      ],
+      "summary": "Compares two Path objects by their cost, returning -1, 1, or 0.",
+      "tags": [
+        "algorithm",
+        "g2p"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:PathComparator",
+      "type": "class",
+      "name": "PathComparator",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "lineRange": [
+        22,
+        37
+      ],
+      "summary": "Implements Comparator<Path>; compare orders paths by ascending cost.",
+      "tags": [
+        "algorithm",
+        "g2p"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getStart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:getEnd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setStateIdx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setStateIdx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setDeb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setDeb",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setFin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:setFin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:isEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:isEqual",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java:Lab",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:addInConv",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:addInConv",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildPhoneConversion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildPhoneConversion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildWordConversion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:buildWordConversion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:split3ph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:split3ph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv3ph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv3ph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv1ph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:conv1ph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertMMF",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertMMF",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertWordGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertWordGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertLexicon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:convertLexicon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java:NamesConversion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:getKeyValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:getKeyValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java:EventMapWithKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setGauId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:setGauId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getGauId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getGauId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getFrameStartSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:getFrameStartSample",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java:MixtureComponentSetScores",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getTypeLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getTypeLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/BranchState.java:getOrder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/BranchState.java:BranchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:compare",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:PathComparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java:PathComparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

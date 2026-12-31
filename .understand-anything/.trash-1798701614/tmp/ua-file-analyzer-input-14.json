@@ -1,0 +1,122 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {"path": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java", "language": "java", "sizeLines": 108, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java", "language": "java", "sizeLines": 111, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java", "language": "java", "sizeLines": 27, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java", "language": "java", "sizeLines": 648, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java", "language": "java", "sizeLines": 24, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java", "language": "java", "sizeLines": 58, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java", "language": "java", "sizeLines": 1111, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java", "language": "java", "sizeLines": 1241, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java", "language": "java", "sizeLines": 19, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java", "language": "java", "sizeLines": 109, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java", "language": "java", "sizeLines": 68, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java", "language": "java", "sizeLines": 152, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java", "language": "java", "sizeLines": 58, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java", "language": "java", "sizeLines": 67, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java", "language": "java", "sizeLines": 57, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java": [],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java": [],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java": [
+      "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java": [
+      "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java": []
+  },
+  "neighborMap": {
+    "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+        "batchIndex": 1,
+        "symbols": [
+          "GrammarNode",
+          "getID",
+          "getAlternatives",
+          "getWords",
+          "getWord",
+          "getNumAlternatives",
+          "isEmpty",
+          "getSuccessors",
+          "isFinalNode",
+          "setFinalNode",
+          "add",
+          "toString",
+          "dumpGDL",
+          "dump",
+          "dumpDot",
+          "GrammarNode"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java": [
+      {
+        "path": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_BASE_GRAMMAR_URL",
+          "PROP_GRAMMAR_NAME",
+          "JSGFBaseGrammar",
+          "JSGFBaseGrammar",
+          "newProperties",
+          "getRuleGrammar",
+          "getGrammarManager",
+          "setBaseURL",
+          "getGrammarName",
+          "loadJSGF",
+          "getInitialNode",
+          "commitChanges",
+          "JSGFBaseGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "JSGFGrammar",
+          "JSGFGrammar",
+          "JSGFGrammar",
+          "commitChanges",
+          "JSGFGrammar"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1726 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "type": "file",
+      "name": "RawRecorder.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "summary": "Captures audio from a microphone line, optionally downsamples it, and buffers it for offline reading.",
+      "tags": [
+        "audio",
+        "capture",
+        "threading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "class",
+      "name": "RawRecorder",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "summary": "Captures audio from a microphone line and buffers it for offline reading.",
+      "tags": [
+        "audio",
+        "capture",
+        "threading"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        21,
+        167
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "function",
+      "name": "RawRecorder",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "summary": "Constructs a new RawRecorder with 1 parameter.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        37,
+        70
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "summary": "Start lifecycle operation for RawRecorder.",
+      "tags": [
+        "lifecycle",
+        "java-method",
+        "runtime"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        78,
+        86
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:stop",
+      "type": "function",
+      "name": "stop",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "summary": "Stop lifecycle operation for RawRecorder.",
+      "tags": [
+        "lifecycle",
+        "java-method",
+        "runtime"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        95,
+        119
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "type": "file",
+      "name": "RawWriter.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "summary": "Writes PCM audio samples to an output stream according to a given audio format.",
+      "tags": [
+        "audio",
+        "io",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "class",
+      "name": "RawWriter",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "summary": "Writes PCM audio samples to an output stream in a given audio format.",
+      "tags": [
+        "audio",
+        "io",
+        "utility"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        21,
+        65
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "function",
+      "name": "RawWriter",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "summary": "Constructs a new RawWriter with 2 parameters.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        28,
+        41
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:writeSample",
+      "type": "function",
+      "name": "writeSample",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "summary": "writeSample operation for RawWriter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        50,
+        64
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "type": "file",
+      "name": "Sinusoid.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "summary": "Generates a sine-wave tone given frequency, phase, amplitude, and duration.",
+      "tags": [
+        "audio",
+        "signal-generation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "class",
+      "name": "Sinusoid",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "summary": "Generates a sine-wave tone with configurable frequency, phase, amplitude, and duration.",
+      "tags": [
+        "audio",
+        "signal-generation",
+        "utility"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        38
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "function",
+      "name": "Sinusoid",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "summary": "Constructs a new Sinusoid with 4 parameters.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        27,
+        37
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml",
+      "type": "config",
+      "name": "spectrogram.config.xml",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml",
+      "summary": "XML configuration for the spectrogram display front-end component in the audio tools.",
+      "tags": [
+        "configuration",
+        "audio",
+        "xml"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "type": "file",
+      "name": "Utils.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "Collection of audio conversion and file I/O helpers for PCM data and AudioData objects.",
+      "tags": [
+        "utility",
+        "audio",
+        "io",
+        "serialization"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Heavy use of byte/short conversion tables and explicit big-endian handling for PCM audio data."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/Utils.java:Utils",
+      "type": "class",
+      "name": "Utils",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "Collection of audio conversion and file I/O helpers for PCM data and AudioData objects.",
+      "tags": [
+        "utility",
+        "audio",
+        "io"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        25,
+        234
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toShort",
+      "type": "function",
+      "name": "toShort",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "toShort operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        67,
+        75
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toUnsignedShort",
+      "type": "function",
+      "name": "toUnsignedShort",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "toUnsignedShort operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        83,
+        91
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toBytes",
+      "type": "function",
+      "name": "toBytes",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "toBytes operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        99,
+        107
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:bytesToShort",
+      "type": "function",
+      "name": "bytesToShort",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "bytesToShort operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        118,
+        141
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toSignedPCM",
+      "type": "function",
+      "name": "toSignedPCM",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "toSignedPCM operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        152,
+        165
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readAudioFile",
+      "type": "function",
+      "name": "readAudioFile",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "readAudioFile operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        176,
+        187
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readRawFile",
+      "type": "function",
+      "name": "readRawFile",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "readRawFile operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        197,
+        208
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:writeRawFile",
+      "type": "function",
+      "name": "writeRawFile",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "summary": "writeRawFile operation for Utils.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        216,
+        233
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "type": "file",
+      "name": "Edge.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Directed graph edge connecting a source node to a destination node with an identifier.",
+      "tags": [
+        "data-model",
+        "graph",
+        "link"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Edge.java:Edge",
+      "type": "class",
+      "name": "Edge",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Directed edge connecting a source node to a destination node in a graph.",
+      "tags": [
+        "data-model",
+        "graph",
+        "link"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        17,
+        107
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:setDestination",
+      "type": "function",
+      "name": "setDestination",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Sets the destination of Edge.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        53,
+        55
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:setSource",
+      "type": "function",
+      "name": "setSource",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Sets the source of Edge.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        64,
+        66
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:getDestination",
+      "type": "function",
+      "name": "getDestination",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Returns the destination of Edge.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        75,
+        77
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:getSource",
+      "type": "function",
+      "name": "getSource",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Returns the source of Edge.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        86,
+        88
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:validate",
+      "type": "function",
+      "name": "validate",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Validates the state of this Edge.",
+      "tags": [
+        "validation",
+        "java-method",
+        "quality"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        96,
+        98
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Edge.java:print",
+      "type": "function",
+      "name": "print",
+      "filePath": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "summary": "Prints a textual representation of this Edge.",
+      "tags": [
+        "utility",
+        "java-method",
+        "logging"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        102,
+        106
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "type": "file",
+      "name": "Graph.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Mutable graph structure storing nodes and edges with iterator, copy, insert, and validation operations.",
+      "tags": [
+        "data-model",
+        "graph",
+        "utility"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Uses the legacy Iterator pattern with explicit hasMoreNodes/nextNode style traversal."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "class",
+      "name": "Graph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Mutable graph structure storing nodes and edges with iterator, copy, insert, and validation operations.",
+      "tags": [
+        "data-model",
+        "graph",
+        "utility"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        20,
+        376
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "function",
+      "name": "Graph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Constructs a new Graph.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        37,
+        40
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:setInitialNode",
+      "type": "function",
+      "name": "setInitialNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Sets the initialNode of Graph.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        47,
+        53
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:setFinalNode",
+      "type": "function",
+      "name": "setFinalNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Sets the finalNode of Graph.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        60,
+        66
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:getInitialNode",
+      "type": "function",
+      "name": "getInitialNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Returns the initialNode of Graph.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        72,
+        74
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:getFinalNode",
+      "type": "function",
+      "name": "getFinalNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Returns the finalNode of Graph.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        80,
+        82
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:size",
+      "type": "function",
+      "name": "size",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "size operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        90,
+        92
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:getNode",
+      "type": "function",
+      "name": "getNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Returns the node of Graph.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        101,
+        103
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:nodeToArray",
+      "type": "function",
+      "name": "nodeToArray",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "nodeToArray operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        111,
+        113
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:indexOf",
+      "type": "function",
+      "name": "indexOf",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "indexOf operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        122,
+        124
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:isInitialNode",
+      "type": "function",
+      "name": "isInitialNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        133,
+        135
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:isFinalNode",
+      "type": "function",
+      "name": "isFinalNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        144,
+        146
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:linkNodes",
+      "type": "function",
+      "name": "linkNodes",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "linkNodes operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        156,
+        173
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:addNode",
+      "type": "function",
+      "name": "addNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Adds an item or listener to this Graph.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        179,
+        181
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:addEdge",
+      "type": "function",
+      "name": "addEdge",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Adds an item or listener to this Graph.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        187,
+        189
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:isNodeInGraph",
+      "type": "function",
+      "name": "isNodeInGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        196,
+        198
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:isEdgeInGraph",
+      "type": "function",
+      "name": "isEdgeInGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        205,
+        207
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:startNodeIterator",
+      "type": "function",
+      "name": "startNodeIterator",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "startNodeIterator operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        211,
+        213
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreNodes",
+      "type": "function",
+      "name": "hasMoreNodes",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        218,
+        220
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextNode",
+      "type": "function",
+      "name": "nextNode",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Advances iteration over Graph contents.",
+      "tags": [
+        "iteration",
+        "java-method",
+        "traversal"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        225,
+        227
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:startEdgeIterator",
+      "type": "function",
+      "name": "startEdgeIterator",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "startEdgeIterator operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        231,
+        233
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreEdges",
+      "type": "function",
+      "name": "hasMoreEdges",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Checks a condition on Graph.",
+      "tags": [
+        "query",
+        "java-method",
+        "predicate"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        238,
+        240
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextEdge",
+      "type": "function",
+      "name": "nextEdge",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Advances iteration over Graph contents.",
+      "tags": [
+        "iteration",
+        "java-method",
+        "traversal"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        244,
+        246
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:copyGraph",
+      "type": "function",
+      "name": "copyGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "copyGraph operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        254,
+        267
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:insertGraph",
+      "type": "function",
+      "name": "insertGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "insertGraph operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        276,
+        306
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:validate",
+      "type": "function",
+      "name": "validate",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "Validates the state of this Graph.",
+      "tags": [
+        "validation",
+        "java-method",
+        "quality"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        315,
+        352
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Graph.java:printGraph",
+      "type": "function",
+      "name": "printGraph",
+      "filePath": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "summary": "printGraph operation for Graph.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        356,
+        375
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:RawRecorder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:start",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawRecorder.java:stop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:writeSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:writeSample",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Sinusoid.java:Sinusoid",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/Utils.java:Utils",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/Utils.java:Utils",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toShort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toShort",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toUnsignedShort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toUnsignedShort",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toBytes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:bytesToShort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:bytesToShort",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toSignedPCM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:toSignedPCM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readAudioFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readAudioFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readRawFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:readRawFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:writeRawFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:writeRawFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Edge.java:Edge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Edge.java:Edge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:setDestination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:setDestination",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:setSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:setSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:getDestination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:getDestination",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:getSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:getSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:validate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:validate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:print",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Edge.java:print",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:Graph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:setInitialNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:setInitialNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:setFinalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:setFinalNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getInitialNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getInitialNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getFinalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getFinalNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:size",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:getNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nodeToArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nodeToArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:indexOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:indexOf",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isInitialNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isInitialNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isFinalNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isFinalNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:linkNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:linkNodes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:addNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:addNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:addEdge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:addEdge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isNodeInGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isNodeInGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isEdgeInGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:isEdgeInGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:startNodeIterator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:startNodeIterator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreNodes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:startEdgeIterator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:startEdgeIterator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:hasMoreEdges",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextEdge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:nextEdge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:copyGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:copyGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:insertGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:insertGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:validate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:validate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:printGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Graph.java:printGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:writeRawFile",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:RawWriter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/tools/audio/Utils.java:writeRawFile",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/RawWriter.java:writeSample",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

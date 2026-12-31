@@ -1,0 +1,2374 @@
+{
+  "scriptCompleted": true,
+  "stats": {
+    "filesScanned": 788,
+    "filesWithImports": 315,
+    "totalEdges": 1261
+  },
+  "importMap": {
+    ".DS_Store": [],
+    ".understand-anything/.understandignore": [],
+    ".understand-anything/config.json": [],
+    "build.xml": [],
+    "doc/speaker_adaptation.txt": [],
+    "license.terms": [],
+    "nbproject/build-impl.xml": [],
+    "nbproject/genfiles.properties": [],
+    "nbproject/private/config.properties": [],
+    "nbproject/private/private.properties": [],
+    "nbproject/private/private.xml": [],
+    "nbproject/project.properties": [],
+    "nbproject/project.xml": [],
+    "README": [],
+    "RELEASE_NOTES": [],
+    "sphinx4-core/.DS_Store": [],
+    "sphinx4-core/.gradle/.DS_Store": [],
+    "sphinx4-core/.gradle/9.7.1/fileChanges/last-build.bin": [],
+    "sphinx4-core/.gradle/9.7.1/gc.properties": [],
+    "sphinx4-core/.gradle/9.8.1/fileChanges/last-build.bin": [],
+    "sphinx4-core/.gradle/9.8.1/fileHashes/fileHashes.bin": [],
+    "sphinx4-core/.gradle/9.8.1/gc.properties": [],
+    "sphinx4-core/.gradle/buildOutputCleanup/cache.properties": [],
+    "sphinx4-core/.gradle/vcs-1/gc.properties": [],
+    "sphinx4-core/build.gradle": [],
+    "sphinx4-core/src/.DS_Store": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/pruner/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/scorer/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/search/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/databranch/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/doc-files/FrontEndConfiguration.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/doc-files/FrontEndFAQ.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/endpoint/doc-files/NonSpeechDataFilter.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/endpoint/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/doc-files/deltas.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/doc-files/feature.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/filter/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/doc-files/melfilter.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/doc-files/melfilterbank.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/transform/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/util/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/window/doc-files/framing.sxd": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/window/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/openfst/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/operations/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/semiring/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/utils/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/doc-files/Instrumentation.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/doc-files/silent.config.xml": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/tiedstate/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/trivial/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/dictionary/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/flat/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/g2p/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/grammar/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/ngram/large/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/ngram/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/lextree/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/util/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/recognizer/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/result/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/audio/doc-files/HowToRunAudioTool.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/audio/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/batch/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/feature/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/live/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/trainer/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/machlearn/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/package.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/props/doc-files/ConfigurationManagement.html": [],
+    "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/props/package.html": [],
+    "sphinx4-core/src/main/javadoc/index.html": [],
+    "sphinx4-core/src/main/javadoc/overview.html": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/nums_cart.txt": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/prefix_fsm.txt": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/suffix_fsm.txt": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/jsgf/parser/jsgf.jj": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/linguist/language/ngram/alphabet.arpaformat": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/speakerid/frontend.config.xml": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/tools/endpoint/frontend.config.xml": [],
+    "sphinx4-core/src/main/resources/edu/cmu/sphinx/tools/feature/frontend.config.xml": [],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/SpeechAlignerTest.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/TextAlignerLargeTest.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/TextAlignerSmallTest.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/UsEnglishWordExpanderTest.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/api/LiveRecognizerTest.java": [
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/decoder/scorer/ScorerTests.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/decoder/search/test/PartitionerTest.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/AudioDataSourcesTest.java": [
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/DataBlockerTest.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/FrontendElementTest.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/RandomDataProcessor.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/RandomSampleRepeater.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/SpeechMarkerTest.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ArcSortTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ComposeEpsilonTest.java": [
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ComposeTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ConnectTest.java": [
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/DeterminizeTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ImportTest.java": [
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/NShortestPathsTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ProjectTest.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ReverseTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/RmEpsilonTest.java": [
+      "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/acoustic/tiedstate/test/MixtureComponentTest.java": [
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/dictionary/DictionaryTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammarTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModelTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/large/LargeNgramTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/WordSequenceTest.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/result/LatticeCompTest.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/result/LatticeIOTest.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/result/Lattice.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/result/PosteriorTest.java": [
+      "src/edu/cmu/sphinx/result/Lattice.java",
+      "src/edu/cmu/sphinx/result/Node.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/tools/bandwidth/BandDetectorTest.java": [],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/AnotherDummyFrontEnd.java": [],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/AnotherDummyProcessor.java": [],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/CMUTests.java": [
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ComponentListTests.java": [
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ComponentPropertyTest.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ConfigurationManagerTest.java": [],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyComp.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyFrontEnd.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyFrontEndProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/TestConfigurable.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/RawPropertyData.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/alignment/transcription-small.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-cmn.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-dct.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-feature.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-fft.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-mel.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-preemp.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-window.dump": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/frontend.xml": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test-feat.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.aiff": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.au": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.ogg": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test8k.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.states.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/B.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.states.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/fstconnect.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/fstdeterminize.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.states.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/fstreverse.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/fstreverse.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/rmepsilon/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/rmepsilon/fstrmepsilon.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.states.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst.ser": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.input.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.output.syms": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/digits.grxml": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/input.txt": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/jsgftest.config.xml": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/polite.gram": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/test.gram": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/weights.gram": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/dictionary/bad.dict": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammarTest.utts": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.dic": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.gram": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/arpa/test.dic": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/arpa/test.lm": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/large/100.arpa.dmp": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/large/100.dict": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/trie/100.arpa.bin": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/trie/100.dict": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/correct.slf": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/green.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/hellongram.trigram.lm": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/tools/bandwidth/10001-90210-01803-8khz.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/tools/bandwidth/10001-90210-01803.wav": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/util/props/ConfigurationManagerTest.sxl": [],
+    "sphinx4-core/src/test/resources/edu/cmu/sphinx/util/props/ConfigurationManagerTest.testconfig.sxl": [],
+    "sphinx4-data/.DS_Store": [],
+    "sphinx4-data/.gradle/.DS_Store": [],
+    "sphinx4-data/.gradle/9.7.1/fileChanges/last-build.bin": [],
+    "sphinx4-data/.gradle/9.7.1/gc.properties": [],
+    "sphinx4-data/.gradle/9.8.1/fileChanges/last-build.bin": [],
+    "sphinx4-data/.gradle/9.8.1/fileHashes/fileHashes.bin": [],
+    "sphinx4-data/.gradle/9.8.1/gc.properties": [],
+    "sphinx4-data/.gradle/buildOutputCleanup/cache.properties": [],
+    "sphinx4-data/.gradle/vcs-1/gc.properties": [],
+    "sphinx4-data/build.gradle": [],
+    "sphinx4-samples/.DS_Store": [],
+    "sphinx4-samples/.gradle/.DS_Store": [],
+    "sphinx4-samples/.gradle/9.7.1/fileChanges/last-build.bin": [],
+    "sphinx4-samples/.gradle/9.7.1/gc.properties": [],
+    "sphinx4-samples/.gradle/9.8.1/fileChanges/last-build.bin": [],
+    "sphinx4-samples/.gradle/9.8.1/fileHashes/fileHashes.bin": [],
+    "sphinx4-samples/.gradle/9.8.1/gc.properties": [],
+    "sphinx4-samples/.gradle/buildOutputCleanup/cache.properties": [],
+    "sphinx4-samples/.gradle/vcs-1/gc.properties": [],
+    "sphinx4-samples/build.gradle": [],
+    "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/aligner/README.html": [],
+    "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/speakerid/test.wav": [],
+    "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/transcriber/README.html": [],
+    "src/edu/cmu/sphinx/alignment/LongTextAligner.java": [
+      "src/edu/cmu/sphinx/util/Range.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java": [],
+    "src/edu/cmu/sphinx/alignment/TextTokenizer.java": [],
+    "src/edu/cmu/sphinx/alignment/Token.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java": [
+      "src/edu/cmu/sphinx/alignment/Token.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Item.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/ItemContents.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/PathExtractor.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java": [
+      "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java": [
+      "src/edu/cmu/sphinx/alignment/Token.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java": [
+      "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java": [
+      "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java"
+    ],
+    "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/api/Configuration.java": [],
+    "src/edu/cmu/sphinx/api/Context.java": [
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/api/default.config.xml": [],
+    "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/api/Microphone.java": [],
+    "src/edu/cmu/sphinx/api/SpeechAligner.java": [
+      "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/Range.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/api/SpeechResult.java": [
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java"
+    ],
+    "src/edu/cmu/sphinx/api/SpeechSourceProvider.java": [],
+    "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java": [
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/AbstractDecoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/adaptation/Stats.java": [
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/adaptation/Transform.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/Decoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/FrameDecoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/Pruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/ResultListener.java": [
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/ResultProducer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java": [
+      "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/ActiveList.java": [],
+    "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/Partitioner.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SearchManager.java": [
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SkewPruningSearchManager.java": [],
+    "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/Token.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav": [],
+    "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java": [
+      "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/Context.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/demo/DemoRunner.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/demo/dialog/dialog.gram": [],
+    "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java"
+    ],
+    "src/edu/cmu/sphinx/demo/dialog/digits.grxml": [],
+    "src/edu/cmu/sphinx/demo/dialog/weather.lm": [],
+    "src/edu/cmu/sphinx/demo/dialog/weather.samples": [],
+    "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/AutoCepstrum.java": [
+      "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/Data.java": [],
+    "src/edu/cmu/sphinx/frontend/DataBlocker.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/DataListener.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/DataEndSignal.java": [],
+    "src/edu/cmu/sphinx/frontend/DataProcessingException.java": [],
+    "src/edu/cmu/sphinx/frontend/DataProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/DataStartSignal.java": [],
+    "src/edu/cmu/sphinx/frontend/denoise/Denoise.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/DoubleData.java": [
+      "src/edu/cmu/sphinx/util/machlearn/OVector.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java": [
+      "src/edu/cmu/sphinx/frontend/Signal.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java": [
+      "src/edu/cmu/sphinx/frontend/Signal.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/AbstractFeatureExtractor.java": [],
+    "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/ConcatFeatureExtractor.java": [],
+    "src/edu/cmu/sphinx/frontend/feature/DeltasFeatureExtractor.java": [],
+    "src/edu/cmu/sphinx/frontend/feature/FeatureTransform.java": [],
+    "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/KaldiDeltasFeatureExtractor.java": [],
+    "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/S3FeatureExtractor.java": [],
+    "src/edu/cmu/sphinx/frontend/filter/Dither.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/filter/Preemphasizer.java": [],
+    "src/edu/cmu/sphinx/frontend/FloatData.java": [
+      "src/edu/cmu/sphinx/util/MatrixUtils.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter2.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java": [],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/FrontEnd.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/GainControlProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/Signal.java": [],
+    "src/edu/cmu/sphinx/frontend/SignalListener.java": [],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/Complex.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/KaldiDiscreteCosineTransform.java": [],
+    "src/edu/cmu/sphinx/frontend/transform/Lifter.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java": [],
+    "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java": [],
+    "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java": [
+      "src/edu/cmu/sphinx/util/ReferenceSource.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java": [
+      "src/edu/cmu/sphinx/util/BatchFile.java",
+      "src/edu/cmu/sphinx/util/ReferenceSource.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataConverter.java": [
+      "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataDumper.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataUtil.java": [
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java": [
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/Microphone.java": [],
+    "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java": [
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java": [
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/Utterance.java": [],
+    "src/edu/cmu/sphinx/frontend/util/VUMeter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java": [],
+    "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java": [],
+    "src/edu/cmu/sphinx/frontend/util/WavWriter.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java": [
+      "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/fst/Arc.java": [],
+    "src/edu/cmu/sphinx/fst/Convert.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/utils/Utils.java"
+    ],
+    "src/edu/cmu/sphinx/fst/Export.java": [],
+    "src/edu/cmu/sphinx/fst/Fst.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/ImmutableFst.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/ImmutableState.java": [],
+    "src/edu/cmu/sphinx/fst/Import.java": [
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ArcSort.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Compose.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Connect.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Determinize.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Project.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ProjectType.java": [],
+    "src/edu/cmu/sphinx/fst/operations/Reverse.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java": [],
+    "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java": [],
+    "src/edu/cmu/sphinx/fst/semiring/Semiring.java": [],
+    "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java": [],
+    "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java": [
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/State.java": [],
+    "src/edu/cmu/sphinx/fst/utils/Pair.java": [],
+    "src/edu/cmu/sphinx/fst/utils/Utils.java": [],
+    "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/NISTAlign.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java": [
+      "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/Monitor.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java": [
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/Resetable.java": [],
+    "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java": [],
+    "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java": [],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java": [],
+    "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java": [
+      "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java": [
+      "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/parser/ParseException.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/Token.java": [],
+    "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java": [],
+    "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/Context.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMM.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java": [
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java": [
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java": [
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StreamFactory.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/Unit.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/Word.java": [],
+    "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/BranchState.java": [],
+    "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/util/Cache.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/GrammarState.java": [
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/HMMStateState.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/PronunciationState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java": [
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java": [],
+    "src/edu/cmu/sphinx/linguist/flat/UnitState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/WordState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Utils.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/g2p/Path.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java": [],
+    "src/edu/cmu/sphinx/linguist/HMMSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java": [],
+    "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java": [],
+    "src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java": [],
+    "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/result/Edge.java",
+      "src/edu/cmu/sphinx/result/Lattice.java",
+      "src/edu/cmu/sphinx/result/Node.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java": [
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java": [
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java": [],
+    "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java": [],
+    "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/Linguist.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/LinguistProcessor.java": [],
+    "src/edu/cmu/sphinx/linguist/SearchGraph.java": [],
+    "src/edu/cmu/sphinx/linguist/SearchState.java": [],
+    "src/edu/cmu/sphinx/linguist/SearchStateArc.java": [],
+    "src/edu/cmu/sphinx/linguist/UnitSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/util/GDLDumper.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java": [
+      "src/edu/cmu/sphinx/util/Cache.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/util/LinguistStats.java": [],
+    "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java": [
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/util/LRUCache.java": [],
+    "src/edu/cmu/sphinx/linguist/WordSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/WordSequence.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict": [],
+    "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us.lm.bin": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/feat.params": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/mdef": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/means": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/noisedict": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/README": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/sendump": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices": [],
+    "src/edu/cmu/sphinx/models/en-us/en-us/variances": [],
+    "src/edu/cmu/sphinx/recognizer/Recognizer.java": [
+      "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/recognizer/StateListener.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java": [],
+    "src/edu/cmu/sphinx/result/Edge.java": [],
+    "src/edu/cmu/sphinx/result/FrameStatistics.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/result/GDLLatticeFactory.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/result/Lattice.java": [
+      "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/result/LatticeOptimizer.java": [],
+    "src/edu/cmu/sphinx/result/LatticeRescorer.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/result/Nbest.java": [],
+    "src/edu/cmu/sphinx/result/Node.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/result/Path.java": [],
+    "src/edu/cmu/sphinx/result/Result.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/result/TokenGraphDumper.java": [
+      "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/result/WordResult.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/speakerid/Segment.java": [],
+    "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java": [],
+    "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "src/edu/cmu/sphinx/speakerid/Tester.java": [],
+    "src/edu/cmu/sphinx/tools/aligner/Aligner.java": [
+      "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/AudioData.java": [],
+    "src/edu/cmu/sphinx/tools/audio/AudioDataInputStream.java": [],
+    "src/edu/cmu/sphinx/tools/audio/AudioPanel.java": [],
+    "src/edu/cmu/sphinx/tools/audio/AudioPlayer.java": [],
+    "src/edu/cmu/sphinx/tools/audio/AudioTool.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/Downsampler.java": [],
+    "src/edu/cmu/sphinx/tools/audio/FilenameDialog.java": [],
+    "src/edu/cmu/sphinx/tools/audio/RawReader.java": [],
+    "src/edu/cmu/sphinx/tools/audio/RawRecorder.java": [],
+    "src/edu/cmu/sphinx/tools/audio/RawWriter.java": [],
+    "src/edu/cmu/sphinx/tools/audio/Sinusoid.java": [],
+    "src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml": [],
+    "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/Utils.java": [],
+    "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java": [
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/SphinxShell.java": [
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java"
+    ],
+    "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/ControlFile.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Edge.java": [],
+    "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Graph.java": [],
+    "src/edu/cmu/sphinx/trainer/Learner.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Node.java": [],
+    "src/edu/cmu/sphinx/trainer/NodeType.java": [],
+    "src/edu/cmu/sphinx/trainer/SimpleControlFile.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleTranscript.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleUtterance.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Stage.java": [],
+    "src/edu/cmu/sphinx/trainer/Trainer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/TrainerDictionary.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/TrainerLink.java": [],
+    "src/edu/cmu/sphinx/trainer/TrainerToken.java": [],
+    "src/edu/cmu/sphinx/trainer/TrainManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Transcript.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/TranscriptGraph.java": [],
+    "src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Utterance.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/UtteranceGraph.java": [],
+    "src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "src/edu/cmu/sphinx/util/BatchFile.java": [],
+    "src/edu/cmu/sphinx/util/BatchItem.java": [],
+    "src/edu/cmu/sphinx/util/BatchManager.java": [],
+    "src/edu/cmu/sphinx/util/Cache.java": [],
+    "src/edu/cmu/sphinx/util/CommandInterface.java": [],
+    "src/edu/cmu/sphinx/util/CommandInterpreter.java": [],
+    "src/edu/cmu/sphinx/util/Complex.java": [],
+    "src/edu/cmu/sphinx/util/CustomThreadFactory.java": [],
+    "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java": [],
+    "src/edu/cmu/sphinx/util/FileReferenceSource.java": [],
+    "src/edu/cmu/sphinx/util/GapInsertionDetector.java": [],
+    "src/edu/cmu/sphinx/util/LogMath.java": [],
+    "src/edu/cmu/sphinx/util/machlearn/OVector.java": [],
+    "src/edu/cmu/sphinx/util/MatrixUtils.java": [],
+    "src/edu/cmu/sphinx/util/NISTAlign.java": [],
+    "src/edu/cmu/sphinx/util/PooledBatchManager.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfCategory.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigHandler.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java"
+    ],
+    "src/edu/cmu/sphinx/util/props/Configurable.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurationManager.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/util/SphinxLogFormatter.java"
+    ],
+    "src/edu/cmu/sphinx/util/props/InternalConfigurationException.java": [],
+    "src/edu/cmu/sphinx/util/props/PropertyException.java": [],
+    "src/edu/cmu/sphinx/util/props/PropertySheet.java": [],
+    "src/edu/cmu/sphinx/util/props/PropertyType.java": [],
+    "src/edu/cmu/sphinx/util/props/RawPropertyData.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Boolean.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Component.java": [],
+    "src/edu/cmu/sphinx/util/props/S4ComponentList.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Double.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Integer.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Property.java": [],
+    "src/edu/cmu/sphinx/util/props/S4PropWrapper.java": [],
+    "src/edu/cmu/sphinx/util/props/S4String.java": [],
+    "src/edu/cmu/sphinx/util/props/S4StringList.java": [],
+    "src/edu/cmu/sphinx/util/props/SaxLoader.java": [],
+    "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java": [],
+    "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/util/Range.java": [],
+    "src/edu/cmu/sphinx/util/ReferenceSource.java": [],
+    "src/edu/cmu/sphinx/util/SimpleBatchManager.java": [],
+    "src/edu/cmu/sphinx/util/SocketCommandClient.java": [],
+    "src/edu/cmu/sphinx/util/SocketCommandInterpreter.java": [],
+    "src/edu/cmu/sphinx/util/SphinxHelp.java": [],
+    "src/edu/cmu/sphinx/util/SphinxLogFormatter.java": [],
+    "src/edu/cmu/sphinx/util/StatisticsVariable.java": [],
+    "src/edu/cmu/sphinx/util/StreamFactory.java": [],
+    "src/edu/cmu/sphinx/util/TimeFrame.java": [],
+    "src/edu/cmu/sphinx/util/Timer.java": [],
+    "src/edu/cmu/sphinx/util/TimerPool.java": [],
+    "src/edu/cmu/sphinx/util/Utilities.java": [],
+    "tests/.DS_Store": [],
+    "tests/performance/.DS_Store": [],
+    "tests/performance/an4/an4_full.batch": [],
+    "tests/performance/an4/an4_full.bigram.fst": [],
+    "tests/performance/an4/an4_full.bigram.lm": [],
+    "tests/performance/an4/an4_full.flat_unigram.fst": [],
+    "tests/performance/an4/an4_full.flat_unigram.lm": [],
+    "tests/performance/an4/an4_full.trigram.fst": [],
+    "tests/performance/an4/an4_full.trigram.lm": [],
+    "tests/performance/an4/an4_full.unigram.fst": [],
+    "tests/performance/an4/an4_full.unigram.lm": [],
+    "tests/performance/an4/an4_full.wordlist": [],
+    "tests/performance/an4/an4_plus.trigram.fst": [],
+    "tests/performance/an4/an4_plus.trigram.lm": [],
+    "tests/performance/an4/an4_plus.wordlist": [],
+    "tests/performance/an4/an4_short_words.list": [],
+    "tests/performance/an4/an4_spelled_out.wordlist": [],
+    "tests/performance/an4/an4_spelling_journey.trigram.fst": [],
+    "tests/performance/an4/an4_spelling_journey.trigram.lm": [],
+    "tests/performance/an4/an4_spelling.alphalist": [],
+    "tests/performance/an4/an4_spelling.batch": [],
+    "tests/performance/an4/an4_spelling.bigram.fst": [],
+    "tests/performance/an4/an4_spelling.bigram.lm": [],
+    "tests/performance/an4/an4_spelling.flat_unigram.fst": [],
+    "tests/performance/an4/an4_spelling.flat_unigram.lm": [],
+    "tests/performance/an4/an4_spelling.trigram.fst": [],
+    "tests/performance/an4/an4_spelling.trigram.lm": [],
+    "tests/performance/an4/an4_spelling.unigram.fst": [],
+    "tests/performance/an4/an4_spelling.unigram.lm": [],
+    "tests/performance/an4/an4_spelling.wordlist": [],
+    "tests/performance/an4/an4_words_rejection.batch": [],
+    "tests/performance/an4/an4_words_trigram.config.xml": [],
+    "tests/performance/an4/an4_words.batch": [],
+    "tests/performance/an4/an4_words.bigram.fst": [],
+    "tests/performance/an4/an4_words.bigram.fst.prunedloops": [],
+    "tests/performance/an4/an4_words.bigram.lm": [],
+    "tests/performance/an4/an4_words.flat_unigram.fst": [],
+    "tests/performance/an4/an4_words.flat_unigram.lm": [],
+    "tests/performance/an4/an4_words.trigram.fst": [],
+    "tests/performance/an4/an4_words.trigram.lm": [],
+    "tests/performance/an4/an4_words.unigram.fst": [],
+    "tests/performance/an4/an4_words.unigram.lm": [],
+    "tests/performance/an4/an4_words.wordlist": [],
+    "tests/performance/an4/an4.config.xml": [],
+    "tests/performance/an4/build.xml": [],
+    "tests/performance/an4/run_an4_tests": [],
+    "tests/performance/voxforge_en/build.xml": [],
+    "tests/performance/voxforge_en/voxforge_en_test.batch": [],
+    "tests/performance/voxforge_en/voxforge.config.xml": [],
+    "tests/trainer/build.xml": [],
+    "tests/trainer/phonelist": [],
+    "tests/trainer/trainer.xml": []
+  }
+}

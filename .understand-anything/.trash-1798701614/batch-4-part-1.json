@@ -1,0 +1,565 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "type": "file",
+      "name": "ThreadedAcousticScorer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "summary": "Multithreaded acoustic scorer that partitions scoreables across a fixed thread pool to compute senone scores in parallel.",
+      "tags": [
+        "scorer",
+        "multithreading",
+        "acoustic-scoring",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "file",
+      "name": "BaseDataProcessor.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "summary": "Abstract base class for front-end data processors providing predecessor chaining and the standard DataProcessor lifecycle.",
+      "tags": [
+        "frontend",
+        "base-class",
+        "data-pipeline",
+        "component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "file",
+      "name": "Data.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/Data.java",
+      "summary": "Marker interface representing a unit of data flowing through the front-end pipeline.",
+      "tags": [
+        "frontend",
+        "interface",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "file",
+      "name": "DataEndSignal.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "summary": "Signal object emitted at the end of an audio stream carrying duration and timestamp metadata.",
+      "tags": [
+        "frontend",
+        "signal",
+        "stream-control",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "file",
+      "name": "DataProcessingException.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "summary": "Runtime exception thrown when a front-end data processor fails while handling audio data.",
+      "tags": [
+        "frontend",
+        "exception",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "type": "file",
+      "name": "DataStartSignal.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "summary": "Signal object emitted at stream start carrying the audio sample rate and timestamp.",
+      "tags": [
+        "frontend",
+        "signal",
+        "stream-control",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "file",
+      "name": "DoubleData.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "summary": "Data container holding double-precision sample or feature arrays with sample rate, frame number, and collect time metadata.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "feature-container"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:ThreadedAcousticScorer",
+      "type": "class",
+      "name": "ThreadedAcousticScorer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "lineRange": [
+        31,
+        200
+      ],
+      "summary": "Acoustic scorer implementation that distributes scoreables over a thread pool for parallel scoring.",
+      "tags": [
+        "scorer",
+        "parallelism",
+        "acoustic-scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "class",
+      "name": "BaseDataProcessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "lineRange": [
+        22,
+        61
+      ],
+      "summary": "Abstract base implementation of the front-end DataProcessor contract with predecessor chaining.",
+      "tags": [
+        "frontend",
+        "base-class",
+        "data-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "class",
+      "name": "Data",
+      "filePath": "src/edu/cmu/sphinx/frontend/Data.java",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Marker interface for all data objects passed through the Sphinx-4 front-end.",
+      "tags": [
+        "frontend",
+        "interface",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DataEndSignal.java:DataEndSignal",
+      "type": "class",
+      "name": "DataEndSignal",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "lineRange": [
+        23,
+        70
+      ],
+      "summary": "Signal data object representing the end of an audio stream with duration and timestamp.",
+      "tags": [
+        "frontend",
+        "signal",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "class",
+      "name": "DataProcessingException",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "lineRange": [
+        15,
+        50
+      ],
+      "summary": "Unchecked exception for errors raised by front-end data processors.",
+      "tags": [
+        "frontend",
+        "exception",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "type": "class",
+      "name": "DataStartSignal",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "lineRange": [
+        23,
+        62
+      ],
+      "summary": "Signal data object marking the start of an audio stream with sample rate and timestamp.",
+      "tags": [
+        "frontend",
+        "signal",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "class",
+      "name": "DoubleData",
+      "filePath": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "lineRange": [
+        19,
+        119
+      ],
+      "summary": "Data container for double-precision sample or feature arrays with stream metadata.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "feature-container"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "lineRange": [
+        144,
+        156
+      ],
+      "summary": "Allocates a fixed thread pool sized from configured thread count and CPU count using CustomThreadFactory.",
+      "tags": [
+        "lifecycle",
+        "threading",
+        "scorer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:doScoring",
+      "type": "function",
+      "name": "doScoring",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "lineRange": [
+        167,
+        198
+      ],
+      "summary": "Splits the scoreable list into chunks, submits scoring tasks to the executor, and aggregates final scores.",
+      "tags": [
+        "scoring",
+        "parallelism",
+        "scorer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/DoubleData.java:clone",
+      "type": "function",
+      "name": "clone",
+      "filePath": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "lineRange": [
+        107,
+        118
+      ],
+      "summary": "Creates a deep copy of the DoubleData array and metadata.",
+      "tags": [
+        "clone",
+        "data-model",
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "target": "file:src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:ThreadedAcousticScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:doScoring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:ThreadedAcousticScorer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:allocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataEndSignal.java:DataEndSignal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataEndSignal.java:DataEndSignal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/DoubleData.java:clone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/DoubleData.java:clone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:ThreadedAcousticScorer",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:SimpleAcousticScorer",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java:ConfigurableAdapter",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessor.java:DataProcessor",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/DataEndSignal.java:DataEndSignal",
+      "target": "class:src/edu/cmu/sphinx/frontend/Signal.java:Signal",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/DataStartSignal.java:DataStartSignal",
+      "target": "class:src/edu/cmu/sphinx/frontend/Signal.java:Signal",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "target": "class:src/edu/cmu/sphinx/util/machlearn/OVector.java:OVector",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "target": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:allocate",
+      "target": "class:src/edu/cmu/sphinx/util/CustomThreadFactory.java:CustomThreadFactory",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java:doScoring",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessingException.java:DataProcessingException",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

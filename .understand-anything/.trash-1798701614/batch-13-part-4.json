@@ -1,0 +1,1495 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "type": "file",
+      "name": "BatchFile.java",
+      "filePath": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "summary": "Parses batch control-file lines into audio filenames and reference transcripts.",
+      "tags": [
+        "utility",
+        "batch-processing",
+        "parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/BatchFile.java:BatchFile",
+      "type": "class",
+      "name": "BatchFile",
+      "filePath": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "lineRange": [
+        23,
+        88
+      ],
+      "summary": "Defines the BatchFile component with 4 method(s) Key members: getLines, getLines, getFilename, getReference.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchFile.java:getLines",
+      "type": "function",
+      "name": "getLines",
+      "filePath": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Returns the lines.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchFile.java:getFilename",
+      "type": "function",
+      "name": "getFilename",
+      "filePath": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "lineRange": [
+        71,
+        74
+      ],
+      "summary": "Returns the filename.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchFile.java:getReference",
+      "type": "function",
+      "name": "getReference",
+      "filePath": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "lineRange": [
+        84,
+        87
+      ],
+      "summary": "Returns the reference.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "type": "file",
+      "name": "NISTAlign.java",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "summary": "NIST-style word alignment scorer that computes word error rates and prints detailed sentence and total summaries.",
+      "tags": [
+        "tool",
+        "alignment",
+        "scoring",
+        "entry-point"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Implements dynamic-programming backtrace alignment with substitution, insertion, and deletion penalties."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "class",
+      "name": "NISTAlign",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        26,
+        980
+      ],
+      "summary": "Defines the NISTAlign component with 34 method(s) Key members: setShowResults, setShowAlignedResults, resetTotals, align.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "function",
+      "name": "NISTAlign",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        117,
+        121
+      ],
+      "summary": "Constructs a new NISTAlign.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowResults",
+      "type": "function",
+      "name": "setShowResults",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        129,
+        131
+      ],
+      "summary": "Sets the showResults.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowAlignedResults",
+      "type": "function",
+      "name": "setShowAlignedResults",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        139,
+        141
+      ],
+      "summary": "Sets the showAlignedResults.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:resetTotals",
+      "type": "function",
+      "name": "resetTotals",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        145,
+        158
+      ],
+      "summary": "Performs the reset totals operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:align",
+      "type": "function",
+      "name": "align",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        169,
+        245
+      ],
+      "summary": "Performs the align operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getReference",
+      "type": "function",
+      "name": "getReference",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        254,
+        256
+      ],
+      "summary": "Returns the reference.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getHypothesis",
+      "type": "function",
+      "name": "getHypothesis",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        265,
+        267
+      ],
+      "summary": "Returns the hypothesis.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedReference",
+      "type": "function",
+      "name": "getAlignedReference",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        275,
+        277
+      ],
+      "summary": "Returns the alignedReference.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedHypothesis",
+      "type": "function",
+      "name": "getAlignedHypothesis",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        285,
+        287
+      ],
+      "summary": "Returns the alignedHypothesis.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrors",
+      "type": "function",
+      "name": "getTotalWordErrors",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        295,
+        297
+      ],
+      "summary": "Returns the totalWordErrors.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordAccuracy",
+      "type": "function",
+      "name": "getTotalWordAccuracy",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        305,
+        311
+      ],
+      "summary": "Returns the totalWordAccuracy.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrorRate",
+      "type": "function",
+      "name": "getTotalWordErrorRate",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        319,
+        326
+      ],
+      "summary": "Returns the totalWordErrorRate.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentenceAccuracy",
+      "type": "function",
+      "name": "getTotalSentenceAccuracy",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        334,
+        341
+      ],
+      "summary": "Returns the totalSentenceAccuracy.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWords",
+      "type": "function",
+      "name": "getTotalWords",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        349,
+        351
+      ],
+      "summary": "Returns the totalWords.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSubstitutions",
+      "type": "function",
+      "name": "getTotalSubstitutions",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        359,
+        361
+      ],
+      "summary": "Returns the totalSubstitutions.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalInsertions",
+      "type": "function",
+      "name": "getTotalInsertions",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        369,
+        371
+      ],
+      "summary": "Returns the totalInsertions.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalDeletions",
+      "type": "function",
+      "name": "getTotalDeletions",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        379,
+        381
+      ],
+      "summary": "Returns the totalDeletions.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentences",
+      "type": "function",
+      "name": "getTotalSentences",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        389,
+        391
+      ],
+      "summary": "Returns the totalSentences.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentencesWithErrors",
+      "type": "function",
+      "name": "getTotalSentencesWithErrors",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        399,
+        401
+      ],
+      "summary": "Returns the totalSentencesWithErrors.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printSentenceSummary",
+      "type": "function",
+      "name": "printSentenceSummary",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        410,
+        420
+      ],
+      "summary": "Performs the print sentence summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printTotalSummary",
+      "type": "function",
+      "name": "printTotalSummary",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        429,
+        450
+      ],
+      "summary": "Performs the print total summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTSentenceSummary",
+      "type": "function",
+      "name": "printNISTSentenceSummary",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        454,
+        499
+      ],
+      "summary": "Performs the print nistsentence summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTTotalSummary",
+      "type": "function",
+      "name": "printNISTTotalSummary",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        503,
+        587
+      ],
+      "summary": "Performs the print nisttotal summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:createBacktraceTable",
+      "type": "function",
+      "name": "createBacktraceTable",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        600,
+        689
+      ],
+      "summary": "Performs the create backtrace table operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:backtrace",
+      "type": "function",
+      "name": "backtrace",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        699,
+        726
+      ],
+      "summary": "Performs the backtrace operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:alignWords",
+      "type": "function",
+      "name": "alignWords",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        736,
+        808
+      ],
+      "summary": "Performs the align words operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:updateTotals",
+      "type": "function",
+      "name": "updateTotals",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        812,
+        834
+      ],
+      "summary": "Performs the update totals operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        919,
+        928
+      ],
+      "summary": "Performs the to string operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/NISTAlign.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "lineRange": [
+        935,
+        969
+      ],
+      "summary": "Application entry point.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "command-line"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "type": "file",
+      "name": "ReferenceSource.java",
+      "filePath": "src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "summary": "Interface for providing reference transcript lists used during recognition and alignment.",
+      "tags": [
+        "interface",
+        "data-source",
+        "alignment"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Single-method getReferences contract."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/ReferenceSource.java:ReferenceSource",
+      "type": "class",
+      "name": "ReferenceSource",
+      "filePath": "src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "lineRange": [
+        17,
+        21
+      ],
+      "summary": "Defines the ReferenceSource component with 1 method(s) Key members: getReferences.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "type": "file",
+      "name": "StatisticsVariable.java",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "summary": "Registry of named statistics variables backed by a pool, supporting get, set, reset, and dump operations.",
+      "tags": [
+        "utility",
+        "statistics",
+        "registry"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "class",
+      "name": "StatisticsVariable",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        23,
+        200
+      ],
+      "summary": "Defines the StatisticsVariable component with 13 method(s) Key members: getStatisticsVariable, getStatisticsVariable, dumpAll, resetAll.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getStatisticsVariable",
+      "type": "function",
+      "name": "getStatisticsVariable",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        41,
+        49
+      ],
+      "summary": "Returns the statisticsVariable.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dumpAll",
+      "type": "function",
+      "name": "dumpAll",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        67,
+        72
+      ],
+      "summary": "Performs the dump all operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:resetAll",
+      "type": "function",
+      "name": "resetAll",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        76,
+        80
+      ],
+      "summary": "Performs the reset all operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "function",
+      "name": "StatisticsVariable",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        88,
+        91
+      ],
+      "summary": "Constructs a new StatisticsVariable.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        99,
+        101
+      ],
+      "summary": "Returns the name.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getValue",
+      "type": "function",
+      "name": "getValue",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        109,
+        111
+      ],
+      "summary": "Returns the value.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setValue",
+      "type": "function",
+      "name": "setValue",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Sets the value.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:reset",
+      "type": "function",
+      "name": "reset",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        125,
+        127
+      ],
+      "summary": "Performs the reset operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dump",
+      "type": "function",
+      "name": "dump",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        131,
+        135
+      ],
+      "summary": "Performs the dump operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:isEnabled",
+      "type": "function",
+      "name": "isEnabled",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        143,
+        145
+      ],
+      "summary": "Checks whether enabled.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setEnabled",
+      "type": "function",
+      "name": "setEnabled",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        153,
+        155
+      ],
+      "summary": "Sets the enabled.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "lineRange": [
+        158,
+        199
+      ],
+      "summary": "Application entry point.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "command-line"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "file",
+      "name": "Configurable.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "summary": "Interface for components that can be configured from a property sheet, exposing newProperties.",
+      "tags": [
+        "interface",
+        "configuration",
+        "component-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "class",
+      "name": "Configurable",
+      "filePath": "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "lineRange": [
+        63,
+        73
+      ],
+      "summary": "Defines the Configurable component with 1 method(s) Key members: newProperties.",
+      "tags": [
+        "interface",
+        "listener",
+        "component-model"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchFile.java:BatchFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchFile.java:BatchFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getLines",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getLines",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getFilename",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getFilename",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getReference",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchFile.java:getReference",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "class:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "class:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:NISTAlign",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowResults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowResults",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowAlignedResults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:setShowAlignedResults",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:resetTotals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:resetTotals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:align",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:align",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getReference",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getReference",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getHypothesis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getHypothesis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedReference",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedReference",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedHypothesis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getAlignedHypothesis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordAccuracy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordAccuracy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrorRate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWordErrorRate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentenceAccuracy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentenceAccuracy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSubstitutions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSubstitutions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalInsertions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalInsertions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalDeletions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalDeletions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentences",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentencesWithErrors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:getTotalSentencesWithErrors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printSentenceSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printSentenceSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printTotalSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printTotalSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTSentenceSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTSentenceSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTTotalSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:printNISTTotalSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:createBacktraceTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:backtrace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:alignWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:updateTotals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "target": "function:src/edu/cmu/sphinx/util/NISTAlign.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "target": "class:src/edu/cmu/sphinx/util/ReferenceSource.java:ReferenceSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "target": "class:src/edu/cmu/sphinx/util/ReferenceSource.java:ReferenceSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "class:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "class:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getStatisticsVariable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getStatisticsVariable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dumpAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dumpAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:resetAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:resetAll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:StatisticsVariable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:getValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:reset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:reset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:dump",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:isEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:isEnabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:setEnabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "target": "function:src/edu/cmu/sphinx/util/StatisticsVariable.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

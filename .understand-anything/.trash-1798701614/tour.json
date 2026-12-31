@@ -1,0 +1,112 @@
+[
+  {
+    "order": 1,
+    "title": "Demo Entry Point",
+    "description": "Sphinx-4's tour begins at DemoRunner.java, the main entry point declared as main.class in nbproject/project.properties. It configures a recognizer, instantiates each demo class in turn, and prints recognition results, giving a bird's-eye view of what the framework can do. Alongside it, AlignerDemo.java shows forced alignment of text to audio using SpeechAligner and LongTextAligner. Together these demos demonstrate the two main usage patterns: stream/file recognition and text-to-audio alignment.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java"
+    ],
+    "languageLesson": "Java main(String[]) entry points are conventional starting places; Sphinx-4 declares its main class in nbproject/project.properties rather than relying on a single index file."
+  },
+  {
+    "order": 2,
+    "title": "Public API Layer",
+    "description": "Building on the entry point, the public API layer is the front door application code uses: Configuration holds acoustic-model, dictionary, grammar, and sample-rate settings; LiveSpeechRecognizer and StreamSpeechRecognizer recognize from microphone or arbitrary input streams; SpeechResult wraps the hypothesis, N-best list, and lattice. SpeechAligner exposes forced alignment through the same API style. These high-level classes hide the decoder, linguist, and frontend behind simple allocate, recognize, and getResult calls.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "file:src/edu/cmu/sphinx/api/SpeechResult.java"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Core Data Model",
+    "description": "Below the API lies the shared data vocabulary used by every component: Word is an immutable word model storing spelling, pronunciations, and filler status; Pronunciation holds a word's unit sequence; WordSequence is a bounded sequence of words used across search and results. LogMath provides log-domain probability arithmetic, essential for combining acoustic and language-model scores without underflow. These are among the most-depended-upon types in the graph (LogMath fan-in 50, Word fan-in 37), so nearly every later component builds on them.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "file:src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "languageLesson": "Immutable value types with correct equals/hashCode (Word, WordSequence, Pronunciation) are safe to use as hash-map keys in caches and active lists throughout the decoder."
+  },
+  {
+    "order": 4,
+    "title": "Recognizer and Alignment",
+    "description": "The Recognizer interface defines the recognizer contract shared by live and batch recognizers, while Recognizer wires the frontend to the decoder. LongTextAligner performs tuple-based dynamic-programming alignment of a query word sequence against a reference word database, producing word-level timing. SpeechAligner combines a recognizer, grammar, LongTextAligner, and tokenizer into the public alignment API. This step shows how the same recognition core serves both transcription and forced alignment.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "file:src/edu/cmu/sphinx/api/SpeechAligner.java"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Decoder and Token Search",
+    "description": "Decoder wires a SearchManager to decode audio into Result objects and fires result listeners as hypotheses arrive. SearchManager drives the beam-pruned token search, propagating Token objects — each tracking search state, acoustic/language scores, and predecessor links — through the search graph. Result, ResultListener, and ResultProducer carry hypotheses, lattices, and N-best lists back to the caller. This is the heart of continuous recognition in Sphinx-4.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "file:src/edu/cmu/sphinx/result/Result.java",
+      "file:src/edu/cmu/sphinx/decoder/ResultListener.java"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Linguists and Language Models",
+    "description": "Linguists build the search graph that the decoder traverses, turning language into search states. Dictionary resolves words to pronunciations and declares dictionary configuration properties; AlignerGrammar builds a grammar from a word set for alignment. DynamicTrigramModel computes n-gram probabilities at runtime from a dictionary and word history, while LanguageModel defines the probability contract every model implements. Alternative linguists such as FlatLinguist and LexTreeLinguist compile grammars into different HMM state-graph layouts — the research flexibility central to Sphinx-4.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "Frontend Pipeline",
+    "description": "The frontend converts raw audio into the cepstral feature vectors the acoustic model scores. StreamDataSource reads PCM frames from streams or files and emits DoubleData frames; Data is the marker interface for everything flowing through the pipeline. Processors chain together — blocking, gain control, filtering, FFT/DCT transforms, Mel/PLP filter banks, and voice-activity endpointing — to produce features frame by frame. DoubleData carries double-precision sample or feature arrays with sample-rate and timing metadata through each stage.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "file:src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "languageLesson": "The frontend uses a processor chain (data-source → processors → consumer) where each DataProcessor pulls from predecessors and pushes to listeners, a pipeline pattern also used by the decoder's token flow."
+  },
+  {
+    "order": 8,
+    "title": "Configuration System",
+    "description": "Sphinx-4 is configured declaratively through its property-sheet system rather than hand-wired Java. ConfigurationManager is the central registry of component property sheets and global properties; PropertySheet holds annotated properties with defaults, components, and overrides; Configurable and its S4* annotations declare each component's configurable properties and types. UnitManager creates and caches the acoustic units shared across the model. This is what lets an XML file wire the whole recognizer together.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "languageLesson": "Java annotation-driven configuration: S4String, S4Integer, S4Boolean, S4Double, and S4Component annotations mark properties, and PropertySheet resolves defaults and applies overrides at allocation time."
+  },
+  {
+    "order": 9,
+    "title": "Acoustic Models",
+    "description": "Acoustic models bind context-dependent units to left-to-right HMMs scored by Gaussian mixtures. Sphinx3Loader — the highest fan-out node in the graph (93 imports) — loads Sphinx-3/Kaldi tied-state models and resolves units to HMMs, including composite senone sequences for unseen contexts. MixtureComponent, GaussianMixture, and GaussianWeights implement per-frame Gaussian scoring with top-Gaussian pruning, while Pool caches HMMs by word position and unit. These components turn cepstral features into acoustic scores the decoder can compare.",
+    "nodeIds": [
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java"
+    ]
+  },
+  {
+    "order": 10,
+    "title": "Configuration Wiring",
+    "description": "default.config.xml is the default Sphinx-4 recognizer configuration: it wires the decoder, search managers, linguists, frontend, and monitors as property-sheet components in one declarative file. spectrogram.config.xml does the same for the audio tools' spectrogram display front-end. This is the assembly step where the components from the previous steps are instantiated and connected into a runnable recognizer — turning the framework into an application.",
+    "nodeIds": [
+      "config:src/edu/cmu/sphinx/api/default.config.xml",
+      "file:src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml"
+    ]
+  }
+]

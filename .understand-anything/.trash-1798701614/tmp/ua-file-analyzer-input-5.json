@@ -1,0 +1,296 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "language": "java",
+      "sizeLines": 477,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "language": "java",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "language": "java",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "language": "java",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "language": "java",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "language": "java",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "language": "java",
+      "sizeLines": 226,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "language": "java",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "language": "java",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "language": "java",
+      "sizeLines": 574,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "language": "java",
+      "sizeLines": 632,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "language": "java",
+      "sizeLines": 836,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "language": "java",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/decoder/search/Token.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/HMMSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/SearchGraph.java": [],
+    "src/edu/cmu/sphinx/linguist/SearchState.java": [],
+    "src/edu/cmu/sphinx/linguist/SearchStateArc.java": [],
+    "src/edu/cmu/sphinx/linguist/UnitSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/WordSearchState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/Context.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMM.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/Unit.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java": [
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java": [
+      "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StreamFactory.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ]
+  }
+}

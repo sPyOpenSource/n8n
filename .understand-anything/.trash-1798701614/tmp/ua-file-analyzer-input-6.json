@@ -1,0 +1,3141 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "language": "java",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "language": "java",
+      "sizeLines": 508,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "language": "java",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "language": "java",
+      "sizeLines": 485,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "language": "java",
+      "sizeLines": 554,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "language": "java",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "language": "java",
+      "sizeLines": 334,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "language": "java",
+      "sizeLines": 394,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "language": "java",
+      "sizeLines": 761,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "language": "java",
+      "sizeLines": 258,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "language": "java",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "language": "java",
+      "sizeLines": 947,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "language": "java",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "language": "java",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "language": "java",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataConverter.java": [
+      "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataUtil.java": [
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java": [
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java": [
+      "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleControlFile.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/TrainManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Trainer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/util/props/PropertyException.java": [],
+    "src/edu/cmu/sphinx/util/props/PropertySheet.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Boolean.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Component.java": [],
+    "src/edu/cmu/sphinx/util/props/S4ComponentList.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Double.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Integer.java": []
+  },
+  "neighborMap": {
+    "src/edu/cmu/sphinx/frontend/util/DataConverter.java": [
+      {
+        "path": "src/edu/cmu/sphinx/util/MatrixUtils.java",
+        "batchIndex": 9,
+        "symbols": [
+          "df",
+          "toString",
+          "toString",
+          "numCols",
+          "toString",
+          "double2float",
+          "double2float",
+          "float2double",
+          "float2double",
+          "MatrixUtils"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/S4String.java",
+        "batchIndex": 2,
+        "symbols": []
+      }
+    ],
+    "src/edu/cmu/sphinx/frontend/util/DataUtil.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+        "batchIndex": 4,
+        "symbols": [
+          "DoubleData",
+          "DoubleData",
+          "DoubleData",
+          "toString",
+          "getSampleRate",
+          "getFirstSampleNumber",
+          "getCollectTime",
+          "clone",
+          "DoubleData"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/FloatData.java",
+        "batchIndex": 4,
+        "symbols": [
+          "FloatData",
+          "FloatData",
+          "getValues",
+          "getSampleRate",
+          "getFirstSampleNumber",
+          "getCollectTime",
+          "clone",
+          "toFloatData",
+          "FloatData"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/Utilities.java",
+        "batchIndex": 7,
+        "symbols": [
+          "pad",
+          "pad",
+          "pad",
+          "pad",
+          "dump",
+          "objectTracker",
+          "dumpMemoryInfo",
+          "doubleToScientificString",
+          "isCepstraFileBigEndian",
+          "readLittleEndianFloat",
+          "readLittleEndianInt",
+          "swapInteger",
+          "swapFloat",
+          "floorData",
+          "nonZeroFloor",
+          "normalize",
+          "join",
+          "asList",
+          "pathJoin",
+          "Utilities"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "FEATURE_FRONTEND",
+          "SCORE_NORMALIZER",
+          "newProperties",
+          "SimpleAcousticScorer",
+          "SimpleAcousticScorer",
+          "calculateScores",
+          "calculateScoresAndStoreData",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimpleAcousticScorer"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/Data.java",
+        "batchIndex": 4,
+        "symbols": [
+          "Data"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+        "batchIndex": 4,
+        "symbols": [
+          "DoubleData",
+          "DoubleData",
+          "DoubleData",
+          "toString",
+          "getSampleRate",
+          "getFirstSampleNumber",
+          "getCollectTime",
+          "clone",
+          "DoubleData"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Configurable"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java": [
+      {
+        "path": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+        "batchIndex": 2,
+        "symbols": [
+          "ExtendedStreamTokenizer",
+          "ExtendedStreamTokenizer",
+          "ExtendedStreamTokenizer",
+          "ExtendedStreamTokenizer",
+          "ExtendedStreamTokenizer",
+          "close",
+          "whitespaceChars",
+          "commentChar",
+          "getString",
+          "unget",
+          "isEOF",
+          "getLineNumber",
+          "expectString",
+          "expectInt",
+          "getInt",
+          "getDouble",
+          "getFloat",
+          "getFloat",
+          "skipwhite",
+          "ExtendedStreamTokenizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/Utilities.java",
+        "batchIndex": 7,
+        "symbols": [
+          "pad",
+          "pad",
+          "pad",
+          "pad",
+          "dump",
+          "objectTracker",
+          "dumpMemoryInfo",
+          "doubleToScientificString",
+          "isCepstraFileBigEndian",
+          "readLittleEndianFloat",
+          "readLittleEndianInt",
+          "swapInteger",
+          "swapFloat",
+          "floorData",
+          "nonZeroFloor",
+          "normalize",
+          "join",
+          "asList",
+          "pathJoin",
+          "Utilities"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "PROP_SKIP",
+          "PROP_COUNT",
+          "PROP_WHICH_BATCH",
+          "PROP_TOTAL_BATCHES",
+          "PROP_USE_POOLED_BATCH_MANAGER",
+          "PROP_RECOGNIZER",
+          "PROP_INPUT_DATA_PROCESSORS",
+          "BatchModeRecognizer",
+          "BatchModeRecognizer",
+          "newProperties",
+          "setBatchFile",
+          "decode",
+          "shell",
+          "main",
+          "start",
+          "stop",
+          "recognize",
+          "BatchModeRecognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_DATA_DIR",
+          "PROP_CTL_FILE",
+          "PROP_REF_FILE",
+          "PROP_CTM_FILE",
+          "PROP_BITS_PER_SAMPLE",
+          "PROP_CHANNEL_COUNT",
+          "PROP_SAMPLES_PER_SECOND",
+          "PROP_FRAMES_PER_SECOND",
+          "BatchNISTRecognizer",
+          "BatchNISTRecognizer",
+          "newProperties",
+          "decode",
+          "hex2Binary",
+          "main",
+          "BatchNISTRecognizer"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java": [
+      {
+        "path": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+        "batchIndex": 9,
+        "symbols": [
+          "getFilename",
+          "populateAudio",
+          "getAudioFromFile",
+          "main",
+          "AudioTool"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+        "batchIndex": 9,
+        "symbols": [
+          "BandDetector",
+          "main",
+          "bandwidth",
+          "BandDetector"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+        "batchIndex": 5,
+        "symbols": [
+          "EMPTY_ARRAY",
+          "getName",
+          "isFiller",
+          "isSilence",
+          "getBaseID",
+          "getBaseUnit",
+          "getContext",
+          "isContextDependent",
+          "equals",
+          "hashCode",
+          "toString",
+          "isPartialMatch",
+          "getEmptyContext",
+          "isContextMatch",
+          "Unit"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Configurable"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Loader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SILENCE_NAME",
+          "SILENCE",
+          "UnitManager",
+          "newProperties",
+          "getUnit",
+          "getUnit",
+          "getUnit",
+          "UnitManager"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/Data.java",
+        "batchIndex": 4,
+        "symbols": [
+          "Data"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+        "batchIndex": 5,
+        "symbols": [
+          "HMMState"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Senone"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SenoneHMM",
+          "getUnit",
+          "getBaseUnit",
+          "getState",
+          "getOrder",
+          "getSenoneSequence",
+          "isComposite",
+          "getTransitionMatrix",
+          "getTransitionProbability",
+          "getPosition",
+          "isFiller",
+          "isContextDependent",
+          "getInitialState",
+          "toString",
+          "hashCode",
+          "equals",
+          "SenoneHMM"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+        "batchIndex": 5,
+        "symbols": [
+          "create",
+          "SenoneSequence",
+          "getSenones",
+          "hashCode",
+          "equals",
+          "dump",
+          "SenoneSequence"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/trainer/Learner.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Learner"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/Data.java",
+        "batchIndex": 4,
+        "symbols": [
+          "Data"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/FloatData.java",
+        "batchIndex": 4,
+        "symbols": [
+          "FloatData",
+          "FloatData",
+          "getValues",
+          "getSampleRate",
+          "getFirstSampleNumber",
+          "getCollectTime",
+          "clone",
+          "toFloatData",
+          "FloatData"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+        "batchIndex": 9,
+        "symbols": [
+          "DEFAULT_VAR_FLOOR",
+          "DEFAULT_DIST_FLOOR",
+          "MixtureComponent",
+          "MixtureComponent",
+          "MixtureComponent",
+          "getMean",
+          "getVariance",
+          "getScore",
+          "getScore",
+          "precomputeDistance",
+          "transformStats",
+          "clone",
+          "toString",
+          "MixtureComponent"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+        "batchIndex": 1,
+        "symbols": [
+          "Dictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+        "batchIndex": 1,
+        "symbols": [
+          "UNKNOWN",
+          "Word",
+          "getSpelling",
+          "isFiller",
+          "isSentenceEndWord",
+          "isSentenceStartWord",
+          "getPronunciations",
+          "getMostLikelyPronunciation",
+          "hashCode",
+          "equals",
+          "toString",
+          "compareTo",
+          "Word"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+        "batchIndex": 1,
+        "symbols": [
+          "UNKNOWN",
+          "Word",
+          "getSpelling",
+          "isFiller",
+          "isSentenceEndWord",
+          "isSentenceStartWord",
+          "getPronunciations",
+          "getMostLikelyPronunciation",
+          "hashCode",
+          "equals",
+          "toString",
+          "compareTo",
+          "Word"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+        "batchIndex": 1,
+        "symbols": [
+          "OLDEST_COMPARATOR",
+          "EMPTY",
+          "asWordSequence",
+          "WordSequence",
+          "WordSequence",
+          "addWord",
+          "getOldest",
+          "getNewest",
+          "trim",
+          "getWord",
+          "size",
+          "toString",
+          "hashCode",
+          "equals",
+          "getSubSequence",
+          "getWords",
+          "compareTo",
+          "WordSequence"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+        "batchIndex": 5,
+        "symbols": [
+          "HMMState"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SenoneHMM",
+          "getUnit",
+          "getBaseUnit",
+          "getState",
+          "getOrder",
+          "getSenoneSequence",
+          "isComposite",
+          "getTransitionMatrix",
+          "getTransitionProbability",
+          "getPosition",
+          "isFiller",
+          "isContextDependent",
+          "getInitialState",
+          "toString",
+          "hashCode",
+          "equals",
+          "SenoneHMM"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+        "batchIndex": 5,
+        "symbols": [
+          "getHMM",
+          "getState",
+          "getScore",
+          "calculateComponentScore",
+          "getSenone",
+          "equals",
+          "hashCode",
+          "isEmitting",
+          "getSuccessors",
+          "isExitState",
+          "toString",
+          "getMixtureComponents",
+          "getMixtureId",
+          "getLogMixtureWeights",
+          "SenoneHMMState"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/LogMath.java",
+        "batchIndex": 2,
+        "symbols": [
+          "LOG_ZERO",
+          "LOG_ONE",
+          "getLogMath",
+          "setLogBase",
+          "setUseTable",
+          "addAsLinear",
+          "subtractAsLinear",
+          "logToLog",
+          "lnToLog",
+          "log10ToLog",
+          "logToLn",
+          "linearToLog",
+          "logToLinear",
+          "getLogBase",
+          "isUseTable",
+          "log10",
+          "linearToLog",
+          "logToLinear",
+          "LogMath"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+        "batchIndex": 5,
+        "symbols": [
+          "AcousticModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SILENCE_NAME",
+          "SILENCE",
+          "UnitManager",
+          "newProperties",
+          "getUnit",
+          "getUnit",
+          "getUnit",
+          "UnitManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/Utilities.java",
+        "batchIndex": 7,
+        "symbols": [
+          "pad",
+          "pad",
+          "pad",
+          "pad",
+          "dump",
+          "objectTracker",
+          "dumpMemoryInfo",
+          "doubleToScientificString",
+          "isCepstraFileBigEndian",
+          "readLittleEndianFloat",
+          "readLittleEndianInt",
+          "swapInteger",
+          "swapFloat",
+          "floorData",
+          "nonZeroFloor",
+          "normalize",
+          "join",
+          "asList",
+          "pathJoin",
+          "Utilities"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/trainer/TrainManager.java": [
+      {
+        "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Configurable"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/trainer/Trainer.java": [
+      {
+        "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Configurable"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+        "batchIndex": 9,
+        "symbols": [
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "getPropertySheet",
+          "getInstanceNames",
+          "getComponentNames",
+          "lookup",
+          "lookup",
+          "getPropSheets",
+          "addConfigurable",
+          "addConfigurable",
+          "addConfigurable",
+          "renameConfigurable",
+          "removeConfigurable",
+          "addSubConfiguration",
+          "addSubConfiguration",
+          "getGlobalProperties",
+          "getGlobalProperty",
+          "getGloPropReference",
+          "getConfigURL",
+          "setGlobalProperty",
+          "getStrippedComponentName",
+          "addConfigurationChangeListener",
+          "removeConfigurationChangeListener",
+          "equals",
+          "hashCode",
+          "clone",
+          "getInstance",
+          "getInstance",
+          "getInstance",
+          "getRootLogger",
+          "ConfigurationManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/S4String.java",
+        "batchIndex": 2,
+        "symbols": []
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/PropertyException.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SILENCE_NAME",
+          "SILENCE",
+          "UnitManager",
+          "newProperties",
+          "getUnit",
+          "getUnit",
+          "getUnit",
+          "UnitManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+        "batchIndex": 11,
+        "symbols": [
+          "PROP_LOADER",
+          "PROP_FASTMATCH_LINGUIST",
+          "PROP_FM_ACTIVE_LIST_FACTORY",
+          "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "PROP_LOOKAHEAD_WINDOW",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "newProperties",
+          "recognize",
+          "WordPruningBreadthFirstLookaheadSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+        "batchIndex": 5,
+        "symbols": [
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_PIP",
+          "PROP_CD",
+          "AllphoneLinguist",
+          "newProperties",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "getAcousticModel",
+          "getPhoneInsertionProb",
+          "useContextDependentPhones",
+          "getCISuccessors",
+          "getCDSuccessors",
+          "getUnits",
+          "AllphoneLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "PROP_UNIT_MANAGER",
+          "PROP_LOCATION",
+          "KaldiLoader",
+          "KaldiLoader",
+          "init",
+          "newProperties",
+          "load",
+          "getSenonePool",
+          "getHMMManager",
+          "getContextIndependentUnits",
+          "getLeftContextSize",
+          "getRightContextSize",
+          "getProperties",
+          "logInfo",
+          "getMeansPool",
+          "getMeansTransformationMatrixPool",
+          "getMeansTransformationVectorPool",
+          "getVariancePool",
+          "getVarianceTransformationMatrixPool",
+          "getVarianceTransformationVectorPool",
+          "getMixtureWeights",
+          "getTransitionMatrixPool",
+          "getTransformMatrix",
+          "update",
+          "KaldiLoader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+        "batchIndex": 7,
+        "symbols": [
+          "TextDictionary",
+          "TextDictionary",
+          "TextDictionary",
+          "TextDictionary",
+          "newProperties",
+          "getWordDictionaryFile",
+          "getFillerDictionaryFile",
+          "allocate",
+          "deallocate",
+          "getSentenceStartWord",
+          "getSentenceEndWord",
+          "getSilenceWord",
+          "getWord",
+          "toString",
+          "getFillerWords",
+          "dump",
+          "TextDictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+        "batchIndex": 4,
+        "symbols": [
+          "LAMBDA_POWER",
+          "LAMBDA_A",
+          "LAMBDA_B",
+          "LAMBDA_T",
+          "MU_T",
+          "MAX_GAIN",
+          "SMOOTH_WINDOW",
+          "Denoise",
+          "Denoise",
+          "newProperties",
+          "getData",
+          "Denoise"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_PIPELINE",
+          "FrontEnd",
+          "FrontEnd",
+          "newProperties",
+          "initialize",
+          "setDataSource",
+          "getElements",
+          "getData",
+          "setPredecessor",
+          "addSignalListener",
+          "removeSignalListener",
+          "getLastDataProcessor",
+          "toString",
+          "FrontEnd"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_BASE_GRAMMAR_URL",
+          "PROP_GRAMMAR_NAME",
+          "JSGFBaseGrammar",
+          "JSGFBaseGrammar",
+          "newProperties",
+          "getRuleGrammar",
+          "getGrammarManager",
+          "setBaseURL",
+          "getGrammarName",
+          "loadJSGF",
+          "getInitialNode",
+          "commitChanges",
+          "JSGFBaseGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_THREAD_PRIORITY",
+          "PROP_NUM_THREADS",
+          "PROP_IS_CPU_RELATIVE",
+          "PROP_MIN_SCOREABLES_PER_THREAD",
+          "ThreadedAcousticScorer",
+          "ThreadedAcousticScorer",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "ThreadedAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_LANGUAGE_MODEL",
+          "LMGrammar",
+          "LMGrammar",
+          "newProperties",
+          "LMGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "bfaGrammar",
+          "BatchForcedAlignerRecognizer",
+          "BatchForcedAlignerRecognizer",
+          "newProperties",
+          "main",
+          "BatchForcedAlignerRecognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "FEATURE_FRONTEND",
+          "SCORE_NORMALIZER",
+          "newProperties",
+          "SimpleAcousticScorer",
+          "SimpleAcousticScorer",
+          "calculateScores",
+          "calculateScoresAndStoreData",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimpleAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_DATA_LISTENERS",
+          "FrontEndSplitter",
+          "newProperties",
+          "getData",
+          "addDataListener",
+          "removeDataListener",
+          "FrontEndSplitter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_LIFTER_VALUE",
+          "Lifter",
+          "Lifter",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Lifter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_MAP_FILE",
+          "MappingDictionary",
+          "MappingDictionary",
+          "newProperties",
+          "allocate",
+          "MappingDictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "DynamicTrigramModel",
+          "DynamicTrigramModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "setText",
+          "DynamicTrigramModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "SimpleNGramModel",
+          "SimpleNGramModel",
+          "SimpleNGramModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getName",
+          "getProbability",
+          "getSmear",
+          "getBackoff",
+          "getMaxDepth",
+          "getVocabulary",
+          "onUtteranceEnd",
+          "dump",
+          "getNGrams",
+          "SimpleNGramModel",
+          "toString"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+        "batchIndex": 3,
+        "symbols": [
+          "Decoder",
+          "PROP_FEATURE_BLOCK_SIZE",
+          "newProperties",
+          "Decoder",
+          "decode",
+          "Decoder"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_PATHS_PER_WORD",
+          "PROP_MAX_FILLER_WORDS",
+          "WordActiveListFactory",
+          "WordActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "WordActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_CLASS_LANGUAGE_MODEL",
+          "PROP_CLASS_MAP",
+          "ClassBasedLanguageModel",
+          "ClassBasedLanguageModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "ClassBasedLanguageModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "lattice",
+          "LatticeGrammar",
+          "LatticeGrammar",
+          "newProperties",
+          "setLattice",
+          "LatticeGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "ACTIVE_LIST_PROVIDER",
+          "BackgroundModelNormalizer",
+          "newProperties",
+          "BackgroundModelNormalizer",
+          "normalize",
+          "BackgroundModelNormalizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_FRAME_LENGTH_MS",
+          "PROP_MIN_SIGNAL",
+          "PROP_THRESHOLD",
+          "PROP_ADJUSTMENT",
+          "SpeechClassifier",
+          "SpeechClassifier",
+          "newProperties",
+          "initialize",
+          "logRootMeanSquare",
+          "getData",
+          "isSpeech",
+          "getSNR",
+          "getNoisy",
+          "SpeechClassifier"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_CHECK_PRIOR_LISTS_EMPTY",
+          "PROP_ACTIVE_LIST_FACTORIES",
+          "SimpleActiveListManager",
+          "SimpleActiveListManager",
+          "newProperties",
+          "setNumStateOrder",
+          "add",
+          "getEmittingList",
+          "clearEmittingList",
+          "getNonEmittingListIterator",
+          "dump",
+          "SimpleActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_DROP_EVERY_NTH_FRAME",
+          "PROP_REPLACE_NTH_WITH_PREVIOUS",
+          "FrameDropper",
+          "FrameDropper",
+          "newProperties",
+          "initialize",
+          "getData",
+          "FrameDropper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_INITIAL_CMN_WINDOW",
+          "PROP_CMN_WINDOW",
+          "PROP_CMN_SHIFT_WINDOW",
+          "LiveCMN",
+          "LiveCMN",
+          "newProperties",
+          "initialize",
+          "getData",
+          "LiveCMN"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_DITHER",
+          "PROP_MAX_VAL",
+          "PROP_MIN_VAL",
+          "PROP_USE_RANDSEED",
+          "Dither",
+          "Dither",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Dither"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "NullPruner",
+          "startRecognition",
+          "prune",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "NullPruner"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "SimplePruner",
+          "getName",
+          "startRecognition",
+          "prune",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimplePruner"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "SimpleActiveListFactory",
+          "SimpleActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "SimpleActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "SortingActiveListFactory",
+          "SortingActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "SortingActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BUILD_WORD_LATTICE",
+          "PROP_KEEP_ALL_TOKENS",
+          "newProperties",
+          "TokenSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BLOCK_SIZE_MS",
+          "DataBlocker",
+          "DataBlocker",
+          "newProperties",
+          "getBlockSizeMs",
+          "getData",
+          "DataBlocker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_START_SPEECH",
+          "PROP_END_SILENCE",
+          "PROP_SPEECH_LEADER",
+          "SpeechMarker",
+          "SpeechMarker",
+          "newProperties",
+          "initialize",
+          "getData",
+          "inSpeech",
+          "SpeechMarker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+        "batchIndex": 3,
+        "symbols": [
+          "GAIN_FACTOR",
+          "GainControlProcessor",
+          "GainControlProcessor",
+          "newProperties",
+          "getData",
+          "getGainFactor",
+          "setGainFactor",
+          "GainControlProcessor"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+        "batchIndex": 9,
+        "symbols": [
+          "FeatureFileDumper",
+          "processFile",
+          "dumpBinary",
+          "dumpAscii",
+          "main",
+          "FeatureFileDumper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "MaxScoreNormalizer",
+          "normalize",
+          "MaxScoreNormalizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PartitionActiveListFactory",
+          "PartitionActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "PartitionActiveListFactory",
+          "hasNext",
+          "next",
+          "remove"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchAGC",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchAGC"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchCMN",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchCMN"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchVarNorm",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchVarNorm"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/PropertySheet.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+        "batchIndex": 5,
+        "symbols": [
+          "SILENCE_NAME",
+          "SILENCE",
+          "UnitManager",
+          "newProperties",
+          "getUnit",
+          "getUnit",
+          "getUnit",
+          "UnitManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+        "batchIndex": 11,
+        "symbols": [
+          "PROP_LOADER",
+          "PROP_FASTMATCH_LINGUIST",
+          "PROP_FM_ACTIVE_LIST_FACTORY",
+          "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "PROP_LOOKAHEAD_WINDOW",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "newProperties",
+          "recognize",
+          "WordPruningBreadthFirstLookaheadSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+        "batchIndex": 5,
+        "symbols": [
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_PIP",
+          "PROP_CD",
+          "AllphoneLinguist",
+          "newProperties",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "getAcousticModel",
+          "getPhoneInsertionProb",
+          "useContextDependentPhones",
+          "getCISuccessors",
+          "getCDSuccessors",
+          "getUnits",
+          "AllphoneLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "PROP_UNIT_MANAGER",
+          "PROP_LOCATION",
+          "KaldiLoader",
+          "KaldiLoader",
+          "init",
+          "newProperties",
+          "load",
+          "getSenonePool",
+          "getHMMManager",
+          "getContextIndependentUnits",
+          "getLeftContextSize",
+          "getRightContextSize",
+          "getProperties",
+          "logInfo",
+          "getMeansPool",
+          "getMeansTransformationMatrixPool",
+          "getMeansTransformationVectorPool",
+          "getVariancePool",
+          "getVarianceTransformationMatrixPool",
+          "getVarianceTransformationVectorPool",
+          "getMixtureWeights",
+          "getTransitionMatrixPool",
+          "getTransformMatrix",
+          "update",
+          "KaldiLoader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+        "batchIndex": 7,
+        "symbols": [
+          "TextDictionary",
+          "TextDictionary",
+          "TextDictionary",
+          "TextDictionary",
+          "newProperties",
+          "getWordDictionaryFile",
+          "getFillerDictionaryFile",
+          "allocate",
+          "deallocate",
+          "getSentenceStartWord",
+          "getSentenceEndWord",
+          "getSilenceWord",
+          "getWord",
+          "toString",
+          "getFillerWords",
+          "dump",
+          "TextDictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+        "batchIndex": 4,
+        "symbols": [
+          "LAMBDA_POWER",
+          "LAMBDA_A",
+          "LAMBDA_B",
+          "LAMBDA_T",
+          "MU_T",
+          "MAX_GAIN",
+          "SMOOTH_WINDOW",
+          "Denoise",
+          "Denoise",
+          "newProperties",
+          "getData",
+          "Denoise"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_PIPELINE",
+          "FrontEnd",
+          "FrontEnd",
+          "newProperties",
+          "initialize",
+          "setDataSource",
+          "getElements",
+          "getData",
+          "setPredecessor",
+          "addSignalListener",
+          "removeSignalListener",
+          "getLastDataProcessor",
+          "toString",
+          "FrontEnd"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_BASE_GRAMMAR_URL",
+          "PROP_GRAMMAR_NAME",
+          "JSGFBaseGrammar",
+          "JSGFBaseGrammar",
+          "newProperties",
+          "getRuleGrammar",
+          "getGrammarManager",
+          "setBaseURL",
+          "getGrammarName",
+          "loadJSGF",
+          "getInitialNode",
+          "commitChanges",
+          "JSGFBaseGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_THREAD_PRIORITY",
+          "PROP_NUM_THREADS",
+          "PROP_IS_CPU_RELATIVE",
+          "PROP_MIN_SCOREABLES_PER_THREAD",
+          "ThreadedAcousticScorer",
+          "ThreadedAcousticScorer",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "ThreadedAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_LANGUAGE_MODEL",
+          "LMGrammar",
+          "LMGrammar",
+          "newProperties",
+          "LMGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+        "batchIndex": 9,
+        "symbols": [
+          "getFilename",
+          "populateAudio",
+          "getAudioFromFile",
+          "main",
+          "AudioTool"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "bfaGrammar",
+          "BatchForcedAlignerRecognizer",
+          "BatchForcedAlignerRecognizer",
+          "newProperties",
+          "main",
+          "BatchForcedAlignerRecognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "FEATURE_FRONTEND",
+          "SCORE_NORMALIZER",
+          "newProperties",
+          "SimpleAcousticScorer",
+          "SimpleAcousticScorer",
+          "calculateScores",
+          "calculateScoresAndStoreData",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimpleAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_DATA_LISTENERS",
+          "FrontEndSplitter",
+          "newProperties",
+          "getData",
+          "addDataListener",
+          "removeDataListener",
+          "FrontEndSplitter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_LIFTER_VALUE",
+          "Lifter",
+          "Lifter",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Lifter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_MAP_FILE",
+          "MappingDictionary",
+          "MappingDictionary",
+          "newProperties",
+          "allocate",
+          "MappingDictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "DynamicTrigramModel",
+          "DynamicTrigramModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "setText",
+          "DynamicTrigramModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "SimpleNGramModel",
+          "SimpleNGramModel",
+          "SimpleNGramModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getName",
+          "getProbability",
+          "getSmear",
+          "getBackoff",
+          "getMaxDepth",
+          "getVocabulary",
+          "onUtteranceEnd",
+          "dump",
+          "getNGrams",
+          "SimpleNGramModel",
+          "toString"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+        "batchIndex": 3,
+        "symbols": [
+          "Decoder",
+          "PROP_FEATURE_BLOCK_SIZE",
+          "newProperties",
+          "Decoder",
+          "decode",
+          "Decoder"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_PATHS_PER_WORD",
+          "PROP_MAX_FILLER_WORDS",
+          "WordActiveListFactory",
+          "WordActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "WordActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_CLASS_LANGUAGE_MODEL",
+          "PROP_CLASS_MAP",
+          "ClassBasedLanguageModel",
+          "ClassBasedLanguageModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "ClassBasedLanguageModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "lattice",
+          "LatticeGrammar",
+          "LatticeGrammar",
+          "newProperties",
+          "setLattice",
+          "LatticeGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "ACTIVE_LIST_PROVIDER",
+          "BackgroundModelNormalizer",
+          "newProperties",
+          "BackgroundModelNormalizer",
+          "normalize",
+          "BackgroundModelNormalizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_FRAME_LENGTH_MS",
+          "PROP_MIN_SIGNAL",
+          "PROP_THRESHOLD",
+          "PROP_ADJUSTMENT",
+          "SpeechClassifier",
+          "SpeechClassifier",
+          "newProperties",
+          "initialize",
+          "logRootMeanSquare",
+          "getData",
+          "isSpeech",
+          "getSNR",
+          "getNoisy",
+          "SpeechClassifier"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_CHECK_PRIOR_LISTS_EMPTY",
+          "PROP_ACTIVE_LIST_FACTORIES",
+          "SimpleActiveListManager",
+          "SimpleActiveListManager",
+          "newProperties",
+          "setNumStateOrder",
+          "add",
+          "getEmittingList",
+          "clearEmittingList",
+          "getNonEmittingListIterator",
+          "dump",
+          "SimpleActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_DROP_EVERY_NTH_FRAME",
+          "PROP_REPLACE_NTH_WITH_PREVIOUS",
+          "FrameDropper",
+          "FrameDropper",
+          "newProperties",
+          "initialize",
+          "getData",
+          "FrameDropper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_INITIAL_CMN_WINDOW",
+          "PROP_CMN_WINDOW",
+          "PROP_CMN_SHIFT_WINDOW",
+          "LiveCMN",
+          "LiveCMN",
+          "newProperties",
+          "initialize",
+          "getData",
+          "LiveCMN"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_DITHER",
+          "PROP_MAX_VAL",
+          "PROP_MIN_VAL",
+          "PROP_USE_RANDSEED",
+          "Dither",
+          "Dither",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Dither"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+        "batchIndex": 9,
+        "symbols": [
+          "showConfigAsHTML",
+          "dumpFooter",
+          "dumpHeader",
+          "dumpComponentAsHTML",
+          "HTMLDumper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "NullPruner",
+          "startRecognition",
+          "prune",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "NullPruner"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "SimplePruner",
+          "getName",
+          "startRecognition",
+          "prune",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimplePruner"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "SimpleActiveListFactory",
+          "SimpleActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "SimpleActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "SortingActiveListFactory",
+          "SortingActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "SortingActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BUILD_WORD_LATTICE",
+          "PROP_KEEP_ALL_TOKENS",
+          "newProperties",
+          "TokenSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BLOCK_SIZE_MS",
+          "DataBlocker",
+          "DataBlocker",
+          "newProperties",
+          "getBlockSizeMs",
+          "getData",
+          "DataBlocker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_START_SPEECH",
+          "PROP_END_SILENCE",
+          "PROP_SPEECH_LEADER",
+          "SpeechMarker",
+          "SpeechMarker",
+          "newProperties",
+          "initialize",
+          "getData",
+          "inSpeech",
+          "SpeechMarker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+        "batchIndex": 3,
+        "symbols": [
+          "GAIN_FACTOR",
+          "GainControlProcessor",
+          "GainControlProcessor",
+          "newProperties",
+          "getData",
+          "getGainFactor",
+          "setGainFactor",
+          "GainControlProcessor"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "newProperties",
+          "MaxScoreNormalizer",
+          "normalize",
+          "MaxScoreNormalizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PartitionActiveListFactory",
+          "PartitionActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "PartitionActiveListFactory",
+          "hasNext",
+          "next",
+          "remove"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchAGC",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchAGC"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchCMN",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchCMN"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+        "batchIndex": 3,
+        "symbols": [
+          "BatchVarNorm",
+          "newProperties",
+          "initialize",
+          "getData",
+          "BatchVarNorm"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/S4Boolean.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_THREAD_PRIORITY",
+          "PROP_NUM_THREADS",
+          "PROP_IS_CPU_RELATIVE",
+          "PROP_MIN_SCOREABLES_PER_THREAD",
+          "ThreadedAcousticScorer",
+          "ThreadedAcousticScorer",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "ThreadedAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_CHECK_PRIOR_LISTS_EMPTY",
+          "PROP_ACTIVE_LIST_FACTORIES",
+          "SimpleActiveListManager",
+          "SimpleActiveListManager",
+          "newProperties",
+          "setNumStateOrder",
+          "add",
+          "getEmittingList",
+          "clearEmittingList",
+          "getNonEmittingListIterator",
+          "dump",
+          "SimpleActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BUILD_WORD_LATTICE",
+          "PROP_KEEP_ALL_TOKENS",
+          "newProperties",
+          "TokenSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_DROP_EVERY_NTH_FRAME",
+          "PROP_REPLACE_NTH_WITH_PREVIOUS",
+          "FrameDropper",
+          "FrameDropper",
+          "newProperties",
+          "initialize",
+          "getData",
+          "FrameDropper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_DITHER",
+          "PROP_MAX_VAL",
+          "PROP_MIN_VAL",
+          "PROP_USE_RANDSEED",
+          "Dither",
+          "Dither",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Dither"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+        "batchIndex": 5,
+        "symbols": [
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_PIP",
+          "PROP_CD",
+          "AllphoneLinguist",
+          "newProperties",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "getAcousticModel",
+          "getPhoneInsertionProb",
+          "useContextDependentPhones",
+          "getCISuccessors",
+          "getCDSuccessors",
+          "getUnits",
+          "AllphoneLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/S4Component.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "ACTIVE_LIST_PROVIDER",
+          "BackgroundModelNormalizer",
+          "newProperties",
+          "BackgroundModelNormalizer",
+          "normalize",
+          "BackgroundModelNormalizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+        "batchIndex": 3,
+        "symbols": [
+          "FEATURE_FRONTEND",
+          "SCORE_NORMALIZER",
+          "newProperties",
+          "SimpleAcousticScorer",
+          "SimpleAcousticScorer",
+          "calculateScores",
+          "calculateScoresAndStoreData",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "SimpleAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+        "batchIndex": 11,
+        "symbols": [
+          "PROP_LOADER",
+          "PROP_FASTMATCH_LINGUIST",
+          "PROP_FM_ACTIVE_LIST_FACTORY",
+          "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "PROP_LOOKAHEAD_WINDOW",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "newProperties",
+          "recognize",
+          "WordPruningBreadthFirstLookaheadSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "PROP_UNIT_MANAGER",
+          "PROP_LOCATION",
+          "KaldiLoader",
+          "KaldiLoader",
+          "init",
+          "newProperties",
+          "load",
+          "getSenonePool",
+          "getHMMManager",
+          "getContextIndependentUnits",
+          "getLeftContextSize",
+          "getRightContextSize",
+          "getProperties",
+          "logInfo",
+          "getMeansPool",
+          "getMeansTransformationMatrixPool",
+          "getMeansTransformationVectorPool",
+          "getVariancePool",
+          "getVarianceTransformationMatrixPool",
+          "getVarianceTransformationVectorPool",
+          "getMixtureWeights",
+          "getTransitionMatrixPool",
+          "getTransformMatrix",
+          "update",
+          "KaldiLoader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+        "batchIndex": 5,
+        "symbols": [
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_PIP",
+          "PROP_CD",
+          "AllphoneLinguist",
+          "newProperties",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "getAcousticModel",
+          "getPhoneInsertionProb",
+          "useContextDependentPhones",
+          "getCISuccessors",
+          "getCDSuccessors",
+          "getUnits",
+          "AllphoneLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+        "batchIndex": 1,
+        "symbols": [
+          "Dictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_CLASS_LANGUAGE_MODEL",
+          "PROP_CLASS_MAP",
+          "ClassBasedLanguageModel",
+          "ClassBasedLanguageModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "ClassBasedLanguageModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "PROP_LANGUAGE_MODEL",
+          "LMGrammar",
+          "LMGrammar",
+          "newProperties",
+          "LMGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/S4ComponentList.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_CHECK_PRIOR_LISTS_EMPTY",
+          "PROP_ACTIVE_LIST_FACTORIES",
+          "SimpleActiveListManager",
+          "SimpleActiveListManager",
+          "newProperties",
+          "setNumStateOrder",
+          "add",
+          "getEmittingList",
+          "clearEmittingList",
+          "getNonEmittingListIterator",
+          "dump",
+          "SimpleActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_DATA_LISTENERS",
+          "FrontEndSplitter",
+          "newProperties",
+          "getData",
+          "addDataListener",
+          "removeDataListener",
+          "FrontEndSplitter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_PIPELINE",
+          "FrontEnd",
+          "FrontEnd",
+          "newProperties",
+          "initialize",
+          "setDataSource",
+          "getElements",
+          "getData",
+          "setPredecessor",
+          "addSignalListener",
+          "removeSignalListener",
+          "getLastDataProcessor",
+          "toString",
+          "FrontEnd"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/S4Double.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "ActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+        "batchIndex": 11,
+        "symbols": [
+          "PROP_LOADER",
+          "PROP_FASTMATCH_LINGUIST",
+          "PROP_FM_ACTIVE_LIST_FACTORY",
+          "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "PROP_LOOKAHEAD_WINDOW",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "newProperties",
+          "recognize",
+          "WordPruningBreadthFirstLookaheadSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_BLOCK_SIZE_MS",
+          "DataBlocker",
+          "DataBlocker",
+          "newProperties",
+          "getBlockSizeMs",
+          "getData",
+          "DataBlocker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+        "batchIndex": 4,
+        "symbols": [
+          "LAMBDA_POWER",
+          "LAMBDA_A",
+          "LAMBDA_B",
+          "LAMBDA_T",
+          "MU_T",
+          "MAX_GAIN",
+          "SMOOTH_WINDOW",
+          "Denoise",
+          "Denoise",
+          "newProperties",
+          "getData",
+          "Denoise"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_FRAME_LENGTH_MS",
+          "PROP_MIN_SIGNAL",
+          "PROP_THRESHOLD",
+          "PROP_ADJUSTMENT",
+          "SpeechClassifier",
+          "SpeechClassifier",
+          "newProperties",
+          "initialize",
+          "logRootMeanSquare",
+          "getData",
+          "isSpeech",
+          "getSNR",
+          "getNoisy",
+          "SpeechClassifier"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_DITHER",
+          "PROP_MAX_VAL",
+          "PROP_MIN_VAL",
+          "PROP_USE_RANDSEED",
+          "Dither",
+          "Dither",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Dither"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+        "batchIndex": 3,
+        "symbols": [
+          "GAIN_FACTOR",
+          "GainControlProcessor",
+          "GainControlProcessor",
+          "newProperties",
+          "getData",
+          "getGainFactor",
+          "setGainFactor",
+          "GainControlProcessor"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+        "batchIndex": 5,
+        "symbols": [
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_PIP",
+          "PROP_CD",
+          "AllphoneLinguist",
+          "newProperties",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "allocate",
+          "deallocate",
+          "getAcousticModel",
+          "getPhoneInsertionProb",
+          "useContextDependentPhones",
+          "getCISuccessors",
+          "getCDSuccessors",
+          "getUnits",
+          "AllphoneLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/Linguist.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Linguist"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/props/S4Integer.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+        "batchIndex": 3,
+        "symbols": [
+          "Decoder",
+          "PROP_FEATURE_BLOCK_SIZE",
+          "newProperties",
+          "Decoder",
+          "decode",
+          "Decoder"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_THREAD_PRIORITY",
+          "PROP_NUM_THREADS",
+          "PROP_IS_CPU_RELATIVE",
+          "PROP_MIN_SCOREABLES_PER_THREAD",
+          "ThreadedAcousticScorer",
+          "ThreadedAcousticScorer",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "ThreadedAcousticScorer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+        "batchIndex": 3,
+        "symbols": [
+          "ActiveListManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_MAX_PATHS_PER_WORD",
+          "PROP_MAX_FILLER_WORDS",
+          "WordActiveListFactory",
+          "WordActiveListFactory",
+          "newProperties",
+          "newInstance",
+          "WordActiveListFactory"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+        "batchIndex": 11,
+        "symbols": [
+          "PROP_LOADER",
+          "PROP_FASTMATCH_LINGUIST",
+          "PROP_FM_ACTIVE_LIST_FACTORY",
+          "PROP_LOOKAHEAD_PENALTY_WEIGHT",
+          "PROP_LOOKAHEAD_WINDOW",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "WordPruningBreadthFirstLookaheadSearchManager",
+          "newProperties",
+          "recognize",
+          "WordPruningBreadthFirstLookaheadSearchManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+        "batchIndex": 4,
+        "symbols": [
+          "LAMBDA_POWER",
+          "LAMBDA_A",
+          "LAMBDA_B",
+          "LAMBDA_T",
+          "MU_T",
+          "MAX_GAIN",
+          "SMOOTH_WINDOW",
+          "Denoise",
+          "Denoise",
+          "newProperties",
+          "getData",
+          "Denoise"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_FRAME_LENGTH_MS",
+          "PROP_MIN_SIGNAL",
+          "PROP_THRESHOLD",
+          "PROP_ADJUSTMENT",
+          "SpeechClassifier",
+          "SpeechClassifier",
+          "newProperties",
+          "initialize",
+          "logRootMeanSquare",
+          "getData",
+          "isSpeech",
+          "getSNR",
+          "getNoisy",
+          "SpeechClassifier"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_START_SPEECH",
+          "PROP_END_SILENCE",
+          "PROP_SPEECH_LEADER",
+          "SpeechMarker",
+          "SpeechMarker",
+          "newProperties",
+          "initialize",
+          "getData",
+          "inSpeech",
+          "SpeechMarker"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_DROP_EVERY_NTH_FRAME",
+          "PROP_REPLACE_NTH_WITH_PREVIOUS",
+          "FrameDropper",
+          "FrameDropper",
+          "newProperties",
+          "initialize",
+          "getData",
+          "FrameDropper"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+        "batchIndex": 3,
+        "symbols": [
+          "PROP_INITIAL_CMN_WINDOW",
+          "PROP_CMN_WINDOW",
+          "PROP_CMN_SHIFT_WINDOW",
+          "LiveCMN",
+          "LiveCMN",
+          "newProperties",
+          "initialize",
+          "getData",
+          "LiveCMN"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_LIFTER_VALUE",
+          "Lifter",
+          "Lifter",
+          "newProperties",
+          "initialize",
+          "getData",
+          "Lifter"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+        "batchIndex": 1,
+        "symbols": [
+          "Dictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+        "batchIndex": 7,
+        "symbols": [
+          "PROP_GRAMMAR",
+          "PROP_ACOUSTIC_MODEL",
+          "PROP_UNIT_MANAGER",
+          "PROP_FULL_WORD_HISTORIES",
+          "PROP_LANGUAGE_MODEL",
+          "PROP_DICTIONARY",
+          "PROP_CACHE_SIZE",
+          "PROP_ADD_FILLER_WORDS",
+          "PROP_GENERATE_UNIT_STATES",
+          "PROP_WANT_UNIGRAM_SMEAR",
+          "PROP_UNIGRAM_SMEAR_WEIGHT",
+          "LexTreeLinguist",
+          "LexTreeLinguist",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getSearchGraph",
+          "startRecognition",
+          "stopRecognition",
+          "getLanguageModel",
+          "getDictionary",
+          "LexTreeLinguist"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/trainer/ControlFile.java",
+        "batchIndex": 13,
+        "symbols": [
+          "ControlFile"
+        ]
+      }
+    ]
+  }
+}

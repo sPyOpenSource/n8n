@@ -1,0 +1,1577 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "type": "file",
+      "name": "TokenHeapSearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "summary": "Search manager extension that maintains a bounded heap of best tokens per search state instead of a single best token.",
+      "tags": [
+        "search-manager",
+        "heap",
+        "token",
+        "n-best"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "type": "file",
+      "name": "TokenSearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "summary": "Abstract search manager base supplying token-lattice result predecessor logic and word-lattice/keep-all-tokens configuration.",
+      "tags": [
+        "search-manager",
+        "abstract",
+        "token",
+        "lattice"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "type": "file",
+      "name": "WordActiveListFactory.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "summary": "Active list factory for word-only active lists that limits duplicate paths per word and filler count under beam pruning.",
+      "tags": [
+        "factory",
+        "active-list",
+        "word-search",
+        "pruning"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "type": "file",
+      "name": "DataBlocker.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "summary": "Frontend data processor that re-blocks incoming DoubleData into fixed-size blocks based on a configured block size in milliseconds.",
+      "tags": [
+        "frontend",
+        "data-processor",
+        "buffering",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "type": "file",
+      "name": "GainControlProcessor.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "summary": "Frontend data processor that multiplies incoming audio samples by a configurable gain factor.",
+      "tags": [
+        "frontend",
+        "data-processor",
+        "audio",
+        "gain"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "type": "file",
+      "name": "SpeechClassifier.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "summary": "Voice activity detector that classifies audio frames as speech or non-speech using Schmidt-Nielsen level tracking and emits SpeechClassifiedData.",
+      "tags": [
+        "frontend",
+        "voice-activity-detection",
+        "endpointing",
+        "classifier"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "type": "file",
+      "name": "SpeechMarker.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "summary": "Frontend processor that inserts SpeechStartSignal and SpeechEndSignal markers into a stream of speech-classified data using configurable lead and trail timing.",
+      "tags": [
+        "frontend",
+        "endpointing",
+        "speech-marking",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "type": "file",
+      "name": "BatchAGC.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "summary": "Batch automatic gain control processor that buffers an utterance, normalizes peak energy, and outputs the processed frames.",
+      "tags": [
+        "frontend",
+        "agc",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "type": "file",
+      "name": "BatchCMN.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "summary": "Batch cepstral mean normalization processor that buffers an utterance, subtracts its mean cepstrum, and outputs normalized frames.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "type": "file",
+      "name": "BatchVarNorm.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "summary": "Batch cepstral variance normalization processor that scales each cepstral coefficient to unit variance over an utterance.",
+      "tags": [
+        "frontend",
+        "variance-normalization",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "type": "file",
+      "name": "FrameDropper.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "summary": "Frontend processor that drops every Nth feature frame or replaces it with the previous frame to reduce decoding cost.",
+      "tags": [
+        "frontend",
+        "frame-dropping",
+        "feature-extraction",
+        "optimization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "type": "file",
+      "name": "LiveCMN.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "summary": "Online cepstral mean normalization processor that estimates and decays the running mean cepstrum without waiting for the full utterance.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "online-processing",
+        "normalization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "type": "file",
+      "name": "Dither.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "summary": "Frontend processor that adds small random dither noise to audio samples to avoid zero-energy and floating-point issues.",
+      "tags": [
+        "frontend",
+        "dither",
+        "audio",
+        "noise"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java:TokenHeapSearchManager",
+      "type": "class",
+      "name": "TokenHeapSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "lineRange": [
+        26,
+        172
+      ],
+      "summary": "Search manager that keeps a bounded token heap per search state for multi-best search.",
+      "tags": [
+        "search-manager",
+        "heap",
+        "token",
+        "n-best"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java:getBestToken",
+      "type": "function",
+      "name": "getBestToken",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "lineRange": [
+        51,
+        67
+      ],
+      "summary": "Returns the best token for a search state, tracking the smallest heap token when the heap is full.",
+      "tags": [
+        "search-manager",
+        "heap",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java:TokenSearchManager",
+      "type": "class",
+      "name": "TokenSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "lineRange": [
+        7,
+        86
+      ],
+      "summary": "Abstract token search manager implementing result-list predecessor construction.",
+      "tags": [
+        "search-manager",
+        "abstract",
+        "token",
+        "lattice"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java:getResultListPredecessor",
+      "type": "function",
+      "name": "getResultListPredecessor",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "lineRange": [
+        59,
+        84
+      ],
+      "summary": "Walks token predecessors to find or synthesize the word-level token used as a result-list predecessor.",
+      "tags": [
+        "search-manager",
+        "lattice",
+        "token"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java:WordActiveListFactory",
+      "type": "class",
+      "name": "WordActiveListFactory",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "lineRange": [
+        30,
+        259
+      ],
+      "summary": "Factory creating word active lists with per-word path limits and filler caps.",
+      "tags": [
+        "factory",
+        "active-list",
+        "word-search",
+        "pruning"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DataBlocker.java:DataBlocker",
+      "type": "class",
+      "name": "DataBlocker",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "lineRange": [
+        13,
+        113
+      ],
+      "summary": "DataProcessor that groups incoming DoubleData frames into fixed-size blocks.",
+      "tags": [
+        "frontend",
+        "data-processor",
+        "buffering",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/DataBlocker.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "lineRange": [
+        53,
+        111
+      ],
+      "summary": "Reads incoming DoubleData, accumulates samples, and emits fixed-duration blocks.",
+      "tags": [
+        "frontend",
+        "buffering",
+        "audio"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:SpeechClassifier",
+      "type": "class",
+      "name": "SpeechClassifier",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        42,
+        267
+      ],
+      "summary": "Voice activity detector implementing Schmidt-Nielsen level tracking to label audio frames as speech or background.",
+      "tags": [
+        "frontend",
+        "voice-activity-detection",
+        "endpointing",
+        "classifier"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:SpeechClassifier",
+      "type": "function",
+      "name": "SpeechClassifier",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        83,
+        92
+      ],
+      "summary": "Creates a speech classifier with frame length, adjustment, threshold, and minimum signal parameters.",
+      "tags": [
+        "frontend",
+        "voice-activity-detection",
+        "constructor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        97,
+        111
+      ],
+      "summary": "Reads classifier properties and creates a configured SpeechClassifier instance.",
+      "tags": [
+        "frontend",
+        "configuration",
+        "classifier"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:logRootMeanSquare",
+      "type": "function",
+      "name": "logRootMeanSquare",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        136,
+        146
+      ],
+      "summary": "Computes the log-domain RMS level of an audio frame for level tracking.",
+      "tags": [
+        "frontend",
+        "signal-processing",
+        "level-tracking"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:classify",
+      "type": "function",
+      "name": "classify",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        155,
+        185
+      ],
+      "summary": "Classifies each frame as speech or background using adaptive level tracking and wraps it in SpeechClassifiedData.",
+      "tags": [
+        "frontend",
+        "voice-activity-detection",
+        "classification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "lineRange": [
+        218,
+        230
+      ],
+      "summary": "Pulls the next frontend frame, classifies it, and returns speech-classified data.",
+      "tags": [
+        "frontend",
+        "voice-activity-detection",
+        "data-stream"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:SpeechMarker",
+      "type": "class",
+      "name": "SpeechMarker",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "lineRange": [
+        48,
+        206
+      ],
+      "summary": "DataProcessor state machine that inserts speech start and end signals around speech regions.",
+      "tags": [
+        "frontend",
+        "endpointing",
+        "speech-marking",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:reset",
+      "type": "function",
+      "name": "reset",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "lineRange": [
+        114,
+        123
+      ],
+      "summary": "Resets queues, speech state, and frame counters for a new utterance.",
+      "tags": [
+        "frontend",
+        "endpointing",
+        "reset"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "lineRange": [
+        132,
+        201
+      ],
+      "summary": "Buffers classified frames and emits start/end markers and output frames according to the speech-state machine.",
+      "tags": [
+        "frontend",
+        "endpointing",
+        "state-machine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:BatchAGC",
+      "type": "class",
+      "name": "BatchAGC",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "lineRange": [
+        24,
+        115
+      ],
+      "summary": "Batch gain control processor normalizing utterance frames before releasing them.",
+      "tags": [
+        "frontend",
+        "agc",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "lineRange": [
+        54,
+        72
+      ],
+      "summary": "Buffers an utterance, normalizes gain across its frames, and emits them one by one.",
+      "tags": [
+        "frontend",
+        "agc",
+        "batch-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:readUtterance",
+      "type": "function",
+      "name": "readUtterance",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "lineRange": [
+        81,
+        105
+      ],
+      "summary": "Reads frames from the predecessor until an end signal and collects the utterance for batch AGC.",
+      "tags": [
+        "frontend",
+        "agc",
+        "buffering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:BatchCMN",
+      "type": "class",
+      "name": "BatchCMN",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "lineRange": [
+        49,
+        183
+      ],
+      "summary": "Batch mean normalization processor subtracting utterance mean cepstra from buffered frames.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "lineRange": [
+        92,
+        110
+      ],
+      "summary": "Buffers an utterance, computes and subtracts the mean cepstrum, then returns normalized frames.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "batch-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:readUtterance",
+      "type": "function",
+      "name": "readUtterance",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "lineRange": [
+        119,
+        158
+      ],
+      "summary": "Reads and buffers cepstral frames until an end signal for batch mean normalization.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "buffering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:normalizeList",
+      "type": "function",
+      "name": "normalizeList",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "lineRange": [
+        162,
+        180
+      ],
+      "summary": "Subtracts the computed mean from each buffered cepstral frame.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "normalization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:BatchVarNorm",
+      "type": "class",
+      "name": "BatchVarNorm",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "lineRange": [
+        31,
+        156
+      ],
+      "summary": "Batch variance normalization processor scaling cepstral coefficients to unit variance.",
+      "tags": [
+        "frontend",
+        "variance-normalization",
+        "batch-processing",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "lineRange": [
+        73,
+        91
+      ],
+      "summary": "Buffers an utterance, computes per-coefficient variances, and returns normalized frames.",
+      "tags": [
+        "frontend",
+        "variance-normalization",
+        "batch-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:readUtterance",
+      "type": "function",
+      "name": "readUtterance",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "lineRange": [
+        100,
+        136
+      ],
+      "summary": "Reads and buffers cepstral frames until an end signal for batch variance normalization.",
+      "tags": [
+        "frontend",
+        "variance-normalization",
+        "buffering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:normalizeList",
+      "type": "function",
+      "name": "normalizeList",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "lineRange": [
+        140,
+        155
+      ],
+      "summary": "Scales each cepstral coefficient of buffered frames by its inverse standard deviation.",
+      "tags": [
+        "frontend",
+        "variance-normalization",
+        "normalization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java:FrameDropper",
+      "type": "class",
+      "name": "FrameDropper",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "lineRange": [
+        26,
+        155
+      ],
+      "summary": "DataProcessor that drops or repeats feature frames according to configurable frame cadence.",
+      "tags": [
+        "frontend",
+        "frame-dropping",
+        "feature-extraction",
+        "optimization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "lineRange": [
+        94,
+        139
+      ],
+      "summary": "Reads frames and drops or replaces every Nth frame according to configuration.",
+      "tags": [
+        "frontend",
+        "frame-dropping",
+        "data-stream"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:LiveCMN",
+      "type": "class",
+      "name": "LiveCMN",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "lineRange": [
+        55,
+        264
+      ],
+      "summary": "Online CMN processor maintaining an exponentially decayed running mean cepstrum.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "online-processing",
+        "normalization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:initMeansSums",
+      "type": "function",
+      "name": "initMeansSums",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "lineRange": [
+        112,
+        145
+      ],
+      "summary": "Reads initial frames to estimate the initial mean cepstrum and initializes running sums.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "lineRange": [
+        156,
+        182
+      ],
+      "summary": "Collects initial frames and then returns normalized frames on the fly.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "online-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "lineRange": [
+        191,
+        228
+      ],
+      "summary": "Normalizes a frame with the current mean and periodically updates running statistics.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:updateMeanSumBuffers",
+      "type": "function",
+      "name": "updateMeanSumBuffers",
+      "filePath": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "lineRange": [
+        235,
+        249
+      ],
+      "summary": "Shifts the mean-sum buffer and decays sums to maintain a sliding cepstral mean.",
+      "tags": [
+        "frontend",
+        "cmn",
+        "statistics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/filter/Dither.java:Dither",
+      "type": "class",
+      "name": "Dither",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "lineRange": [
+        31,
+        137
+      ],
+      "summary": "DataProcessor applying uniform random dither to audio frames.",
+      "tags": [
+        "frontend",
+        "dither",
+        "audio",
+        "noise"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:Dither",
+      "type": "function",
+      "name": "Dither",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "lineRange": [
+        55,
+        64
+      ],
+      "summary": "Creates a dither processor with maximum amplitude, value bounds, and RNG seeding options.",
+      "tags": [
+        "frontend",
+        "dither",
+        "constructor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "lineRange": [
+        70,
+        79
+      ],
+      "summary": "Reads dither amplitude, value range, and seed flag properties and constructs the processor.",
+      "tags": [
+        "frontend",
+        "dither",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "lineRange": [
+        98,
+        107
+      ],
+      "summary": "Reads the next frame and applies dither processing to DoubleData samples.",
+      "tags": [
+        "frontend",
+        "dither",
+        "data-stream"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "lineRange": [
+        117,
+        135
+      ],
+      "summary": "Adds uniform random dither noise within configured bounds to each sample of a frame.",
+      "tags": [
+        "frontend",
+        "dither",
+        "signal-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/GainControlProcessor.java:GainControlProcessor",
+      "type": "class",
+      "name": "GainControlProcessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "lineRange": [
+        13,
+        77
+      ],
+      "summary": "DataProcessor that scales sample magnitudes by a configurable gain factor.",
+      "tags": [
+        "frontend",
+        "data-processor",
+        "audio",
+        "gain"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/GainControlProcessor.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "lineRange": [
+        40,
+        66
+      ],
+      "summary": "Reads the next frame and scales its samples by the configured gain factor.",
+      "tags": [
+        "frontend",
+        "gain",
+        "audio"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java:TokenHeapSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java:TokenHeapSearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java:getBestToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java:TokenSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java:TokenSearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java:getResultListPredecessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java:WordActiveListFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java:WordActiveListFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataBlocker.java:DataBlocker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataBlocker.java:DataBlocker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/DataBlocker.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:SpeechClassifier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:SpeechClassifier",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:SpeechClassifier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:logRootMeanSquare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:classify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:SpeechMarker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:SpeechMarker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:reset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:BatchAGC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:BatchAGC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java:readUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:BatchCMN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:BatchCMN",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:readUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java:normalizeList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:BatchVarNorm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:BatchVarNorm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:readUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java:normalizeList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java:FrameDropper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java:FrameDropper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:LiveCMN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:LiveCMN",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:initMeansSums",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java:updateMeanSumBuffers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/filter/Dither.java:Dither",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/filter/Dither.java:Dither",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:Dither",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/filter/Dither.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/GainControlProcessor.java:GainControlProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/GainControlProcessor.java:GainControlProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/GainControlProcessor.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

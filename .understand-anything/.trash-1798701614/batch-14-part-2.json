@@ -1,0 +1,2089 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "type": "file",
+      "name": "JSGFRuleGrammarFactory.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "summary": "Factory that creates JSGFRuleGrammar instances and stores them in a grammar manager.",
+      "tags": [
+        "factory",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "class",
+      "name": "JSGFRuleGrammarFactory",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "lineRange": [
+        10,
+        24
+      ],
+      "summary": "Creates and registers JSGFRuleGrammar objects keyed by grammar name.",
+      "tags": [
+        "factory",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "function",
+      "name": "JSGFRuleGrammarFactory",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Constructs the factory with a grammar manager.",
+      "tags": [
+        "constructor",
+        "factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:newGrammar",
+      "type": "function",
+      "name": "newGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "lineRange": [
+        17,
+        23
+      ],
+      "summary": "Creates a new JSGFRuleGrammar and stores it in the manager.",
+      "tags": [
+        "factory",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "type": "file",
+      "name": "JSGFRuleGrammarManager.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "summary": "Registry that stores, retrieves and links JSGFRuleGrammar instances by name, resolving all rules across grammars.",
+      "tags": [
+        "manager",
+        "grammar-registry",
+        "rule-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "class",
+      "name": "JSGFRuleGrammarManager",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        14,
+        58
+      ],
+      "summary": "Holds a map of grammars and provides storage, retrieval and cross-grammar linking.",
+      "tags": [
+        "manager",
+        "grammar-registry",
+        "rule-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "function",
+      "name": "JSGFRuleGrammarManager",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "Creates the manager with an empty grammar map.",
+      "tags": [
+        "constructor",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:grammars",
+      "type": "function",
+      "name": "grammars",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "Returns a collection of all stored grammars.",
+      "tags": [
+        "accessor",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove",
+      "type": "function",
+      "name": "remove",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        25,
+        28
+      ],
+      "summary": "Removes a grammar by its instance.",
+      "tags": [
+        "mutator",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove@30",
+      "type": "function",
+      "name": "remove",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Removes a grammar by name.",
+      "tags": [
+        "mutator",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:retrieveGrammar",
+      "type": "function",
+      "name": "retrieveGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        45,
+        51
+      ],
+      "summary": "Retrieves a grammar by name.",
+      "tags": [
+        "accessor",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:linkGrammars",
+      "type": "function",
+      "name": "linkGrammars",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "lineRange": [
+        53,
+        57
+      ],
+      "summary": "Triggers resolveAllRules on every stored grammar.",
+      "tags": [
+        "rule-resolution",
+        "manager"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "type": "file",
+      "name": "JSGFParser.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "summary": "JavaCC-generated JSGF parser with a command-line entry point that parses grammar input into grammar units and rules.",
+      "tags": [
+        "parser",
+        "jsfg-grammar",
+        "entry-point",
+        "generated-code"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:JSGFParser",
+      "type": "class",
+      "name": "JSGFParser",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        38,
+        1111
+      ],
+      "summary": "Generated recursive-descent parser implementing the full JSGF grammar with productions for rules, declarations and rule references.",
+      "tags": [
+        "parser",
+        "jsfg-grammar",
+        "generated-code"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        48,
+        93
+      ],
+      "summary": "Command-line entry point that reads a JSGF source, detects its encoding, parses it and prints the resulting grammar.",
+      "tags": [
+        "entry-point",
+        "parser",
+        "io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF",
+      "type": "function",
+      "name": "newGrammarFromJSGF",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        95,
+        111
+      ],
+      "summary": "Parses JSGF input from an InputStream into a JSGFRuleGrammar via a factory.",
+      "tags": [
+        "parser",
+        "grammar-builder",
+        "factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@113",
+      "type": "function",
+      "name": "newGrammarFromJSGF",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        113,
+        129
+      ],
+      "summary": "Parses JSGF input from a second InputStream overload into a JSGFRuleGrammar via a factory.",
+      "tags": [
+        "parser",
+        "grammar-builder",
+        "factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getJSGFEncoding",
+      "type": "function",
+      "name": "getJSGFEncoding",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        131,
+        218
+      ],
+      "summary": "Detects the character encoding of a JSGF input stream from its header.",
+      "tags": [
+        "parser",
+        "encoding-detection",
+        "io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@220",
+      "type": "function",
+      "name": "newGrammarFromJSGF",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        220,
+        233
+      ],
+      "summary": "Parses JSGF input from a URL into a JSGFRuleGrammar via a factory.",
+      "tags": [
+        "parser",
+        "grammar-builder",
+        "factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleForJSGF",
+      "type": "function",
+      "name": "ruleForJSGF",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        235,
+        248
+      ],
+      "summary": "Parses a single JSGF rule from a text string.",
+      "tags": [
+        "parser",
+        "grammar-builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:extractKeywords",
+      "type": "function",
+      "name": "extractKeywords",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        250,
+        262
+      ],
+      "summary": "Extracts sample sentences tagged as keywords from a grammar's comments.",
+      "tags": [
+        "parser",
+        "text-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarUnit",
+      "type": "function",
+      "name": "GrammarUnit",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        264,
+        304
+      ],
+      "summary": "Top-level production parsing an optional header followed by grammar declarations.",
+      "tags": [
+        "parser",
+        "grammar-unit",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarDeclaration",
+      "type": "function",
+      "name": "GrammarDeclaration",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        306,
+        323
+      ],
+      "summary": "Parses a grammar declaration, registering name, imports and documentation.",
+      "tags": [
+        "parser",
+        "grammar-declaration",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:IdentHeader",
+      "type": "function",
+      "name": "IdentHeader",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        325,
+        345
+      ],
+      "summary": "Parses the JSGF grammar header with version, encoding and locale.",
+      "tags": [
+        "parser",
+        "header",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ImportDeclaration",
+      "type": "function",
+      "name": "ImportDeclaration",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        347,
+        378
+      ],
+      "summary": "Parses an import declaration and registers it on the grammar.",
+      "tags": [
+        "parser",
+        "import",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:Name",
+      "type": "function",
+      "name": "Name",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        380,
+        417
+      ],
+      "summary": "Parses a dotted JSGF name (grammar.rule references).",
+      "tags": [
+        "parser",
+        "name-resolution",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:RuleDeclaration",
+      "type": "function",
+      "name": "RuleDeclaration",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        419,
+        454
+      ],
+      "summary": "Parses a rule declaration including documentation and keywords.",
+      "tags": [
+        "parser",
+        "rule-declaration",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:alternatives",
+      "type": "function",
+      "name": "alternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        456,
+        523
+      ],
+      "summary": "Parses a weighted list of rule sequences (one-of).",
+      "tags": [
+        "parser",
+        "rule-alternatives",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleDef",
+      "type": "function",
+      "name": "ruleDef",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        525,
+        551
+      ],
+      "summary": "Parses a rule definition header.",
+      "tags": [
+        "parser",
+        "rule-definition",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:sequence",
+      "type": "function",
+      "name": "sequence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        553,
+        581
+      ],
+      "summary": "Parses a sequence of items.",
+      "tags": [
+        "parser",
+        "rule-sequence",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:weight",
+      "type": "function",
+      "name": "weight",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        583,
+        602
+      ],
+      "summary": "Parses a numeric weight value.",
+      "tags": [
+        "parser",
+        "weight",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:item",
+      "type": "function",
+      "name": "item",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        604,
+        733
+      ],
+      "summary": "Parses a rule item: terminal, rule reference, tag, group or alternatives.",
+      "tags": [
+        "parser",
+        "rule-item",
+        "generated-code"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:tags",
+      "type": "function",
+      "name": "tags",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        735,
+        754
+      ],
+      "summary": "Parses a list of tag tokens.",
+      "tags": [
+        "parser",
+        "rule-tag",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:terminal",
+      "type": "function",
+      "name": "terminal",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        756,
+        791
+      ],
+      "summary": "Parses a terminal token with quoting and escaping.",
+      "tags": [
+        "parser",
+        "terminal",
+        "generated-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleRef",
+      "type": "function",
+      "name": "ruleRef",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        793,
+        802
+      ],
+      "summary": "Parses a rule reference into a JSGFRuleName.",
+      "tags": [
+        "parser",
+        "rule-ref",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:importRef",
+      "type": "function",
+      "name": "importRef",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        804,
+        825
+      ],
+      "summary": "Parses an import reference into a JSGFRuleName.",
+      "tags": [
+        "parser",
+        "import-ref",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_consume_token",
+      "type": "function",
+      "name": "jj_consume_token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        930,
+        952
+      ],
+      "summary": "Consumes the next token if it matches the expected kind.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_scan_token",
+      "type": "function",
+      "name": "jj_scan_token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        957,
+        976
+      ],
+      "summary": "Scans the next token without consuming it.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getNextToken",
+      "type": "function",
+      "name": "getNextToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        979,
+        985
+      ],
+      "summary": "Returns the next token from the token source.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getToken",
+      "type": "function",
+      "name": "getToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        987,
+        994
+      ],
+      "summary": "Returns the token at a given index.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_add_error_token",
+      "type": "function",
+      "name": "jj_add_error_token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        1009,
+        1032
+      ],
+      "summary": "Records an unexpected token during error recovery.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:generateParseException",
+      "type": "function",
+      "name": "generateParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        1034,
+        1068
+      ],
+      "summary": "Builds a ParseException from expected token entries.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "error-handling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:enable_tracing",
+      "type": "function",
+      "name": "enable_tracing",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        1070,
+        1071
+      ],
+      "summary": "Enables parser tracing.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "debug"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:disable_tracing",
+      "type": "function",
+      "name": "disable_tracing",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        1073,
+        1074
+      ],
+      "summary": "Disables parser tracing.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "debug"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_rescan_token",
+      "type": "function",
+      "name": "jj_rescan_token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "lineRange": [
+        1076,
+        1093
+      ],
+      "summary": "Rescans a token for lookahead.",
+      "tags": [
+        "parser",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "type": "file",
+      "name": "JSGFParserTokenManager.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "summary": "JavaCC-generated lexical analyzer (token manager) that tokenizes JSGF input for the parser.",
+      "tags": [
+        "tokenizer",
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "class",
+      "name": "JSGFParserTokenManager",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        21,
+        1241
+      ],
+      "summary": "Generated character-level lexer with DFA/NFA states, lexical actions and token matching for JSGF.",
+      "tags": [
+        "tokenizer",
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:setDebugStream",
+      "type": "function",
+      "name": "setDebugStream",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        27,
+        27
+      ],
+      "summary": "Sets the debug output stream for the lexer.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "debug"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjStopStringLiteralDfa_0",
+      "type": "function",
+      "name": "jjStopStringLiteralDfa_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        28,
+        108
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa0_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        119,
+        161
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa1_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        162,
+        191
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa2_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa2_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        192,
+        215
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa3_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa3_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        216,
+        241
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa4_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa4_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        242,
+        263
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa5_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa5_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        264,
+        289
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa6_0",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa6_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        290,
+        309
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveNfa_0",
+      "type": "function",
+      "name": "jjMoveNfa_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        342,
+        731
+      ],
+      "summary": "JavaCC-generated NFA simulation for token matching.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "nfa"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_3",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa0_3",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        732,
+        741
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_3",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa1_3",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        742,
+        758
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveNfa_1",
+      "type": "function",
+      "name": "jjMoveNfa_1",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        763,
+        869
+      ],
+      "summary": "JavaCC-generated NFA simulation for token matching.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "nfa"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_2",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa0_2",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        870,
+        879
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_2",
+      "type": "function",
+      "name": "jjMoveStringLiteralDfa1_2",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        880,
+        896
+      ],
+      "summary": "JavaCC-generated string-literal DFA transition function.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjCanMove_0",
+      "type": "function",
+      "name": "jjCanMove_0",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        903,
+        914
+      ],
+      "summary": "JavaCC-generated DFA transition guard.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjCanMove_1",
+      "type": "function",
+      "name": "jjCanMove_1",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        915,
+        934
+      ],
+      "summary": "JavaCC-generated DFA transition guard.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "dfa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "function",
+      "name": "JSGFParserTokenManager",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        974,
+        978
+      ],
+      "summary": "Constructs the token manager over an input stream.",
+      "tags": [
+        "constructor",
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager@980",
+      "type": "function",
+      "name": "JSGFParserTokenManager",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        980,
+        983
+      ],
+      "summary": "Constructs the token manager over an input stream and lex state.",
+      "tags": [
+        "constructor",
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit",
+      "type": "function",
+      "name": "ReInit",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        985,
+        991
+      ],
+      "summary": "Reinitializes the token manager with an input stream.",
+      "tags": [
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:SwitchTo",
+      "type": "function",
+      "name": "SwitchTo",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        1006,
+        1012
+      ],
+      "summary": "Switches the lexical state.",
+      "tags": [
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit@1000",
+      "type": "function",
+      "name": "ReInit",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        1000,
+        1004
+      ],
+      "summary": "Reinitializes the token manager with an input stream and lex state.",
+      "tags": [
+        "lexer",
+        "generated-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjFillToken",
+      "type": "function",
+      "name": "jjFillToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        1014,
+        1048
+      ],
+      "summary": "Fills a Token with image, positions and kind.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:getNextToken",
+      "type": "function",
+      "name": "getNextToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        1057,
+        1190
+      ],
+      "summary": "Returns the next matched token, applying skip and more lexical actions.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:MoreLexicalActions",
+      "type": "function",
+      "name": "MoreLexicalActions",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "lineRange": [
+        1200,
+        1213
+      ],
+      "summary": "Performs more actions, appending the suffix to the token image.",
+      "tags": [
+        "lexer",
+        "generated-code",
+        "token"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:newGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:newGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:grammars",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:grammars",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove@30",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:remove@30",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:retrieveGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:retrieveGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:linkGrammars",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:linkGrammars",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:JSGFParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:JSGFParser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@113",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@113",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getJSGFEncoding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@220",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:newGrammarFromJSGF@220",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleForJSGF",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleForJSGF",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:extractKeywords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarUnit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarDeclaration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarDeclaration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:IdentHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:IdentHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ImportDeclaration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ImportDeclaration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:Name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:Name",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:RuleDeclaration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:RuleDeclaration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:alternatives",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:alternatives",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleDef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleDef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:sequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:sequence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:weight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:weight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:item",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:item",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:tags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:tags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:terminal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:terminal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:ruleRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:importRef",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:importRef",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_consume_token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_consume_token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_scan_token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_scan_token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getNextToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getNextToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:getToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_add_error_token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_add_error_token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:generateParseException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:generateParseException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:enable_tracing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:enable_tracing",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:disable_tracing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:disable_tracing",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_rescan_token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:jj_rescan_token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:setDebugStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:setDebugStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjStopStringLiteralDfa_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa2_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa3_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa4_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa5_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa6_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveNfa_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveNfa_1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa0_2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjMoveStringLiteralDfa1_2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjCanMove_0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjCanMove_1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager@980",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:JSGFParserTokenManager@980",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:SwitchTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:SwitchTo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit@1000",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:ReInit@1000",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:jjFillToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:getNextToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:getNextToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java:MoreLexicalActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:main",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:JSGFRuleGrammarFactory",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:main",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java:JSGFRuleGrammarManager",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java:GrammarDeclaration",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java:newGrammar",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/util/Complex.java",
+      "type": "file",
+      "name": "Complex.java",
+      "filePath": "src/edu/cmu/sphinx/util/Complex.java",
+      "summary": "Mutable complex number utility supporting arithmetic operations used by Fourier transforms and signal processing.",
+      "tags": [
+        "utility",
+        "math",
+        "complex-numbers"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "class",
+      "name": "Complex",
+      "filePath": "src/edu/cmu/sphinx/util/Complex.java",
+      "lineRange": [
+        16,
+        166
+      ],
+      "summary": "Mutable complex number utility supporting arithmetic operations used by Fourier transforms and signal processing.",
+      "tags": [
+        "utility",
+        "math",
+        "complex-numbers"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "type": "file",
+      "name": "CustomThreadFactory.java",
+      "filePath": "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "summary": "ThreadFactory implementation that creates named daemon threads with a configured priority.",
+      "tags": [
+        "utility",
+        "concurrency",
+        "thread-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/CustomThreadFactory.java:CustomThreadFactory",
+      "type": "class",
+      "name": "CustomThreadFactory",
+      "filePath": "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "lineRange": [
+        13,
+        39
+      ],
+      "summary": "ThreadFactory implementation that creates named daemon threads with a configured priority.",
+      "tags": [
+        "utility",
+        "concurrency",
+        "thread-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "type": "file",
+      "name": "MatrixUtils.java",
+      "filePath": "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "summary": "Utility methods for printing matrices and converting between double and float arrays.",
+      "tags": [
+        "utility",
+        "matrix",
+        "math",
+        "conversion"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/MatrixUtils.java:MatrixUtils",
+      "type": "class",
+      "name": "MatrixUtils",
+      "filePath": "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "lineRange": [
+        6,
+        79
+      ],
+      "summary": "Utility methods for printing matrices and converting between double and float arrays.",
+      "tags": [
+        "utility",
+        "matrix",
+        "math",
+        "conversion"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "type": "file",
+      "name": "OVector.java",
+      "filePath": "src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "summary": "Simple numeric vector wrapper used by machine learning utilities, with equality and hashing support.",
+      "tags": [
+        "utility",
+        "math",
+        "vector",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/machlearn/OVector.java:OVector",
+      "type": "class",
+      "name": "OVector",
+      "filePath": "src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "lineRange": [
+        7,
+        62
+      ],
+      "summary": "Simple numeric vector wrapper used by machine learning utilities, with equality and hashing support.",
+      "tags": [
+        "utility",
+        "math",
+        "vector",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "type": "file",
+      "name": "ConfigurableAdapter.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "summary": "Abstract base adapter implementing Configurable with name and logger initialization helpers.",
+      "tags": [
+        "configuration",
+        "adapter",
+        "abstract-class",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java:ConfigurableAdapter",
+      "type": "class",
+      "name": "ConfigurableAdapter",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "lineRange": [
+        11,
+        49
+      ],
+      "summary": "Abstract base adapter implementing Configurable with name and logger initialization helpers.",
+      "tags": [
+        "configuration",
+        "adapter",
+        "abstract-class",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "file",
+      "name": "ConfigurationManager.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "summary": "Central singleton registry managing component property sheets, global properties, configuration overrides, and change listeners.",
+      "tags": [
+        "configuration",
+        "registry",
+        "singleton",
+        "property-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:ConfigurationManager",
+      "type": "class",
+      "name": "ConfigurationManager",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        16,
+        594
+      ],
+      "summary": "Central singleton registry managing component property sheets, global properties, configuration overrides, and change listeners.",
+      "tags": [
+        "configuration",
+        "registry",
+        "singleton",
+        "property-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropertySheet",
+      "type": "function",
+      "name": "getPropertySheet",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        74,
+        100
+      ],
+      "summary": "Resolves or creates the PropertySheet for a component or global instance name.",
+      "tags": [
+        "configuration",
+        "property-sheet",
+        "lookup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getInstanceNames",
+      "type": "function",
+      "name": "getInstanceNames",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        109,
+        121
+      ],
+      "summary": "Returns sorted instance and component names, optionally filtered by assignable type.",
+      "tags": [
+        "configuration",
+        "lookup",
+        "enumeration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "function",
+      "name": "lookup",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        145,
+        158
+      ],
+      "summary": "Looks up a configurable instance by name or creates it if absent.",
+      "tags": [
+        "configuration",
+        "lookup",
+        "instantiation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheets",
+      "type": "function",
+      "name": "getPropSheets",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        190,
+        199
+      ],
+      "summary": "Returns all property sheets whose component implements the given class.",
+      "tags": [
+        "configuration",
+        "lookup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addConfigurable",
+      "type": "function",
+      "name": "addConfigurable",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        211,
+        260
+      ],
+      "summary": "Registers configurable components or classes with the manager and their property sheets.",
+      "tags": [
+        "configuration",
+        "registration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:renameConfigurable",
+      "type": "function",
+      "name": "renameConfigurable",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        263,
+        279
+      ],
+      "summary": "Renames a configurable component and updates its property sheet references and listeners.",
+      "tags": [
+        "configuration",
+        "rename"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addSubConfiguration",
+      "type": "function",
+      "name": "addSubConfiguration",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        297,
+        344
+      ],
+      "summary": "Merges another ConfigurationManager components and globals into this one, optionally overriding.",
+      "tags": [
+        "configuration",
+        "merge"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:setGlobalProperty",
+      "type": "function",
+      "name": "setGlobalProperty",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        387,
+        403
+      ],
+      "summary": "Sets a global property value and notifies registered configuration change listeners.",
+      "tags": [
+        "configuration",
+        "property-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        467,
+        489
+      ],
+      "summary": "Compares configuration managers by symbol table, raw properties, and global properties.",
+      "tags": [
+        "equality",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:clone",
+      "type": "function",
+      "name": "clone",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        499,
+        514
+      ],
+      "summary": "Creates a copy of the configuration manager including property sheets and global properties.",
+      "tags": [
+        "clone",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheetInstanceFromClass",
+      "type": "function",
+      "name": "getPropSheetInstanceFromClass",
+      "filePath": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "lineRange": [
+        569,
+        582
+      ],
+      "summary": "Builds a PropertySheet for a configurable class using default properties.",
+      "tags": [
+        "configuration",
+        "instantiation",
+        "property-sheet"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "type": "file",
+      "name": "GDLDumper.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "summary": "Generates GDL graph descriptions of Sphinx component configurations for visualization.",
+      "tags": [
+        "configuration",
+        "visualization",
+        "gdl",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:GDLDumper",
+      "type": "class",
+      "name": "GDLDumper",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "lineRange": [
+        16,
+        136
+      ],
+      "summary": "Generates GDL graph descriptions of Sphinx component configurations for visualization.",
+      "tags": [
+        "configuration",
+        "visualization",
+        "gdl",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpComponentAsGDL",
+      "type": "function",
+      "name": "dumpComponentAsGDL",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "lineRange": [
+        26,
+        51
+      ],
+      "summary": "Writes a component configuration as a GDL node with edges to its subcomponents.",
+      "tags": [
+        "gdl",
+        "dump",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:showConfigAsGDL",
+      "type": "function",
+      "name": "showConfigAsGDL",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "lineRange": [
+        61,
+        69
+      ],
+      "summary": "Opens an output stream and dumps the full configuration manager as GDL.",
+      "tags": [
+        "gdl",
+        "dump",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpGDLHeader",
+      "type": "function",
+      "name": "dumpGDLHeader",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "lineRange": [
+        77,
+        90
+      ],
+      "summary": "Writes the GDL graph header and graph declaration to the output.",
+      "tags": [
+        "gdl",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:getColor",
+      "type": "function",
+      "name": "getColor",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "lineRange": [
+        100,
+        125
+      ],
+      "summary": "Assigns a color code to a component based on its type and state.",
+      "tags": [
+        "gdl",
+        "visualization",
+        "color"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "type": "file",
+      "name": "HTMLDumper.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "summary": "Generates HTML reports showing Sphinx component configurations and property sheets.",
+      "tags": [
+        "configuration",
+        "html",
+        "reporting",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:HTMLDumper",
+      "type": "class",
+      "name": "HTMLDumper",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "lineRange": [
+        18,
+        100
+      ],
+      "summary": "Generates HTML reports showing Sphinx component configurations and property sheets.",
+      "tags": [
+        "configuration",
+        "html",
+        "reporting",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:showConfigAsHTML",
+      "type": "function",
+      "name": "showConfigAsHTML",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "lineRange": [
+        27,
+        35
+      ],
+      "summary": "Opens a writer and emits an HTML report of the configuration manager.",
+      "tags": [
+        "html",
+        "dump",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:dumpComponentAsHTML",
+      "type": "function",
+      "name": "dumpComponentAsHTML",
+      "filePath": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "lineRange": [
+        69,
+        99
+      ],
+      "summary": "Renders one component property sheet as HTML for the configuration report.",
+      "tags": [
+        "html",
+        "rendering",
+        "configuration"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Complex.java",
+      "target": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/Complex.java",
+      "target": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "target": "class:src/edu/cmu/sphinx/util/CustomThreadFactory.java:CustomThreadFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "target": "class:src/edu/cmu/sphinx/util/CustomThreadFactory.java:CustomThreadFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "target": "class:src/edu/cmu/sphinx/util/MatrixUtils.java:MatrixUtils",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "target": "class:src/edu/cmu/sphinx/util/MatrixUtils.java:MatrixUtils",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "target": "class:src/edu/cmu/sphinx/util/machlearn/OVector.java:OVector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "target": "class:src/edu/cmu/sphinx/util/machlearn/OVector.java:OVector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java:ConfigurableAdapter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java:ConfigurableAdapter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:ConfigurationManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:ConfigurationManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropertySheet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropertySheet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getInstanceNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getInstanceNames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:lookup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheets",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheets",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addConfigurable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addConfigurable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:renameConfigurable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:renameConfigurable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addSubConfiguration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:addSubConfiguration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:setGlobalProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:setGlobalProperty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:equals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:clone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:clone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheetInstanceFromClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManager.java:getPropSheetInstanceFromClass",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:GDLDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:GDLDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpComponentAsGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpComponentAsGDL",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:showConfigAsGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:showConfigAsGDL",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpGDLHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:dumpGDLHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:getColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java:getColor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:HTMLDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:HTMLDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:showConfigAsHTML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:showConfigAsHTML",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:dumpComponentAsHTML",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java:dumpComponentAsHTML",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

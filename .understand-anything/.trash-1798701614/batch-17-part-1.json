@@ -1,0 +1,1460 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "type": "file",
+      "name": "AudioContinuityTester.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "summary": "FrontEnd data processor that asserts the incoming audio stream is continuous by tracking first sample numbers across DoubleData frames, helping debug VAD implementations where data blocks get lost.",
+      "tags": [
+        "utility",
+        "validation",
+        "frontend",
+        "data-processor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "function",
+      "name": "AudioContinuityTester",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "lineRange": [
+        18,
+        20
+      ],
+      "summary": "Constructor that initializes the logger for the continuity tester.",
+      "tags": [
+        "constructor",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "lineRange": [
+        22,
+        29
+      ],
+      "summary": "Retrieves Data from the predecessor and asserts that the audio stream is continuous.",
+      "tags": [
+        "data-processing",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:isAudioStreamContinuous",
+      "type": "function",
+      "name": "isAudioStreamContinuous",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "lineRange": [
+        32,
+        45
+      ],
+      "summary": "Compares first sample numbers of consecutive DoubleData frames to detect gaps in the stream.",
+      "tags": [
+        "validation",
+        "audio-stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "class",
+      "name": "AudioContinuityTester",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "lineRange": [
+        14,
+        46
+      ],
+      "summary": "Extends BaseDataProcessor; getData pulls data from the predecessor and asserts stream continuity before passing it on.",
+      "tags": [
+        "utility",
+        "validation",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "type": "file",
+      "name": "Utterance.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "summary": "Represents the complete audio data of an utterance, buffering raw samples with a name and audio format, and able to save itself as a WAV file via the Java Sound API.",
+      "tags": [
+        "data-model",
+        "audio",
+        "serialization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "function",
+      "name": "Utterance",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        39,
+        43
+      ],
+      "summary": "Constructs an Utterance with a name, audio format, and an empty sample buffer.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Returns the name of this Utterance, typically the source audio file name.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioFormat",
+      "type": "function",
+      "name": "getAudioFormat",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Returns the AudioFormat of the stored audio data.",
+      "tags": [
+        "accessor",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        71,
+        75
+      ],
+      "summary": "Appends an audio frame to the internal buffer under synchronization.",
+      "tags": [
+        "data-processing",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudio",
+      "type": "function",
+      "name": "getAudio",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        83,
+        85
+      ],
+      "summary": "Returns the complete buffered audio as a byte array.",
+      "tags": [
+        "accessor",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioTime",
+      "type": "function",
+      "name": "getAudioTime",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        93,
+        97
+      ],
+      "summary": "Computes the utterance duration in seconds from buffer size and audio format.",
+      "tags": [
+        "audio",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:save",
+      "type": "function",
+      "name": "save",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        107,
+        114
+      ],
+      "summary": "Writes the utterance audio to a WAV file using AudioSystem.write.",
+      "tags": [
+        "serialization",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "class",
+      "name": "Utterance",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "lineRange": [
+        26,
+        115
+      ],
+      "summary": "Buffers audio bytes in a ByteArrayOutputStream and exposes name, format, duration, and WAV export.",
+      "tags": [
+        "data-model",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "type": "file",
+      "name": "VUMeterMonitor.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "summary": "FrontEnd element that displays a Swing-based VU (volume unit) meter window, showing RMS levels only when the preceding data source is a Microphone; includes a standalone test main.",
+      "tags": [
+        "gui",
+        "monitoring",
+        "frontend",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "function",
+      "name": "VUMeterMonitor",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "lineRange": [
+        24,
+        38
+      ],
+      "summary": "Constructs the VUMeter, panel, and dialog and makes the dialog visible.",
+      "tags": [
+        "gui",
+        "constructor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "lineRange": [
+        40,
+        52
+      ],
+      "summary": "Passes data through and updates the VU meter panel visibility and level calculations.",
+      "tags": [
+        "data-processing",
+        "gui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getVuMeterDialog",
+      "type": "function",
+      "name": "getVuMeterDialog",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "Returns the JDialog hosting the VU meter panel.",
+      "tags": [
+        "gui",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "lineRange": [
+        62,
+        77
+      ],
+      "summary": "Test harness that plugs a Microphone directly into a VUMeterMonitor and loops on getData.",
+      "tags": [
+        "cli",
+        "test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "class",
+      "name": "VUMeterMonitor",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "lineRange": [
+        18,
+        79
+      ],
+      "summary": "Extends BaseDataProcessor; builds a VUMeterPanel inside a JDialog and updates it as audio data flows through.",
+      "tags": [
+        "gui",
+        "monitoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "type": "file",
+      "name": "VUMeterPanel.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "summary": "Swing JPanel that paints a VU meter with color-coded level bars (blue/green/yellow/red) driven by a repaint thread, based on VUMeter dB values.",
+      "tags": [
+        "gui",
+        "swing",
+        "visualization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:setVu",
+      "type": "function",
+      "name": "setVu",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        23,
+        25
+      ],
+      "summary": "Sets the VUMeter source whose levels are painted by this panel.",
+      "tags": [
+        "gui",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        33,
+        37
+      ],
+      "summary": "Starts the background repaint thread that keeps the meter display fresh.",
+      "tags": [
+        "gui",
+        "thread"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:stop",
+      "type": "function",
+      "name": "stop",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        40,
+        50
+      ],
+      "summary": "Signals the repaint thread to quit and waits for it to join.",
+      "tags": [
+        "gui",
+        "thread"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:paintComponent",
+      "type": "function",
+      "name": "paintComponent",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        73,
+        80
+      ],
+      "summary": "Delegates painting to paintVUMeter when a VUMeter source is present.",
+      "tags": [
+        "gui",
+        "swing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:getVu",
+      "type": "function",
+      "name": "getVu",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        89,
+        91
+      ],
+      "summary": "Returns the VUMeter source currently being displayed.",
+      "tags": [
+        "gui",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:paintVUMeter",
+      "type": "function",
+      "name": "paintVUMeter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        94,
+        116
+      ],
+      "summary": "Paints color-coded level bars for RMS level and peak dB values.",
+      "tags": [
+        "gui",
+        "visualization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:setLevelColor",
+      "type": "function",
+      "name": "setLevelColor",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        119,
+        128
+      ],
+      "summary": "Selects the Graphics color based on which level band the index falls in.",
+      "tags": [
+        "gui",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:VUMeterPanel",
+      "type": "class",
+      "name": "VUMeterPanel",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "lineRange": [
+        20,
+        129
+      ],
+      "summary": "Extends JPanel; paints level bars using RMS, max, and peak dB values from a VUMeter source.",
+      "tags": [
+        "gui",
+        "swing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Export.java",
+      "type": "file",
+      "name": "Export.java",
+      "filePath": "src/edu/cmu/sphinx/fst/Export.java",
+      "summary": "Command-line utility that loads a Java binary FST model via Fst.loadModel and exports it to OpenFST text format symbol and model files.",
+      "tags": [
+        "cli",
+        "fst",
+        "serialization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Export.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/fst/Export.java",
+      "lineRange": [
+        45,
+        59
+      ],
+      "summary": "Validates arguments, loads the serialized FST model, and saves it as an OpenFST text model.",
+      "tags": [
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/Export.java:Export",
+      "type": "class",
+      "name": "Export",
+      "filePath": "src/edu/cmu/sphinx/fst/Export.java",
+      "lineRange": [
+        25,
+        61
+      ],
+      "summary": "Entry point whose main parses two arguments, loads the model, and calls Convert.export to write OpenFST text output.",
+      "tags": [
+        "cli",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "type": "file",
+      "name": "ImmutableState.java",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "summary": "Immutable FST state that holds outgoing arcs in a fixed-size array and disallows additions or deletions, with arc access plus hashCode and equals.",
+      "tags": [
+        "data-model",
+        "fst",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "function",
+      "name": "ImmutableState",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        31,
+        32
+      ],
+      "summary": "Protected default constructor; instances are deserialized as part of an ImmutableFst rather than created directly.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:arcSort",
+      "type": "function",
+      "name": "arcSort",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "Sorts the outgoing arcs using the supplied comparator.",
+      "tags": [
+        "fst",
+        "algorithm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:addArc",
+      "type": "function",
+      "name": "addArc",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        60,
+        64
+      ],
+      "summary": "Throws IllegalArgumentException because arcs cannot be modified after construction.",
+      "tags": [
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArc",
+      "type": "function",
+      "name": "setArc",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        72,
+        75
+      ],
+      "summary": "Sets the arc at the given index in the arcs array.",
+      "tags": [
+        "fst",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:deleteArc",
+      "type": "function",
+      "name": "deleteArc",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        82,
+        86
+      ],
+      "summary": "Throws IllegalArgumentException because arcs cannot be modified after construction.",
+      "tags": [
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArcs",
+      "type": "function",
+      "name": "setArcs",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        93,
+        95
+      ],
+      "summary": "Replaces the state's arcs array.",
+      "tags": [
+        "fst",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getNumArcs",
+      "type": "function",
+      "name": "getNumArcs",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        102,
+        105
+      ],
+      "summary": "Returns the initial number of arcs for this state.",
+      "tags": [
+        "fst",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getArc",
+      "type": "function",
+      "name": "getArc",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        112,
+        115
+      ],
+      "summary": "Returns the arc stored at the given index.",
+      "tags": [
+        "fst",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:hashCode",
+      "type": "function",
+      "name": "hashCode",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        122,
+        128
+      ],
+      "summary": "Computes a hash code from the state id.",
+      "tags": [
+        "fst",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        135,
+        147
+      ],
+      "summary": "Compares two ImmutableState instances by class, arcs array, and superclass equality.",
+      "tags": [
+        "fst",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "class",
+      "name": "ImmutableState",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "lineRange": [
+        17,
+        148
+      ],
+      "summary": "Extends State; stores arcs in a fixed array and throws IllegalArgumentException on any modification attempt.",
+      "tags": [
+        "data-model",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "type": "file",
+      "name": "LogSemiring.java",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "summary": "Log semiring implementation for FST weights: plus is log-add-exp, times is addition, with NaN and negative-infinity membership checks.",
+      "tags": [
+        "fst",
+        "math",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:plus",
+      "type": "function",
+      "name": "plus",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        39,
+        50
+      ],
+      "summary": "Computes the log-sum-exp of two weights, handling infinity operands.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:times",
+      "type": "function",
+      "name": "times",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        59,
+        66
+      ],
+      "summary": "Returns the sum of two weights (log-domain multiplication).",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:divide",
+      "type": "function",
+      "name": "divide",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        75,
+        88
+      ],
+      "summary": "Returns the difference of two weights (log-domain division).",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:zero",
+      "type": "function",
+      "name": "zero",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        95,
+        98
+      ],
+      "summary": "Returns the log semiring zero value, positive infinity.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:one",
+      "type": "function",
+      "name": "one",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        105,
+        108
+      ],
+      "summary": "Returns the log semiring one value, zero.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:isMember",
+      "type": "function",
+      "name": "isMember",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        117,
+        121
+      ],
+      "summary": "Checks that a weight is neither NaN nor negative infinity.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:reverse",
+      "type": "function",
+      "name": "reverse",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        128,
+        133
+      ],
+      "summary": "Unimplemented stub that prints 'Not Implemented' and returns negative infinity.",
+      "tags": [
+        "fst",
+        "stub"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:LogSemiring",
+      "type": "class",
+      "name": "LogSemiring",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "lineRange": [
+        22,
+        135
+      ],
+      "summary": "Extends Semiring with zero as positive infinity and one as zero; implements log-domain arithmetic.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:isAudioStreamContinuous",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java:AudioContinuityTester",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioFormat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:getAudioTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/Utterance.java:save",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/Utterance.java:Utterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getVuMeterDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:getVuMeterDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java:VUMeterMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:setVu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:setVu",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:start",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:stop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:paintComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:paintComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:getVu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:getVu",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:paintVUMeter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:setLevelColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:VUMeterPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java:VUMeterPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Export.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Export.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Export.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Export.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Export.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Export.java:Export",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Export.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Export.java:Export",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:arcSort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:arcSort",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:addArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:addArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:deleteArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:deleteArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArcs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:setArcs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getNumArcs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getNumArcs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:getArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:hashCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:hashCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableState.java:equals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "class:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "target": "class:src/edu/cmu/sphinx/fst/ImmutableState.java:ImmutableState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:plus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:plus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:times",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:times",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:divide",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:divide",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:zero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:zero",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:one",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:one",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:isMember",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:isMember",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:reverse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:reverse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:LogSemiring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java:LogSemiring",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

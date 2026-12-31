@@ -1,0 +1,930 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "type": "file",
+      "name": "BatchItem.java",
+      "filePath": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "summary": "Pairing of an audio filename with its transcript, used as a unit of work in batch processing.",
+      "tags": [
+        "data-model",
+        "batch",
+        "transcript"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "class",
+      "name": "BatchItem",
+      "filePath": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "summary": "Pairing of an audio filename with its transcript for batch processing.",
+      "tags": [
+        "data-model",
+        "batch",
+        "transcript"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        17,
+        53
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "function",
+      "name": "BatchItem",
+      "filePath": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "summary": "Constructs a new BatchItem with 2 parameters.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        29,
+        32
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchItem.java:getFilename",
+      "type": "function",
+      "name": "getFilename",
+      "filePath": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "summary": "Returns the filename of BatchItem.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        40,
+        42
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/BatchItem.java:getTranscript",
+      "type": "function",
+      "name": "getTranscript",
+      "filePath": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "summary": "Returns the transcript of BatchItem.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        50,
+        52
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/BatchManager.java",
+      "type": "file",
+      "name": "BatchManager.java",
+      "filePath": "src/edu/cmu/sphinx/util/BatchManager.java",
+      "summary": "Manages iteration over batch processing items during training workflows.",
+      "tags": [
+        "utility",
+        "batch",
+        "management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/BatchManager.java:BatchManager",
+      "type": "class",
+      "name": "BatchManager",
+      "filePath": "src/edu/cmu/sphinx/util/BatchManager.java",
+      "summary": "Manages iteration over batch processing items.",
+      "tags": [
+        "utility",
+        "batch",
+        "management"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        19,
+        53
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/CommandInterface.java",
+      "type": "file",
+      "name": "CommandInterface.java",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterface.java",
+      "summary": "Interface for commands executed by the interactive command-line interpreter tool.",
+      "tags": [
+        "api-handler",
+        "interface",
+        "command"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/CommandInterface.java:CommandInterface",
+      "type": "class",
+      "name": "CommandInterface",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterface.java",
+      "summary": "Interface for commands executed by the command-line interpreter tool.",
+      "tags": [
+        "api-handler",
+        "interface",
+        "command"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        20,
+        38
+      ]
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "type": "file",
+      "name": "CommandInterpreter.java",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Interactive socket-based command shell for Sphinx-4 trainer tooling with command registration, history, and script loading.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "networking"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Implements a text-based command protocol over TCP sockets using ServerSocket, StreamTokenizer, and command history."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "class",
+      "name": "CommandInterpreter",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Interactive socket-based command shell for trainer tooling with command history and script loading.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "networking"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        27,
+        767
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "function",
+      "name": "CommandInterpreter",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Constructs a new CommandInterpreter with 2 parameters.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        45,
+        47
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setTrace",
+      "type": "function",
+      "name": "setTrace",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Sets the trace of CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        54,
+        56
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter#2",
+      "type": "function",
+      "name": "CommandInterpreter",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Constructs a new CommandInterpreter.",
+      "tags": [
+        "constructor",
+        "java-method",
+        "initialization"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        60,
+        66
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setStreams",
+      "type": "function",
+      "name": "setStreams",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Sets the streams of CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        83,
+        86
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getSocket",
+      "type": "function",
+      "name": "getSocket",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Returns the socket of CommandInterpreter.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        89,
+        91
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setSocket",
+      "type": "function",
+      "name": "setSocket",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Sets the socket of CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        98,
+        100
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:addStandardCommands",
+      "type": "function",
+      "name": "addStandardCommands",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Adds an item or listener to this CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "complex",
+      "lineRange": [
+        104,
+        354
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Adds an item or listener to this CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        371,
+        373
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:addAlias",
+      "type": "function",
+      "name": "addAlias",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Adds an item or listener to this CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        382,
+        384
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add#2",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Adds an item or listener to this CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "collection"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        392,
+        394
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:putResponse",
+      "type": "function",
+      "name": "putResponse",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "putResponse operation for CommandInterpreter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        403,
+        411
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:execute",
+      "type": "function",
+      "name": "execute",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "execute operation for CommandInterpreter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        428,
+        445
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:execute#2",
+      "type": "function",
+      "name": "execute",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "execute operation for CommandInterpreter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        454,
+        459
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:parseMessage",
+      "type": "function",
+      "name": "parseMessage",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "parseMessage operation for CommandInterpreter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        468,
+        497
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Runs the main processing loop of CommandInterpreter.",
+      "tags": [
+        "lifecycle",
+        "java-method",
+        "processing"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        502,
+        527
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getInputLine",
+      "type": "function",
+      "name": "getInputLine",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Returns the inputLine of CommandInterpreter.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        544,
+        610
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:close",
+      "type": "function",
+      "name": "close",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Close lifecycle operation for CommandInterpreter.",
+      "tags": [
+        "lifecycle",
+        "java-method",
+        "runtime"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        613,
+        615
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "load operation for CommandInterpreter.",
+      "tags": [
+        "utility",
+        "java-method",
+        "helper"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        628,
+        645
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setPrompt",
+      "type": "function",
+      "name": "setPrompt",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Sets the prompt of CommandInterpreter.",
+      "tags": [
+        "mutation",
+        "java-method",
+        "data-access"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        654,
+        656
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrompt",
+      "type": "function",
+      "name": "getPrompt",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Returns the prompt of CommandInterpreter.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        665,
+        667
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrintWriter",
+      "type": "function",
+      "name": "getPrintWriter",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Returns the printWriter of CommandInterpreter.",
+      "tags": [
+        "accessor",
+        "java-method",
+        "query"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        675,
+        677
+      ]
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "summary": "Main entry point for CommandInterpreter.",
+      "tags": [
+        "entry-point",
+        "java-method",
+        "application"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        680,
+        691
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:BatchItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:getFilename",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:getFilename",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:getTranscript",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchItem.java",
+      "target": "function:src/edu/cmu/sphinx/util/BatchItem.java:getTranscript",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchManager.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchManager.java:BatchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/BatchManager.java",
+      "target": "class:src/edu/cmu/sphinx/util/BatchManager.java:BatchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterface.java",
+      "target": "class:src/edu/cmu/sphinx/util/CommandInterface.java:CommandInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterface.java",
+      "target": "class:src/edu/cmu/sphinx/util/CommandInterface.java:CommandInterface",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "class:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "class:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setTrace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setTrace",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter#2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:CommandInterpreter#2",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setStreams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setStreams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getSocket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getSocket",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setSocket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setSocket",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:addStandardCommands",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:addAlias",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:addAlias",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add#2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:add#2",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:putResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:putResponse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:execute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:execute#2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:execute#2",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:parseMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getInputLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:close",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:close",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:load",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setPrompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:setPrompt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrompt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrintWriter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:getPrintWriter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "target": "function:src/edu/cmu/sphinx/util/CommandInterpreter.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

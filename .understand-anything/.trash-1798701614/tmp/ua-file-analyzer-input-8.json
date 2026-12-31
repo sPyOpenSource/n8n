@@ -1,0 +1,1095 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "language": "java",
+      "sizeLines": 351,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "language": "java",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "language": "java",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Configuration.java",
+      "language": "java",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Context.java",
+      "language": "java",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "language": "java",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "language": "java",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "language": "java",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "language": "java",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "language": "java",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "language": "java",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "language": "java",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/WordResult.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "language": "java",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "language": "java",
+      "sizeLines": 324,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Range.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "language": "java",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "language": "java",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/alignment/LongTextAligner.java": [
+      "src/edu/cmu/sphinx/util/Range.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java": [],
+    "src/edu/cmu/sphinx/alignment/TextTokenizer.java": [],
+    "src/edu/cmu/sphinx/api/Configuration.java": [],
+    "src/edu/cmu/sphinx/api/Context.java": [
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/api/SpeechAligner.java": [
+      "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/Range.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/api/SpeechResult.java": [
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java"
+    ],
+    "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java": [
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/demo/DemoRunner.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java": [
+      "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/Context.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java"
+    ],
+    "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java": [],
+    "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/result/WordResult.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/speakerid/Segment.java": [],
+    "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java": [],
+    "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "src/edu/cmu/sphinx/tools/aligner/Aligner.java": [
+      "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "src/edu/cmu/sphinx/result/WordResult.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java"
+    ],
+    "src/edu/cmu/sphinx/util/Range.java": [],
+    "src/edu/cmu/sphinx/util/TimeFrame.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigHandler.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java"
+    ]
+  },
+  "neighborMap": {
+    "src/edu/cmu/sphinx/alignment/LongTextAligner.java": [
+      {
+        "path": "src/edu/cmu/sphinx/util/Utilities.java",
+        "batchIndex": 7,
+        "symbols": [
+          "pad",
+          "pad",
+          "pad",
+          "pad",
+          "dump",
+          "objectTracker",
+          "dumpMemoryInfo",
+          "doubleToScientificString",
+          "isCepstraFileBigEndian",
+          "readLittleEndianFloat",
+          "readLittleEndianInt",
+          "swapInteger",
+          "swapFloat",
+          "floorData",
+          "nonZeroFloor",
+          "normalize",
+          "join",
+          "asList",
+          "pathJoin",
+          "Utilities"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/api/Configuration.java": [
+      {
+        "path": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+        "batchIndex": 10,
+        "symbols": [
+          "getNumStates",
+          "getState",
+          "addState",
+          "saveModel",
+          "loadModel",
+          "loadModel",
+          "deleteState",
+          "toString",
+          "equals",
+          "hashCode",
+          "ImmutableFst"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+        "batchIndex": 1,
+        "symbols": [
+          "JSGFGrammar",
+          "JSGFGrammar",
+          "JSGFGrammar",
+          "commitChanges",
+          "JSGFGrammar"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "PROP_UNIT_MANAGER",
+          "PROP_LOCATION",
+          "PROP_USE_CD_UNITS",
+          "PROP_MC_FLOOR",
+          "PROP_VARIANCE_FLOOR",
+          "PROP_MW_FLOOR",
+          "PROP_TOPN",
+          "MODEL_VERSION",
+          "Sphinx3Loader",
+          "Sphinx3Loader",
+          "Sphinx3Loader",
+          "getNumStates",
+          "getNumStreams",
+          "getNumGaussiansPerState",
+          "getVectorLength",
+          "getSenone2Ci",
+          "getLocation",
+          "hasTiedMixtures",
+          "newProperties",
+          "load",
+          "getContextIndependentUnits",
+          "loadDensityFile",
+          "readS3BinaryHeader",
+          "readInt",
+          "readFloat",
+          "readFloatArray",
+          "clearGauScores",
+          "setGauScoresQueueLength",
+          "getMeansPool",
+          "getMeansTransformationMatrixPool",
+          "getMeansTransformationVectorPool",
+          "getVariancePool",
+          "getVarianceTransformationMatrixPool",
+          "getVarianceTransformationVectorPool",
+          "getMixtureWeights",
+          "getTransitionMatrixPool",
+          "getTransformMatrix",
+          "getSenonePool",
+          "getLeftContextSize",
+          "getRightContextSize",
+          "getHMMManager",
+          "logInfo",
+          "getProperties",
+          "update",
+          "Sphinx3Loader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "PROP_QUERY_LOG_FILE",
+          "PROP_NGRAM_CACHE_SIZE",
+          "PROP_CLEAR_CACHES_AFTER_UTTERANCE",
+          "PROP_LANGUAGE_WEIGHT",
+          "PROP_APPLY_LANGUAGE_WEIGHT_AND_WIP",
+          "PROP_WORD_INSERTION_PROBABILITY",
+          "NgramTrieModel",
+          "NgramTrieModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getNGramMisses",
+          "getNGramHits",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "NgramTrieModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+        "batchIndex": 2,
+        "symbols": [
+          "GLOBAL_COMMON_LOGLEVEL",
+          "CM_FILE_SUFFIX",
+          "validateConfiguration",
+          "stripGlobalSymbol",
+          "editConfig",
+          "getLogPrefix",
+          "configureLogger",
+          "configureLogger",
+          "fixDuplicateNames",
+          "toXML",
+          "save",
+          "showConfig",
+          "showConfig",
+          "getResource",
+          "resourceToURL",
+          "isDerivedClass",
+          "isImplementingInterface",
+          "isSubClass",
+          "getPropertyManager",
+          "listAllsPropNames",
+          "dumpPropStructure",
+          "setProperty",
+          "setProperty",
+          "getURL",
+          "getNonInstaniatedComps",
+          "setClass",
+          "toStringList",
+          "ConfigurationManagerUtils"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/api/Context.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_SAMPLE_RATE",
+          "PROP_BYTES_PER_READ",
+          "PROP_BITS_PER_SAMPLE",
+          "PROP_BIG_ENDIAN_DATA",
+          "PROP_SIGNED_DATA",
+          "StreamDataSource",
+          "StreamDataSource",
+          "newProperties",
+          "initialize",
+          "setInputStream",
+          "setInputStream",
+          "getData",
+          "StreamDataSource"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Loader"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Configurable"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+        "batchIndex": 9,
+        "symbols": [
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "getPropertySheet",
+          "getInstanceNames",
+          "getComponentNames",
+          "lookup",
+          "lookup",
+          "getPropSheets",
+          "addConfigurable",
+          "addConfigurable",
+          "addConfigurable",
+          "renameConfigurable",
+          "removeConfigurable",
+          "addSubConfiguration",
+          "addSubConfiguration",
+          "getGlobalProperties",
+          "getGlobalProperty",
+          "getGloPropReference",
+          "getConfigURL",
+          "setGlobalProperty",
+          "getStrippedComponentName",
+          "addConfigurationChangeListener",
+          "removeConfigurationChangeListener",
+          "equals",
+          "hashCode",
+          "clone",
+          "getInstance",
+          "getInstance",
+          "getInstance",
+          "getRootLogger",
+          "ConfigurationManager"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/Utilities.java",
+        "batchIndex": 7,
+        "symbols": [
+          "pad",
+          "pad",
+          "pad",
+          "pad",
+          "dump",
+          "objectTracker",
+          "dumpMemoryInfo",
+          "doubleToScientificString",
+          "isCepstraFileBigEndian",
+          "readLittleEndianFloat",
+          "readLittleEndianInt",
+          "swapInteger",
+          "swapFloat",
+          "floorData",
+          "nonZeroFloor",
+          "normalize",
+          "join",
+          "asList",
+          "pathJoin",
+          "Utilities"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_SAMPLE_RATE",
+          "PROP_BYTES_PER_READ",
+          "PROP_BITS_PER_SAMPLE",
+          "PROP_BIG_ENDIAN_DATA",
+          "PROP_SIGNED_DATA",
+          "StreamDataSource",
+          "StreamDataSource",
+          "newProperties",
+          "initialize",
+          "setInputStream",
+          "setInputStream",
+          "getData",
+          "StreamDataSource"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/api/SpeechAligner.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+        "batchIndex": 2,
+        "symbols": [
+          "DynamicTrigramModel",
+          "DynamicTrigramModel",
+          "newProperties",
+          "allocate",
+          "deallocate",
+          "getProbability",
+          "getSmear",
+          "getVocabulary",
+          "getMaxDepth",
+          "onUtteranceEnd",
+          "setText",
+          "DynamicTrigramModel"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "PROP_DECODER",
+          "PROP_MONITORS",
+          "Recognizer",
+          "Recognizer",
+          "newProperties",
+          "recognize",
+          "recognize",
+          "allocate",
+          "deallocate",
+          "getState",
+          "resetMonitors",
+          "addResultListener",
+          "addStateListener",
+          "removeResultListener",
+          "removeStateListener",
+          "toString",
+          "Recognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/result/Result.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Result",
+          "Result",
+          "isFinal",
+          "toCreateLattice",
+          "getLogMath",
+          "getActiveTokens",
+          "getResultTokens",
+          "getAlternateHypothesisManager",
+          "getCollectTime",
+          "getBestFinalToken",
+          "getBestToken",
+          "getBestActiveToken",
+          "findToken",
+          "findPartialMatchingTokens",
+          "getBestActiveParitalMatchingToken",
+          "getFrameStatistics",
+          "getStartFrame",
+          "getEndFrame",
+          "getDataFrames",
+          "getBestResultNoFiller",
+          "getBestFinalResultNoFiller",
+          "getBestPronunciationResult",
+          "getTimedBestResult",
+          "toString",
+          "validate",
+          "setReferenceText",
+          "getReferenceText",
+          "getWordTokenFirst",
+          "Result"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/api/SpeechResult.java": [
+      {
+        "path": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "PROP_DECODER",
+          "PROP_MONITORS",
+          "Recognizer",
+          "Recognizer",
+          "newProperties",
+          "recognize",
+          "recognize",
+          "allocate",
+          "deallocate",
+          "getState",
+          "resetMonitors",
+          "addResultListener",
+          "addStateListener",
+          "removeResultListener",
+          "removeStateListener",
+          "toString",
+          "Recognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Stats",
+          "getClusteredData",
+          "getRegLs",
+          "getRegRs",
+          "collect",
+          "fillRegLowerPart",
+          "createTransform",
+          "getFrames",
+          "Stats"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java": [
+      {
+        "path": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "PROP_DECODER",
+          "PROP_MONITORS",
+          "Recognizer",
+          "Recognizer",
+          "newProperties",
+          "recognize",
+          "recognize",
+          "allocate",
+          "deallocate",
+          "getState",
+          "resetMonitors",
+          "addResultListener",
+          "addStateListener",
+          "removeResultListener",
+          "removeStateListener",
+          "toString",
+          "Recognizer"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/result/Result.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Result",
+          "Result",
+          "isFinal",
+          "toCreateLattice",
+          "getLogMath",
+          "getActiveTokens",
+          "getResultTokens",
+          "getAlternateHypothesisManager",
+          "getCollectTime",
+          "getBestFinalToken",
+          "getBestToken",
+          "getBestActiveToken",
+          "findToken",
+          "findPartialMatchingTokens",
+          "getBestActiveParitalMatchingToken",
+          "getFrameStatistics",
+          "getStartFrame",
+          "getEndFrame",
+          "getDataFrames",
+          "getBestResultNoFiller",
+          "getBestFinalResultNoFiller",
+          "getBestPronunciationResult",
+          "getTimedBestResult",
+          "toString",
+          "validate",
+          "setReferenceText",
+          "getReferenceText",
+          "getWordTokenFirst",
+          "Result"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java": [
+      {
+        "path": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Stats",
+          "getClusteredData",
+          "getRegLs",
+          "getRegRs",
+          "collect",
+          "fillRegLowerPart",
+          "createTransform",
+          "getFrames",
+          "Stats"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+        "batchIndex": 12,
+        "symbols": [
+          "Transform",
+          "getAs",
+          "getBs",
+          "store",
+          "load",
+          "update",
+          "Transform"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+        "batchIndex": 12,
+        "symbols": [
+          "PROP_LOADER",
+          "AutoCepstrum",
+          "AutoCepstrum",
+          "newProperties",
+          "initialize",
+          "getData",
+          "setPredecessor",
+          "toString",
+          "AutoCepstrum"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+        "batchIndex": 1,
+        "symbols": [
+          "Dictionary"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/LogMath.java",
+        "batchIndex": 2,
+        "symbols": [
+          "LOG_ZERO",
+          "LOG_ONE",
+          "getLogMath",
+          "setLogBase",
+          "setUseTable",
+          "addAsLinear",
+          "subtractAsLinear",
+          "logToLog",
+          "lnToLog",
+          "log10ToLog",
+          "logToLn",
+          "linearToLog",
+          "logToLinear",
+          "getLogBase",
+          "isUseTable",
+          "log10",
+          "linearToLog",
+          "logToLinear",
+          "LogMath"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/result/WordResult.java": [
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+        "batchIndex": 7,
+        "symbols": [
+          "UNKNOWN",
+          "Pronunciation",
+          "setWord",
+          "getWord",
+          "getUnits",
+          "getTag",
+          "getProbability",
+          "dump",
+          "toString",
+          "toDetailedString",
+          "Pronunciation"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+        "batchIndex": 1,
+        "symbols": [
+          "UNKNOWN",
+          "Word",
+          "getSpelling",
+          "isFiller",
+          "isSentenceEndWord",
+          "isSentenceStartWord",
+          "getPronunciations",
+          "getMostLikelyPronunciation",
+          "hashCode",
+          "equals",
+          "toString",
+          "compareTo",
+          "Word"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/LogMath.java",
+        "batchIndex": 2,
+        "symbols": [
+          "LOG_ZERO",
+          "LOG_ONE",
+          "getLogMath",
+          "setLogBase",
+          "setUseTable",
+          "addAsLinear",
+          "subtractAsLinear",
+          "logToLog",
+          "lnToLog",
+          "log10ToLog",
+          "logToLn",
+          "linearToLog",
+          "logToLinear",
+          "getLogBase",
+          "isUseTable",
+          "log10",
+          "linearToLog",
+          "logToLinear",
+          "LogMath"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+        "batchIndex": 13,
+        "symbols": [
+          "PROP_RECOGNIZER",
+          "PROP_INPUT_SOURCE",
+          "PROP_SHOW_GAP_INSERTIONS",
+          "PROP_HYPOTHESIS_TRANSCRIPT",
+          "PROP_ALIGN_INTERVAL",
+          "LiveModeRecognizer",
+          "LiveModeRecognizer",
+          "newProperties",
+          "decode",
+          "close",
+          "main",
+          "LiveModeRecognizer"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_SAMPLE_RATE",
+          "PROP_BYTES_PER_READ",
+          "PROP_BITS_PER_SAMPLE",
+          "PROP_BIG_ENDIAN_DATA",
+          "PROP_SIGNED_DATA",
+          "StreamDataSource",
+          "StreamDataSource",
+          "newProperties",
+          "initialize",
+          "setInputStream",
+          "setInputStream",
+          "getData",
+          "StreamDataSource"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+        "batchIndex": 9,
+        "symbols": [
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "ConfigurationManager",
+          "getPropertySheet",
+          "getInstanceNames",
+          "getComponentNames",
+          "lookup",
+          "lookup",
+          "getPropSheets",
+          "addConfigurable",
+          "addConfigurable",
+          "addConfigurable",
+          "renameConfigurable",
+          "removeConfigurable",
+          "addSubConfiguration",
+          "addSubConfiguration",
+          "getGlobalProperties",
+          "getGlobalProperty",
+          "getGloPropReference",
+          "getConfigURL",
+          "setGlobalProperty",
+          "getStrippedComponentName",
+          "addConfigurationChangeListener",
+          "removeConfigurationChangeListener",
+          "equals",
+          "hashCode",
+          "clone",
+          "getInstance",
+          "getInstance",
+          "getInstance",
+          "getRootLogger",
+          "ConfigurationManager"
+        ]
+      }
+    ],
+    "src/edu/cmu/sphinx/util/TimeFrame.java": [
+      {
+        "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+        "batchIndex": 4,
+        "symbols": [
+          "PROP_SAMPLE_RATE",
+          "PROP_BYTES_PER_READ",
+          "PROP_BITS_PER_SAMPLE",
+          "PROP_BIG_ENDIAN_DATA",
+          "PROP_SIGNED_DATA",
+          "StreamDataSource",
+          "StreamDataSource",
+          "newProperties",
+          "initialize",
+          "setInputStream",
+          "setInputStream",
+          "getData",
+          "StreamDataSource"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/result/Lattice.java",
+        "batchIndex": 2,
+        "symbols": [
+          "Lattice",
+          "Lattice",
+          "Lattice",
+          "readSlf",
+          "readSlf",
+          "addEdge",
+          "addNode",
+          "getNodes",
+          "getEdges",
+          "dumpAISee",
+          "dumpDot",
+          "dumpSlf",
+          "dump",
+          "getInitialNode",
+          "setInitialNode",
+          "getTerminalNode",
+          "setTerminalNode",
+          "dumpAllPaths",
+          "allPaths",
+          "sortNodes",
+          "computeNodePosteriors",
+          "computeNodePosteriors",
+          "getViterbiPath",
+          "getWordResultPath",
+          "isEquivalent",
+          "Lattice"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/result/Node.java",
+        "batchIndex": 2,
+        "symbols": [
+          "getEdgeToNode",
+          "getEdgeFromNode",
+          "hasEquivalentLeavingEdges",
+          "getEnteringEdges",
+          "getLeavingEdges",
+          "getCopyOfEnteringEdges",
+          "getCopyOfLeavingEdges",
+          "removeLeavingEdge",
+          "getId",
+          "getWord",
+          "getBeginTime",
+          "setBeginTime",
+          "getEndTime",
+          "setEndTime",
+          "getTimeFrame",
+          "toString",
+          "dumpDot",
+          "getBackwardScore",
+          "setBackwardScore",
+          "getForwardScore",
+          "setForwardScore",
+          "getPosterior",
+          "setPosterior",
+          "hashCode",
+          "equals",
+          "getChildNodes",
+          "isAncestorOf",
+          "hasAncestralRelationship",
+          "isEquivalent",
+          "findEquivalentLeavingEdge",
+          "getBestPredecessor",
+          "setBestPredecessor",
+          "getViterbiScore",
+          "setViterbiScore",
+          "Node"
+        ]
+      },
+      {
+        "path": "src/edu/cmu/sphinx/result/Result.java",
+        "batchIndex": 13,
+        "symbols": [
+          "Result",
+          "Result",
+          "isFinal",
+          "toCreateLattice",
+          "getLogMath",
+          "getActiveTokens",
+          "getResultTokens",
+          "getAlternateHypothesisManager",
+          "getCollectTime",
+          "getBestFinalToken",
+          "getBestToken",
+          "getBestActiveToken",
+          "findToken",
+          "findPartialMatchingTokens",
+          "getBestActiveParitalMatchingToken",
+          "getFrameStatistics",
+          "getStartFrame",
+          "getEndFrame",
+          "getDataFrames",
+          "getBestResultNoFiller",
+          "getBestFinalResultNoFiller",
+          "getBestPronunciationResult",
+          "getTimedBestResult",
+          "toString",
+          "validate",
+          "setReferenceText",
+          "getReferenceText",
+          "getWordTokenFirst",
+          "Result"
+        ]
+      }
+    ]
+  }
+}

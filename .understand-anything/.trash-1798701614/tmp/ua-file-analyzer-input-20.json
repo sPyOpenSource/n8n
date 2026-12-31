@@ -1,0 +1,39 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {"path": "src/edu/cmu/sphinx/util/FileReferenceSource.java", "language": "java", "sizeLines": 69, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/GapInsertionDetector.java", "language": "java", "sizeLines": 460, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/PooledBatchManager.java", "language": "java", "sizeLines": 271, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/ConfCategory.java", "language": "java", "sizeLines": 18, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java", "language": "java", "sizeLines": 47, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/InternalConfigurationException.java", "language": "java", "sizeLines": 28, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/PropertyType.java", "language": "java", "sizeLines": 139, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/RawPropertyData.java", "language": "java", "sizeLines": 160, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/S4Property.java", "language": "java", "sizeLines": 21, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/S4PropWrapper.java", "language": "java", "sizeLines": 23, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/S4StringList.java", "language": "java", "sizeLines": 13, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/SaxLoader.java", "language": "java", "sizeLines": 84, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/SimpleBatchManager.java", "language": "java", "sizeLines": 114, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/SocketCommandClient.java", "language": "java", "sizeLines": 299, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/SocketCommandInterpreter.java", "language": "java", "sizeLines": 163, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/SphinxHelp.java", "language": "java", "sizeLines": 35, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/util/FileReferenceSource.java": [],
+    "src/edu/cmu/sphinx/util/GapInsertionDetector.java": [],
+    "src/edu/cmu/sphinx/util/PooledBatchManager.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfCategory.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java": [],
+    "src/edu/cmu/sphinx/util/props/InternalConfigurationException.java": [],
+    "src/edu/cmu/sphinx/util/props/PropertyType.java": [],
+    "src/edu/cmu/sphinx/util/props/RawPropertyData.java": [],
+    "src/edu/cmu/sphinx/util/props/S4Property.java": [],
+    "src/edu/cmu/sphinx/util/props/S4PropWrapper.java": [],
+    "src/edu/cmu/sphinx/util/props/S4StringList.java": [],
+    "src/edu/cmu/sphinx/util/props/SaxLoader.java": [],
+    "src/edu/cmu/sphinx/util/SimpleBatchManager.java": [],
+    "src/edu/cmu/sphinx/util/SocketCommandClient.java": [],
+    "src/edu/cmu/sphinx/util/SocketCommandInterpreter.java": [],
+    "src/edu/cmu/sphinx/util/SphinxHelp.java": []
+  }
+}

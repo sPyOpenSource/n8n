@@ -1,0 +1,2357 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "file",
+      "name": "Arc.java",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "summary": "Represents a weighted arc transition in a finite-state transducer, storing input/output labels, weight, and next-state reference with equality and hashing support.",
+      "tags": [
+        "data-model",
+        "fst",
+        "serialization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/Arc.java:Arc",
+      "type": "class",
+      "name": "Arc",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        22,
+        173
+      ],
+      "summary": "Weighted arc transition in a finite-state transducer with input/output labels, weight, and next-state reference.",
+      "tags": [
+        "data-model",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#39",
+      "type": "function",
+      "name": "Arc#39",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        39,
+        40
+      ],
+      "summary": "Default constructor initializing an arc with default values.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#50",
+      "type": "function",
+      "name": "Arc#50",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "Constructs an arc with specified input label, output label, weight, and next state.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:getWeight#61",
+      "type": "function",
+      "name": "getWeight#61",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Returns the weight associated with this arc transition.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:setWeight#69",
+      "type": "function",
+      "name": "setWeight#69",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        69,
+        71
+      ],
+      "summary": "Sets the weight associated with this arc transition.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:getIlabel#77",
+      "type": "function",
+      "name": "getIlabel#77",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        77,
+        79
+      ],
+      "summary": "Returns the input label for this arc transition.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:setIlabel#86",
+      "type": "function",
+      "name": "setIlabel#86",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        86,
+        88
+      ],
+      "summary": "Sets the input label for this arc transition.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:getOlabel#94",
+      "type": "function",
+      "name": "getOlabel#94",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        94,
+        96
+      ],
+      "summary": "Returns the output label for this arc transition.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:setOlabel#103",
+      "type": "function",
+      "name": "setOlabel#103",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        103,
+        105
+      ],
+      "summary": "Sets the output label for this arc transition.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:getNextState#111",
+      "type": "function",
+      "name": "getNextState#111",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        111,
+        113
+      ],
+      "summary": "Returns the next state this arc transitions to.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:setNextState#120",
+      "type": "function",
+      "name": "setNextState#120",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        120,
+        122
+      ],
+      "summary": "Sets the next state this arc transitions to.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:equals#129",
+      "type": "function",
+      "name": "equals#129",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        129,
+        153
+      ],
+      "summary": "Compares this arc to another object for structural equality based on labels, weight, and next state.",
+      "tags": [
+        "equality",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:hashCode#155",
+      "type": "function",
+      "name": "hashCode#155",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        155,
+        161
+      ],
+      "summary": "Computes a hash code for this arc based on its component fields.",
+      "tags": [
+        "hashing",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Arc.java:toString#168",
+      "type": "function",
+      "name": "toString#168",
+      "filePath": "src/edu/cmu/sphinx/fst/Arc.java",
+      "lineRange": [
+        168,
+        172
+      ],
+      "summary": "Returns a string representation of this arc for debugging and logging.",
+      "tags": [
+        "debugging",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "type": "file",
+      "name": "Convert.java",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "summary": "FST file import/export utility that serializes and deserializes finite-state transducers to disk, handling symbol tables and arc data.",
+      "tags": [
+        "utility",
+        "serialization",
+        "fst",
+        "file-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/Convert.java:Convert",
+      "type": "class",
+      "name": "Convert",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        35,
+        282
+      ],
+      "summary": "FST import/export utility for serializing and deserializing transducer models to and from disk.",
+      "tags": [
+        "utility",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:Convert#40",
+      "type": "function",
+      "name": "Convert#40",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        40,
+        41
+      ],
+      "summary": "Default constructor for the Convert utility class.",
+      "tags": [
+        "constructor",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:export#56",
+      "type": "function",
+      "name": "export#56",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        56,
+        60
+      ],
+      "summary": "Exports an FST model to disk by writing symbol tables and arc data.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:exportFst#71",
+      "type": "function",
+      "name": "exportFst#71",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        71,
+        110
+      ],
+      "summary": "Serializes a complete FST including states, arcs, and weights to an output stream.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:exportSymbols#121",
+      "type": "function",
+      "name": "exportSymbols#121",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        121,
+        136
+      ],
+      "summary": "Writes a symbol table to a file for use with FST models.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:importSymbols#147",
+      "type": "function",
+      "name": "importSymbols#147",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        147,
+        171
+      ],
+      "summary": "Reads a symbol table from a file into a symbol map.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Convert.java:importFst#185",
+      "type": "function",
+      "name": "importFst#185",
+      "filePath": "src/edu/cmu/sphinx/fst/Convert.java",
+      "lineRange": [
+        185,
+        281
+      ],
+      "summary": "Deserializes an FST model from disk, reconstructing states, arcs, and symbol tables.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "file",
+      "name": "Fst.java",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "summary": "Core finite-state transducer data structure supporting state management, arc storage, symbol tables, and model persistence via Java serialization.",
+      "tags": [
+        "data-model",
+        "fst",
+        "serialization",
+        "core"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/Fst.java:Fst",
+      "type": "class",
+      "name": "Fst",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        39,
+        501
+      ],
+      "summary": "Core finite-state transducer data structure supporting states, arcs, symbol tables, and model persistence.",
+      "tags": [
+        "data-model",
+        "fst",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#59",
+      "type": "function",
+      "name": "Fst#59",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        59,
+        61
+      ],
+      "summary": "Default constructor creating an empty finite-state transducer.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#70",
+      "type": "function",
+      "name": "Fst#70",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        70,
+        74
+      ],
+      "summary": "Constructs an FST with a pre-allocated number of states.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#82",
+      "type": "function",
+      "name": "Fst#82",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        82,
+        85
+      ],
+      "summary": "Copy constructor creating an FST from another FST instance.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getStart#91",
+      "type": "function",
+      "name": "getStart#91",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        91,
+        93
+      ],
+      "summary": "Returns the start state of this transducer.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getSemiring#100",
+      "type": "function",
+      "name": "getSemiring#100",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        100,
+        102
+      ],
+      "summary": "Returns the semiring used for weight operations in this transducer.",
+      "tags": [
+        "accessor",
+        "semiring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:setSemiring#110",
+      "type": "function",
+      "name": "setSemiring#110",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        110,
+        112
+      ],
+      "summary": "Sets the semiring used for weight operations.",
+      "tags": [
+        "mutator",
+        "semiring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:setStart#120",
+      "type": "function",
+      "name": "setStart#120",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        120,
+        122
+      ],
+      "summary": "Sets the start state of this transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getNumStates#128",
+      "type": "function",
+      "name": "getNumStates#128",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        128,
+        130
+      ],
+      "summary": "Returns the total number of states in this transducer.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getState#132",
+      "type": "function",
+      "name": "getState#132",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        132,
+        134
+      ],
+      "summary": "Returns the state at the given index.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:addState#142",
+      "type": "function",
+      "name": "addState#142",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        142,
+        145
+      ],
+      "summary": "Adds a state to this transducer and returns its assigned index.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getIsyms#151",
+      "type": "function",
+      "name": "getIsyms#151",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        151,
+        153
+      ],
+      "summary": "Returns the input symbol table for this transducer.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:setIsyms#161",
+      "type": "function",
+      "name": "setIsyms#161",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        161,
+        163
+      ],
+      "summary": "Sets the input symbol table for this transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:getOsyms#169",
+      "type": "function",
+      "name": "getOsyms#169",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        169,
+        171
+      ],
+      "summary": "Returns the output symbol table for this transducer.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:setOsyms#179",
+      "type": "function",
+      "name": "setOsyms#179",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        179,
+        181
+      ],
+      "summary": "Sets the output symbol table for this transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:writeFst#209",
+      "type": "function",
+      "name": "writeFst#209",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        209,
+        239
+      ],
+      "summary": "Serializes the complete transducer structure to an output stream.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:saveModel#248",
+      "type": "function",
+      "name": "saveModel#248",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        248,
+        257
+      ],
+      "summary": "Saves the transducer model to a file using object serialization.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:readStringMap#269",
+      "type": "function",
+      "name": "readStringMap#269",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        269,
+        280
+      ],
+      "summary": "Reads a string map from a data input stream during deserialization.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:readFst#292",
+      "type": "function",
+      "name": "readFst#292",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        292,
+        332
+      ],
+      "summary": "Deserializes a transducer structure from an input stream.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:loadModel#343",
+      "type": "function",
+      "name": "loadModel#343",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        343,
+        363
+      ],
+      "summary": "Loads a transducer model from a file using object deserialization.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:equals#370",
+      "type": "function",
+      "name": "equals#370",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        370,
+        399
+      ],
+      "summary": "Compares this FST to another object for structural equality.",
+      "tags": [
+        "equality",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:hashCode#401",
+      "type": "function",
+      "name": "hashCode#401",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        401,
+        408
+      ],
+      "summary": "Computes a hash code for this transducer based on its states and properties.",
+      "tags": [
+        "hashing",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:toString#415",
+      "type": "function",
+      "name": "toString#415",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        415,
+        432
+      ],
+      "summary": "Returns a string representation of this transducer for debugging.",
+      "tags": [
+        "debugging",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteState#440",
+      "type": "function",
+      "name": "deleteState#440",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        440,
+        459
+      ],
+      "summary": "Removes a state and all arcs referencing it from this transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:remapStateIds#467",
+      "type": "function",
+      "name": "remapStateIds#467",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        467,
+        473
+      ],
+      "summary": "Remaps state IDs to a contiguous range after state removals.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteStates#475",
+      "type": "function",
+      "name": "deleteStates#475",
+      "filePath": "src/edu/cmu/sphinx/fst/Fst.java",
+      "lineRange": [
+        475,
+        500
+      ],
+      "summary": "Removes multiple states from this transducer and remaps remaining state IDs.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "type": "file",
+      "name": "ImmutableFst.java",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "summary": "Immutable variant of Fst that extends the base Fst class, providing load/save and state management for read-only transducer graphs.",
+      "tags": [
+        "data-model",
+        "fst",
+        "immutability"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst",
+      "type": "class",
+      "name": "ImmutableFst",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        25,
+        271
+      ],
+      "summary": "Immutable finite-state transducer extending Fst, providing read-only state and arc management with persistence.",
+      "tags": [
+        "data-model",
+        "fst",
+        "immutability"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#40",
+      "type": "function",
+      "name": "ImmutableFst#40",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        40,
+        42
+      ],
+      "summary": "Default constructor for an immutable finite-state transducer.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#54",
+      "type": "function",
+      "name": "ImmutableFst#54",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        54,
+        58
+      ],
+      "summary": "Constructs an immutable FST with a pre-allocated number of states.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getNumStates#65",
+      "type": "function",
+      "name": "getNumStates#65",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        65,
+        68
+      ],
+      "summary": "Returns the number of states in this immutable transducer.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getState#75",
+      "type": "function",
+      "name": "getState#75",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        75,
+        78
+      ],
+      "summary": "Returns the immutable state at the given index.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:addState#85",
+      "type": "function",
+      "name": "addState#85",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        85,
+        88
+      ],
+      "summary": "Adds a state to this immutable transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:saveModel#95",
+      "type": "function",
+      "name": "saveModel#95",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        95,
+        99
+      ],
+      "summary": "Saves this immutable transducer model to a file.",
+      "tags": [
+        "serialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:readImmutableFst#111",
+      "type": "function",
+      "name": "readImmutableFst#111",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        111,
+        151
+      ],
+      "summary": "Reads an immutable FST structure from an input stream.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#163",
+      "type": "function",
+      "name": "loadModel#163",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        163,
+        178
+      ],
+      "summary": "Loads an immutable transducer model from an input stream.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#187",
+      "type": "function",
+      "name": "loadModel#187",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        187,
+        213
+      ],
+      "summary": "Loads an immutable transducer model from a file.",
+      "tags": [
+        "deserialization",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:deleteState#220",
+      "type": "function",
+      "name": "deleteState#220",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        220,
+        223
+      ],
+      "summary": "Throws an exception since states cannot be deleted from an immutable transducer.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:toString#230",
+      "type": "function",
+      "name": "toString#230",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        230,
+        247
+      ],
+      "summary": "Returns a string representation of this immutable transducer.",
+      "tags": [
+        "debugging",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:equals#254",
+      "type": "function",
+      "name": "equals#254",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        254,
+        264
+      ],
+      "summary": "Compares this immutable FST to another object for equality, delegating to the superclass.",
+      "tags": [
+        "equality",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:hashCode#266",
+      "type": "function",
+      "name": "hashCode#266",
+      "filePath": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "lineRange": [
+        266,
+        269
+      ],
+      "summary": "Computes a hash code for this immutable transducer, delegating to the superclass.",
+      "tags": [
+        "hashing",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "type": "file",
+      "name": "Import.java",
+      "filePath": "src/edu/cmu/sphinx/fst/Import.java",
+      "summary": "Command-line tool that imports an FST model from file using TropicalSemiring and saves it via the FST serialization format.",
+      "tags": [
+        "utility",
+        "entry-point",
+        "cli",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/Import.java:Import",
+      "type": "class",
+      "name": "Import",
+      "filePath": "src/edu/cmu/sphinx/fst/Import.java",
+      "lineRange": [
+        26,
+        66
+      ],
+      "summary": "Command-line tool for importing FST models from file using TropicalSemiring.",
+      "tags": [
+        "utility",
+        "entry-point"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Import.java:Import#31",
+      "type": "function",
+      "name": "Import#31",
+      "filePath": "src/edu/cmu/sphinx/fst/Import.java",
+      "lineRange": [
+        31,
+        32
+      ],
+      "summary": "Default constructor for the Import command-line tool.",
+      "tags": [
+        "constructor",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/Import.java:main#45",
+      "type": "function",
+      "name": "main#45",
+      "filePath": "src/edu/cmu/sphinx/fst/Import.java",
+      "lineRange": [
+        45,
+        65
+      ],
+      "summary": "Entry point that imports an FST model from file and saves it in serialized format.",
+      "tags": [
+        "entry-point",
+        "cli",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "type": "file",
+      "name": "ArcSort.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "summary": "FST operation that sorts arcs within each state using a provided comparator, enabling deterministic transducer processing.",
+      "tags": [
+        "utility",
+        "fst-operation",
+        "sorting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort",
+      "type": "class",
+      "name": "ArcSort",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "lineRange": [
+        27,
+        51
+      ],
+      "summary": "FST operation that sorts arcs within each state using a provided comparator.",
+      "tags": [
+        "fst-operation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort#31",
+      "type": "function",
+      "name": "ArcSort#31",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "lineRange": [
+        31,
+        32
+      ],
+      "summary": "Default constructor for the ArcSort operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:apply#44",
+      "type": "function",
+      "name": "apply#44",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "lineRange": [
+        44,
+        50
+      ],
+      "summary": "Sorts arcs in each state of the given FST using the provided comparator.",
+      "tags": [
+        "fst-operation",
+        "sorting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "type": "file",
+      "name": "Compose.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "summary": "FST composition operation that combines two transducers, implementing filter construction, state pairing, and augmentation for weighted finite-state composition.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "composition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose",
+      "type": "class",
+      "name": "Compose",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        37,
+        270
+      ],
+      "summary": "FST composition operation combining two transducers with filter construction and augmentation.",
+      "tags": [
+        "fst-operation",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose#41",
+      "type": "function",
+      "name": "Compose#41",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        41,
+        42
+      ],
+      "summary": "Default constructor for the Compose operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:compose#55",
+      "type": "function",
+      "name": "compose#55",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        55,
+        124
+      ],
+      "summary": "Composes two transducers into a single weighted finite-state transducer.",
+      "tags": [
+        "fst-operation",
+        "composition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:get#135",
+      "type": "function",
+      "name": "get#135",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        135,
+        156
+      ],
+      "summary": "Composes two transducers using a semiring, returning the result FST.",
+      "tags": [
+        "fst-operation",
+        "composition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:getFilter#169",
+      "type": "function",
+      "name": "getFilter#169",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        169,
+        209
+      ],
+      "summary": "Constructs a filter FST used during the composition process.",
+      "tags": [
+        "fst-operation",
+        "composition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:augment#226",
+      "type": "function",
+      "name": "augment#226",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "lineRange": [
+        226,
+        269
+      ],
+      "summary": "Augments an FST by adding epsilon transitions for composition filter construction.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Arc.java:Arc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Arc.java:Arc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#39",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:Arc#50",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getWeight#61",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getWeight#61",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setWeight#69",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setWeight#69",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getIlabel#77",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getIlabel#77",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setIlabel#86",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setIlabel#86",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getOlabel#94",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getOlabel#94",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setOlabel#103",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setOlabel#103",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getNextState#111",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:getNextState#111",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setNextState#120",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:setNextState#120",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:equals#129",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:equals#129",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:hashCode#155",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:hashCode#155",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:toString#168",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Arc.java:toString#168",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Convert.java:Convert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Convert.java:Convert",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:Convert#40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:Convert#40",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:export#56",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:export#56",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:exportFst#71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:exportSymbols#121",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:importSymbols#147",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:importFst#185",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Convert.java:importFst#185",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Convert.java",
+      "target": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Fst.java:Fst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Fst.java:Fst",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#59",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#70",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#70",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#82",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:Fst#82",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getStart#91",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getStart#91",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getSemiring#100",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getSemiring#100",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setSemiring#110",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setSemiring#110",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setStart#120",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setStart#120",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getNumStates#128",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getNumStates#128",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getState#132",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getState#132",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:addState#142",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:addState#142",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getIsyms#151",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getIsyms#151",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setIsyms#161",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setIsyms#161",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getOsyms#169",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:getOsyms#169",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setOsyms#179",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:setOsyms#179",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:writeFst#209",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:saveModel#248",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:saveModel#248",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:readStringMap#269",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:readFst#292",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:loadModel#343",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:loadModel#343",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:equals#370",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:equals#370",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:hashCode#401",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:hashCode#401",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:toString#415",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:toString#415",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteState#440",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteState#440",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:remapStateIds#467",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:remapStateIds#467",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteStates#475",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Fst.java:deleteStates#475",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "class:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "class:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#40",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#54",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst#54",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getNumStates#65",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getNumStates#65",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getState#75",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:getState#75",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:addState#85",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:addState#85",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:saveModel#95",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:saveModel#95",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:readImmutableFst#111",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#163",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#163",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#187",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#187",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:deleteState#220",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:deleteState#220",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:toString#230",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:toString#230",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:equals#254",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:equals#254",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:hashCode#266",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:hashCode#266",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Import.java:Import",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "class:src/edu/cmu/sphinx/fst/Import.java:Import",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Import.java:Import#31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Import.java:Import#31",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Import.java:main#45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "function:src/edu/cmu/sphinx/fst/Import.java:main#45",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/Import.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort#31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:ArcSort#31",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:apply#44",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:apply#44",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose#41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:Compose#41",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:compose#55",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:compose#55",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:get#135",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:get#135",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:getFilter#169",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:getFilter#169",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:augment#226",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:augment#226",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "target": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/fst/ImmutableFst.java:ImmutableFst",
+      "target": "class:src/edu/cmu/sphinx/fst/Fst.java:Fst",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/means",
+      "type": "file",
+      "name": "means",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/means",
+      "summary": "Gaussian mean values for acoustic model mixture components in the US English model set.",
+      "tags": ["data", "acoustic-model", "means"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights",
+      "type": "file",
+      "name": "mixture_weights",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights",
+      "summary": "Mixture weights for acoustic model Gaussian components in the US English model set.",
+      "tags": ["data", "acoustic-model", "mixture-weights"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/noisedict",
+      "type": "file",
+      "name": "noisedict",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/noisedict",
+      "summary": "Noise dictionary for the US English acoustic model, defining noise words and pronunciations.",
+      "tags": ["data", "acoustic-model", "noise-dictionary"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/README",
+      "type": "file",
+      "name": "README",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/README",
+      "summary": "Documentation for the US English acoustic model directory, describing model files and usage.",
+      "tags": ["documentation", "acoustic-model", "readme"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/sendump",
+      "type": "file",
+      "name": "sendump",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/sendump",
+      "summary": "Senone dump file for the US English acoustic model, mapping senones to Gaussian densities.",
+      "tags": ["data", "acoustic-model", "senone"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices",
+      "type": "file",
+      "name": "transition_matrices",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices",
+      "summary": "HMM transition matrix definitions for the US English acoustic model.",
+      "tags": ["data", "acoustic-model", "transitions"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/models/en-us/en-us/variances",
+      "type": "file",
+      "name": "variances",
+      "filePath": "src/edu/cmu/sphinx/models/en-us/en-us/variances",
+      "summary": "Gaussian variance values for acoustic model mixture components in the US English model set.",
+      "tags": ["data", "acoustic-model", "variances"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "type": "file",
+      "name": "BoundedPriorityQueue.java",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "summary": "Bounded priority queue backed by a TreeSet, evicting lowest-priority items when capacity is exceeded.",
+      "tags": ["data-structure", "priority-queue", "bounded", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "type": "file",
+      "name": "LatticeOptimizer.java",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "summary": "Optimizes word lattices by merging equivalent nodes forward and backward, removing hanging nodes, and merging acoustic and language scores.",
+      "tags": ["algorithm", "lattice", "optimization", "decoder"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "type": "file",
+      "name": "Nbest.java",
+      "filePath": "src/edu/cmu/sphinx/result/Nbest.java",
+      "summary": "Extracts N-best hypotheses from a lattice using a bounded priority queue for path enumeration.",
+      "tags": ["algorithm", "nbest", "lattice", "decoder"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Path.java",
+      "type": "file",
+      "name": "Path.java",
+      "filePath": "src/edu/cmu/sphinx/result/Path.java",
+      "summary": "Represents a path through a lattice with score, confidence, words, and transcription methods.",
+      "tags": ["data-model", "path", "lattice", "result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "type": "file",
+      "name": "Tester.java",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "summary": "Speaker identification test harness that generates speaker vectors, runs identification tests, and prints interval results.",
+      "tags": ["test", "speaker-identification", "diagnostic", "main"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "function",
+      "name": "BoundedPriorityQueue",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [23, 26],
+      "summary": "Constructor initializing the bounded priority queue with a maximum size.",
+      "tags": ["constructor", "priority-queue", "data-structure"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [28, 32],
+      "summary": "Adds an item to the queue, evicting the lowest-priority item if capacity is exceeded.",
+      "tags": ["mutator", "priority-queue", "data-structure"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:size",
+      "type": "function",
+      "name": "size",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [34, 36],
+      "summary": "Returns the current number of items in the queue.",
+      "tags": ["accessor", "priority-queue"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:poll",
+      "type": "function",
+      "name": "poll",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [38, 40],
+      "summary": "Removes and returns the highest-priority item from the queue.",
+      "tags": ["mutator", "priority-queue"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:iterator",
+      "type": "function",
+      "name": "iterator",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [42, 44],
+      "summary": "Returns an iterator over the items in the queue.",
+      "tags": ["accessor", "priority-queue"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "function",
+      "name": "LatticeOptimizer",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [32, 34],
+      "summary": "Constructor initializing the lattice optimizer with a lattice instance.",
+      "tags": ["constructor", "lattice", "decoder"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimize",
+      "type": "function",
+      "name": "optimize",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [46, 49],
+      "summary": "Runs forward and backward optimization passes on the lattice.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeForward",
+      "type": "function",
+      "name": "optimizeForward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [74, 91],
+      "summary": "Performs the forward optimization pass, merging equivalent nodes in the lattice.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeNodeForward",
+      "type": "function",
+      "name": "optimizeNodeForward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [105, 129],
+      "summary": "Optimizes a single node during the forward pass by merging equivalent leaving edges.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:equivalentNodesForward",
+      "type": "function",
+      "name": "equivalentNodesForward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [140, 152],
+      "summary": "Determines whether two lattice nodes are equivalent during the forward pass.",
+      "tags": ["algorithm", "lattice", "comparison"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:mergeNodesAndEdgesForward",
+      "type": "function",
+      "name": "mergeNodesAndEdgesForward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [166, 207],
+      "summary": "Merges two equivalent nodes and their edges during the forward pass.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeBackward",
+      "type": "function",
+      "name": "optimizeBackward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [232, 249],
+      "summary": "Runs the backward optimization pass on the lattice.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeNodeBackward",
+      "type": "function",
+      "name": "optimizeNodeBackward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [260, 283],
+      "summary": "Optimizes a single node during the backward pass by merging equivalent entering edges.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:equivalentNodesBackward",
+      "type": "function",
+      "name": "equivalentNodesBackward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [294, 305],
+      "summary": "Determines whether two lattice nodes are equivalent during the backward pass.",
+      "tags": ["algorithm", "lattice", "comparison"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:mergeNodesAndEdgesBackward",
+      "type": "function",
+      "name": "mergeNodesAndEdgesBackward",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [333, 374],
+      "summary": "Merges two equivalent nodes and their edges during the backward pass.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:removeHangingNodes",
+      "type": "function",
+      "name": "removeHangingNodes",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [378, 395],
+      "summary": "Removes nodes that have no leaving or entering edges from the lattice.",
+      "tags": ["algorithm", "lattice", "cleanup"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "function",
+      "name": "Nbest",
+      "filePath": "src/edu/cmu/sphinx/result/Nbest.java",
+      "lineRange": [25, 27],
+      "summary": "Constructor initializing the N-best extractor with a lattice instance.",
+      "tags": ["constructor", "nbest", "lattice"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Nbest.java:getNbest",
+      "type": "function",
+      "name": "getNbest",
+      "filePath": "src/edu/cmu/sphinx/result/Nbest.java",
+      "lineRange": [54, 86],
+      "summary": "Extracts the N-best paths from the lattice using a bounded priority queue.",
+      "tags": ["algorithm", "nbest", "lattice"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Nbest.java:getNewPathString",
+      "type": "function",
+      "name": "getNewPathString",
+      "filePath": "src/edu/cmu/sphinx/result/Nbest.java",
+      "lineRange": [88, 97],
+      "summary": "Builds the transcription string for a new path node in the lattice.",
+      "tags": ["algorithm", "nbest", "transcription"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:generateDistinctSpeakers",
+      "type": "function",
+      "name": "generateDistinctSpeakers",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [32, 49],
+      "summary": "Generates a set of distinct random speaker vectors for testing purposes.",
+      "tags": ["test", "speaker-identification", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:time",
+      "type": "function",
+      "name": "time",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [57, 59],
+      "summary": "Converts seconds to milliseconds for timing output.",
+      "tags": ["utility", "time"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printIntervals",
+      "type": "function",
+      "name": "printIntervals",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [66, 76],
+      "summary": "Prints speaker intervals to standard output.",
+      "tags": ["test", "speaker-identification", "output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printSpeakerIntervals",
+      "type": "function",
+      "name": "printSpeakerIntervals",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [86, 99],
+      "summary": "Writes speaker intervals to a file derived from the input file name.",
+      "tags": ["test", "speaker-identification", "output"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testDistinctSpeakerIdentification",
+      "type": "function",
+      "name": "testDistinctSpeakerIdentification",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [112, 115],
+      "summary": "Runs a speaker identification test with distinct speaker vectors.",
+      "tags": ["test", "speaker-identification"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testRepeatedSpeakerIdentification",
+      "type": "function",
+      "name": "testRepeatedSpeakerIdentification",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [130, 137],
+      "summary": "Runs a speaker identification test with repeated speaker vectors.",
+      "tags": ["test", "speaker-identification"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testSpeakerIdentification",
+      "type": "function",
+      "name": "testSpeakerIdentification",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [146, 151],
+      "summary": "Runs speaker identification on an input audio file.",
+      "tags": ["test", "speaker-identification"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Tester.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [153, 159],
+      "summary": "Entry point that parses arguments and invokes speaker identification tests.",
+      "tags": ["entry-point", "main", "speaker-identification"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "class",
+      "name": "BoundedPriorityQueue",
+      "filePath": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "lineRange": [18, 45],
+      "summary": "Bounded priority queue backed by a TreeSet with automatic eviction of lowest-priority items.",
+      "tags": ["data-structure", "priority-queue", "bounded"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "class",
+      "name": "LatticeOptimizer",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "lineRange": [22, 425],
+      "summary": "Optimizes word lattices by merging equivalent nodes and removing hanging nodes.",
+      "tags": ["algorithm", "lattice", "optimization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "class",
+      "name": "Nbest",
+      "filePath": "src/edu/cmu/sphinx/result/Nbest.java",
+      "lineRange": [21, 106],
+      "summary": "Extracts N-best hypotheses from a lattice using a bounded priority queue.",
+      "tags": ["algorithm", "nbest", "lattice"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Path.java:Path",
+      "type": "class",
+      "name": "Path",
+      "filePath": "src/edu/cmu/sphinx/result/Path.java",
+      "lineRange": [21, 65],
+      "summary": "Represents a path through a lattice with score, confidence, and transcription accessors.",
+      "tags": ["data-model", "path", "lattice", "result"],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/speakerid/Tester.java:Tester",
+      "type": "class",
+      "name": "Tester",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "lineRange": [19, 160],
+      "summary": "Speaker identification test harness with test methods and a main entry point.",
+      "tags": ["test", "speaker-identification", "main"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "class:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:poll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:iterator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "class:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeNodeForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:equivalentNodesForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:mergeNodesAndEdgesForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeBackward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimizeNodeBackward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:equivalentNodesBackward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:mergeNodesAndEdgesBackward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:removeHangingNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "class:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "function:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "function:src/edu/cmu/sphinx/result/Nbest.java:getNbest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "function:src/edu/cmu/sphinx/result/Nbest.java:getNewPathString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Path.java",
+      "target": "class:src/edu/cmu/sphinx/result/Path.java:Path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/Tester.java:Tester",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:generateDistinctSpeakers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:time",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printIntervals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printSpeakerIntervals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testDistinctSpeakerIdentification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testRepeatedSpeakerIdentification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testSpeakerIdentification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:size",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:poll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "function:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:iterator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "target": "class:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java:BoundedPriorityQueue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeOptimizer.java:optimize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "target": "class:src/edu/cmu/sphinx/result/LatticeOptimizer.java:LatticeOptimizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "function:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "function:src/edu/cmu/sphinx/result/Nbest.java:getNbest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Nbest.java",
+      "target": "class:src/edu/cmu/sphinx/result/Nbest.java:Nbest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Path.java",
+      "target": "class:src/edu/cmu/sphinx/result/Path.java:Path",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:generateDistinctSpeakers",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:time",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printIntervals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:printSpeakerIntervals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testDistinctSpeakerIdentification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testRepeatedSpeakerIdentification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:testSpeakerIdentification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Tester.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Tester.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/Tester.java:Tester",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

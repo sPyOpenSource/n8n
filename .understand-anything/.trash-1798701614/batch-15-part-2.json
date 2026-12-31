@@ -1,0 +1,1567 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "type": "file",
+      "name": "Item.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "summary": "Utterance item node in a relation graph, supporting parent/daughter/next/prev linkages, shared feature contents, and utterance-level feature lookups.",
+      "tags": [
+        "data-model",
+        "data-structure",
+        "graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "type": "file",
+      "name": "NumberExpander.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "summary": "Number-to-words expander that converts numeric strings (digits, ordinals, IDs, reals, Roman numerals, letters) into spoken-word form for text normalization in the US English tokenizer.",
+      "tags": [
+        "text-processing",
+        "utility",
+        "number-formatting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "type": "file",
+      "name": "PrefixFSM.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "summary": "Prefix finite-state machine that loads transition data from a stream and tests whether an input string is accepted, used for pronounceability checking during tokenization.",
+      "tags": [
+        "finite-state-machine",
+        "text-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "type": "file",
+      "name": "PronounceableFSM.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "summary": "Pronounceable finite-state machine that loads vocabulary transitions from a text stream and accepts input strings based on state transitions, supporting US English word-splitting heuristics.",
+      "tags": [
+        "finite-state-machine",
+        "text-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "type": "file",
+      "name": "Relation.java",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "summary": "Relation of utterance items with named head/tail pointers and append operations, serving as the core sequence container for token, word, and segment relations in an utterance.",
+      "tags": [
+        "data-model",
+        "data-structure"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "function",
+      "name": "Item",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        40,
+        53
+      ],
+      "summary": "Constructs an item with an owner relation and shared contents, registering itself in the relation's item relation map.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getItemAs",
+      "type": "function",
+      "name": "getItemAs",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        62,
+        64
+      ],
+      "summary": "Returns the item relation associated with the given relation name from shared contents.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getOwnerRelation",
+      "type": "function",
+      "name": "getOwnerRelation",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        71,
+        73
+      ],
+      "summary": "Returns the owner relation of this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getSharedContents",
+      "type": "function",
+      "name": "getSharedContents",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        80,
+        82
+      ],
+      "summary": "Returns the shared contents object owning this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:hasDaughters",
+      "type": "function",
+      "name": "hasDaughters",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        89,
+        91
+      ],
+      "summary": "Returns whether this item has any daughter items.",
+      "tags": [
+        "getter",
+        "validation",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getDaughter",
+      "type": "function",
+      "name": "getDaughter",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        98,
+        100
+      ],
+      "summary": "Returns the first daughter item of this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNthDaughter",
+      "type": "function",
+      "name": "getNthDaughter",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        109,
+        116
+      ],
+      "summary": "Returns the nth daughter item of this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getLastDaughter",
+      "type": "function",
+      "name": "getLastDaughter",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        123,
+        132
+      ],
+      "summary": "Returns the last daughter item by traversing the daughter chain.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:addDaughter",
+      "type": "function",
+      "name": "addDaughter",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        140,
+        159
+      ],
+      "summary": "Adds a daughter item to this item, linking it into the parent's relation chain.",
+      "tags": [
+        "mutator",
+        "data-structure",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:createDaughter",
+      "type": "function",
+      "name": "createDaughter",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        167,
+        169
+      ],
+      "summary": "Creates and adds a new daughter item to this item.",
+      "tags": [
+        "mutator",
+        "factory",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getParent",
+      "type": "function",
+      "name": "getParent",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        176,
+        181
+      ],
+      "summary": "Returns the parent item of this item, if any.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getUtterance",
+      "type": "function",
+      "name": "getUtterance",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        197,
+        199
+      ],
+      "summary": "Returns the utterance containing the owner relation of this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getFeatures",
+      "type": "function",
+      "name": "getFeatures",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        206,
+        208
+      ],
+      "summary": "Returns the feature set from the shared contents of this item.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findFeature",
+      "type": "function",
+      "name": "findFeature",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        231,
+        258
+      ],
+      "summary": "Finds a feature value by navigating a path-and-feature string through item relations and feature sets.",
+      "tags": [
+        "text-processing",
+        "lookup",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findItem",
+      "type": "function",
+      "name": "findItem",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        281,
+        324
+      ],
+      "summary": "Finds an item by tokenized path, traversing next/previous/parent/daughter links through relations.",
+      "tags": [
+        "lookup",
+        "data-structure",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNext",
+      "type": "function",
+      "name": "getNext",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        331,
+        333
+      ],
+      "summary": "Returns the next item in the relation sequence.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getPrevious",
+      "type": "function",
+      "name": "getPrevious",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        340,
+        342
+      ],
+      "summary": "Returns the previous item in the relation sequence.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:appendItem",
+      "type": "function",
+      "name": "appendItem",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        352,
+        374
+      ],
+      "summary": "Appends a copy of an original item to the end of this item's relation chain.",
+      "tags": [
+        "mutator",
+        "data-structure",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:prependItem",
+      "type": "function",
+      "name": "prependItem",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        394,
+        420
+      ],
+      "summary": "Prepends a copy of an original item to the start of this item's relation chain.",
+      "tags": [
+        "mutator",
+        "data-structure",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        423,
+        431
+      ],
+      "summary": "Produces a string representation of the item using its feature set.",
+      "tags": [
+        "toString",
+        "serialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:equalsShared",
+      "type": "function",
+      "name": "equalsShared",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        440,
+        446
+      ],
+      "summary": "Tests whether this item's shared contents equal another item's shared contents.",
+      "tags": [
+        "validation",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "class",
+      "name": "Item",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "lineRange": [
+        24,
+        447
+      ],
+      "summary": "Node in an utterance relation graph supporting parent/daughter/next/prev linkages, shared feature contents, and utterance-level lookups.",
+      "tags": [
+        "data-model",
+        "data-structure",
+        "graph",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "function",
+      "name": "NumberExpander",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        53,
+        53
+      ],
+      "summary": "Default constructor for the number expander.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumber",
+      "type": "function",
+      "name": "expandNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        62,
+        83
+      ],
+      "summary": "Expands a numeric string into spoken words, dispatching to digit-group or single-digit expansion based on length.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expand2DigitNumber",
+      "type": "function",
+      "name": "expand2DigitNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        91,
+        117
+      ],
+      "summary": "Expands a two-digit number string into spoken words, handling teens and tens.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expand3DigitNumber",
+      "type": "function",
+      "name": "expand3DigitNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        125,
+        135
+      ],
+      "summary": "Expands a three-digit number string into spoken words using expandNumberAt.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLargeNumber",
+      "type": "function",
+      "name": "expandLargeNumber",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        184,
+        199
+      ],
+      "summary": "Expands a large number by recursively processing orders of magnitude (thousands, millions, etc.).",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandDigits",
+      "type": "function",
+      "name": "expandDigits",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        222,
+        233
+      ],
+      "summary": "Expands a digit string into individual spoken digit words.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandOrdinal",
+      "type": "function",
+      "name": "expandOrdinal",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        241,
+        276
+      ],
+      "summary": "Expands an ordinal number string into spoken words, handling special ordinal forms and suffixes.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumess",
+      "type": "function",
+      "name": "expandNumess",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        279,
+        286
+      ],
+      "summary": "Expands a \"numess\" (number-ness) string recursively using expand2DigitNumber.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:findMatchInArray",
+      "type": "function",
+      "name": "findMatchInArray",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        299,
+        311
+      ],
+      "summary": "Finds a matching string in an array and returns the corresponding value from a parallel array.",
+      "tags": [
+        "lookup",
+        "utility",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandID",
+      "type": "function",
+      "name": "expandID",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        319,
+        345
+      ],
+      "summary": "Expands an identification number (e.g., SSN or phone digits) into spoken digit groups.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandReal",
+      "type": "function",
+      "name": "expandReal",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        353,
+        388
+      ],
+      "summary": "Expands a real (decimal) number string into spoken words, handling integer and fractional parts recursively.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLetters",
+      "type": "function",
+      "name": "expandLetters",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        396,
+        411
+      ],
+      "summary": "Expands a string of letters into individual spoken letter words.",
+      "tags": [
+        "text-processing",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandRoman",
+      "type": "function",
+      "name": "expandRoman",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        420,
+        447
+      ],
+      "summary": "Expands a Roman numeral string into its integer value and spoken form.",
+      "tags": [
+        "number-formatting",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "class",
+      "name": "NumberExpander",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "lineRange": [
+        21,
+        449
+      ],
+      "summary": "Number-to-words expander with lookup tables for digits, teens, tens, and ordinals, supporting recursive expansion of integers, reals, IDs, ordinals, Roman numerals, and letter sequences.",
+      "tags": [
+        "number-formatting",
+        "text-processing",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "function",
+      "name": "PrefixFSM",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Constructs a prefix finite-state machine from a URL resource.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "class",
+      "name": "PrefixFSM",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "lineRange": [
+        19,
+        29
+      ],
+      "summary": "Prefix finite-state machine that loads transition data and tests input acceptance for prefix-based pronounceability checking.",
+      "tags": [
+        "finite-state-machine",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "function",
+      "name": "PronounceableFSM",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "lineRange": [
+        54,
+        74
+      ],
+      "summary": "Constructs a pronounceable FSM from a URL or from vocabulary size, transitions, and scan direction.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:loadText",
+      "type": "function",
+      "name": "loadText",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "lineRange": [
+        83,
+        105
+      ],
+      "summary": "Loads transition definitions from an input stream using BufferedReader and StringTokenizer parsing.",
+      "tags": [
+        "parsing",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:accept",
+      "type": "function",
+      "name": "accept",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "lineRange": [
+        143,
+        171
+      ],
+      "summary": "Tests whether an input string is accepted by the FSM by traversing transitions and checking vowel/consonant patterns.",
+      "tags": [
+        "finite-state-machine",
+        "validation",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "class",
+      "name": "PronounceableFSM",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "lineRange": [
+        25,
+        172
+      ],
+      "summary": "Pronounceable finite-state machine supporting two constructors and transition loading from text, with accept() that scans input for vowel-consonant patterns.",
+      "tags": [
+        "finite-state-machine",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "function",
+      "name": "Relation",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        46,
+        51
+      ],
+      "summary": "Constructs a relation with a name and owner, registering as a feature in the owner's shared contents.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Returns the name of this relation.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getHead",
+      "type": "function",
+      "name": "getHead",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        67,
+        69
+      ],
+      "summary": "Returns the head (first) item of this relation.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getTail",
+      "type": "function",
+      "name": "getTail",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        85,
+        87
+      ],
+      "summary": "Returns the tail (last) item of this relation.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:appendItem",
+      "type": "function",
+      "name": "appendItem",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        104,
+        135
+      ],
+      "summary": "Appends a new item (or a copy of an original item) to the tail of this relation.",
+      "tags": [
+        "mutator",
+        "data-structure",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getUtterance",
+      "type": "function",
+      "name": "getUtterance",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        142,
+        144
+      ],
+      "summary": "Returns the utterance of the owner relation.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "class",
+      "name": "Relation",
+      "filePath": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "lineRange": [
+        22,
+        145
+      ],
+      "summary": "Relation container holding named head and tail items with append operations, serving as a sequence container for token, word, and segment items in an utterance.",
+      "tags": [
+        "data-model",
+        "data-structure",
+        "class"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getItemAs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getItemAs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getOwnerRelation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getOwnerRelation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getSharedContents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getSharedContents",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:hasDaughters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:hasDaughters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getDaughter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getDaughter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNthDaughter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNthDaughter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getLastDaughter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getLastDaughter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:addDaughter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:addDaughter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:createDaughter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:createDaughter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getParent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getParent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getUtterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getFeatures",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getFeatures",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findFeature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findFeature",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:findItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getNext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getPrevious",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:getPrevious",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:appendItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:appendItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:prependItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:prependItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:equalsShared",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:equalsShared",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expand2DigitNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expand3DigitNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLargeNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandDigits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandDigits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandOrdinal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandOrdinal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandNumess",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:findMatchInArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandReal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandReal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLetters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandLetters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandRoman",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:expandRoman",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java:NumberExpander",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java:PrefixFSM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:loadText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:accept",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:accept",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java:PronounceableFSM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getHead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getHead",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getTail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getTail",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:appendItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:appendItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getUtterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "target": "class:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:Relation",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:Item",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java:getName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/alignment/tokenizer/Item.java:toString",
+      "target": "function:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java:getString",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

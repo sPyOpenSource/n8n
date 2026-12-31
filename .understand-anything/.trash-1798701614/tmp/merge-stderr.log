@@ -1,0 +1,82 @@
+Found 63 batch files (20 logical batches, 20 multi-part):
+  batch-1-part-2.json: 40 nodes, 103 edges
+  batch-1-part-3.json: 47 nodes, 92 edges
+  batch-1-part-1.json: 65 nodes, 119 edges
+  batch-2-part-3.json: 53 nodes, 55 edges
+  batch-2-part-2.json: 60 nodes, 89 edges
+  batch-2-part-1.json: 65 nodes, 131 edges
+  batch-3-part-1.json: 41 nodes, 85 edges
+  batch-3-part-2.json: 54 nodes, 97 edges
+  batch-4-part-4.json: 35 nodes, 128 edges
+  batch-4-part-3.json: 37 nodes, 112 edges
+  batch-4-part-2.json: 26 nodes, 84 edges
+  batch-4-part-1.json: 17 nodes, 42 edges
+  batch-5-part-1.json: 37 nodes, 66 edges
+  batch-5-part-2.json: 80 nodes, 143 edges
+  batch-6-part-1.json: 45 nodes, 82 edges
+  batch-6-part-3.json: 29 nodes, 35 edges
+  batch-6-part-2.json: 42 nodes, 112 edges
+  batch-7-part-2.json: 55 nodes, 132 edges
+  batch-7-part-3.json: 50 nodes, 105 edges
+  batch-7-part-1.json: 37 nodes, 112 edges
+  batch-8-part-4.json: 32 nodes, 58 edges
+  batch-8-part-2.json: 39 nodes, 91 edges
+  batch-8-part-3.json: 71 nodes, 131 edges
+  batch-8-part-1.json: 61 nodes, 131 edges
+  batch-9-part-1.json: 36 nodes, 85 edges
+  batch-9-part-3.json: 33 nodes, 53 edges
+  batch-9-part-2.json: 47 nodes, 116 edges
+  batch-10-part-4.json: 34 nodes, 81 edges
+  batch-10-part-3.json: 53 nodes, 103 edges
+  batch-10-part-2.json: 34 nodes, 75 edges
+  batch-10-part-1.json: 80 nodes, 155 edges
+  batch-11-part-1.json: 63 nodes, 115 edges
+  batch-11-part-2.json: 44 nodes, 62 edges
+  batch-12-part-1.json: 46 nodes, 96 edges
+  batch-12-part-3.json: 47 nodes, 106 edges
+  batch-12-part-2.json: 102 nodes, 190 edges
+  batch-12-part-5.json: 24 nodes, 42 edges
+  batch-12-part-4.json: 69 nodes, 127 edges
+  batch-13-part-2.json: 43 nodes, 88 edges
+  batch-13-part-3.json: 63 nodes, 138 edges
+  batch-13-part-4.json: 54 nodes, 93 edges
+  batch-13-part-1.json: 35 nodes, 66 edges
+  batch-14-part-1.json: 46 nodes, 97 edges
+  batch-14-part-4.json: 25 nodes, 43 edges
+  batch-14-part-3.json: 38 nodes, 68 edges
+  batch-14-part-2.json: 72 nodes, 127 edges
+  batch-15-part-2.json: 54 nodes, 97 edges
+  batch-15-part-3.json: 25 nodes, 53 edges
+  batch-15-part-1.json: 76 nodes, 153 edges
+  batch-16-part-2.json: 44 nodes, 57 edges
+  batch-16-part-1.json: 40 nodes, 50 edges
+  batch-17-part-1.json: 53 nodes, 89 edges
+  batch-17-part-2.json: 56 nodes, 98 edges
+  batch-17-part-3.json: 47 nodes, 80 edges
+  batch-17-part-4.json: 33 nodes, 58 edges
+  batch-18-part-1.json: 71 nodes, 113 edges
+  batch-18-part-2.json: 44 nodes, 54 edges
+  batch-19-part-4.json: 33 nodes, 54 edges
+  batch-19-part-3.json: 40 nodes, 66 edges
+  batch-19-part-2.json: 59 nodes, 106 edges
+  batch-19-part-1.json: 58 nodes, 108 edges
+  batch-20-part-1.json: 47 nodes, 67 edges
+  batch-20-part-2.json: 43 nodes, 70 edges
+
+Input: 3029 nodes, 5834 edges
+
+Could not fix (7 issues — needs agent review):
+  - Edge function:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java:newProperties → function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getPropertyManager (calls): dropped, missing target 'function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getPropertyManager'
+  - Edge function:src/edu/cmu/sphinx/frontend/FloatData.java:toFloatData → function:src/edu/cmu/sphinx/util/MatrixUtils.java:double2float (calls): dropped, missing target 'function:src/edu/cmu/sphinx/util/MatrixUtils.java:double2float'
+  - Edge class:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java:HMMStateState → class:src/edu/cmu/sphinx/linguist/HMMSearchState.java:HMMSearchState (implements): dropped, missing target 'class:src/edu/cmu/sphinx/linguist/HMMSearchState.java:HMMSearchState'
+  - Edge class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState → class:src/edu/cmu/sphinx/linguist/UnitSearchState.java:UnitSearchState (implements): dropped, missing target 'class:src/edu/cmu/sphinx/linguist/UnitSearchState.java:UnitSearchState'
+  - Edge function:src/edu/cmu/sphinx/alignment/LongTextAligner.java:getTuples → function:src/edu/cmu/sphinx/util/Utilities.java:join (calls): dropped, missing target 'function:src/edu/cmu/sphinx/util/Utilities.java:join'
+  - Edge function:src/edu/cmu/sphinx/api/Context.java:setAcousticModel → function:src/edu/cmu/sphinx/util/Utilities.java:pathJoin (calls): dropped, missing target 'function:src/edu/cmu/sphinx/util/Utilities.java:pathJoin'
+  - Edge function:src/edu/cmu/sphinx/api/Context.java:setSpeechSource@163 → function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:setInputStream (calls): dropped, missing target 'function:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java:setInputStream'
+
+Output: 3029 nodes, 5827 edges
+
+Imports edge recovery:
+  Recovered 0 `imports` edges from importMap (484 entries scanned)
+
+Written to /Users/xuyi/Source/Java/sphinx4/.understand-anything/intermediate/assembled-graph.json (2899 KB)

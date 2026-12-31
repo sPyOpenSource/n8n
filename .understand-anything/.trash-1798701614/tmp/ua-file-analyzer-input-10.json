@@ -1,0 +1,266 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/fst/Arc.java",
+      "language": "java",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Convert.java",
+      "language": "java",
+      "sizeLines": 282,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Fst.java",
+      "language": "java",
+      "sizeLines": 501,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "language": "java",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Import.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/State.java",
+      "language": "java",
+      "sizeLines": 212,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "language": "java",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "language": "java",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "language": "java",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "language": "java",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "language": "java",
+      "sizeLines": 213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "language": "java",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "language": "java",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "language": "java",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "language": "java",
+      "sizeLines": 268,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "language": "java",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "language": "java",
+      "sizeLines": 353,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "language": "java",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/fst/Arc.java": [],
+    "src/edu/cmu/sphinx/fst/Convert.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/utils/Utils.java"
+    ],
+    "src/edu/cmu/sphinx/fst/Fst.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/ImmutableFst.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/Import.java": [
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/State.java": [],
+    "src/edu/cmu/sphinx/fst/operations/ArcSort.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Compose.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Connect.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Determinize.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Pair.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/Project.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/ProjectType.java": [],
+    "src/edu/cmu/sphinx/fst/operations/Reverse.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/State.java"
+    ],
+    "src/edu/cmu/sphinx/fst/semiring/Semiring.java": [],
+    "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java": [],
+    "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java": [
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java"
+    ],
+    "src/edu/cmu/sphinx/fst/utils/Pair.java": [],
+    "src/edu/cmu/sphinx/fst/utils/Utils.java": [],
+    "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java": [
+      "src/edu/cmu/sphinx/fst/Arc.java",
+      "src/edu/cmu/sphinx/fst/Fst.java",
+      "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "src/edu/cmu/sphinx/fst/State.java",
+      "src/edu/cmu/sphinx/fst/utils/Utils.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/g2p/Path.java": [
+      "src/edu/cmu/sphinx/fst/semiring/Semiring.java"
+    ]
+  }
+}

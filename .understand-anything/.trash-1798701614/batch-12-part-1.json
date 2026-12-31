@@ -1,0 +1,1440 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "type": "file",
+      "name": "AbstractSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "summary": "Base class for high-level speech recognizers, wrapping a Context and Recognizer and providing recognition, statistics accumulation, and MLLR transform loading.",
+      "tags": [
+        "code",
+        "java",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "class",
+      "name": "AbstractSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        26,
+        82
+      ],
+      "summary": "Base recognizer class holding a Context, Recognizer and clusters; the subclassable entry point for speech recognition.",
+      "tags": [
+        "class",
+        "java",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "function",
+      "name": "AbstractSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        40,
+        44
+      ],
+      "summary": "Constructs a recognizer from a Configuration, creating a Context and underlying Recognizer.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:getResult",
+      "type": "function",
+      "name": "getResult",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        59,
+        62
+      ],
+      "summary": "Returns the latest recognition result, or null if no result is available.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:createStats",
+      "type": "function",
+      "name": "createStats",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        64,
+        67
+      ],
+      "summary": "Builds clustered density data and a Stats object for MLLR adaptation.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:setTransform",
+      "type": "function",
+      "name": "setTransform",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        69,
+        73
+      ],
+      "summary": "Applies a Transform to the loaded clusters through the context loader.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:loadTransform",
+      "type": "function",
+      "name": "loadTransform",
+      "filePath": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "lineRange": [
+        75,
+        80
+      ],
+      "summary": "Loads a Transform from file and applies it to the clusters.",
+      "tags": [
+        "method",
+        "loading",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "file",
+      "name": "ClusteredDensityFileData",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "summary": "Clusters acoustic-model gaussians using the k-means algorithm with Euclidean distance, producing per-Gaussian class assignments used by MLLR adaptation.",
+      "tags": [
+        "code",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "class",
+      "name": "ClusteredDensityFileData",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        16,
+        172
+      ],
+      "summary": "K-means clusterer over Gaussian means with per-Gaussian class-index lookup.",
+      "tags": [
+        "class",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "function",
+      "name": "ClusteredDensityFileData",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        21,
+        24
+      ],
+      "summary": "Constructs the clusterer and runs k-means clustering on the loader's means pool.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getNumberOfClusters",
+      "type": "function",
+      "name": "getNumberOfClusters",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Returns the number of clusters.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getClassIndex",
+      "type": "function",
+      "name": "getClassIndex",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Returns the cluster index assigned to a Gaussian.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:euclidianDistance",
+      "type": "function",
+      "name": "euclidianDistance",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        50,
+        59
+      ],
+      "summary": "Computes the Euclidean distance between two n-dimensional points.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:isEqual",
+      "type": "function",
+      "name": "isEqual",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        70,
+        82
+      ],
+      "summary": "Checks whether two float arrays have identical components.",
+      "tags": [
+        "predicate",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:kMeansClustering",
+      "type": "function",
+      "name": "kMeansClustering",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "lineRange": [
+        90,
+        170
+      ],
+      "summary": "Runs the k-means clustering algorithm over the loader's means pool.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "type": "file",
+      "name": "Stats",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "summary": "Accumulates MLLR statistics per cluster from recognition results and inverts variances to estimate a transform.",
+      "tags": [
+        "code",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "class",
+      "name": "Stats",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        17,
+        228
+      ],
+      "summary": "MLLR statistics accumulator that collects per-cluster counts from recognition results.",
+      "tags": [
+        "class",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "function",
+      "name": "Stats",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        31,
+        39
+      ],
+      "summary": "Constructs the statistics accumulator from a Loader and clustered density data.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        41,
+        56
+      ],
+      "summary": "Allocates the regression matrix arrays for each cluster and stream.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getClusteredData",
+      "type": "function",
+      "name": "getClusteredData",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Returns the clustered density data used for estimation.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegLs",
+      "type": "function",
+      "name": "getRegLs",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        62,
+        64
+      ],
+      "summary": "Returns the left regression matrices.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegRs",
+      "type": "function",
+      "name": "getRegRs",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        66,
+        68
+      ],
+      "summary": "Returns the right regression matrices.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:invertVariances",
+      "type": "function",
+      "name": "invertVariances",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        73,
+        89
+      ],
+      "summary": "Inverts the variance pool values, applying a floor where needed.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:computePosterios",
+      "type": "function",
+      "name": "computePosterios",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        100,
+        120
+      ],
+      "summary": "Computes posterior values for each component from component scores.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:collect",
+      "type": "function",
+      "name": "collect",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        131,
+        197
+      ],
+      "summary": "Collects per-cluster counts from a recognition result token path.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:fillRegLowerPart",
+      "type": "function",
+      "name": "fillRegLowerPart",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        202,
+        214
+      ],
+      "summary": "Fills the lower triangle of the regression matrices.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:createTransform",
+      "type": "function",
+      "name": "createTransform",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        216,
+        223
+      ],
+      "summary": "Creates an MLLR Transform from the accumulated statistics if enough frames exist.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getFrames",
+      "type": "function",
+      "name": "getFrames",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "lineRange": [
+        225,
+        227
+      ],
+      "summary": "Returns the number of collected frames.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "file",
+      "name": "Transform",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "summary": "Computes and persists MLLR transforms (A*x + B = C matrices) from accumulated statistics, supporting store and load operations.",
+      "tags": [
+        "code",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "class",
+      "name": "Transform",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        16,
+        182
+      ],
+      "summary": "MLLR transform holding A and B matrices, computable from Stats and storable to file.",
+      "tags": [
+        "class",
+        "java",
+        "adaptation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "function",
+      "name": "Transform",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "Constructs an MLLR transform for a loader and cluster count.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getAs",
+      "type": "function",
+      "name": "getAs",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Returns the A matrix of the transform.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getBs",
+      "type": "function",
+      "name": "getBs",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        42,
+        44
+      ],
+      "summary": "Returns the B matrix of the transform.",
+      "tags": [
+        "getter",
+        "accessor",
+        "mlir"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:store",
+      "type": "function",
+      "name": "store",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        57,
+        89
+      ],
+      "summary": "Writes the transform to a file in Sphinx-3/Sphinx-4 compatible format.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:computeMllrTransforms",
+      "type": "function",
+      "name": "computeMllrTransforms",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        95,
+        124
+      ],
+      "summary": "Solves for the A and B matrices from the regression statistics.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        134,
+        167
+      ],
+      "summary": "Reads a transform from a file.",
+      "tags": [
+        "method",
+        "mlir",
+        "loading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "lineRange": [
+        176,
+        181
+      ],
+      "summary": "Computes the transform from the provided Stats and stores it in this object.",
+      "tags": [
+        "method",
+        "mlir",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "type": "file",
+      "name": "AutoCepstrum",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "summary": "Auto-configurable frontend data processor that builds a cepstrum pipeline (filter bank, denoise, DCT, lifter) from an acoustic model's feat.params.",
+      "tags": [
+        "code",
+        "java",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "class",
+      "name": "AutoCepstrum",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        41,
+        273
+      ],
+      "summary": "Auto-configurable cepstrum pipeline data processor selecting filter bank, denoise, DCT and lifter components.",
+      "tags": [
+        "class",
+        "java",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "function",
+      "name": "AutoCepstrum",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        96,
+        101
+      ],
+      "summary": "Constructs the cepstrum, optionally with a Loader to configure from.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        112,
+        122
+      ],
+      "summary": "Applies component configuration and initializes the data processors.",
+      "tags": [
+        "method",
+        "frontend",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:initDataProcessors",
+      "type": "function",
+      "name": "initDataProcessors",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        124,
+        215
+      ],
+      "summary": "Builds the filter bank, denoise, DCT and lifter pipeline from feat.params.",
+      "tags": [
+        "method",
+        "frontend",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        223,
+        229
+      ],
+      "summary": "Initializes all selected data processors.",
+      "tags": [
+        "method",
+        "frontend",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        238,
+        243
+      ],
+      "summary": "Returns the data processed by the last component in the pipeline.",
+      "tags": [
+        "getter",
+        "accessor",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:setPredecessor",
+      "type": "function",
+      "name": "setPredecessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        251,
+        254
+      ],
+      "summary": "Sets the predecessor spectrum builder on the filter bank.",
+      "tags": [
+        "setter",
+        "mutator",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "lineRange": [
+        263,
+        271
+      ],
+      "summary": "Returns a description of the cepstrum pipeline components.",
+      "tags": [
+        "method",
+        "frontend",
+        "function"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:AbstractSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:getResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:getResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:createStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:createStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:setTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:setTransform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:loadTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java:loadTransform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:ClusteredDensityFileData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getNumberOfClusters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getNumberOfClusters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getClassIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:getClassIndex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:euclidianDistance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:isEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java:kMeansClustering",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:Stats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getClusteredData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getClusteredData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegLs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegLs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegRs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getRegRs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:invertVariances",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:computePosterios",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:collect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:collect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:fillRegLowerPart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:fillRegLowerPart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:createTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:createTransform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getFrames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Stats.java:getFrames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:Transform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getAs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getAs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getBs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:getBs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:store",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:store",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:computeMllrTransforms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:load",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/adaptation/Transform.java:update",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:AutoCepstrum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:initDataProcessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:setPredecessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:setPredecessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/AutoCepstrum.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

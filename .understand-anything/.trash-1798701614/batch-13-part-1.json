@@ -1,0 +1,1001 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "type": "file",
+      "name": "BestPathAccuracyTracker.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "summary": "Tracks recognition accuracy by comparing results against reference text and reporting the best-token path.",
+      "tags": [
+        "instrumentation",
+        "accuracy-tracking",
+        "utility",
+        "reporting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "class",
+      "name": "BestPathAccuracyTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "lineRange": [
+        21,
+        85
+      ],
+      "summary": "Defines the BestPathAccuracyTracker component with 5 method(s) Key members: newProperties, showFullPath, newResult.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "function",
+      "name": "BestPathAccuracyTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "lineRange": [
+        29,
+        32
+      ],
+      "summary": "Constructs a new BestPathAccuracyTracker.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "lineRange": [
+        44,
+        48
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:showFullPath",
+      "type": "function",
+      "name": "showFullPath",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "lineRange": [
+        56,
+        67
+      ],
+      "summary": "Performs the show full path operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newResult",
+      "type": "function",
+      "name": "newResult",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "lineRange": [
+        75,
+        84
+      ],
+      "summary": "Performs the new result operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "type": "file",
+      "name": "MemoryTracker.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "summary": "Monitors JVM memory usage during recognition and reports statistics through result and state events.",
+      "tags": [
+        "instrumentation",
+        "memory-monitoring",
+        "utility",
+        "listener"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "class",
+      "name": "MemoryTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        25,
+        148
+      ],
+      "summary": "Defines the MemoryTracker component with 8 method(s) Key members: newProperties, initRecognizer, getName, calculateMemoryUsage.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "function",
+      "name": "MemoryTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        57,
+        62
+      ],
+      "summary": "Constructs a new MemoryTracker.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        73,
+        80
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:initRecognizer",
+      "type": "function",
+      "name": "initRecognizer",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        82,
+        94
+      ],
+      "summary": "Performs the init recognizer operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        102,
+        104
+      ],
+      "summary": "Returns the name.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:calculateMemoryUsage",
+      "type": "function",
+      "name": "calculateMemoryUsage",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        109,
+        129
+      ],
+      "summary": "Performs the calculate memory usage operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newResult",
+      "type": "function",
+      "name": "newResult",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        137,
+        141
+      ],
+      "summary": "Performs the new result operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:statusChanged",
+      "type": "function",
+      "name": "statusChanged",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "lineRange": [
+        143,
+        147
+      ],
+      "summary": "Performs the status changed operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "type": "file",
+      "name": "Monitor.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "summary": "Marker interface for components that receive status-change notifications from the recognizer.",
+      "tags": [
+        "interface",
+        "listener",
+        "instrumentation",
+        "event-handler"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Slim listener interface with a single statusChanged contract."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/Monitor.java:Monitor",
+      "type": "class",
+      "name": "Monitor",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "lineRange": [
+        27,
+        29
+      ],
+      "summary": "Defines the Monitor",
+      "tags": [
+        "interface",
+        "listener",
+        "component-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "type": "file",
+      "name": "RecognizerMonitor.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "summary": "Listens to recognizer state changes and manages allocated monitor components for instrumentation.",
+      "tags": [
+        "instrumentation",
+        "listener",
+        "monitor",
+        "state-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "class",
+      "name": "RecognizerMonitor",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "lineRange": [
+        26,
+        93
+      ],
+      "summary": "Defines the RecognizerMonitor component with 5 method(s) Key members: newProperties, initRecognizer, statusChanged.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "function",
+      "name": "RecognizerMonitor",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "lineRange": [
+        48,
+        52
+      ],
+      "summary": "Constructs a new RecognizerMonitor.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "lineRange": [
+        62,
+        66
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:initRecognizer",
+      "type": "function",
+      "name": "initRecognizer",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "lineRange": [
+        68,
+        77
+      ],
+      "summary": "Performs the init recognizer operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:statusChanged",
+      "type": "function",
+      "name": "statusChanged",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "lineRange": [
+        79,
+        92
+      ],
+      "summary": "Performs the status changed operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "type": "file",
+      "name": "RejectionTracker.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "summary": "Tracks recognition rejection statistics, comparing reference and hypothesis text to measure out-of-grammar performance.",
+      "tags": [
+        "instrumentation",
+        "accuracy-tracking",
+        "statistics",
+        "listener"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "class",
+      "name": "RejectionTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        23,
+        182
+      ],
+      "summary": "Defines the RejectionTracker component with 9 method(s) Key members: newProperties, initRecognizer, reset, getName.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "function",
+      "name": "RejectionTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        68,
+        72
+      ],
+      "summary": "Constructs a new RejectionTracker.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        82,
+        86
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:initRecognizer",
+      "type": "function",
+      "name": "initRecognizer",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        88,
+        100
+      ],
+      "summary": "Performs the init recognizer operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:reset",
+      "type": "function",
+      "name": "reset",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        108,
+        115
+      ],
+      "summary": "Performs the reset operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        123,
+        125
+      ],
+      "summary": "Returns the name.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newResult",
+      "type": "function",
+      "name": "newResult",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        133,
+        154
+      ],
+      "summary": "Performs the new result operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:printStats",
+      "type": "function",
+      "name": "printStats",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        157,
+        174
+      ],
+      "summary": "Performs the print stats operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:statusChanged",
+      "type": "function",
+      "name": "statusChanged",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "lineRange": [
+        177,
+        181
+      ],
+      "summary": "Performs the status changed operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "type": "file",
+      "name": "Resetable.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "summary": "Interface for components that can be reset, typically invoked when recognizer monitors are reset.",
+      "tags": [
+        "interface",
+        "lifecycle",
+        "utility"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Single-method reset contract."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/Resetable.java:Resetable",
+      "type": "class",
+      "name": "Resetable",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "lineRange": [
+        17,
+        22
+      ],
+      "summary": "Defines the Resetable component with 1 method(s) Key members: reset.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:BestPathAccuracyTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:showFullPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java:newResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:MemoryTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:initRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:calculateMemoryUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:newResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:statusChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java:statusChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/Monitor.java:Monitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/Monitor.java:Monitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:RecognizerMonitor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:initRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:statusChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java:statusChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:RejectionTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:initRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:reset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:reset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:newResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:printStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:statusChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java:statusChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/Resetable.java:Resetable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/Resetable.java:Resetable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

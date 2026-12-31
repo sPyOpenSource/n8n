@@ -1,0 +1,1486 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "type": "file",
+      "name": "TrainerAcousticModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "summary": "Trainer subclass of TiedStateAcousticModel that accumulates Baum-Welch statistics through an HMMPoolManager and saves or loads trained models via a Saver.",
+      "tags": [
+        "acoustic-model",
+        "training",
+        "tied-state",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "type": "file",
+      "name": "TrainerScore.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "summary": "Mutable data holder transferring per-frame features, senone and HMM state references, and forward/backward log-probabilities between trainer and acoustic model.",
+      "tags": [
+        "data-model",
+        "training",
+        "hmm",
+        "speech-recognition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "type": "file",
+      "name": "TrivialAcousticModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "summary": "Minimal in-memory AcousticModel implementation with trivially scored HMMs and HMM states intended for demos and testing.",
+      "tags": [
+        "acoustic-model",
+        "stub",
+        "hmm",
+        "test-support"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "type": "file",
+      "name": "ClassPresentingDictionary.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "summary": "Dictionary wrapper that presents language-model classes as words so class-based language models do not treat classes as out-of-vocabulary.",
+      "tags": [
+        "dictionary",
+        "language-model",
+        "wrapper",
+        "adapter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "type": "file",
+      "name": "KeywordOptimizerModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "summary": "Language model wrapper that scales n-gram probabilities by keyword-specific probability factors on top of a parent model.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "keyword",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "type": "file",
+      "name": "BaumWelchLearner.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "summary": "Learner implementing Baum-Welch forward-backward scoring over an utterance HMM graph and emitting TrainerScore frames for parameter re-estimation.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "forward-backward",
+        "learner"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "type": "file",
+      "name": "FlatInitializerLearner.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "summary": "Learner that initializes acoustic model parameters with flat uniform scores for each feature frame without a pronunciation graph.",
+      "tags": [
+        "training",
+        "initialization",
+        "learner",
+        "flat-start"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "type": "file",
+      "name": "SimpleControlFile.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "summary": "ControlFile implementation that reads paired audio-file and transcript lists, supports partitioning, and yields SimpleUtterance items.",
+      "tags": [
+        "training",
+        "control-file",
+        "data-loading",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "type": "file",
+      "name": "SimpleTrainManager.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "summary": "Dummy TrainManager implementation that initializes models, runs Baum-Welch training iterations over control-file utterances, and saves checkpoints.",
+      "tags": [
+        "training",
+        "orchestration",
+        "acoustic-model",
+        "trainer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:TrainerAcousticModel",
+      "type": "class",
+      "name": "TrainerAcousticModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "lineRange": [
+        25,
+        167
+      ],
+      "summary": "Trainable tied-state acoustic model that accumulates statistics and persists trained models.",
+      "tags": [
+        "acoustic-model",
+        "training",
+        "tied-state",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java:TrainerScore",
+      "type": "class",
+      "name": "TrainerScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "lineRange": [
+        22,
+        333
+      ],
+      "summary": "Per-frame training score record carrying features, state/senone references, and alpha/beta/gamma values.",
+      "tags": [
+        "data-model",
+        "training",
+        "hmm",
+        "speech-recognition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialAcousticModel",
+      "type": "class",
+      "name": "TrivialAcousticModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        30,
+        191
+      ],
+      "summary": "Minimal acoustic model implementation creating fixed trivial HMMs.",
+      "tags": [
+        "acoustic-model",
+        "stub",
+        "hmm",
+        "test-support"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMM",
+      "type": "class",
+      "name": "TrivialHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        195,
+        282
+      ],
+      "summary": "Four-state trivial HMM used by TrivialAcousticModel.",
+      "tags": [
+        "acoustic-model",
+        "stub",
+        "hmm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMMState",
+      "type": "class",
+      "name": "TrivialHMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        286,
+        394
+      ],
+      "summary": "Trivial HMM state with zero-scored component calculations and simple successor arcs.",
+      "tags": [
+        "acoustic-model",
+        "stub",
+        "hmm-state"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java:ClassPresentingDictionary",
+      "type": "class",
+      "name": "ClassPresentingDictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "lineRange": [
+        21,
+        103
+      ],
+      "summary": "Dictionary wrapper exposing class names as words for class-based language models.",
+      "tags": [
+        "dictionary",
+        "language-model",
+        "wrapper",
+        "adapter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:KeywordOptimizerModel",
+      "type": "class",
+      "name": "KeywordOptimizerModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "lineRange": [
+        27,
+        130
+      ],
+      "summary": "Language model wrapper adjusting n-gram probabilities with keyword weights.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "keyword",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:BaumWelchLearner",
+      "type": "class",
+      "name": "BaumWelchLearner",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        35,
+        761
+      ],
+      "summary": "Baum-Welch learner computing forward-backward training scores over an HMM graph.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "forward-backward",
+        "learner"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:FlatInitializerLearner",
+      "type": "class",
+      "name": "FlatInitializerLearner",
+      "filePath": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "lineRange": [
+        28,
+        155
+      ],
+      "summary": "Flat-start learner emitting uniform initialization scores for each feature frame.",
+      "tags": [
+        "training",
+        "initialization",
+        "learner",
+        "flat-start"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:SimpleControlFile",
+      "type": "class",
+      "name": "SimpleControlFile",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "lineRange": [
+        28,
+        170
+      ],
+      "summary": "Control-file reader pairing audio files and transcripts with partition support.",
+      "tags": [
+        "training",
+        "control-file",
+        "data-loading",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:SimpleTrainManager",
+      "type": "class",
+      "name": "SimpleTrainManager",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        31,
+        258
+      ],
+      "summary": "Dummy training manager orchestrating model initialization, Baum-Welch iterations, and checkpointing.",
+      "tags": [
+        "training",
+        "orchestration",
+        "acoustic-model",
+        "trainer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "lineRange": [
+        70,
+        83
+      ],
+      "summary": "Reads the Saver and save-format properties, creates an HMMPoolManager, and logs model info.",
+      "tags": [
+        "training",
+        "configuration",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java:TrainerScore",
+      "type": "function",
+      "name": "TrainerScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "lineRange": [
+        70,
+        115
+      ],
+      "summary": "Creates a TrainerScore with feature, state, senone, component scores, and forward/backward log-probabilities.",
+      "tags": [
+        "data-model",
+        "training",
+        "constructor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        60,
+        78
+      ],
+      "summary": "Sets context sizes and creates trivial HMMs for a fixed list of example units.",
+      "tags": [
+        "acoustic-model",
+        "initialization",
+        "stub"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMM",
+      "type": "function",
+      "name": "TrivialHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        210,
+        221
+      ],
+      "summary": "Creates a four-state trivial HMM and populates its state array.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "constructor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:getSuccessors",
+      "type": "function",
+      "name": "getSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "lineRange": [
+        351,
+        360
+      ],
+      "summary": "Returns self-loop and next-state arcs for non-final states, or an empty arc array for final states.",
+      "tags": [
+        "acoustic-model",
+        "hmm-state",
+        "transitions"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "lineRange": [
+        82,
+        96
+      ],
+      "summary": "Returns the parent n-gram probability multiplied by keyword probability factors for matching words.",
+      "tags": [
+        "language-model",
+        "probability",
+        "keyword"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getFeature",
+      "type": "function",
+      "name": "getFeature",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        99,
+        127
+      ],
+      "summary": "Reads the next feature frame from the frontend, skipping start signals and reporting end-of-utterance or errors.",
+      "tags": [
+        "training",
+        "feature",
+        "data-stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:prepareScore",
+      "type": "function",
+      "name": "prepareScore",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        168,
+        247
+      ],
+      "summary": "Runs the forward pass over all feature frames and stores per-frame TrainerScore arrays for backward-pass emission.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "forward-pass"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getScore",
+      "type": "function",
+      "name": "getScore",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        255,
+        289
+      ],
+      "summary": "Returns the next backward-pass TrainerScore array with gamma values, or null at end of utterance.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "scoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:calculateScores",
+      "type": "function",
+      "name": "calculateScores",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        298,
+        315
+      ],
+      "summary": "Computes the acoustic score and component scores for the HMM state corresponding to a graph node.",
+      "tags": [
+        "training",
+        "scoring",
+        "hmm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:forwardPass",
+      "type": "function",
+      "name": "forwardPass",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        323,
+        465
+      ],
+      "summary": "Runs one forward-pass lattice step, computing alpha probabilities for emitting and non-emitting states.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "forward-pass"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:backwardPass",
+      "type": "function",
+      "name": "backwardPass",
+      "filePath": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "lineRange": [
+        473,
+        590
+      ],
+      "summary": "Runs one backward-pass lattice step, computing beta probabilities for emitting and non-emitting states.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "backward-pass"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getFeature",
+      "type": "function",
+      "name": "getFeature",
+      "filePath": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "lineRange": [
+        69,
+        99
+      ],
+      "summary": "Reads the next frontend feature frame, skipping DataStartSignal and stopping on DataEndSignal or invalid data.",
+      "tags": [
+        "training",
+        "feature",
+        "data-stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getScore",
+      "type": "function",
+      "name": "getScore",
+      "filePath": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "lineRange": [
+        141,
+        154
+      ],
+      "summary": "Returns a single uniform TrainerScore for the current feature frame, or null when no feature remains.",
+      "tags": [
+        "training",
+        "initialization",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "lineRange": [
+        51,
+        81
+      ],
+      "summary": "Reads dictionary, file, partition, word-separator, and log properties and loads the audio and transcript line lists.",
+      "tags": [
+        "training",
+        "configuration",
+        "data-loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:nextUtterance",
+      "type": "function",
+      "name": "nextUtterance",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "lineRange": [
+        109,
+        128
+      ],
+      "summary": "Pairs the next audio file name with its transcript and constructs a SimpleUtterance.",
+      "tags": [
+        "training",
+        "control-file",
+        "data-loading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:getLines",
+      "type": "function",
+      "name": "getLines",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "lineRange": [
+        139,
+        169
+      ],
+      "summary": "Reads lines from a file and optionally slices them according to the current partition.",
+      "tags": [
+        "training",
+        "control-file",
+        "data-loading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        66,
+        75
+      ],
+      "summary": "Reads the control file, learners, unit manager, acoustic model list, and iteration properties.",
+      "tags": [
+        "training",
+        "configuration",
+        "orchestration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:train",
+      "type": "function",
+      "name": "train",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        79,
+        90
+      ],
+      "summary": "Iterates control-file utterances and prints their transcript entries in a placeholder training loop.",
+      "tags": [
+        "training",
+        "orchestration",
+        "control-file"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:saveModels",
+      "type": "function",
+      "name": "saveModels",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        115,
+        127
+      ],
+      "summary": "Saves each configured TrainerAcousticModel using its name, or null when a single model is present.",
+      "tags": [
+        "training",
+        "serialization",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:initializeModels",
+      "type": "function",
+      "name": "initializeModels",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        151,
+        172
+      ],
+      "summary": "Initializes models by accumulating flat-initializer scores over all control-file utterances and normalizing each model.",
+      "tags": [
+        "training",
+        "initialization",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:trainContextIndependentModels",
+      "type": "function",
+      "name": "trainContextIndependentModels",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "lineRange": [
+        182,
+        245
+      ],
+      "summary": "Runs iterative Baum-Welch training over context-independent models, accumulating scores and saving improved checkpoints.",
+      "tags": [
+        "training",
+        "baum-welch",
+        "orchestration"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:TrainerAcousticModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:TrainerAcousticModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java:TrainerScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java:TrainerScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialAcousticModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialAcousticModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java:ClassPresentingDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java:ClassPresentingDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:KeywordOptimizerModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:KeywordOptimizerModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:BaumWelchLearner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:BaumWelchLearner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:FlatInitializerLearner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:FlatInitializerLearner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:SimpleControlFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:SimpleControlFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:SimpleTrainManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:SimpleTrainManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java:TrainerScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:getSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getFeature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:prepareScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:calculateScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:forwardPass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:backwardPass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getFeature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:nextUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:getLines",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:train",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:saveModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:initializeModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:trainContextIndependentModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java:TrainerAcousticModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:TiedStateAcousticModel",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialAcousticModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMM",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMM.java:HMM",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java:TrivialHMMState",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java:HMMState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java:ClassPresentingDictionary",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java:KeywordOptimizerModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:BaumWelchLearner",
+      "target": "class:src/edu/cmu/sphinx/trainer/Learner.java:Learner",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:FlatInitializerLearner",
+      "target": "class:src/edu/cmu/sphinx/trainer/Learner.java:Learner",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/SimpleControlFile.java:SimpleControlFile",
+      "target": "class:src/edu/cmu/sphinx/trainer/ControlFile.java:ControlFile",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:SimpleTrainManager",
+      "target": "class:src/edu/cmu/sphinx/trainer/TrainManager.java:TrainManager",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getScore",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getFeature",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getScore",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:prepareScore",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:getScore",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:backwardPass",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:prepareScore",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:forwardPass",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:forwardPass",
+      "target": "function:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java:calculateScores",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getScore",
+      "target": "function:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java:getFeature",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:trainContextIndependentModels",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java:saveModels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

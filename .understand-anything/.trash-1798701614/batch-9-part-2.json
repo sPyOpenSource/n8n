@@ -1,0 +1,1608 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "type": "file",
+      "name": "FrameStatistics.java",
+      "filePath": "src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "summary": "Abstract container exposing frame-level recognition statistics such as best score, best unit, and best state.",
+      "tags": [
+        "result",
+        "statistics",
+        "acoustic-model",
+        "abstract-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/FrameStatistics.java:FrameStatistics",
+      "type": "class",
+      "name": "FrameStatistics",
+      "filePath": "src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "lineRange": [
+        23,
+        63
+      ],
+      "summary": "Abstract container exposing frame-level recognition statistics such as best score, best unit, and best state.",
+      "tags": [
+        "result",
+        "statistics",
+        "acoustic-model",
+        "abstract-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "type": "file",
+      "name": "AudioTool.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "summary": "Swing GUI tool for recording, playing, and visualizing audio waveforms, spectrograms, and cepstra; also dumps audio device info.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "visualization",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/AudioTool.java:AudioTool",
+      "type": "class",
+      "name": "AudioTool",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        38,
+        599
+      ],
+      "summary": "Swing GUI tool for recording, playing, and visualizing audio waveforms, spectrograms, and cepstra; also dumps audio device info.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "visualization",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpLineInfo",
+      "type": "function",
+      "name": "dumpLineInfo",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        83,
+        106
+      ],
+      "summary": "Prints audio mixer line information with nested indentation.",
+      "tags": [
+        "audio",
+        "debugging",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpMixers",
+      "type": "function",
+      "name": "dumpMixers",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        110,
+        126
+      ],
+      "summary": "Lists all available audio mixers and their supported line information.",
+      "tags": [
+        "audio",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getFilename",
+      "type": "function",
+      "name": "getFilename",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        130,
+        147
+      ],
+      "summary": "Opens a file chooser dialog and returns the selected filename.",
+      "tags": [
+        "gui",
+        "file-dialog"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:populateAudio",
+      "type": "function",
+      "name": "populateAudio",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        150,
+        168
+      ],
+      "summary": "Loads audio for a file and refreshes the spectrogram, cepstrum, and waveform displays.",
+      "tags": [
+        "audio",
+        "gui",
+        "loading"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getAudioFromFile",
+      "type": "function",
+      "name": "getAudioFromFile",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        171,
+        207
+      ],
+      "summary": "Reads an audio file through a FrontEnd pipeline into sample data for display.",
+      "tags": [
+        "audio",
+        "frontend",
+        "loading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getRecordedAudio",
+      "type": "function",
+      "name": "getRecordedAudio",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        211,
+        247
+      ],
+      "summary": "Captures recorded audio from the Microphone and converts it to double samples.",
+      "tags": [
+        "audio",
+        "recording",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createMenuBar",
+      "type": "function",
+      "name": "createMenuBar",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        279,
+        448
+      ],
+      "summary": "Builds the Swing menu bar with file, playback, recording, and zoom actions.",
+      "tags": [
+        "gui",
+        "menu",
+        "audio"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createButtonPanel",
+      "type": "function",
+      "name": "createButtonPanel",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        455,
+        513
+      ],
+      "summary": "Creates the control panel containing play, record, and zoom buttons.",
+      "tags": [
+        "gui",
+        "controls",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "lineRange": [
+        515,
+        598
+      ],
+      "summary": "Entry point that initializes the Swing UI and wires audio file and recording actions.",
+      "tags": [
+        "entry-point",
+        "gui",
+        "audio"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "type": "file",
+      "name": "CepstrumPanel.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "summary": "Swing panel that runs a front-end pipeline and paints the cepstral spectrogram for loaded audio.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "cepstrum",
+        "visualization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:CepstrumPanel",
+      "type": "class",
+      "name": "CepstrumPanel",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "lineRange": [
+        34,
+        230
+      ],
+      "summary": "Swing panel that runs a front-end pipeline and paints the cepstral spectrogram for loaded audio.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "cepstrum",
+        "visualization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:computeCepstrum",
+      "type": "function",
+      "name": "computeCepstrum",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "lineRange": [
+        87,
+        171
+      ],
+      "summary": "Runs the cepstrum front-end pipeline over loaded audio and builds spectrogram image data.",
+      "tags": [
+        "cepstrum",
+        "frontend",
+        "visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:zoomSet",
+      "type": "function",
+      "name": "zoomSet",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "lineRange": [
+        190,
+        207
+      ],
+      "summary": "Recomputes scaled spectrogram data for the requested zoom level.",
+      "tags": [
+        "gui",
+        "zoom",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:paint",
+      "type": "function",
+      "name": "paint",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "lineRange": [
+        215,
+        229
+      ],
+      "summary": "Paints the cepstral spectrogram and zoomed view onto the Swing component.",
+      "tags": [
+        "gui",
+        "rendering",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "type": "file",
+      "name": "SpectrogramPanel.java",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "summary": "Swing panel that computes and paints the spectrogram of audio using a front-end pipeline.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "spectrogram",
+        "visualization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:SpectrogramPanel",
+      "type": "class",
+      "name": "SpectrogramPanel",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "lineRange": [
+        32,
+        227
+      ],
+      "summary": "Swing panel that computes and paints the spectrogram of audio using a front-end pipeline.",
+      "tags": [
+        "tool",
+        "audio",
+        "gui",
+        "spectrogram",
+        "visualization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:computeSpectrogram",
+      "type": "function",
+      "name": "computeSpectrogram",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "lineRange": [
+        84,
+        168
+      ],
+      "summary": "Runs the front-end pipeline and computes the spectrogram image from audio data.",
+      "tags": [
+        "spectrogram",
+        "frontend",
+        "visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:zoomSet",
+      "type": "function",
+      "name": "zoomSet",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "lineRange": [
+        187,
+        204
+      ],
+      "summary": "Recomputes scaled spectrogram data for the requested zoom level.",
+      "tags": [
+        "gui",
+        "zoom",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:paint",
+      "type": "function",
+      "name": "paint",
+      "filePath": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "lineRange": [
+        212,
+        226
+      ],
+      "summary": "Paints the spectrogram and zoomed view onto the Swing component.",
+      "tags": [
+        "gui",
+        "rendering",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "type": "file",
+      "name": "BandDetector.java",
+      "filePath": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "summary": "Command-line tool that analyzes audio files to detect bandwidth and signal versus background energy levels.",
+      "tags": [
+        "tool",
+        "audio",
+        "bandwidth",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:BandDetector",
+      "type": "class",
+      "name": "BandDetector",
+      "filePath": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "lineRange": [
+        38,
+        148
+      ],
+      "summary": "Command-line tool that analyzes audio files to detect bandwidth and signal versus background energy levels.",
+      "tags": [
+        "tool",
+        "audio",
+        "bandwidth",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "lineRange": [
+        78,
+        99
+      ],
+      "summary": "Entry point that iterates audio files and reports detected band edges and signal levels.",
+      "tags": [
+        "entry-point",
+        "audio",
+        "bandwidth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:bandwidth",
+      "type": "function",
+      "name": "bandwidth",
+      "filePath": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "lineRange": [
+        101,
+        139
+      ],
+      "summary": "Analyzes audio energy by frequency band to detect low and high bandwidth boundaries.",
+      "tags": [
+        "audio",
+        "bandwidth",
+        "signal-analysis"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "type": "file",
+      "name": "BatchDecoderRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "summary": "Batch speech recognition driver that decodes audio files from a control list and writes hypotheses.",
+      "tags": [
+        "tool",
+        "batch",
+        "speech-recognition",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:BatchDecoderRecognizer",
+      "type": "class",
+      "name": "BatchDecoderRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "lineRange": [
+        30,
+        114
+      ],
+      "summary": "Batch speech recognition driver that decodes audio files from a control list and writes hypotheses.",
+      "tags": [
+        "tool",
+        "batch",
+        "speech-recognition",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:parseArgs",
+      "type": "function",
+      "name": "parseArgs",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "lineRange": [
+        45,
+        69
+      ],
+      "summary": "Parses command-line arguments for config, control list, feature directory, and hypothesis output.",
+      "tags": [
+        "cli",
+        "argument-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "lineRange": [
+        71,
+        92
+      ],
+      "summary": "Iterates the control list, decodes each utterance, and writes recognition hypotheses.",
+      "tags": [
+        "speech-recognition",
+        "batch",
+        "decoding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "type": "file",
+      "name": "SphinxShell.java",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "summary": "Interactive shell entry point for loading and running Sphinx-4 configurations.",
+      "tags": [
+        "tool",
+        "shell",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:SphinxShell",
+      "type": "class",
+      "name": "SphinxShell",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "lineRange": [
+        16,
+        53
+      ],
+      "summary": "Interactive shell entry point for loading and running Sphinx-4 configurations.",
+      "tags": [
+        "tool",
+        "shell",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "lineRange": [
+        18,
+        52
+      ],
+      "summary": "Parses command-line configuration and launches the interactive Sphinx shell session.",
+      "tags": [
+        "entry-point",
+        "shell",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "type": "file",
+      "name": "Segmenter.java",
+      "filePath": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "summary": "Tool for endpointing audio files or CTL lists using a front-end pipeline and writing segmented WAV files.",
+      "tags": [
+        "tool",
+        "endpointing",
+        "audio",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:Segmenter",
+      "type": "class",
+      "name": "Segmenter",
+      "filePath": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "lineRange": [
+        17,
+        110
+      ],
+      "summary": "Tool for endpointing audio files or CTL lists using a front-end pipeline and writing segmented WAV files.",
+      "tags": [
+        "tool",
+        "endpointing",
+        "audio",
+        "cli",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "lineRange": [
+        19,
+        75
+      ],
+      "summary": "Entry point that parses arguments and runs endpoint segmentation on a file or CTL list.",
+      "tags": [
+        "entry-point",
+        "cli",
+        "endpointing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processFile",
+      "type": "function",
+      "name": "processFile",
+      "filePath": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "lineRange": [
+        77,
+        95
+      ],
+      "summary": "Segments a single audio file with the endpoint front end and writes resulting WAV segments.",
+      "tags": [
+        "endpointing",
+        "audio",
+        "processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processCtl",
+      "type": "function",
+      "name": "processCtl",
+      "filePath": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "lineRange": [
+        97,
+        109
+      ],
+      "summary": "Processes each entry of a CTL file and segments the referenced audio files.",
+      "tags": [
+        "endpointing",
+        "batch",
+        "processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "type": "file",
+      "name": "FeatureFileDumper.java",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "summary": "Utility that extracts front-end features from audio and dumps them to binary or ASCII files.",
+      "tags": [
+        "tool",
+        "features",
+        "dump",
+        "audio",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:FeatureFileDumper",
+      "type": "class",
+      "name": "FeatureFileDumper",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        43,
+        288
+      ],
+      "summary": "Utility that extracts front-end features from audio and dumps them to binary or ASCII files.",
+      "tags": [
+        "tool",
+        "features",
+        "dump",
+        "audio",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:getAllFeatures",
+      "type": "function",
+      "name": "getAllFeatures",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        91,
+        123
+      ],
+      "summary": "Runs the front-end pipeline over the current audio input and collects all feature frames.",
+      "tags": [
+        "features",
+        "frontend",
+        "extraction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpBinary",
+      "type": "function",
+      "name": "dumpBinary",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        142,
+        154
+      ],
+      "summary": "Writes current features to a binary output file.",
+      "tags": [
+        "features",
+        "serialization",
+        "binary"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpAscii",
+      "type": "function",
+      "name": "dumpAscii",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        163,
+        176
+      ],
+      "summary": "Writes current features to an ASCII text file.",
+      "tags": [
+        "features",
+        "serialization",
+        "text"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        178,
+        246
+      ],
+      "summary": "Entry point that parses options and dumps features for one file or a CTL list.",
+      "tags": [
+        "entry-point",
+        "cli",
+        "features"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processFile",
+      "type": "function",
+      "name": "processFile",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        248,
+        262
+      ],
+      "summary": "Extracts features for one audio file and dumps them in the requested format.",
+      "tags": [
+        "features",
+        "processing",
+        "dump"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processCtl",
+      "type": "function",
+      "name": "processCtl",
+      "filePath": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "lineRange": [
+        264,
+        287
+      ],
+      "summary": "Iterates a CTL file and dumps features for each referenced audio file.",
+      "tags": [
+        "features",
+        "batch",
+        "processing"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "target": "class:src/edu/cmu/sphinx/result/FrameStatistics.java:FrameStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "target": "class:src/edu/cmu/sphinx/result/FrameStatistics.java:FrameStatistics",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/AudioTool.java:AudioTool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/AudioTool.java:AudioTool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpLineInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpLineInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpMixers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:dumpMixers",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getFilename",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getFilename",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:populateAudio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:populateAudio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getAudioFromFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getAudioFromFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getRecordedAudio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:getRecordedAudio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createMenuBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createMenuBar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createButtonPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:createButtonPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/AudioTool.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:CepstrumPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:CepstrumPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:computeCepstrum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:computeCepstrum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:zoomSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:zoomSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:paint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java:paint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:SpectrogramPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "class:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:SpectrogramPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:computeSpectrogram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:computeSpectrogram",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:zoomSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:zoomSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:paint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "function:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java:paint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "class:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:BandDetector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "class:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:BandDetector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:bandwidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "function:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java:bandwidth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:BatchDecoderRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:BatchDecoderRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:parseArgs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:parseArgs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java:recognize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:SphinxShell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:SphinxShell",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/SphinxShell.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "class:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:Segmenter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "class:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:Segmenter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processCtl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "function:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java:processCtl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "class:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:FeatureFileDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "class:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:FeatureFileDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:getAllFeatures",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:getAllFeatures",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpBinary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpBinary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpAscii",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:dumpAscii",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processCtl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "function:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java:processCtl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

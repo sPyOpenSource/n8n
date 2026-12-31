@@ -1,0 +1,3055 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "type": "file",
+      "name": "GMMDiag",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "summary": "Diagonal Gaussian mixture model that computes log-likelihoods for observations and supports proprietary and HTK save/load formats.",
+      "tags": [
+        "code",
+        "java",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "class",
+      "name": "GMMDiag",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        28,
+        552
+      ],
+      "summary": "Diagonal Gaussian mixture model with means, covariances, weights and log-likelihood computation.",
+      "tags": [
+        "class",
+        "java",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "function",
+      "name": "GMMDiag",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        41,
+        42
+      ],
+      "summary": "Constructs a diagonal Gaussian mixture model, optionally allocating arrays.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNgauss",
+      "type": "function",
+      "name": "getNgauss",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Returns the number of Gaussians.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWeight",
+      "type": "function",
+      "name": "getWeight",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "Returns the linear weight of a Gaussian.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getVar",
+      "type": "function",
+      "name": "getVar",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Returns the variance of a Gaussian coefficient.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setWeight",
+      "type": "function",
+      "name": "setWeight",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        62,
+        66
+      ],
+      "summary": "Sets the log weight of a Gaussian.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setVar",
+      "type": "function",
+      "name": "setVar",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        68,
+        75
+      ],
+      "summary": "Sets the variance of a Gaussian coefficient.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setMean",
+      "type": "function",
+      "name": "setMean",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        77,
+        79
+      ],
+      "summary": "Sets a mean value for a Gaussian coefficient.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMean",
+      "type": "function",
+      "name": "getMean",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        81,
+        83
+      ],
+      "summary": "Returns a mean value for a Gaussian coefficient.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:save",
+      "type": "function",
+      "name": "save",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        89,
+        107
+      ],
+      "summary": "Saves the model in proprietary text format to a file.",
+      "tags": [
+        "method",
+        "htk",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        113,
+        153
+      ],
+      "summary": "Loads the model from a proprietary text file.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTK",
+      "type": "function",
+      "name": "saveHTK",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        155,
+        157
+      ],
+      "summary": "Saves the model in HTK format.",
+      "tags": [
+        "method",
+        "htk",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKheader",
+      "type": "function",
+      "name": "saveHTKheader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        159,
+        175
+      ],
+      "summary": "Writes the HTK model file header.",
+      "tags": [
+        "method",
+        "htk",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKState",
+      "type": "function",
+      "name": "saveHTKState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        177,
+        193
+      ],
+      "summary": "Writes an HTK HMM state definition.",
+      "tags": [
+        "method",
+        "htk",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKtailer",
+      "type": "function",
+      "name": "saveHTKtailer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        195,
+        211
+      ],
+      "summary": "Writes the HTK model file tailer.",
+      "tags": [
+        "method",
+        "htk",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadHTK",
+      "type": "function",
+      "name": "loadHTK",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        254,
+        307
+      ],
+      "summary": "Loads the model from an HTK file.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadScaleKMeans",
+      "type": "function",
+      "name": "loadScaleKMeans",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        309,
+        352
+      ],
+      "summary": "Loads and scales k-means data.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:precomputeDistance",
+      "type": "function",
+      "name": "precomputeDistance",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        362,
+        371
+      ],
+      "summary": "Precomputes Gaussian distance factors.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        373,
+        382
+      ],
+      "summary": "Allocates the internal arrays.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:computeLogLikes",
+      "type": "function",
+      "name": "computeLogLikes",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        390,
+        411
+      ],
+      "summary": "Computes log-likelihoods for the Gaussians.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getLogLike",
+      "type": "function",
+      "name": "getLogLike",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        419,
+        425
+      ],
+      "summary": "Returns the log-likelihood of the current frame.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWinningGauss",
+      "type": "function",
+      "name": "getWinningGauss",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        432,
+        439
+      ],
+      "summary": "Returns the index of the winning Gaussian.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNcoefs",
+      "type": "function",
+      "name": "getNcoefs",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        441,
+        443
+      ],
+      "summary": "Returns the number of coefficients.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMarginal",
+      "type": "function",
+      "name": "getMarginal",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        449,
+        470
+      ],
+      "summary": "Returns the marginal probability of a Gaussian.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:merge",
+      "type": "function",
+      "name": "merge",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        478,
+        494
+      ],
+      "summary": "Merges another Gaussian mixture into this one.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getGauss",
+      "type": "function",
+      "name": "getGauss",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        502,
+        509
+      ],
+      "summary": "Returns a Gaussian by index.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setNom",
+      "type": "function",
+      "name": "setNom",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        511,
+        513
+      ],
+      "summary": "Sets the model name.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:isEqual",
+      "type": "function",
+      "name": "isEqual",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        521,
+        537
+      ],
+      "summary": "Checks whether this model equals another.",
+      "tags": [
+        "predicate",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "lineRange": [
+        543,
+        551
+      ],
+      "summary": "Returns a string representation of the model.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "type": "file",
+      "name": "HMMSet",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "summary": "Container for a set of HTK hidden Markov models with states and transitions, providing monophone and triphone iterators.",
+      "tags": [
+        "code",
+        "java",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "class",
+      "name": "HMMSet",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        21,
+        518
+      ],
+      "summary": "Set of HTK HMMs with states, transitions and monophone/triphone iterators.",
+      "tags": [
+        "class",
+        "java",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get1phIt",
+      "type": "function",
+      "name": "get1phIt",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        32,
+        56
+      ],
+      "summary": "Returns an iterator over the monophone HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get3phIt",
+      "type": "function",
+      "name": "get3phIt",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        58,
+        82
+      ],
+      "summary": "Returns an iterator over the triphone HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getStateIdx",
+      "type": "function",
+      "name": "getStateIdx",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        84,
+        86
+      ],
+      "summary": "Returns the state index for an HMM state.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMidx",
+      "type": "function",
+      "name": "getHMMidx",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        88,
+        95
+      ],
+      "summary": "Returns the index of an HMM in the set.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNstates",
+      "type": "function",
+      "name": "getNstates",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        97,
+        99
+      ],
+      "summary": "Returns the number of Gaussians (states).",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMnames",
+      "type": "function",
+      "name": "getHMMnames",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        101,
+        108
+      ],
+      "summary": "Returns the names of the HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmms",
+      "type": "function",
+      "name": "getNhmms",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Returns the number of HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsMono",
+      "type": "function",
+      "name": "getNhmmsMono",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        123,
+        130
+      ],
+      "summary": "Returns the number of monophone HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsTri",
+      "type": "function",
+      "name": "getNhmmsTri",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        132,
+        140
+      ],
+      "summary": "Returns the number of triphone HMMs.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMIndex",
+      "type": "function",
+      "name": "getHMMIndex",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        142,
+        144
+      ],
+      "summary": "Returns the index of an HMM by name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMM",
+      "type": "function",
+      "name": "getHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        171,
+        173
+      ],
+      "summary": "Returns an HMM by index or name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "function",
+      "name": "HMMSet",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        185,
+        189
+      ],
+      "summary": "Constructs an empty HMM set.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHTK",
+      "type": "function",
+      "name": "loadHTK",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        191,
+        223
+      ],
+      "summary": "Loads HMM definitions from an HTK file.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadTiedList",
+      "type": "function",
+      "name": "loadTiedList",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        227,
+        261
+      ],
+      "summary": "Loads the tied-state list.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHMM",
+      "type": "function",
+      "name": "loadHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        273,
+        346
+      ],
+      "summary": "Loads a single HMM definition.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadTrans",
+      "type": "function",
+      "name": "loadTrans",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        348,
+        385
+      ],
+      "summary": "Loads transition matrices.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadState",
+      "type": "function",
+      "name": "loadState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        392,
+        435
+      ],
+      "summary": "Loads HMM state definitions.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHTKGauss",
+      "type": "function",
+      "name": "loadHTKGauss",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        442,
+        487
+      ],
+      "summary": "Loads Gaussian definitions in HTK format.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:findState",
+      "type": "function",
+      "name": "findState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "lineRange": [
+        489,
+        517
+      ],
+      "summary": "Finds a state by its Gaussian index.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "type": "file",
+      "name": "HMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "summary": "Lightweight HTK HMM state that pairs a GMMDiag with a name label and state number.",
+      "tags": [
+        "code",
+        "java",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "class",
+      "name": "HMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "lineRange": [
+        18,
+        40
+      ],
+      "summary": "HTK HMM state pairing a GMMDiag with a name label.",
+      "tags": [
+        "class",
+        "java",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLogLike",
+      "type": "function",
+      "name": "getLogLike",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "Returns the log-likelihood of the underlying Gaussian mixture.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "function",
+      "name": "HMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "lineRange": [
+        25,
+        28
+      ],
+      "summary": "Constructs an HMM state with a label and Gaussian mixture.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:setLab",
+      "type": "function",
+      "name": "setLab",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Sets the name label of the state.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLab",
+      "type": "function",
+      "name": "getLab",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "lineRange": [
+        34,
+        36
+      ],
+      "summary": "Returns the name label of the state.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "type": "file",
+      "name": "SingleHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "summary": "HMM built from an array of HMMState instances with a transition matrix and name-based left/right context parsing.",
+      "tags": [
+        "code",
+        "java",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "class",
+      "name": "SingleHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        12,
+        109
+      ],
+      "summary": "HMM composed of an HMMState array with transitions and name-based context parsing.",
+      "tags": [
+        "class",
+        "java",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "function",
+      "name": "SingleHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "Constructs an HMM with the given number of states.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setName",
+      "type": "function",
+      "name": "setName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Sets the name of the HMM.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Returns the name of the HMM.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getBaseName",
+      "type": "function",
+      "name": "getBaseName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        37,
+        46
+      ],
+      "summary": "Returns the base name of the HMM.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getLeft",
+      "type": "function",
+      "name": "getLeft",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        48,
+        53
+      ],
+      "summary": "Returns the left context of the HMM name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getRight",
+      "type": "function",
+      "name": "getRight",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        55,
+        60
+      ],
+      "summary": "Returns the right context of the HMM name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setState",
+      "type": "function",
+      "name": "setState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        62,
+        66
+      ],
+      "summary": "Sets the HMM state at the given index.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:isEmitting",
+      "type": "function",
+      "name": "isEmitting",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        68,
+        70
+      ],
+      "summary": "Returns whether the state at the given index is emitting.",
+      "tags": [
+        "predicate",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setTrans",
+      "type": "function",
+      "name": "setTrans",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        72,
+        74
+      ],
+      "summary": "Sets the transition matrix.",
+      "tags": [
+        "setter",
+        "mutator",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTransIdx",
+      "type": "function",
+      "name": "getTransIdx",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        81,
+        83
+      ],
+      "summary": "Returns the transition macro index.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTrans",
+      "type": "function",
+      "name": "getTrans",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        85,
+        90
+      ],
+      "summary": "Returns the transition probability between two states.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getState",
+      "type": "function",
+      "name": "getState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        97,
+        99
+      ],
+      "summary": "Returns the HMM state at the given index.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNstates",
+      "type": "function",
+      "name": "getNstates",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        101,
+        103
+      ],
+      "summary": "Returns the number of states.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNbEmittingStates",
+      "type": "function",
+      "name": "getNbEmittingStates",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "lineRange": [
+        105,
+        108
+      ],
+      "summary": "Returns the number of emitting states.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "type": "file",
+      "name": "HTKLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "summary": "Loader that reads HTK acoustic models in ASCII or binary MMF format and populates the tied-state acoustic model structures.",
+      "tags": [
+        "code",
+        "java",
+        "loader",
+        "htk",
+        "interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "class",
+      "name": "HTKLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        81,
+        941
+      ],
+      "summary": "HTK acoustic model loader implementing the Loader interface.",
+      "tags": [
+        "class",
+        "java",
+        "loader",
+        "htk",
+        "interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "function",
+      "name": "HTKLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        160,
+        177
+      ],
+      "summary": "Constructs the HTK loader, optionally with a unit manager.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        183,
+        199
+      ],
+      "summary": "Applies component configuration properties.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadProperties",
+      "type": "function",
+      "name": "loadProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        201,
+        212
+      ],
+      "summary": "Loads model properties.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        214,
+        228
+      ],
+      "summary": "Loads the HTK acoustic model.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        230,
+        232
+      ],
+      "summary": "Returns the loader name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getProperties",
+      "type": "function",
+      "name": "getProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        239,
+        244
+      ],
+      "summary": "Returns the model properties.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadModelFiles",
+      "type": "function",
+      "name": "loadModelFiles",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        264,
+        282
+      ],
+      "summary": "Loads the model definition files.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getContextIndependentUnits",
+      "type": "function",
+      "name": "getContextIndependentUnits",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        284,
+        286
+      ],
+      "summary": "Returns the map of context-independent units.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:createSenonePool",
+      "type": "function",
+      "name": "createSenonePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        296,
+        346
+      ],
+      "summary": "Creates the senone pool.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:readWord",
+      "type": "function",
+      "name": "readWord",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        357,
+        370
+      ],
+      "summary": "Reads a word from the model stream.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadHMMPool",
+      "type": "function",
+      "name": "loadHMMPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        453,
+        677
+      ],
+      "summary": "Loads the HMM pool.",
+      "tags": [
+        "method",
+        "htk",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:sameSenoneSequence",
+      "type": "function",
+      "name": "sameSenoneSequence",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        687,
+        698
+      ],
+      "summary": "Checks whether two senone sequences are equal.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansPool",
+      "type": "function",
+      "name": "getMeansPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        715,
+        717
+      ],
+      "summary": "Returns the means pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationMatrixPool",
+      "type": "function",
+      "name": "getMeansTransformationMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        719,
+        721
+      ],
+      "summary": "Returns the means transformation matrix pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationVectorPool",
+      "type": "function",
+      "name": "getMeansTransformationVectorPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        723,
+        725
+      ],
+      "summary": "Returns the means transformation vector pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVariancePool",
+      "type": "function",
+      "name": "getVariancePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        727,
+        729
+      ],
+      "summary": "Returns the variance pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationMatrixPool",
+      "type": "function",
+      "name": "getVarianceTransformationMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        731,
+        733
+      ],
+      "summary": "Returns the variance transformation matrix pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationVectorPool",
+      "type": "function",
+      "name": "getVarianceTransformationVectorPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        735,
+        737
+      ],
+      "summary": "Returns the variance transformation vector pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMixtureWeights",
+      "type": "function",
+      "name": "getMixtureWeights",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        739,
+        741
+      ],
+      "summary": "Returns the mixture weights.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransitionMatrixPool",
+      "type": "function",
+      "name": "getTransitionMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        743,
+        745
+      ],
+      "summary": "Returns the transition matrix pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransformMatrix",
+      "type": "function",
+      "name": "getTransformMatrix",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        747,
+        749
+      ],
+      "summary": "Returns the transform matrix.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getSenonePool",
+      "type": "function",
+      "name": "getSenonePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        751,
+        753
+      ],
+      "summary": "Returns the senone pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getLeftContextSize",
+      "type": "function",
+      "name": "getLeftContextSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        755,
+        757
+      ],
+      "summary": "Returns the left context size.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getRightContextSize",
+      "type": "function",
+      "name": "getRightContextSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        759,
+        761
+      ],
+      "summary": "Returns the right context size.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getHMMManager",
+      "type": "function",
+      "name": "getHMMManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        763,
+        765
+      ],
+      "summary": "Returns the HMM manager.",
+      "tags": [
+        "getter",
+        "accessor",
+        "htk"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:logInfo",
+      "type": "function",
+      "name": "logInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        767,
+        787
+      ],
+      "summary": "Logs information about the loader.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "lineRange": [
+        938,
+        940
+      ],
+      "summary": "Applies a transform to the model clusters.",
+      "tags": [
+        "method",
+        "htk",
+        "function"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:GMMDiag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNgauss",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNgauss",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWeight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setWeight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setVar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setVar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setMean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setMean",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMean",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:save",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:load",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTK",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKheader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKheader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKtailer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:saveHTKtailer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadHTK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadHTK",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadScaleKMeans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:loadScaleKMeans",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:precomputeDistance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:precomputeDistance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:computeLogLikes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:computeLogLikes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getLogLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getLogLike",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWinningGauss",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getWinningGauss",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNcoefs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getNcoefs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMarginal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getMarginal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:merge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:merge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getGauss",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:getGauss",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setNom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:setNom",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:isEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:isEqual",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get1phIt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get1phIt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get3phIt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:get3phIt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getStateIdx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getStateIdx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMidx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMidx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNstates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNstates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMnames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMnames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmms",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsMono",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsMono",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsTri",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getNhmmsTri",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMMIndex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:getHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:HMMSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHTK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHTK",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadTiedList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadTiedList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadTrans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:loadHTKGauss",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:findState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java:findState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLogLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLogLike",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:HMMState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:setLab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:setLab",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java:getLab",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:SingleHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getBaseName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getBaseName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getLeft",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getLeft",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getRight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getRight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:isEmitting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:isEmitting",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setTrans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:setTrans",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTransIdx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTransIdx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTrans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getTrans",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNstates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNstates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNbEmittingStates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java:getNbEmittingStates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:HTKLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:load",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadModelFiles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getContextIndependentUnits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getContextIndependentUnits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:createSenonePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:readWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:loadHMMPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:sameSenoneSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationVectorPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMeansTransformationVectorPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVariancePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVariancePool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationVectorPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getVarianceTransformationVectorPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMixtureWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getMixtureWeights",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransitionMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransitionMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransformMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getTransformMatrix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getSenonePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getSenonePool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getLeftContextSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getLeftContextSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getRightContextSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getRightContextSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getHMMManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:getHMMManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:logInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:logInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java:update",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

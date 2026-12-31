@@ -1,0 +1,1924 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "file",
+      "name": "ScoreProvider.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "summary": "Interface defining the scoring contract for decoder components, exposing overall and per-component scores for acoustic data frames.",
+      "tags": [
+        "java",
+        "interface",
+        "scoring",
+        "decoder",
+        "acoustic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java:ScoreProvider",
+      "type": "class",
+      "name": "ScoreProvider",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "lineRange": [
+        18,
+        35
+      ],
+      "summary": "Scoring interface with getScore and getComponentScore used by decoder scorers.",
+      "tags": [
+        "interface",
+        "scoring",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "type": "file",
+      "name": "ActiveListFactory.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "summary": "Abstract configurable factory for creating active lists, declaring absolute/relative beam width and strict pruning configuration properties.",
+      "tags": [
+        "java",
+        "factory",
+        "active-list",
+        "beam-pruning",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java:ActiveListFactory",
+      "type": "class",
+      "name": "ActiveListFactory",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "lineRange": [
+        19,
+        79
+      ],
+      "summary": "Configurable abstract factory base class producing ActiveList instances with configurable beam pruning.",
+      "tags": [
+        "factory",
+        "active-list",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "type": "file",
+      "name": "StateHistoryTracker.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "summary": "Tracks per-frame token counts grouped by word history to produce decoder state-statistics diagnostics.",
+      "tags": [
+        "java",
+        "statistics",
+        "token",
+        "word-history",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:StateHistoryTracker",
+      "type": "class",
+      "name": "StateHistoryTracker",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "lineRange": [
+        15,
+        139
+      ],
+      "summary": "Aggregates token counts by word history for a single frame and supports dump summaries.",
+      "tags": [
+        "statistics",
+        "token",
+        "word-history"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "lineRange": [
+        38,
+        47
+      ],
+      "summary": "Records a token word-history state into per-sequence frame statistics.",
+      "tags": [
+        "statistics",
+        "token",
+        "accumulator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "type": "file",
+      "name": "WordTracker.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "summary": "Tracks per-frame word-level token statistics grouped by word sequence for decoder diagnostics and dump summaries.",
+      "tags": [
+        "java",
+        "statistics",
+        "token",
+        "word-history",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:WordTracker",
+      "type": "class",
+      "name": "WordTracker",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "lineRange": [
+        18,
+        154
+      ],
+      "summary": "Aggregates word-level token counts by word sequence for a frame and supports dump summaries.",
+      "tags": [
+        "statistics",
+        "token",
+        "word-history"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "lineRange": [
+        42,
+        51
+      ],
+      "summary": "Accumulates a token's word history into per-sequence frame statistics.",
+      "tags": [
+        "statistics",
+        "token",
+        "accumulator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:getWordSequence",
+      "type": "function",
+      "name": "getWordSequence",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "lineRange": [
+        78,
+        91
+      ],
+      "summary": "Extracts the word sequence from a token, stopping at the last word search state.",
+      "tags": [
+        "word-history",
+        "token",
+        "extraction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "type": "file",
+      "name": "JSGFBaseGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "summary": "Abstract base grammar that parses JSGF rule syntax into a grammar node graph, handling alternatives, sequences, repetition counts, tags and weights.",
+      "tags": [
+        "java",
+        "grammar",
+        "jsgf",
+        "parser",
+        "speech"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "class",
+      "name": "JSGFBaseGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        168,
+        700
+      ],
+      "summary": "Abstract grammar base implementing JSGF parsing and rule-to-grammar conversion.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "parser"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "function",
+      "name": "JSGFBaseGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        192,
+        205
+      ],
+      "summary": "Configures the JSGF base grammar from URL, name, flags and dictionary, then loads the grammar.",
+      "tags": [
+        "constructor",
+        "grammar",
+        "jsgf"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        218,
+        229
+      ],
+      "summary": "Registers configuration properties for base URL, grammar name, optimization and filler/silence flags.",
+      "tags": [
+        "configuration",
+        "properties",
+        "grammar"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        291,
+        301
+      ],
+      "summary": "Loads JSGF source, processes rules into grammar nodes and commits the compiled grammar.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "compilation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRule",
+      "type": "function",
+      "name": "processRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        321,
+        344
+      ],
+      "summary": "Converts a parsed JSGF rule into grammar nodes wired as alternatives from the rule node.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "rule-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleName",
+      "type": "function",
+      "name": "processRuleName",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        353,
+        396
+      ],
+      "summary": "Resolves a rule name token to an existing or newly loaded rule grammar node.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "rule-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleCount",
+      "type": "function",
+      "name": "processRuleCount",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        405,
+        429
+      ],
+      "summary": "Builds grammar nodes for repeated rule counts such as exact, at-least and range repetitions.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "repetition"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleAlternatives",
+      "type": "function",
+      "name": "processRuleAlternatives",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        438,
+        460
+      ],
+      "summary": "Expands a list of JSGF alternatives into parallel weighted grammar branches.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "alternatives"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:getNormalizedWeights",
+      "type": "function",
+      "name": "getNormalizedWeights",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        469,
+        493
+      ],
+      "summary": "Converts JSGF alternative weights into normalized log-domain probabilities.",
+      "tags": [
+        "grammar",
+        "weights",
+        "log-domain"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleSequence",
+      "type": "function",
+      "name": "processRuleSequence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        502,
+        535
+      ],
+      "summary": "Chains a sequence of rule items into connected grammar nodes.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "sequence"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:dumpGrammar",
+      "type": "function",
+      "name": "dumpGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "lineRange": [
+        593,
+        607
+      ],
+      "summary": "Writes a textual dump of the compiled grammar for debugging.",
+      "tags": [
+        "grammar",
+        "debugging",
+        "dump"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "type": "file",
+      "name": "JSGFGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "summary": "Concrete JSGF grammar that resolves grammar files and imports, then compiles fully-qualified rules into the grammar graph.",
+      "tags": [
+        "java",
+        "grammar",
+        "jsgf",
+        "grammar-loader",
+        "speech"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:JSGFGrammar",
+      "type": "class",
+      "name": "JSGFGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        160,
+        364
+      ],
+      "summary": "JSGF grammar loader resolving grammar files, imports and fully-qualified rules.",
+      "tags": [
+        "grammar",
+        "jsgf",
+        "grammar-loader"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:grammarNameToURL",
+      "type": "function",
+      "name": "grammarNameToURL",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        187,
+        213
+      ],
+      "summary": "Resolves a grammar name to a URL relative to the configured base location.",
+      "tags": [
+        "jsgf",
+        "url",
+        "resolution"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:commitChanges",
+      "type": "function",
+      "name": "commitChanges",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        223,
+        269
+      ],
+      "summary": "Reloads the JSGF grammar, resolves imports and fully-qualified rules, and updates the grammar graph.",
+      "tags": [
+        "jsgf",
+        "grammar",
+        "loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadImports",
+      "type": "function",
+      "name": "loadImports",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        277,
+        296
+      ],
+      "summary": "Loads imported JSGF grammars referenced by the current grammar.",
+      "tags": [
+        "jsgf",
+        "imports",
+        "loader"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadNamedGrammar",
+      "type": "function",
+      "name": "loadNamedGrammar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        310,
+        319
+      ],
+      "summary": "Loads and caches a named grammar composition unit.",
+      "tags": [
+        "jsgf",
+        "grammar-loader",
+        "cache"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadFullQualifiedRules",
+      "type": "function",
+      "name": "loadFullQualifiedRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "lineRange": [
+        329,
+        361
+      ],
+      "summary": "Loads rules from imported grammars referenced by fully-qualified names.",
+      "tags": [
+        "jsgf",
+        "imports",
+        "rule-resolution"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "file",
+      "name": "WordSequence.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "summary": "Immutable bounded sequence of words supporting comparison, hashing, sub-sequences and eviction of the oldest word.",
+      "tags": [
+        "java",
+        "data-model",
+        "word-history",
+        "immutable",
+        "comparison"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/WordSequence.java:WordSequence",
+      "type": "class",
+      "name": "WordSequence",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "lineRange": [
+        28,
+        273
+      ],
+      "summary": "Immutable bounded list of words with ordering, hashing and oldest-word eviction.",
+      "tags": [
+        "data-model",
+        "word-history",
+        "immutable"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:addWord",
+      "type": "function",
+      "name": "addWord",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "lineRange": [
+        97,
+        113
+      ],
+      "summary": "Returns a new sequence with the word appended, evicting the oldest when at capacity.",
+      "tags": [
+        "word-history",
+        "immutable",
+        "eviction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "lineRange": [
+        152,
+        170
+      ],
+      "summary": "Drops words beyond the maximum size and returns the trimmed sequence.",
+      "tags": [
+        "word-history",
+        "trimming",
+        "immutable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:hashCode",
+      "type": "function",
+      "name": "hashCode",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "lineRange": [
+        211,
+        221
+      ],
+      "summary": "Computes a hash code consistent with sequence equality.",
+      "tags": [
+        "hashing",
+        "equality",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:compareTo",
+      "type": "function",
+      "name": "compareTo",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "lineRange": [
+        263,
+        272
+      ],
+      "summary": "Lexicographically compares this word sequence with another sequence.",
+      "tags": [
+        "comparison",
+        "ordering",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "type": "file",
+      "name": "HMMPool.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "summary": "Pool of context-dependent HMMs that resolves, synthesizes and caches units by base unit ID and left/right context.",
+      "tags": [
+        "java",
+        "acoustic-model",
+        "hmm",
+        "pooling",
+        "cache"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "class",
+      "name": "HMMPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        31,
+        398
+      ],
+      "summary": "Context-dependent HMM pool and unit-ID mapping supporting synthesis and caching.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "pooling"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "function",
+      "name": "HMMPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        51,
+        103
+      ],
+      "summary": "Initializes the pool from an acoustic model, indexing CI and context-dependent HMMs.",
+      "tags": [
+        "constructor",
+        "acoustic-model",
+        "hmm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:synthesizeUnit",
+      "type": "function",
+      "name": "synthesizeUnit",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        117,
+        149
+      ],
+      "summary": "Creates a synthetic unit from base ID, left/right context and position.",
+      "tags": [
+        "acoustic-model",
+        "unit",
+        "synthesis"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getID",
+      "type": "function",
+      "name": "getID",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        192,
+        203
+      ],
+      "summary": "Looks up or assigns the numeric ID for a unit/HMM entry.",
+      "tags": [
+        "acoustic-model",
+        "mapping",
+        "lookup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:buildID",
+      "type": "function",
+      "name": "buildID",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        232,
+        252
+      ],
+      "summary": "Combines base unit and context IDs into a composite context-dependent unit ID.",
+      "tags": [
+        "acoustic-model",
+        "id",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getUnitNameFromID",
+      "type": "function",
+      "name": "getUnitNameFromID",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        293,
+        306
+      ],
+      "summary": "Decodes a composite unit ID back into a readable unit name.",
+      "tags": [
+        "acoustic-model",
+        "id",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getHMM",
+      "type": "function",
+      "name": "getHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        323,
+        354
+      ],
+      "summary": "Retrieves or synthesizes an HMM for a base unit with given contexts and position.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "lookup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:dumpInfo",
+      "type": "function",
+      "name": "dumpInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        359,
+        368
+      ],
+      "summary": "Prints information about pooled units and HMMs for debugging.",
+      "tags": [
+        "debugging",
+        "dump",
+        "acoustic-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:benchmark",
+      "type": "function",
+      "name": "benchmark",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "lineRange": [
+        382,
+        397
+      ],
+      "summary": "Measures and reports HMM creation and lookup performance.",
+      "tags": [
+        "benchmark",
+        "performance",
+        "acoustic-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "type": "file",
+      "name": "Buffer.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "summary": "Numeric accumulator buffer for acoustic model training statistics supporting linear and log-domain accumulate, normalize and floor operations.",
+      "tags": [
+        "java",
+        "acoustic-model",
+        "training",
+        "numeric",
+        "log-domain"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:Buffer",
+      "type": "class",
+      "name": "Buffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        18,
+        312
+      ],
+      "summary": "Accumulator buffer with log-domain and linear accumulate, normalize and floor helpers.",
+      "tags": [
+        "acoustic-model",
+        "training",
+        "numeric"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:Buffer",
+      "type": "function",
+      "name": "Buffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        38,
+        49
+      ],
+      "summary": "Allocates a numeric buffer with optional log-domain handling and an identifier.",
+      "tags": [
+        "constructor",
+        "buffer",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:accumulate",
+      "type": "function",
+      "name": "accumulate",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        91,
+        101
+      ],
+      "summary": "Adds data entries into the buffer in linear or log domain.",
+      "tags": [
+        "accumulator",
+        "training",
+        "numeric"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logAccumulate",
+      "type": "function",
+      "name": "logAccumulate",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        111,
+        123
+      ],
+      "summary": "Accumulates buffer values in the log domain using LogMath addition.",
+      "tags": [
+        "accumulator",
+        "log-domain",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        130,
+        145
+      ],
+      "summary": "Normalizes buffer values so that they sum to one.",
+      "tags": [
+        "normalization",
+        "numeric",
+        "training"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logNormalizeNonZero",
+      "type": "function",
+      "name": "logNormalizeNonZero",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        168,
+        177
+      ],
+      "summary": "Performs log-domain normalization over non-zero buffer entries.",
+      "tags": [
+        "normalization",
+        "log-domain",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:normalizeToSum",
+      "type": "function",
+      "name": "normalizeToSum",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        181,
+        192
+      ],
+      "summary": "Scales buffer entries to a target sum.",
+      "tags": [
+        "normalization",
+        "numeric",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logNormalizeToSum",
+      "type": "function",
+      "name": "logNormalizeToSum",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        201,
+        216
+      ],
+      "summary": "Performs log-domain normalization to a target sum using LogMath.",
+      "tags": [
+        "normalization",
+        "log-domain",
+        "training"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:floor",
+      "type": "function",
+      "name": "floor",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        225,
+        235
+      ],
+      "summary": "Clamps buffer entries below a minimum floor value.",
+      "tags": [
+        "flooring",
+        "numeric",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logFloor",
+      "type": "function",
+      "name": "logFloor",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "lineRange": [
+        244,
+        254
+      ],
+      "summary": "Clamps entries in the log domain to a minimum log floor.",
+      "tags": [
+        "flooring",
+        "log-domain",
+        "training"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "type": "file",
+      "name": "AFlatLinguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "summary": "Flat-grammar linguist that compiles a grammar into a flat search graph of HMM states for decoding, including an optional out-of-grammar branch.",
+      "tags": [
+        "java",
+        "linguist",
+        "search-graph",
+        "grammar",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "class",
+      "name": "AFlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        47,
+        1507
+      ],
+      "summary": "Flat-grammar linguist compiling a grammar into a static flat search graph with optional out-of-grammar branch.",
+      "tags": [
+        "linguist",
+        "search-graph",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "function",
+      "name": "AFlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        142,
+        176
+      ],
+      "summary": "Configures the flat linguist with acoustic model, grammar, probabilities and out-of-grammar options.",
+      "tags": [
+        "constructor",
+        "linguist",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        188,
+        217
+      ],
+      "summary": "Declares configurable properties for grammar, acoustic model, unit manager and insertion probabilities.",
+      "tags": [
+        "configuration",
+        "properties",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        245,
+        257
+      ],
+      "summary": "Allocates acoustic model resources and compiles the grammar search graph.",
+      "tags": [
+        "allocation",
+        "linguist",
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:compileGrammar",
+      "type": "function",
+      "name": "compileGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        293,
+        305
+      ],
+      "summary": "Compiles the grammar graph and initializes initial states and unit maps.",
+      "tags": [
+        "grammar",
+        "compilation",
+        "search-graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:initUnitMaps",
+      "type": "function",
+      "name": "initUnitMaps",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        319,
+        348
+      ],
+      "summary": "Recursively initializes unit maps for grammar nodes.",
+      "tags": [
+        "grammar",
+        "unit-map",
+        "traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:collectNextUnits",
+      "type": "function",
+      "name": "collectNextUnits",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "lineRange": [
+        362,
+        384
+      ],
+      "summary": "Collects units reachable from a grammar node for flat graph expansion.",
+      "tags": [
+        "grammar",
+        "unit-map",
+        "traversal"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java:ScoreProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java:ScoreProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java:ActiveListFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java:ActiveListFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:StateHistoryTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:StateHistoryTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:WordTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:WordTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java:getWordSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleAlternatives",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:getNormalizedWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:processRuleSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:dumpGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:JSGFGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:JSGFGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:grammarNameToURL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:commitChanges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:commitChanges",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadImports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadNamedGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:loadFullQualifiedRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSequence.java:WordSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSequence.java:WordSequence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:addWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:addWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:trim",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:trim",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:hashCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:hashCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:compareTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/WordSequence.java:compareTo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:HMMPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:synthesizeUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:buildID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:buildID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getUnitNameFromID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:getHMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:dumpInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:dumpInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java:benchmark",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:Buffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:Buffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:accumulate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logAccumulate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logNormalizeNonZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:normalizeToSum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logNormalizeToSum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:floor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java:logFloor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:AFlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:allocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:compileGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:initUnitMaps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java:collectNextUnits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java:JSGFGrammar",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java:JSGFBaseGrammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

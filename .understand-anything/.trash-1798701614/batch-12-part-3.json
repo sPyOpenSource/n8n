@@ -1,0 +1,1533 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "type": "file",
+      "name": "KaldiLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "summary": "Loader that reads Kaldi acoustic model files and implements the Loader interface for Kaldi-based decoding.",
+      "tags": [
+        "code",
+        "java",
+        "loader",
+        "kaldi",
+        "interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "class",
+      "name": "KaldiLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        42,
+        293
+      ],
+      "summary": "Kaldi acoustic model loader implementing the Loader interface.",
+      "tags": [
+        "class",
+        "java",
+        "loader",
+        "kaldi",
+        "interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "function",
+      "name": "KaldiLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        63,
+        64
+      ],
+      "summary": "Constructs the Kaldi loader, optionally with location and unit manager.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "kaldi",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        70,
+        73
+      ],
+      "summary": "Initializes the loader with a location and unit manager.",
+      "tags": [
+        "method",
+        "kaldi",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        75,
+        78
+      ],
+      "summary": "Applies component configuration properties.",
+      "tags": [
+        "method",
+        "kaldi",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        85,
+        116
+      ],
+      "summary": "Loads the Kaldi acoustic model, building the transition model, senone pool and HMM manager.",
+      "tags": [
+        "method",
+        "kaldi",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:loadTransform",
+      "type": "function",
+      "name": "loadTransform",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        118,
+        151
+      ],
+      "summary": "Loads the transform matrix from final.mat.",
+      "tags": [
+        "method",
+        "kaldi",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:loadProperties",
+      "type": "function",
+      "name": "loadProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        153,
+        165
+      ],
+      "summary": "Loads model properties from feat.params.",
+      "tags": [
+        "method",
+        "kaldi",
+        "loading"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getSenonePool",
+      "type": "function",
+      "name": "getSenonePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        172,
+        174
+      ],
+      "summary": "Returns the senone pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getHMMManager",
+      "type": "function",
+      "name": "getHMMManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        181,
+        183
+      ],
+      "summary": "Returns the HMM manager.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getContextIndependentUnits",
+      "type": "function",
+      "name": "getContextIndependentUnits",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        192,
+        194
+      ],
+      "summary": "Returns the map of context-independent units.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getLeftContextSize",
+      "type": "function",
+      "name": "getLeftContextSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        201,
+        203
+      ],
+      "summary": "Returns the left context size.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getRightContextSize",
+      "type": "function",
+      "name": "getRightContextSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        210,
+        212
+      ],
+      "summary": "Returns the right context size.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getProperties",
+      "type": "function",
+      "name": "getProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        217,
+        219
+      ],
+      "summary": "Returns the model properties.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:logInfo",
+      "type": "function",
+      "name": "logInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        224,
+        225
+      ],
+      "summary": "Logs information about the loader.",
+      "tags": [
+        "method",
+        "kaldi",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansPool",
+      "type": "function",
+      "name": "getMeansPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        230,
+        232
+      ],
+      "summary": "Returns the means pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationMatrixPool",
+      "type": "function",
+      "name": "getMeansTransformationMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        237,
+        239
+      ],
+      "summary": "Returns the means transformation matrix pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationVectorPool",
+      "type": "function",
+      "name": "getMeansTransformationVectorPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        244,
+        246
+      ],
+      "summary": "Returns the means transformation vector pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVariancePool",
+      "type": "function",
+      "name": "getVariancePool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        251,
+        253
+      ],
+      "summary": "Returns the variance pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationMatrixPool",
+      "type": "function",
+      "name": "getVarianceTransformationMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        258,
+        260
+      ],
+      "summary": "Returns the variance transformation matrix pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationVectorPool",
+      "type": "function",
+      "name": "getVarianceTransformationVectorPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        265,
+        267
+      ],
+      "summary": "Returns the variance transformation vector pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMixtureWeights",
+      "type": "function",
+      "name": "getMixtureWeights",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        272,
+        274
+      ],
+      "summary": "Returns the mixture weights (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransitionMatrixPool",
+      "type": "function",
+      "name": "getTransitionMatrixPool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        279,
+        281
+      ],
+      "summary": "Returns the transition matrix pool (not implemented).",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransformMatrix",
+      "type": "function",
+      "name": "getTransformMatrix",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        286,
+        288
+      ],
+      "summary": "Returns the transform matrix.",
+      "tags": [
+        "getter",
+        "accessor",
+        "kaldi"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "lineRange": [
+        290,
+        292
+      ],
+      "summary": "Applies a transform to the model clusters (not implemented yet).",
+      "tags": [
+        "method",
+        "kaldi",
+        "function"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "type": "file",
+      "name": "LazyHmmManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "summary": "HMMManager extension that creates context-dependent HMMs on demand from a Kaldi model using event maps.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "class",
+      "name": "LazyHmmManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        25,
+        134
+      ],
+      "summary": "Lazy HMM manager building context-dependent HMMs from Kaldi models on demand.",
+      "tags": [
+        "class",
+        "java",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "function",
+      "name": "LazyHmmManager",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        32,
+        47
+      ],
+      "summary": "Constructs the lazy HMM manager and parses the context dependency event map.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseEventMap",
+      "type": "function",
+      "name": "parseEventMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        49,
+        65
+      ],
+      "summary": "Parses a context dependency event map token.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseSplitEventMap",
+      "type": "function",
+      "name": "parseSplitEventMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        67,
+        81
+      ],
+      "summary": "Parses a split event map from the parser.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseTableEventMap",
+      "type": "function",
+      "name": "parseTableEventMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        83,
+        95
+      ],
+      "summary": "Parses a table event map from the parser.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:get",
+      "type": "function",
+      "name": "get",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "lineRange": [
+        97,
+        133
+      ],
+      "summary": "Returns an HMM for a position and unit, creating it lazily if needed.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "file",
+      "name": "Loader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "summary": "Generic interface for acoustic model loaders, exposing pools of means, variances, senones, transition matrices and model properties.",
+      "tags": [
+        "code",
+        "java",
+        "loader",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java:Loader",
+      "type": "class",
+      "name": "Loader",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "lineRange": [
+        25,
+        146
+      ],
+      "summary": "Acoustic model loader interface exposing model pools and properties.",
+      "tags": [
+        "class",
+        "java",
+        "loader",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "type": "file",
+      "name": "Pool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "summary": "Generic typed object pool for sharing acoustic-model data such as means, variances and senones, with named features.",
+      "tags": [
+        "code",
+        "java",
+        "data-structure"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "class",
+      "name": "Pool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        20,
+        121
+      ],
+      "summary": "Generic typed object pool for shared acoustic-model data.",
+      "tags": [
+        "class",
+        "java",
+        "data-structure"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "function",
+      "name": "Pool",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        33,
+        36
+      ],
+      "summary": "Constructs a new object pool with the given name.",
+      "tags": [
+        "constructor",
+        "initialization",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        43,
+        45
+      ],
+      "summary": "Returns the pool name.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:get",
+      "type": "function",
+      "name": "get",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        54,
+        56
+      ],
+      "summary": "Returns the object with the given ID from the pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:indexOf",
+      "type": "function",
+      "name": "indexOf",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        64,
+        66
+      ],
+      "summary": "Returns the ID of a given object in the pool.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:put",
+      "type": "function",
+      "name": "put",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        74,
+        80
+      ],
+      "summary": "Places an object in the pool at the given ID.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:size",
+      "type": "function",
+      "name": "size",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        87,
+        89
+      ],
+      "summary": "Returns the number of objects in the pool.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:logInfo",
+      "type": "function",
+      "name": "logInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        96,
+        98
+      ],
+      "summary": "Logs pool information to a logger.",
+      "tags": [
+        "method",
+        "function",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:setFeature",
+      "type": "function",
+      "name": "setFeature",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        106,
+        108
+      ],
+      "summary": "Sets a named feature value on the pool.",
+      "tags": [
+        "setter",
+        "mutator",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getFeature",
+      "type": "function",
+      "name": "getFeature",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "lineRange": [
+        117,
+        120
+      ],
+      "summary": "Returns a named feature value from the pool.",
+      "tags": [
+        "getter",
+        "accessor",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "type": "file",
+      "name": "Senone",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "summary": "Interface representing a set of acoustic data that can be scored against a feature vector; serializable.",
+      "tags": [
+        "code",
+        "java",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java:Senone",
+      "type": "class",
+      "name": "Senone",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "lineRange": [
+        21,
+        68
+      ],
+      "summary": "Acoustic data interface scoreable against a feature vector.",
+      "tags": [
+        "class",
+        "java",
+        "interface"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:KaldiLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:init",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:load",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:loadTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:loadProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getSenonePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getSenonePool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getHMMManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getHMMManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getContextIndependentUnits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getContextIndependentUnits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getLeftContextSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getLeftContextSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getRightContextSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getRightContextSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:logInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:logInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationVectorPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMeansTransformationVectorPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVariancePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVariancePool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationVectorPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getVarianceTransformationVectorPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMixtureWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getMixtureWeights",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransitionMatrixPool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransitionMatrixPool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransformMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:getTransformMatrix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java:update",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:LazyHmmManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseEventMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseSplitEventMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:parseTableEventMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:get",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java:get",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java:Loader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java:Loader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:Pool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:get",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:get",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:indexOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:indexOf",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:put",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:put",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:size",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:logInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:logInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:setFeature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:setFeature",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getFeature",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java:getFeature",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java:Senone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java:Senone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

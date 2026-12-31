@@ -1,0 +1,2993 @@
+{
+  "scriptCompleted": true,
+  "entryPointCandidates": [
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "score": 5,
+      "name": "DemoRunner.java",
+      "summary": "Demo entry point that configures a recognizer, runs each demo class in turn, and prints recognition results."
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "score": 4,
+      "name": "AlignerDemo.java",
+      "summary": "Demo aligning text to audio using SpeechAligner and LongTextAligner, printing per-word alignment timing."
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav",
+      "score": 2,
+      "name": "10001-90210-01803.wav",
+      "summary": "Demo audio recording used by the aligner demonstration for forced alignment testing."
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "score": 2,
+      "name": "AbstractDecoder.java",
+      "summary": "Abstract base class implementing decoder functionality independent of the pull/push paradigm; manages a SearchManager, result listeners, and the allocate/decode/deallocate lifecycle shared by live and batch recognizers."
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/feature/AbstractFeatureExtractor.java",
+      "score": 2,
+      "name": "AbstractFeatureExtractor.java",
+      "summary": "Abstract base class for frontend feature extractors, managing a cepstrum buffer and signal chain."
+    }
+  ],
+  "fanInRanking": [
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "fanIn": 68,
+      "name": "PropertySheet.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "fanIn": 67,
+      "name": "PropertyException.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "fanIn": 51,
+      "name": "Data.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "fanIn": 50,
+      "name": "LogMath.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "fanIn": 37,
+      "name": "Word.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "fanIn": 30,
+      "name": "Configurable.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "fanIn": 27,
+      "name": "Dictionary.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "fanIn": 27,
+      "name": "S4Integer.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "fanIn": 25,
+      "name": "Unit.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Result.java",
+      "fanIn": 22,
+      "name": "Result.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "fanIn": 21,
+      "name": "DoubleData.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "fanIn": 19,
+      "name": "WordSequence.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "fanIn": 18,
+      "name": "Pronunciation.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "fanIn": 17,
+      "name": "S4Double.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "fanIn": 16,
+      "name": "DataProcessingException.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "fanIn": 16,
+      "name": "S4Boolean.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "fanIn": 16,
+      "name": "S4Component.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "fanIn": 16,
+      "name": "SearchState.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "fanIn": 16,
+      "name": "TimerPool.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "fanIn": 16,
+      "name": "UnitManager.java"
+    }
+  ],
+  "fanOutRanking": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "fanOut": 93,
+      "name": "Sphinx3Loader"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "fanOut": 67,
+      "name": "JSGFRuleGrammar.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "fanOut": 66,
+      "name": "JSGFParser.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Result.java",
+      "fanOut": 65,
+      "name": "Result.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "fanOut": 58,
+      "name": "GMMDiag"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "fanOut": 58,
+      "name": "KaldiLoader"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "fanOut": 56,
+      "name": "HTKLoader"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "fanOut": 55,
+      "name": "NISTAlign.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Graph.java",
+      "fanOut": 54,
+      "name": "Graph.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "fanOut": 50,
+      "name": "Fst.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "fanOut": 48,
+      "name": "JavaCharStream.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "fanOut": 44,
+      "name": "Item.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "fanOut": 42,
+      "name": "CommandInterpreter.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "fanOut": 40,
+      "name": "NGramBuffer.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "fanOut": 40,
+      "name": "USEnglishTokenizer.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "fanOut": 39,
+      "name": "LexTreeLinguist.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "fanOut": 38,
+      "name": "JSGFParserTokenManager.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "fanOut": 36,
+      "name": "HMMSet"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Node.java",
+      "fanOut": 36,
+      "name": "Node.java"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/audio/AudioPanel.java",
+      "fanOut": 35,
+      "name": "AudioPanel.java"
+    }
+  ],
+  "bfsTraversal": {
+    "startNode": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+    "order": [
+      "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "file:src/edu/cmu/sphinx/result/Result.java",
+      "file:src/edu/cmu/sphinx/util/Range.java",
+      "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "file:src/edu/cmu/sphinx/util/machlearn/OVector.java"
+    ],
+    "depthMap": {
+      "file:src/edu/cmu/sphinx/demo/DemoRunner.java": 0,
+      "file:src/edu/cmu/sphinx/api/Configuration.java": 1,
+      "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java": 1,
+      "file:src/edu/cmu/sphinx/api/SpeechResult.java": 1,
+      "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java": 1,
+      "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java": 1,
+      "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java": 1,
+      "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java": 1,
+      "file:src/edu/cmu/sphinx/result/WordResult.java": 1,
+      "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java": 2,
+      "file:src/edu/cmu/sphinx/recognizer/Recognizer.java": 2,
+      "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java": 2,
+      "file:src/edu/cmu/sphinx/api/SpeechAligner.java": 2,
+      "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java": 2,
+      "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java": 2,
+      "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java": 2,
+      "file:src/edu/cmu/sphinx/speakerid/Segment.java": 2,
+      "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java": 2,
+      "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java": 2,
+      "file:src/edu/cmu/sphinx/util/TimeFrame.java": 2,
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java": 2,
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java": 2,
+      "file:src/edu/cmu/sphinx/util/LogMath.java": 2,
+      "file:src/edu/cmu/sphinx/decoder/Decoder.java": 3,
+      "file:src/edu/cmu/sphinx/decoder/ResultListener.java": 3,
+      "file:src/edu/cmu/sphinx/decoder/ResultProducer.java": 3,
+      "file:src/edu/cmu/sphinx/instrumentation/Monitor.java": 3,
+      "file:src/edu/cmu/sphinx/instrumentation/Resetable.java": 3,
+      "file:src/edu/cmu/sphinx/result/Result.java": 3,
+      "file:src/edu/cmu/sphinx/util/Range.java": 3,
+      "file:src/edu/cmu/sphinx/util/Utilities.java": 3,
+      "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java": 3,
+      "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java": 3,
+      "file:src/edu/cmu/sphinx/decoder/search/Token.java": 3,
+      "file:src/edu/cmu/sphinx/frontend/FloatData.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/SearchState.java": 3,
+      "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java": 3,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java": 3,
+      "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java": 4,
+      "file:src/edu/cmu/sphinx/util/props/PropertyException.java": 4,
+      "file:src/edu/cmu/sphinx/util/props/PropertySheet.java": 4,
+      "file:src/edu/cmu/sphinx/util/props/S4Integer.java": 4,
+      "file:src/edu/cmu/sphinx/util/props/Configurable.java": 4,
+      "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java": 4,
+      "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java": 4,
+      "file:src/edu/cmu/sphinx/frontend/Data.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/WordSequence.java": 4,
+      "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java": 4,
+      "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/WordSearchState.java": 4,
+      "file:src/edu/cmu/sphinx/util/MatrixUtils.java": 4,
+      "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java": 4,
+      "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java": 4,
+      "file:src/edu/cmu/sphinx/util/TimerPool.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java": 4,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java": 5,
+      "file:src/edu/cmu/sphinx/util/props/S4Component.java": 5,
+      "file:src/edu/cmu/sphinx/util/props/S4String.java": 5,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java": 5,
+      "file:src/edu/cmu/sphinx/frontend/DoubleData.java": 5,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java": 5,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java": 5,
+      "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java": 5,
+      "file:src/edu/cmu/sphinx/util/machlearn/OVector.java": 6
+    },
+    "byDepth": {
+      "0": [
+        "file:src/edu/cmu/sphinx/demo/DemoRunner.java"
+      ],
+      "1": [
+        "file:src/edu/cmu/sphinx/api/Configuration.java",
+        "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+        "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+        "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+        "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+        "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+        "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+        "file:src/edu/cmu/sphinx/result/WordResult.java"
+      ],
+      "2": [
+        "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+        "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+        "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+        "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+        "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+        "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+        "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+        "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+        "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+        "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+        "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+        "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+        "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+        "file:src/edu/cmu/sphinx/util/LogMath.java"
+      ],
+      "3": [
+        "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+        "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+        "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+        "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+        "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+        "file:src/edu/cmu/sphinx/result/Result.java",
+        "file:src/edu/cmu/sphinx/util/Range.java",
+        "file:src/edu/cmu/sphinx/util/Utilities.java",
+        "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+        "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+        "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+        "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+        "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+        "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+        "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+        "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+        "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+      ],
+      "4": [
+        "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+        "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+        "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+        "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+        "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+        "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+        "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+        "file:src/edu/cmu/sphinx/frontend/Data.java",
+        "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+        "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+        "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+        "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+        "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+        "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+        "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+        "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+        "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+        "file:src/edu/cmu/sphinx/util/TimerPool.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java"
+      ],
+      "5": [
+        "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+        "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+        "file:src/edu/cmu/sphinx/util/props/S4String.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+        "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java"
+      ],
+      "6": [
+        "file:src/edu/cmu/sphinx/util/machlearn/OVector.java"
+      ]
+    }
+  },
+  "nonCodeFiles": {
+    "documentation": [],
+    "infrastructure": [],
+    "data": [],
+    "config": [
+      {
+        "id": "config:src/edu/cmu/sphinx/api/default.config.xml",
+        "name": "default.config.xml",
+        "type": "config",
+        "summary": "Default Sphinx-4 recognizer configuration wiring decoder, search managers, linguists, and monitors as property-sheet components."
+      },
+      {
+        "id": "file:src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml",
+        "name": "spectrogram.config.xml",
+        "type": "config",
+        "summary": "XML configuration for the spectrogram display front-end component in the audio tools."
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "nodes": [
+        "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+        "file:src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java",
+        "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java"
+      ],
+      "edgeCount": 4
+    },
+    {
+      "nodes": [
+        "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+        "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java"
+      ],
+      "edgeCount": 2
+    },
+    {
+      "nodes": [
+        "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java"
+      ],
+      "edgeCount": 2
+    },
+    {
+      "nodes": [
+        "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+        "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java"
+      ],
+      "edgeCount": 2
+    }
+  ],
+  "layers": {
+    "count": 6,
+    "list": [
+      {
+        "id": "layer:utility",
+        "name": "Utility Layer",
+        "description": "Shared foundations used across the recognizer: LogMath log-domain math, caches and timers, the property-sheet configuration system, and FST/semiring primitives."
+      },
+      {
+        "id": "layer:frontend",
+        "name": "Frontend Layer",
+        "description": "Audio front-end pipeline that converts raw audio into cepstral features: data sources (microphone, files, streams), processors, feature extractors, filter banks, FFT/DCT transforms, and voice-activity endpointing."
+      },
+      {
+        "id": "layer:service",
+        "name": "Service Layer",
+        "description": "Core recognition services: linguists that build search graphs from grammars/dictionaries/language models, decoders and search managers that run the token search, JSGF grammars, and result/lattice data structures."
+      },
+      {
+        "id": "layer:data",
+        "name": "Data Layer",
+        "description": "Acoustic and language model data files shipped with the recognizer: pronunciation dictionaries, language models, and HMM parameter definitions (means, variances, mixtures, transition matrices)."
+      },
+      {
+        "id": "layer:api",
+        "name": "API Layer",
+        "description": "Public recognizer entry points and configuration (StreamSpeechRecognizer, LiveSpeechRecognizer, Configuration, Recognizer contract) plus the default recognizer configuration that wires the decoder, search manager, and linguist."
+      },
+      {
+        "id": "layer:infrastructure",
+        "name": "Infrastructure Layer",
+        "description": "Applications and tooling built on the recognition core: model training, forced alignment, speaker identification, batch/live/demo recognizers, audio utilities, and runtime instrumentation monitors."
+      }
+    ]
+  },
+  "nodeSummaryIndex": {
+    "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java": {
+      "name": "PhoneLoop.java",
+      "type": "file",
+      "summary": "Builds a phone-loop search graph from an acoustic model used as the out-of-grammar recognition branch."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java": {
+      "name": "DynamicFlatLinguist.java",
+      "type": "file",
+      "summary": "Flat-grammar linguist that dynamically expands grammar nodes into search states so large grammars can be decoded without full upfront compilation."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java": {
+      "name": "OutOfGrammarGraph.java",
+      "type": "file",
+      "summary": "Builds an out-of-grammar phone-loop search graph reachable from a grammar search state for open-vocabulary recognition."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java": {
+      "name": "Dictionary.java",
+      "type": "file",
+      "summary": "Interface for dictionaries that resolve words to pronunciations and declare dictionary configuration properties."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java": {
+      "name": "Word.java",
+      "type": "file",
+      "summary": "Immutable word model storing spelling, pronunciations and filler status, with comparison and hashing behavior."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java": {
+      "name": "AlternativeState.java",
+      "type": "file",
+      "summary": "Sentence HMM state representing a set of alternative word choices under a grammar state in the flat linguist graph."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java": {
+      "name": "FlatLinguist.java",
+      "type": "file",
+      "summary": "Flat linguist that compiles a grammar into a SentenceHMMState graph with context-dependent unit expansion, caching and out-of-grammar support."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/GrammarState.java": {
+      "name": "GrammarState.java",
+      "type": "file",
+      "summary": "Non-emitting SentenceHMMState wrapping a grammar node in the flat linguist search graph."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java": {
+      "name": "SentenceHMMState.java",
+      "type": "file",
+      "summary": "Base class for flat-linguist search states providing graph links, word history, visitation, naming, labels and serialization."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/WordState.java": {
+      "name": "WordState.java",
+      "type": "file",
+      "summary": "Sentence HMM state representing a single word alternative in the flat linguist graph."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java": {
+      "name": "ClassBasedLanguageModel.java",
+      "type": "file",
+      "summary": "Language model wrapper that maps words to classes via a ClassMap and delegates probability queries to a backing class language model."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java": {
+      "name": "ClassMap.java",
+      "type": "file",
+      "summary": "Loads class definitions and maps words, classes and class probabilities for class-based language modeling."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java": {
+      "name": "FSTGrammar.java",
+      "type": "file",
+      "summary": "Grammar implementation that parses finite-state transducer grammar files into grammar nodes and weighted word transitions."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java": {
+      "name": "Grammar.java",
+      "type": "file",
+      "summary": "Abstract base grammar maintaining a graph of grammar nodes and arcs with node creation, filler/silence insertion, optimization, sampling and dumping."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java": {
+      "name": "GrammarArc.java",
+      "type": "file",
+      "summary": "Single transition out of a grammar node carrying the destination node and log-domain probability."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java": {
+      "name": "GrammarNode.java",
+      "type": "file",
+      "summary": "Node in a grammar graph storing word alternatives, successor arcs and final status, with optimization, traversal and DOT/GDL export."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java": {
+      "name": "LMGrammar.java",
+      "type": "file",
+      "summary": "Grammar that constructs a search graph from a language model vocabulary and n-gram probabilities."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java": {
+      "name": "LatticeGrammar.java",
+      "type": "file",
+      "summary": "Grammar that converts a recognition result lattice into a grammar graph with nodes and word arcs."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java": {
+      "name": "SimpleWordListGrammar.java",
+      "type": "file",
+      "summary": "Grammar that builds a simple word-list graph from a text file, with optional looping between start and end."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java": {
+      "name": "ScoreProvider.java",
+      "type": "file",
+      "summary": "Interface defining the scoring contract for decoder components, exposing overall and per-component scores for acoustic data frames."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java": {
+      "name": "ActiveListFactory.java",
+      "type": "file",
+      "summary": "Abstract configurable factory for creating active lists, declaring absolute/relative beam width and strict pruning configuration properties."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java": {
+      "name": "StateHistoryTracker.java",
+      "type": "file",
+      "summary": "Tracks per-frame token counts grouped by word history to produce decoder state-statistics diagnostics."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java": {
+      "name": "WordTracker.java",
+      "type": "file",
+      "summary": "Tracks per-frame word-level token statistics grouped by word sequence for decoder diagnostics and dump summaries."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java": {
+      "name": "JSGFBaseGrammar.java",
+      "type": "file",
+      "summary": "Abstract base grammar that parses JSGF rule syntax into a grammar node graph, handling alternatives, sequences, repetition counts, tags and weights."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFGrammar.java": {
+      "name": "JSGFGrammar.java",
+      "type": "file",
+      "summary": "Concrete JSGF grammar that resolves grammar files and imports, then compiles fully-qualified rules into the grammar graph."
+    },
+    "file:src/edu/cmu/sphinx/linguist/WordSequence.java": {
+      "name": "WordSequence.java",
+      "type": "file",
+      "summary": "Immutable bounded sequence of words supporting comparison, hashing, sub-sequences and eviction of the oldest word."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java": {
+      "name": "HMMPool.java",
+      "type": "file",
+      "summary": "Pool of context-dependent HMMs that resolves, synthesizes and caches units by base unit ID and left/right context."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java": {
+      "name": "Buffer.java",
+      "type": "file",
+      "summary": "Numeric accumulator buffer for acoustic model training statistics supporting linear and log-domain accumulate, normalize and floor operations."
+    },
+    "file:src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java": {
+      "name": "AFlatLinguist.java",
+      "type": "file",
+      "summary": "Flat-grammar linguist that compiles a grammar into a flat search graph of HMM states for decoding, including an optional out-of-grammar branch."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Utterance.java": {
+      "name": "Utterance.java",
+      "type": "file",
+      "summary": "Interface representing a trainer utterance that holds and iterates over transcripts."
+    },
+    "file:src/edu/cmu/sphinx/util/Cache.java": {
+      "name": "Cache.java",
+      "type": "file",
+      "summary": "Simple unsynchronized cache mapping keys to objects while tracking hits and misses."
+    },
+    "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java": {
+      "name": "ExtendedStreamTokenizer.java",
+      "type": "file",
+      "summary": "Stream tokenizer extension providing typed getters, string/comment skipping, unget, and line tracking for text model files."
+    },
+    "file:src/edu/cmu/sphinx/util/LogMath.java": {
+      "name": "LogMath.java",
+      "type": "file",
+      "summary": "Singleton log-math utility for adding/subtracting probabilities in the log domain with optional lookup tables and base conversion."
+    },
+    "file:src/edu/cmu/sphinx/util/SphinxLogFormatter.java": {
+      "name": "SphinxLogFormatter.java",
+      "type": "file",
+      "summary": "Java logging formatter producing Sphinx-style log output with optional terse mode."
+    },
+    "file:src/edu/cmu/sphinx/util/Timer.java": {
+      "name": "Timer.java",
+      "type": "file",
+      "summary": "Reusable timer accumulating elapsed time statistics across repeated start/stop intervals."
+    },
+    "file:src/edu/cmu/sphinx/util/TimerPool.java": {
+      "name": "TimerPool.java",
+      "type": "file",
+      "summary": "Pooled registry of named timers with caching, reset, and summary reporting."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java": {
+      "name": "ConfigurationManagerUtils.java",
+      "type": "file",
+      "summary": "Utility class for manipulating Sphinx configuration: validation, XML/GDL output, property setting, class-relationship checks, and resource resolution."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4String.java": {
+      "name": "S4String.java",
+      "type": "file",
+      "summary": "Annotation marking configuration properties of type String."
+    },
+    "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java": {
+      "name": "LinguistDumper.java",
+      "type": "file",
+      "summary": "Instrumentation linguist processor that dumps the search graph nodes and arcs to a file for debugging."
+    },
+    "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java": {
+      "name": "LinguistTimer.java",
+      "type": "file",
+      "summary": "Instrumentation utility that wraps a linguist to measure and report per-state timing statistics."
+    },
+    "file:src/edu/cmu/sphinx/result/Edge.java": {
+      "name": "Edge.java",
+      "type": "file",
+      "summary": "Lattice edge connecting two nodes with acoustic and language-model scores, supporting binary serialization and dump formats."
+    },
+    "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java": {
+      "name": "GDLLatticeFactory.java",
+      "type": "file",
+      "summary": "Factory that constructs a Lattice from a GDL (graph description language) grammar file and dictionary."
+    },
+    "file:src/edu/cmu/sphinx/result/Lattice.java": {
+      "name": "Lattice.java",
+      "type": "file",
+      "summary": "Word lattice of nodes and edges supporting path extraction, SLF serialization, posterior computation, and Viterbi best-path decoding."
+    },
+    "file:src/edu/cmu/sphinx/result/LatticeRescorer.java": {
+      "name": "LatticeRescorer.java",
+      "type": "file",
+      "summary": "Rescores lattice edges using an injected language model and propagates scores along all paths."
+    },
+    "file:src/edu/cmu/sphinx/result/Node.java": {
+      "name": "Node.java",
+      "type": "file",
+      "summary": "Lattice node representing a word at a time frame, with entering/leaving edges, scores, and ancestor relationships."
+    },
+    "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java": {
+      "name": "SimpleTranscript.java",
+      "type": "file",
+      "summary": "Concrete Transcript implementation wrapping a word sequence and dictionary for trainer use."
+    },
+    "file:src/edu/cmu/sphinx/trainer/SimpleUtterance.java": {
+      "name": "SimpleUtterance.java",
+      "type": "file",
+      "summary": "Concrete Utterance implementation holding an utterance ID and its collection of transcripts."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Transcript.java": {
+      "name": "Transcript.java",
+      "type": "file",
+      "summary": "Interface for a trainer transcript providing text, dictionary, word iteration, and word-count operations."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java": {
+      "name": "DynamicTrigramModel.java",
+      "type": "file",
+      "summary": "Dynamic trigram language model backed by a dictionary and word history, computing runtime word probabilities and unigram smear."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java": {
+      "name": "InterpolatedLanguageModel.java",
+      "type": "file",
+      "summary": "Language model that linearly interpolates probabilities from multiple wrapped language models using configurable weights."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java": {
+      "name": "LanguageModel.java",
+      "type": "file",
+      "summary": "Core interface defining the contract for all language models: probability lookup, smear, vocabulary access, and lifecycle."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java": {
+      "name": "NetworkLanguageModel.java",
+      "type": "file",
+      "summary": "Language model client that queries word-sequence probabilities from a remote network service and caches responses in an LRU cache."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java": {
+      "name": "SimpleNGramModel.java",
+      "type": "file",
+      "summary": "Text ARPA n-gram language model loader that parses n-gram files into memory and answers probability and backoff queries."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java": {
+      "name": "KeywordOptimizerLargeNGramModel.java",
+      "type": "file",
+      "summary": "Large n-gram model subclass that boosts probabilities for configured keyword phrases."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java": {
+      "name": "LargeNGramModel.java",
+      "type": "file",
+      "summary": "High-performance binary n-gram language model using memory-mapped n-gram buffers, caching, and waited smear info for large vocabularies."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java": {
+      "name": "LargeTrigramModel.java",
+      "type": "file",
+      "summary": "Convenience subclass of LargeNGramModel preconfigured for trigram language models with a trigram cache."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java": {
+      "name": "NgramTrieModel.java",
+      "type": "file",
+      "summary": "Trie-based n-gram language model that stores n-grams in compact trie structures for fast probability and backoff lookups."
+    },
+    "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java": {
+      "name": "LRUCache.java",
+      "type": "file",
+      "summary": "Sized least-recently-used cache built on LinkedHashMap with automatic eviction of the eldest entry."
+    },
+    "file:src/edu/cmu/sphinx/decoder/Decoder.java": {
+      "name": "Decoder.java",
+      "type": "file",
+      "summary": "Concrete decoder that wires a SearchManager to decode audio into Result objects, applying feature block-size configuration and firing result listeners."
+    },
+    "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java": {
+      "name": "NullPruner.java",
+      "type": "file",
+      "summary": "No-op pruner implementation that leaves the active list untouched while satisfying the Pruner lifecycle."
+    },
+    "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java": {
+      "name": "SimplePruner.java",
+      "type": "file",
+      "summary": "Pruner implementation that purges the active list after each frame."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java": {
+      "name": "BackgroundModelNormalizer.java",
+      "type": "file",
+      "summary": "Score normalizer that rescales token scores against the best-scoring background-model token to compensate for pruning bias."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java": {
+      "name": "MaxScoreNormalizer.java",
+      "type": "file",
+      "summary": "Score normalizer that rescales every scoreable token relative to the best token score."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java": {
+      "name": "Scoreable.java",
+      "type": "file",
+      "summary": "Interface for data items that can be acoustically scored, exposing score calculation, score access, normalization, and a descending score comparator."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java": {
+      "name": "SimpleAcousticScorer.java",
+      "type": "file",
+      "summary": "Single-threaded acoustic scorer that pulls feature frames from the frontend, scores active tokens, and normalizes scores."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java": {
+      "name": "ActiveListManager.java",
+      "type": "file",
+      "summary": "Interface for managing per-search-state active lists used during token pruning and expansion."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java": {
+      "name": "AlternateHypothesisManager.java",
+      "type": "file",
+      "summary": "Tracks alternate (losing) predecessors for tokens so lattice and n-best hypotheses can be recovered, capping stored alternates per token."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java": {
+      "name": "PartitionActiveListFactory.java",
+      "type": "file",
+      "summary": "Active list factory that creates partition-based active lists using quickselect partitioning by token score for linear-time beam pruning."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java": {
+      "name": "Partitioner.java",
+      "type": "file",
+      "summary": "Quickselect-style partitioner that splits token arrays around a score threshold for active-list beam pruning."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java": {
+      "name": "SimpleActiveListFactory.java",
+      "type": "file",
+      "summary": "Active list factory producing array-backed sorted active lists with beam pruning."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java": {
+      "name": "SimpleActiveListManager.java",
+      "type": "file",
+      "summary": "Default active list manager that maintains one active list per search-state order and iterates non-emitting lists during search."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java": {
+      "name": "SortingActiveListFactory.java",
+      "type": "file",
+      "summary": "Active list factory producing active lists that sort all tokens on purge."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java": {
+      "name": "TokenHeapSearchManager.java",
+      "type": "file",
+      "summary": "Search manager extension that maintains a bounded heap of best tokens per search state instead of a single best token."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java": {
+      "name": "TokenSearchManager.java",
+      "type": "file",
+      "summary": "Abstract search manager base supplying token-lattice result predecessor logic and word-lattice/keep-all-tokens configuration."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java": {
+      "name": "WordActiveListFactory.java",
+      "type": "file",
+      "summary": "Active list factory for word-only active lists that limits duplicate paths per word and filler count under beam pruning."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DataBlocker.java": {
+      "name": "DataBlocker.java",
+      "type": "file",
+      "summary": "Frontend data processor that re-blocks incoming DoubleData into fixed-size blocks based on a configured block size in milliseconds."
+    },
+    "file:src/edu/cmu/sphinx/frontend/GainControlProcessor.java": {
+      "name": "GainControlProcessor.java",
+      "type": "file",
+      "summary": "Frontend data processor that multiplies incoming audio samples by a configurable gain factor."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java": {
+      "name": "SpeechClassifier.java",
+      "type": "file",
+      "summary": "Voice activity detector that classifies audio frames as speech or non-speech using Schmidt-Nielsen level tracking and emits SpeechClassifiedData."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java": {
+      "name": "SpeechMarker.java",
+      "type": "file",
+      "summary": "Frontend processor that inserts SpeechStartSignal and SpeechEndSignal markers into a stream of speech-classified data using configurable lead and trail timing."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/BatchAGC.java": {
+      "name": "BatchAGC.java",
+      "type": "file",
+      "summary": "Batch automatic gain control processor that buffers an utterance, normalizes peak energy, and outputs the processed frames."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/BatchCMN.java": {
+      "name": "BatchCMN.java",
+      "type": "file",
+      "summary": "Batch cepstral mean normalization processor that buffers an utterance, subtracts its mean cepstrum, and outputs normalized frames."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java": {
+      "name": "BatchVarNorm.java",
+      "type": "file",
+      "summary": "Batch cepstral variance normalization processor that scales each cepstral coefficient to unit variance over an utterance."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/FrameDropper.java": {
+      "name": "FrameDropper.java",
+      "type": "file",
+      "summary": "Frontend processor that drops every Nth feature frame or replaces it with the previous frame to reduce decoding cost."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/LiveCMN.java": {
+      "name": "LiveCMN.java",
+      "type": "file",
+      "summary": "Online cepstral mean normalization processor that estimates and decays the running mean cepstrum without waiting for the full utterance."
+    },
+    "file:src/edu/cmu/sphinx/frontend/filter/Dither.java": {
+      "name": "Dither.java",
+      "type": "file",
+      "summary": "Frontend processor that adds small random dither noise to audio samples to avoid zero-energy and floating-point issues."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java": {
+      "name": "AudioFileDataSource.java",
+      "type": "file",
+      "summary": "Front-end data source that reads audio files or streams via Java Sound and emits DoubleData frames with start/end signals."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/DataDumper.java": {
+      "name": "DataDumper.java",
+      "type": "file",
+      "summary": "Debug data processor that prints data frames and speech classifications to standard output."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/Microphone.java": {
+      "name": "Microphone.java",
+      "type": "file",
+      "summary": "Live microphone audio source capturing PCM audio through Java Sound and emitting DoubleData frames with endpoint signals."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java": {
+      "name": "StreamDataSource.java",
+      "type": "file",
+      "summary": "Front-end data source that reads raw PCM frames from an input stream with configured sample format."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/VUMeter.java": {
+      "name": "VUMeter.java",
+      "type": "file",
+      "summary": "Utility computing RMS, average, peak, and clipping VU meter levels from audio sample data."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java": {
+      "name": "ConfigMonitor.java",
+      "type": "file",
+      "summary": "Monitor that optionally prints, dumps as HTML/GDL, or saves the live configuration when the recognizer state changes."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java": {
+      "name": "SpeechClassifiedData.java",
+      "type": "file",
+      "summary": "Wrapper around DoubleData adding a speech/non-speech classification flag."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java": {
+      "name": "MelFrequencyFilterBank.java",
+      "type": "file",
+      "summary": "Mel-scale filter bank processor that transforms FFT spectra into Mel-warped filter energies."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java": {
+      "name": "PLPCepstrumProducer.java",
+      "type": "file",
+      "summary": "Produces PLP cepstra by applying power-law compression, LPC analysis, and cosine transform to filter-bank spectra."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java": {
+      "name": "PLPFrequencyFilterBank.java",
+      "type": "file",
+      "summary": "Bark-scale PLP critical-band filter bank with equal-loudness weighting."
+    },
+    "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java": {
+      "name": "DiscreteCosineTransform.java",
+      "type": "file",
+      "summary": "Applies a Mel-to-cepstrum discrete cosine transform to log Mel filter energies."
+    },
+    "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java": {
+      "name": "DiscreteFourierTransform.java",
+      "type": "file",
+      "summary": "Radix-2 FFT processor computing power spectra of windowed frames using precomputed twiddle weights."
+    },
+    "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java": {
+      "name": "Lifter.java",
+      "type": "file",
+      "summary": "Applies sinusoidal liftering to cepstral features to compensate for high-order cepstral sensitivity."
+    },
+    "file:src/edu/cmu/sphinx/frontend/FloatData.java": {
+      "name": "FloatData.java",
+      "type": "file",
+      "summary": "Float-precision data container implementing Data with stream metadata and conversion from DoubleData."
+    },
+    "file:src/edu/cmu/sphinx/frontend/FrontEnd.java": {
+      "name": "FrontEnd.java",
+      "type": "file",
+      "summary": "Audio front-end pipeline that instantiates a configurable chain of data processors, drives frame extraction, and dispatches signal events."
+    },
+    "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java": {
+      "name": "DataBufferProcessor.java",
+      "type": "file",
+      "summary": "Branches front-end data to listeners while buffering frames for downstream retrieval with optional blocking waits."
+    },
+    "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java": {
+      "name": "DataListener.java",
+      "type": "file",
+      "summary": "Callback interface for components that consume front-end data frames."
+    },
+    "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java": {
+      "name": "FrontEndSplitter.java",
+      "type": "file",
+      "summary": "Splits the front-end data stream to multiple registered DataListener consumers."
+    },
+    "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java": {
+      "name": "Denoise.java",
+      "type": "file",
+      "summary": "Spectral-subtraction noise reduction processor that estimates noise statistics and attenuates noise in double frame data."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java": {
+      "name": "AbstractVoiceActivityDetector.java",
+      "type": "file",
+      "summary": "Abstract base processor for voice activity detectors exposing the isSpeech contract."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java": {
+      "name": "ThreadedAcousticScorer.java",
+      "type": "file",
+      "summary": "Multithreaded acoustic scorer that partitions scoreables across a fixed thread pool to compute senone scores in parallel."
+    },
+    "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java": {
+      "name": "BaseDataProcessor.java",
+      "type": "file",
+      "summary": "Abstract base class for front-end data processors providing predecessor chaining and the standard DataProcessor lifecycle."
+    },
+    "file:src/edu/cmu/sphinx/frontend/Data.java": {
+      "name": "Data.java",
+      "type": "file",
+      "summary": "Marker interface representing a unit of data flowing through the front-end pipeline."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DataEndSignal.java": {
+      "name": "DataEndSignal.java",
+      "type": "file",
+      "summary": "Signal object emitted at the end of an audio stream carrying duration and timestamp metadata."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java": {
+      "name": "DataProcessingException.java",
+      "type": "file",
+      "summary": "Runtime exception thrown when a front-end data processor fails while handling audio data."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java": {
+      "name": "DataStartSignal.java",
+      "type": "file",
+      "summary": "Signal object emitted at stream start carrying the audio sample rate and timestamp."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DoubleData.java": {
+      "name": "DoubleData.java",
+      "type": "file",
+      "summary": "Data container holding double-precision sample or feature arrays with sample rate, frame number, and collect time metadata."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/Token.java": {
+      "name": "Token.java",
+      "type": "file",
+      "summary": "Represents a single token in the decoder's recognition trellis, tracking search state, predecessor links, acoustic/language/insertion scores, and path reconstruction helpers. It is the core unit propagated through the search manager."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java": {
+      "name": "TokenTracker.java",
+      "type": "file",
+      "summary": "Debugging helper that tracks active token counts per search state across frames and utterances and reports summary and detailed statistics."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java": {
+      "name": "TokenTypeTracker.java",
+      "type": "file",
+      "summary": "Debugging utility that counts tokens by search-state type and HMM position (word, unit, begin/end/single/internal HMM, other) and prints the breakdown."
+    },
+    "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java": {
+      "name": "HMMSearchState.java",
+      "type": "file",
+      "summary": "Interface for search states that wrap an HMM state, exposing the underlying HMMState to the decoder."
+    },
+    "file:src/edu/cmu/sphinx/linguist/SearchGraph.java": {
+      "name": "SearchGraph.java",
+      "type": "file",
+      "summary": "Interface defining the search graph contract: initial search state, number of state orders, and whether word tokens come first."
+    },
+    "file:src/edu/cmu/sphinx/linguist/SearchState.java": {
+      "name": "SearchState.java",
+      "type": "file",
+      "summary": "Core interface for a state in a language search space, declaring successor arcs, emitting/final flags, pretty/signature strings, word history, lex state, and order."
+    },
+    "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java": {
+      "name": "SearchStateArc.java",
+      "type": "file",
+      "summary": "Interface representing a transition arc to a successor search state with composite, language, and insertion probabilities."
+    },
+    "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java": {
+      "name": "UnitSearchState.java",
+      "type": "file",
+      "summary": "Interface for search states associated with an acoustic Unit."
+    },
+    "file:src/edu/cmu/sphinx/linguist/WordSearchState.java": {
+      "name": "WordSearchState.java",
+      "type": "file",
+      "summary": "Interface for word-level search states exposing the pronunciation and whether the state marks the start of a word."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java": {
+      "name": "AcousticModel.java",
+      "type": "file",
+      "summary": "Interface for an acoustic model, defining allocation lifecycle, HMM lookup/iteration, context-independent unit access, context sizes, and configuration support."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java": {
+      "name": "Context.java",
+      "type": "file",
+      "summary": "Base class representing phonetic context for a unit, providing equality, hashing, naming, and partial-match semantics extended by LeftRightContext."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java": {
+      "name": "HMM.java",
+      "type": "file",
+      "summary": "Interface representing a left-to-right hidden Markov model with its unit, base unit, states, position, order, and initial state."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java": {
+      "name": "HMMPosition.java",
+      "type": "file",
+      "summary": "Enumeration of HMM positions within a word (BEGIN, END, SINGLE, INTERNAL, UNDEFINED) with character lookup and word beginning/end predicates."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java": {
+      "name": "HMMState.java",
+      "type": "file",
+      "summary": "Interface for an individual state in an HMM, exposing mixture components and weights, senone scoring, emitting status, and successor arcs."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java": {
+      "name": "HMMStateArc.java",
+      "type": "file",
+      "summary": "Value class describing a transition to an HMM state along with its linear probability."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java": {
+      "name": "LeftRightContext.java",
+      "type": "file",
+      "summary": "Context subclass carrying left and right phonetic context unit arrays, with factory creation, naming, and partial-match checks."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java": {
+      "name": "Unit.java",
+      "type": "file",
+      "summary": "Represents a speech unit such as a phone or word, supporting context-independent and context-dependent variants, base-unit linkage, keying, equality, and context matching."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java": {
+      "name": "UnitManager.java",
+      "type": "file",
+      "summary": "Creates, caches, and resolves acoustic units by name, filler flag, and context, including the shared SILENCE unit and unique base IDs."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java": {
+      "name": "HMMManager.java",
+      "type": "file",
+      "summary": "Manages HMMs grouped by word position and unit, supporting lookup, iteration, counting, and logging of the acoustic model's HMM set."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java": {
+      "name": "SenoneHMM.java",
+      "type": "file",
+      "summary": "Concrete tied-state HMM implementation binding a unit, senone sequence, transition matrix, and word position into a left-to-right model."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java": {
+      "name": "SenoneHMMState.java",
+      "type": "file",
+      "summary": "Concrete HMM state backed by a Senone, handling mixture scoring, successor arcs, emitting/exit checks, and equality/hashing."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java": {
+      "name": "SenoneSequence.java",
+      "type": "file",
+      "summary": "Immutable ordered sequence of Senones used to identify tied-state HMM configurations, with value equality, hashing, and dump utility."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java": {
+      "name": "HMMPoolManager.java",
+      "type": "file",
+      "summary": "Package-private trainer helper that accumulates Baum-Welch statistics into buffers for means, variances, mixture weights, and transition matrices, then normalizes and updates the model."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java": {
+      "name": "ModelInitializerLoader.java",
+      "type": "file",
+      "summary": "Acoustic model loader that initializes tied-state pools, parses the phone list, builds senones/mixture weights/transition matrices, and registers HMMs."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java": {
+      "name": "Sphinx3Saver.java",
+      "type": "file",
+      "summary": "Acoustic model saver that writes means, variances, mixture weights, transition matrices, and HMM definitions in Sphinx-3 ASCII or binary formats."
+    },
+    "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java": {
+      "name": "AllphoneLinguist.java",
+      "type": "file",
+      "summary": "Linguist implementation for phone-loop allphone recognition, building context-independent or context-dependent HMM successor tables from the acoustic model."
+    },
+    "file:src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java": {
+      "name": "AllphoneSearchGraph.java",
+      "type": "file",
+      "summary": "Search graph for allphone decoding that starts from the silence HMM state and uses a two-level state order with data tokens first."
+    },
+    "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java": {
+      "name": "EnergyFilter.java",
+      "type": "file",
+      "summary": "Data processor that silently drops low-energy frames based on a configurable energy threshold, serving as a deterministic alternative to Dither."
+    },
+    "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java": {
+      "name": "DiscreteCosineTransform2.java",
+      "type": "file",
+      "summary": "Optimized mel-cosine transform used in PocketSphinx that converts mel spectra into cepstra, overriding the base DiscreteCosineTransform implementation."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java": {
+      "name": "DataConverter.java",
+      "type": "file",
+      "summary": "Frontend processor that converts DoubleData to FloatData and vice versa according to configuration while passing other Data objects unchanged."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java": {
+      "name": "DataUtil.java",
+      "type": "file",
+      "summary": "Utility methods for audio data conversion, byte and array formatting, sample-rate window sizing, and FloatData/DoubleData adaptation."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java": {
+      "name": "EnergyPlotter.java",
+      "type": "file",
+      "summary": "Debugging processor that renders the first coefficient of DoubleData frames as ASCII energy plots on stdout."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java": {
+      "name": "StreamCepstrumSource.java",
+      "type": "file",
+      "summary": "Frontend data source that produces Mel-cepstrum DoubleData frames from text or binary cepstral streams, emitting start and end signals."
+    },
+    "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java": {
+      "name": "RaisedCosineWindower.java",
+      "type": "file",
+      "summary": "Data processor that slices sample streams into overlapping frames and applies a raised-cosine (Hamming/Hanning) window, using an internal buffer for leftovers."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java": {
+      "name": "Saver.java",
+      "type": "file",
+      "summary": "Generic Configurable interface for saving tied-state acoustic model pools and HMMs to storage."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java": {
+      "name": "TiedStateAcousticModel.java",
+      "type": "file",
+      "summary": "Tied-state acoustic model that loads Sphinx-3/Kaldi models and resolves context-dependent units to HMMs, including composite senone sequences for unseen contexts."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TrainManager.java": {
+      "name": "TrainManager.java",
+      "type": "file",
+      "summary": "Configurable interface defining model initialization, context-independent training, and save/copy operations for the trainer pipeline."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Trainer.java": {
+      "name": "Trainer.java",
+      "type": "file",
+      "summary": "Configurable training driver that runs configured initialization, context-independent, and context-dependent training stages via a TrainManager."
+    },
+    "file:src/edu/cmu/sphinx/util/props/PropertyException.java": {
+      "name": "PropertyException.java",
+      "type": "file",
+      "summary": "Runtime exception describing property configuration errors with the affected component instance and property name."
+    },
+    "file:src/edu/cmu/sphinx/util/props/PropertySheet.java": {
+      "name": "PropertySheet.java",
+      "type": "file",
+      "summary": "Core property sheet holding annotated properties, resolving annotation defaults, components and component lists, and applying overrides for a Configurable."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4Boolean.java": {
+      "name": "S4Boolean.java",
+      "type": "file",
+      "summary": "Annotation declaring a boolean configuration property with default and mandatory metadata."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4Component.java": {
+      "name": "S4Component.java",
+      "type": "file",
+      "summary": "Annotation declaring a Configurable component property with its expected type and default class."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java": {
+      "name": "S4ComponentList.java",
+      "type": "file",
+      "summary": "Annotation declaring a list of Configurable component properties."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4Double.java": {
+      "name": "S4Double.java",
+      "type": "file",
+      "summary": "Annotation declaring a double configuration property with default value and range constraints."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4Integer.java": {
+      "name": "S4Integer.java",
+      "type": "file",
+      "summary": "Annotation declaring an integer configuration property with default value and range constraints."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java": {
+      "name": "TrainerAcousticModel.java",
+      "type": "file",
+      "summary": "Trainer subclass of TiedStateAcousticModel that accumulates Baum-Welch statistics through an HMMPoolManager and saves or loads trained models via a Saver."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java": {
+      "name": "TrainerScore.java",
+      "type": "file",
+      "summary": "Mutable data holder transferring per-frame features, senone and HMM state references, and forward/backward log-probabilities between trainer and acoustic model."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java": {
+      "name": "TrivialAcousticModel.java",
+      "type": "file",
+      "summary": "Minimal in-memory AcousticModel implementation with trivially scored HMMs and HMM states intended for demos and testing."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java": {
+      "name": "ClassPresentingDictionary.java",
+      "type": "file",
+      "summary": "Dictionary wrapper that presents language-model classes as words so class-based language models do not treat classes as out-of-vocabulary."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java": {
+      "name": "KeywordOptimizerModel.java",
+      "type": "file",
+      "summary": "Language model wrapper that scales n-gram probabilities by keyword-specific probability factors on top of a parent model."
+    },
+    "file:src/edu/cmu/sphinx/trainer/BaumWelchLearner.java": {
+      "name": "BaumWelchLearner.java",
+      "type": "file",
+      "summary": "Learner implementing Baum-Welch forward-backward scoring over an utterance HMM graph and emitting TrainerScore frames for parameter re-estimation."
+    },
+    "file:src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java": {
+      "name": "FlatInitializerLearner.java",
+      "type": "file",
+      "summary": "Learner that initializes acoustic model parameters with flat uniform scores for each feature frame without a pronunciation graph."
+    },
+    "file:src/edu/cmu/sphinx/trainer/SimpleControlFile.java": {
+      "name": "SimpleControlFile.java",
+      "type": "file",
+      "summary": "ControlFile implementation that reads paired audio-file and transcript lists, supports partitioning, and yields SimpleUtterance items."
+    },
+    "file:src/edu/cmu/sphinx/trainer/SimpleTrainManager.java": {
+      "name": "SimpleTrainManager.java",
+      "type": "file",
+      "summary": "Dummy TrainManager implementation that initializes models, runs Baum-Welch training iterations over control-file utterances, and saves checkpoints."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/HMMStateState.java": {
+      "name": "HMMStateState.java",
+      "type": "file",
+      "summary": "Flat search state wrapping an HMM state that exposes acoustic scores from the underlying state."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java": {
+      "name": "NonEmittingHMMState.java",
+      "type": "file",
+      "summary": "Marker subclass of HMMStateState representing non-emitting HMM states in a flat search graph."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/PronunciationState.java": {
+      "name": "PronunciationState.java",
+      "type": "file",
+      "summary": "Flat search state representing a dictionary pronunciation and implementing word-start search state behavior."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java": {
+      "name": "SentenceHMMStateArc.java",
+      "type": "file",
+      "summary": "Search state arc connecting flat sentence HMM states with language and insertion transition probabilities."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/UnitState.java": {
+      "name": "UnitState.java",
+      "type": "file",
+      "summary": "Flat search state for a unit HMM sequence tracking unit, position and state naming metadata."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java": {
+      "name": "BinaryLoader.java",
+      "type": "file",
+      "summary": "Loads large-vocabulary Sphinx n-gram binary language model files while applying language weight, word insertion penalty and unigram weight."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java": {
+      "name": "BinaryLoader.java",
+      "type": "file",
+      "summary": "Loads trie-structured n-gram language model binary files including header verification, quantized data and word tables."
+    },
+    "file:src/edu/cmu/sphinx/linguist/lextree/HMMTree.java": {
+      "name": "HMMTree.java",
+      "type": "file",
+      "summary": "Lexical HMM prefix tree that compiles dictionary pronunciations and language model probabilities into shared word/unit/HMM/end nodes."
+    },
+    "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java": {
+      "name": "LexTreeLinguist.java",
+      "type": "file",
+      "summary": "Linguist implementation that compiles dictionary, grammar and language model into a lexical HMM tree search graph and dynamic search states."
+    },
+    "file:src/edu/cmu/sphinx/linguist/util/GDLDumper.java": {
+      "name": "GDLDumper.java",
+      "type": "file",
+      "summary": "Dumps sentence HMM search graphs into AT&T Graphviz GDL format for debugging and visualization."
+    },
+    "file:src/edu/cmu/sphinx/result/TokenGraphDumper.java": {
+      "name": "TokenGraphDumper.java",
+      "type": "file",
+      "summary": "Dumps decoder token histories and alternate predecessors as GDL graphs for debugging recognition paths."
+    },
+    "file:src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java": {
+      "name": "BatchNISTRecognizer.java",
+      "type": "file",
+      "summary": "Batch NIST recognition tool that decodes CTL lists of audio files and writes CTM hypotheses for evaluation."
+    },
+    "file:src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java": {
+      "name": "BuildTranscriptHMM.java",
+      "type": "file",
+      "summary": "Builds transcript word, phoneme, HMM and model graphs used for acoustic model training."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TrainerDictionary.java": {
+      "name": "TrainerDictionary.java",
+      "type": "file",
+      "summary": "Dictionary specialized for training that builds word graphs for utterance transcripts."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java": {
+      "name": "TranscriptHMMGraph.java",
+      "type": "file",
+      "summary": "Graph node representing a transcript-level HMM training graph."
+    },
+    "file:src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java": {
+      "name": "UtteranceHMMGraph.java",
+      "type": "file",
+      "summary": "Graph implementation that assembles transcript HMM graphs for an utterance during training."
+    },
+    "file:src/edu/cmu/sphinx/util/StreamFactory.java": {
+      "name": "StreamFactory.java",
+      "type": "file",
+      "summary": "Resolves and opens input/output streams for files, resources, directories and zip archives."
+    },
+    "file:src/edu/cmu/sphinx/util/Utilities.java": {
+      "name": "Utilities.java",
+      "type": "file",
+      "summary": "General utility methods for array padding, memory dumps, numeric formatting, byte swapping and data normalization."
+    },
+    "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java": {
+      "name": "PhoneHmmSearchState.java",
+      "type": "file",
+      "summary": "Search state implementation for allphone decoding that wraps an HMM state and exposes acoustic/language scores and successors."
+    },
+    "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java": {
+      "name": "PhoneNonEmittingSearchState.java",
+      "type": "file",
+      "summary": "Non-emitting search state for allphone recognition representing phone/unit transitions without acoustic emission."
+    },
+    "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java": {
+      "name": "PhoneWordSearchState.java",
+      "type": "file",
+      "summary": "Word-level search state for allphone decoding that expands a pronunciation into phone HMM states."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java": {
+      "name": "MappingDictionary.java",
+      "type": "file",
+      "summary": "Dictionary implementation that maps words to context-independent units loaded from an external mapping file."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java": {
+      "name": "Pronunciation.java",
+      "type": "file",
+      "summary": "Represents a word's pronunciation as a sequence of unit names together with a tag and probability."
+    },
+    "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java": {
+      "name": "TextDictionary.java",
+      "type": "file",
+      "summary": "Dictionary implementation that loads word and filler dictionaries from text files, supporting addenda, word replacements and G2P fallback."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java": {
+      "name": "CIPhoneLoop.java",
+      "type": "file",
+      "summary": "Builds a flat search graph that loops over context-independent phone HMMs with unknown-word and branch states."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java": {
+      "name": "ExtendedUnitState.java",
+      "type": "file",
+      "summary": "Unit state extended with a full unit name that incorporates pronunciation index for flat HMM graphs."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java": {
+      "name": "GrammarPoint.java",
+      "type": "file",
+      "summary": "Walks grammar nodes to enumerate context-dependent unit sequences and right contexts during flat grammar compilation."
+    },
+    "file:src/edu/cmu/sphinx/tools/aligner/Aligner.java": {
+      "name": "Aligner.java",
+      "type": "file",
+      "summary": "Command-line alignment tool that splits an audio stream into utterance chunks and dumps each chunk as a separate audio file."
+    },
+    "file:src/edu/cmu/sphinx/tools/transcriber/Transcriber.java": {
+      "name": "Transcriber.java",
+      "type": "file",
+      "summary": "Command-line tool that transcribes an audio file into text using StreamSpeechRecognizer and prints the hypothesis."
+    },
+    "file:src/edu/cmu/sphinx/util/Range.java": {
+      "name": "Range.java",
+      "type": "file",
+      "summary": "Immutable numeric range with start and end endpoints and a containment check."
+    },
+    "file:src/edu/cmu/sphinx/util/TimeFrame.java": {
+      "name": "TimeFrame.java",
+      "type": "file",
+      "summary": "Time interval with start and end frames, duration, and predefined NULL and INFINITE frames."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfigHandler.java": {
+      "name": "ConfigHandler.java",
+      "type": "file",
+      "summary": "SAX XML handler that parses Sphinx configuration XML into raw property data and global properties."
+    },
+    "file:src/edu/cmu/sphinx/api/SpeechResult.java": {
+      "name": "SpeechResult.java",
+      "type": "file",
+      "summary": "Wraps a Sphinx recognition result, exposing words, hypothesis, N-best list, lattice, and confidence information."
+    },
+    "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java": {
+      "name": "StreamSpeechRecognizer.java",
+      "type": "file",
+      "summary": "Recognizes speech from an arbitrary input stream, managing recognizer allocation and hypothesis retrieval."
+    },
+    "file:src/edu/cmu/sphinx/demo/DemoRunner.java": {
+      "name": "DemoRunner.java",
+      "type": "file",
+      "summary": "Demo entry point that configures a recognizer, runs each demo class in turn, and prints recognition results."
+    },
+    "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java": {
+      "name": "AlignerDemo.java",
+      "type": "file",
+      "summary": "Demo aligning text to audio using SpeechAligner and LongTextAligner, printing per-word alignment timing."
+    },
+    "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java": {
+      "name": "AllphoneDemo.java",
+      "type": "file",
+      "summary": "Demo running allphone recognition on audio read from a classpath resource stream."
+    },
+    "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java": {
+      "name": "DialogDemo.java",
+      "type": "file",
+      "summary": "Dialog demo recognizing digits and weather queries through a live recognizer with grammar-based interaction."
+    },
+    "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java": {
+      "name": "SpeakerIdentificationDemo.java",
+      "type": "file",
+      "summary": "Demo for speaker identification: performs adaptive decoding, clusters segments by speaker, and prints speaker intervals."
+    },
+    "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java": {
+      "name": "TranscriberDemo.java",
+      "type": "file",
+      "summary": "Demo transcribing audio from a classpath resource stream into text using StreamSpeechRecognizer."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java": {
+      "name": "MelFrequencyFilterBank2.java",
+      "type": "file",
+      "summary": "Frontend DSP component that builds and applies a mel-frequency filter bank to convert linear FFT spectra into mel-scale filterbank energies."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java": {
+      "name": "AlignerGrammar.java",
+      "type": "file",
+      "summary": "Builds a grammar from a word set for alignment, creating grammar nodes for words and alternatives, then post-processing the structure."
+    },
+    "file:src/edu/cmu/sphinx/result/WordResult.java": {
+      "name": "WordResult.java",
+      "type": "file",
+      "summary": "Represents a single recognized word with its time frame, score, confidence, and pronunciation."
+    },
+    "file:src/edu/cmu/sphinx/speakerid/Segment.java": {
+      "name": "Segment.java",
+      "type": "file",
+      "summary": "Represents a time-bounded audio segment with start time, length, and features, comparable by start time."
+    },
+    "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java": {
+      "name": "SpeakerCluster.java",
+      "type": "file",
+      "summary": "Groups speaker segments with an associated feature matrix and BIC value, supporting segment management, merging, and interval extraction."
+    },
+    "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java": {
+      "name": "SpeakerIdentification.java",
+      "type": "file",
+      "summary": "Performs speaker identification and clustering using BIC-based distance, change-point detection, and agglomerative merging of speaker clusters."
+    },
+    "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java": {
+      "name": "LongTextAligner.java",
+      "type": "file",
+      "summary": "Aligns a query word sequence against a reference word database using tuple-based dynamic-programming search, producing word-level text alignments."
+    },
+    "file:src/edu/cmu/sphinx/alignment/SimpleTokenizer.java": {
+      "name": "SimpleTokenizer.java",
+      "type": "file",
+      "summary": "Tokenizes text by expanding punctuation and whitespace into a list of word tokens; implements the TextTokenizer interface."
+    },
+    "file:src/edu/cmu/sphinx/alignment/TextTokenizer.java": {
+      "name": "TextTokenizer.java",
+      "type": "file",
+      "summary": "Defines the text tokenizer contract used by alignment components to expand text into tokens."
+    },
+    "file:src/edu/cmu/sphinx/api/Configuration.java": {
+      "name": "Configuration.java",
+      "type": "file",
+      "summary": "Holds speech recognition configuration: acoustic model, dictionary, grammar, language model paths, grammar name/usage, and sample rate."
+    },
+    "file:src/edu/cmu/sphinx/api/Context.java": {
+      "name": "Context.java",
+      "type": "file",
+      "summary": "Central recognition context that wraps a ConfigurationManager and provides component lookup, property setting, and speech-source configuration for recognizers."
+    },
+    "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java": {
+      "name": "LiveSpeechRecognizer.java",
+      "type": "file",
+      "summary": "High-level API for live microphone-based speech recognition: allocates the recognizer, streams microphone audio, and retrieves results."
+    },
+    "file:src/edu/cmu/sphinx/api/SpeechAligner.java": {
+      "name": "SpeechAligner.java",
+      "type": "file",
+      "summary": "Performs forced alignment of audio to a transcript, combining a recognizer, grammar, LongTextAligner, and tokenizer to produce word-level alignments."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java": {
+      "name": "CompositeSenone.java",
+      "type": "file",
+      "summary": "CompositeSenone extends ScoreCachingSenone to combine multiple senones into a single weighted composite scorer."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java": {
+      "name": "GaussianMixture.java",
+      "type": "file",
+      "summary": "Represents a Gaussian mixture acoustic model that scores feature frames across mixture components and weights."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java": {
+      "name": "GaussianWeights.java",
+      "type": "file",
+      "summary": "Stores per-state Gaussian mixture weights and converts them to a pool representation for tied-state acoustic models."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java": {
+      "name": "MixtureComponent.java",
+      "type": "file",
+      "summary": "Represents a single Gaussian component with mean/variance transformations and precomputed distance scoring for acoustic features."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java": {
+      "name": "ScoreCachingSenone.java",
+      "type": "file",
+      "summary": "Abstract base class for senones that caches the score computed for the current feature frame."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java": {
+      "name": "DiagGmm.java",
+      "type": "file",
+      "summary": "Kaldi-style diagonal Gaussian mixture model loaded from text model files, extending ScoreCachingSenone."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java": {
+      "name": "MixtureComponentSet.java",
+      "type": "file",
+      "summary": "Manages a set of mixture components with top-Gaussian pruning and score-queue caching for efficient acoustic scoring."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java": {
+      "name": "PrunableMixtureComponent.java",
+      "type": "file",
+      "summary": "Extends MixtureComponent with threshold-based pruning and cached partial scores for top-Gaussian selection."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java": {
+      "name": "SetBasedGaussianMixture.java",
+      "type": "file",
+      "summary": "Gaussian mixture that delegates scoring to a shared MixtureComponentSet for set-based tied-mixture models."
+    },
+    "file:src/edu/cmu/sphinx/util/Complex.java": {
+      "name": "Complex.java",
+      "type": "file",
+      "summary": "Mutable complex number utility supporting arithmetic operations used by Fourier transforms and signal processing."
+    },
+    "file:src/edu/cmu/sphinx/util/CustomThreadFactory.java": {
+      "name": "CustomThreadFactory.java",
+      "type": "file",
+      "summary": "ThreadFactory implementation that creates named daemon threads with a configured priority."
+    },
+    "file:src/edu/cmu/sphinx/util/MatrixUtils.java": {
+      "name": "MatrixUtils.java",
+      "type": "file",
+      "summary": "Utility methods for printing matrices and converting between double and float arrays."
+    },
+    "file:src/edu/cmu/sphinx/util/machlearn/OVector.java": {
+      "name": "OVector.java",
+      "type": "file",
+      "summary": "Simple numeric vector wrapper used by machine learning utilities, with equality and hashing support."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java": {
+      "name": "ConfigurableAdapter.java",
+      "type": "file",
+      "summary": "Abstract base adapter implementing Configurable with name and logger initialization helpers."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java": {
+      "name": "ConfigurationManager.java",
+      "type": "file",
+      "summary": "Central singleton registry managing component property sheets, global properties, configuration overrides, and change listeners."
+    },
+    "file:src/edu/cmu/sphinx/util/props/tools/GDLDumper.java": {
+      "name": "GDLDumper.java",
+      "type": "file",
+      "summary": "Generates GDL graph descriptions of Sphinx component configurations for visualization."
+    },
+    "file:src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java": {
+      "name": "HTMLDumper.java",
+      "type": "file",
+      "summary": "Generates HTML reports showing Sphinx component configurations and property sheets."
+    },
+    "file:src/edu/cmu/sphinx/result/FrameStatistics.java": {
+      "name": "FrameStatistics.java",
+      "type": "file",
+      "summary": "Abstract container exposing frame-level recognition statistics such as best score, best unit, and best state."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/AudioTool.java": {
+      "name": "AudioTool.java",
+      "type": "file",
+      "summary": "Swing GUI tool for recording, playing, and visualizing audio waveforms, spectrograms, and cepstra; also dumps audio device info."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java": {
+      "name": "CepstrumPanel.java",
+      "type": "file",
+      "summary": "Swing panel that runs a front-end pipeline and paints the cepstral spectrogram for loaded audio."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java": {
+      "name": "SpectrogramPanel.java",
+      "type": "file",
+      "summary": "Swing panel that computes and paints the spectrogram of audio using a front-end pipeline."
+    },
+    "file:src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java": {
+      "name": "BandDetector.java",
+      "type": "file",
+      "summary": "Command-line tool that analyzes audio files to detect bandwidth and signal versus background energy levels."
+    },
+    "file:src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java": {
+      "name": "BatchDecoderRecognizer.java",
+      "type": "file",
+      "summary": "Batch speech recognition driver that decodes audio files from a control list and writes hypotheses."
+    },
+    "file:src/edu/cmu/sphinx/tools/batch/SphinxShell.java": {
+      "name": "SphinxShell.java",
+      "type": "file",
+      "summary": "Interactive shell entry point for loading and running Sphinx-4 configurations."
+    },
+    "file:src/edu/cmu/sphinx/tools/endpoint/Segmenter.java": {
+      "name": "Segmenter.java",
+      "type": "file",
+      "summary": "Tool for endpointing audio files or CTL lists using a front-end pipeline and writing segmented WAV files."
+    },
+    "file:src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java": {
+      "name": "FeatureFileDumper.java",
+      "type": "file",
+      "summary": "Utility that extracts front-end features from audio and dumps them to binary or ASCII files."
+    },
+    "file:src/edu/cmu/sphinx/fst/utils/Pair.java": {
+      "name": "Pair.java",
+      "type": "file",
+      "summary": "Generic immutable pair data structure holding left and right values, with equals, hashCode, and toString implementations."
+    },
+    "file:src/edu/cmu/sphinx/fst/utils/Utils.java": {
+      "name": "Utils.java",
+      "type": "file",
+      "summary": "Utility class providing sequence search, index lookup, and string array conversion helpers used across the FST package."
+    },
+    "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java": {
+      "name": "G2PConverter.java",
+      "type": "file",
+      "summary": "Grapheme-to-phoneme converter that builds weighted FSTs from dictionary entries, using composition, arc sorting, projection, and N-shortest-paths algorithms for phoneticization."
+    },
+    "file:src/edu/cmu/sphinx/linguist/g2p/Path.java": {
+      "name": "Path.java",
+      "type": "file",
+      "summary": "Data structure representing a path through an FST with associated cost, used by the N-shortest-paths algorithm for result tracking."
+    },
+    "file:src/edu/cmu/sphinx/fst/State.java": {
+      "name": "State.java",
+      "type": "file",
+      "summary": "Represents a state in an FST, managing arcs, final weights, and state identity with equality and hashing support."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/ProjectType.java": {
+      "name": "ProjectType.java",
+      "type": "file",
+      "summary": "Type definition defining projection modes for FST projection operations."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/Reverse.java": {
+      "name": "Reverse.java",
+      "type": "file",
+      "summary": "FST operation that reverses the direction of all arcs in a transducer, swapping input/output symbol tables and inverting arc weights."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java": {
+      "name": "RmEpsilon.java",
+      "type": "file",
+      "summary": "FST operation that removes epsilon transitions from a transducer using epsilon-closure computation and path weight propagation."
+    },
+    "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java": {
+      "name": "Semiring.java",
+      "type": "file",
+      "summary": "Abstract base class defining the semiring interface (plus, times, zero, one) for weighted finite-state transducer operations, implementing Serializable."
+    },
+    "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java": {
+      "name": "TropicalSemiring.java",
+      "type": "file",
+      "summary": "Tropical semiring implementation for FST weights, using min-plus arithmetic with float values for shortest-path and Viterbi computations."
+    },
+    "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java": {
+      "name": "SequiturImport.java",
+      "type": "file",
+      "summary": "Command-line tool that imports Sequitur FSA models via JAXB unmarshalling and converts them to Sphinx-4 FST format, saving the result as a model file."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/Connect.java": {
+      "name": "Connect.java",
+      "type": "file",
+      "summary": "FST connectivity operation that removes inaccessible and co-inaccessible states using depth-first search and path tracking algorithms."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/Determinize.java": {
+      "name": "Determinize.java",
+      "type": "file",
+      "summary": "FST determinization algorithm that converts a weighted transducer into a deterministic equivalent using subset construction and state labeling."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/ExtendFinal.java": {
+      "name": "ExtendFinal.java",
+      "type": "file",
+      "summary": "FST operation that adds a new final state with epsilon transitions from existing final states, and supports undoing the transformation."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java": {
+      "name": "ILabelCompare.java",
+      "type": "file",
+      "summary": "Comparator implementation that orders FST arcs by their input label, used for arc sorting operations."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java": {
+      "name": "NShortestPaths.java",
+      "type": "file",
+      "summary": "FST algorithm that computes the N shortest paths through a weighted transducer, integrating reversal, determinization, extension, and Dijkstra-like search."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java": {
+      "name": "OLabelCompare.java",
+      "type": "file",
+      "summary": "Comparator implementation that orders FST arcs by their output label, used for arc sorting operations."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/Project.java": {
+      "name": "Project.java",
+      "type": "file",
+      "summary": "FST operation that projects a transducer onto its input or output side by swapping or copying input/output labels on arcs."
+    },
+    "file:src/edu/cmu/sphinx/fst/Arc.java": {
+      "name": "Arc.java",
+      "type": "file",
+      "summary": "Represents a weighted arc transition in a finite-state transducer, storing input/output labels, weight, and next-state reference with equality and hashing support."
+    },
+    "file:src/edu/cmu/sphinx/fst/Convert.java": {
+      "name": "Convert.java",
+      "type": "file",
+      "summary": "FST file import/export utility that serializes and deserializes finite-state transducers to disk, handling symbol tables and arc data."
+    },
+    "file:src/edu/cmu/sphinx/fst/Fst.java": {
+      "name": "Fst.java",
+      "type": "file",
+      "summary": "Core finite-state transducer data structure supporting state management, arc storage, symbol tables, and model persistence via Java serialization."
+    },
+    "file:src/edu/cmu/sphinx/fst/ImmutableFst.java": {
+      "name": "ImmutableFst.java",
+      "type": "file",
+      "summary": "Immutable variant of Fst that extends the base Fst class, providing load/save and state management for read-only transducer graphs."
+    },
+    "file:src/edu/cmu/sphinx/fst/Import.java": {
+      "name": "Import.java",
+      "type": "file",
+      "summary": "Command-line tool that imports an FST model from file using TropicalSemiring and saves it via the FST serialization format."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java": {
+      "name": "ArcSort.java",
+      "type": "file",
+      "summary": "FST operation that sorts arcs within each state using a provided comparator, enabling deterministic transducer processing."
+    },
+    "file:src/edu/cmu/sphinx/fst/operations/Compose.java": {
+      "name": "Compose.java",
+      "type": "file",
+      "summary": "FST composition operation that combines two transducers, implementing filter construction, state pairing, and augmentation for weighted finite-state composition."
+    },
+    "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java": {
+      "name": "AbstractDecoder.java",
+      "type": "file",
+      "summary": "Abstract base class implementing decoder functionality independent of the pull/push paradigm; manages a SearchManager, result listeners, and the allocate/decode/deallocate lifecycle shared by live and batch recognizers."
+    },
+    "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java": {
+      "name": "FrameDecoder.java",
+      "type": "file",
+      "summary": "Frame-based decoder that processes one audio frame per decode call and drives recognition start/stop on speech boundary signals."
+    },
+    "file:src/edu/cmu/sphinx/decoder/ResultListener.java": {
+      "name": "ResultListener.java",
+      "type": "file",
+      "summary": "Listener interface invoked when a new recognition result is generated."
+    },
+    "file:src/edu/cmu/sphinx/decoder/ResultProducer.java": {
+      "name": "ResultProducer.java",
+      "type": "file",
+      "summary": "Interface for components that produce recognition results and manage result listeners."
+    },
+    "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java": {
+      "name": "Pruner.java",
+      "type": "file",
+      "summary": "Interface for pruning token state lists during search; prunes and manages ActiveList instances."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java": {
+      "name": "AcousticScorer.java",
+      "type": "file",
+      "summary": "Interface for scoring HMM states against acoustic data, returning the best-scoring scoreable."
+    },
+    "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java": {
+      "name": "ScoreNormalizer.java",
+      "type": "file",
+      "summary": "Interface for normalizing token scores after acoustic scoring."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java": {
+      "name": "ActiveList.java",
+      "type": "file",
+      "summary": "Interface for a sorted list of active search tokens with beam-width pruning and best-token tracking."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java": {
+      "name": "SearchManager.java",
+      "type": "file",
+      "summary": "Interface defining the search execution contract: allocate, start/stop recognition, and frame-bounded recognize."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java": {
+      "name": "SimpleBreadthFirstSearchManager.java",
+      "type": "file",
+      "summary": "Breadth-first search manager that repeatedly grows, scores, and prunes token branches until a final result is produced."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java": {
+      "name": "WordPruningBreadthFirstLookaheadSearchManager.java",
+      "type": "file",
+      "summary": "Lookahead-enhanced breadth-first search manager using fast-match pruning and acoustic lookahead to reduce the search space."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java": {
+      "name": "WordPruningBreadthFirstSearchManager.java",
+      "type": "file",
+      "summary": "Word-pruned breadth-first search manager with emitting/non-emitting branch growth and alternate hypothesis tracking."
+    },
+    "file:src/edu/cmu/sphinx/frontend/DataProcessor.java": {
+      "name": "DataProcessor.java",
+      "type": "file",
+      "summary": "Interface for front-end signal-processing pipeline elements that produce Data and link to a predecessor."
+    },
+    "file:src/edu/cmu/sphinx/frontend/Signal.java": {
+      "name": "Signal.java",
+      "type": "file",
+      "summary": "Data object carrying a timestamp and optional properties to signal events between front-end processors."
+    },
+    "file:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java": {
+      "name": "DataProducer.java",
+      "type": "file",
+      "summary": "Interface for components that generate Data and register data listeners."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java": {
+      "name": "SpeechEndSignal.java",
+      "type": "file",
+      "summary": "Signal indicating the end of speech, carried between front-end processors."
+    },
+    "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java": {
+      "name": "SpeechStartSignal.java",
+      "type": "file",
+      "summary": "Signal indicating the start of speech, carried between front-end processors."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java": {
+      "name": "AudioFileProcessListener.java",
+      "type": "file",
+      "summary": "Interface handling audio-file processing lifecycle events (started/finished) for data sources."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java": {
+      "name": "ConcatAudioFileDataSource.java",
+      "type": "file",
+      "summary": "Concatenates multiple audio files into one continuous stream, emitting start/end signals around each file."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java": {
+      "name": "ConcatFileDataSource.java",
+      "type": "file",
+      "summary": "Concatenates headerless audio files into a stream, optionally inserting silence and writing a HUB-4 style transcript."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java": {
+      "name": "FrontEndUtils.java",
+      "type": "file",
+      "summary": "Utility for locating a DataProcessor of a given type preceding a processor in a front-end chain."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java": {
+      "name": "StreamHTKCepstrum.java",
+      "type": "file",
+      "summary": "Reads HTK-format binary cepstral feature vectors from an input stream and emits them as Data objects."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java": {
+      "name": "WavWriter.java",
+      "type": "file",
+      "summary": "Buffers audio data and writes numbered WAV files on utterance boundaries using the Java Sound API."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java": {
+      "name": "AccuracyTracker.java",
+      "type": "file",
+      "summary": "Abstract tracker that monitors recognition results and state changes to report word/sentence accuracy statistics."
+    },
+    "file:src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java": {
+      "name": "AbstractSpeechRecognizer",
+      "type": "file",
+      "summary": "Base class for high-level speech recognizers, wrapping a Context and Recognizer and providing recognition, statistics accumulation, and MLLR transform loading."
+    },
+    "file:src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java": {
+      "name": "ClusteredDensityFileData",
+      "type": "file",
+      "summary": "Clusters acoustic-model gaussians using the k-means algorithm with Euclidean distance, producing per-Gaussian class assignments used by MLLR adaptation."
+    },
+    "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java": {
+      "name": "Stats",
+      "type": "file",
+      "summary": "Accumulates MLLR statistics per cluster from recognition results and inverts variances to estimate a transform."
+    },
+    "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java": {
+      "name": "Transform",
+      "type": "file",
+      "summary": "Computes and persists MLLR transforms (A*x + B = C matrices) from accumulated statistics, supporting store and load operations."
+    },
+    "file:src/edu/cmu/sphinx/frontend/AutoCepstrum.java": {
+      "name": "AutoCepstrum",
+      "type": "file",
+      "summary": "Auto-configurable frontend data processor that builds a cepstrum pipeline (filter bank, denoise, DCT, lifter) from an acoustic model's feat.params."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java": {
+      "name": "KaldiLoader",
+      "type": "file",
+      "summary": "Loader that reads Kaldi acoustic model files and implements the Loader interface for Kaldi-based decoding."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java": {
+      "name": "LazyHmmManager",
+      "type": "file",
+      "summary": "HMMManager extension that creates context-dependent HMMs on demand from a Kaldi model using event maps."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java": {
+      "name": "Loader",
+      "type": "file",
+      "summary": "Generic interface for acoustic model loaders, exposing pools of means, variances, senones, transition matrices and model properties."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java": {
+      "name": "Pool",
+      "type": "file",
+      "summary": "Generic typed object pool for sharing acoustic-model data such as means, variances and senones, with named features."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java": {
+      "name": "Senone",
+      "type": "file",
+      "summary": "Interface representing a set of acoustic data that can be scored against a feature vector; serializable."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java": {
+      "name": "GMMDiag",
+      "type": "file",
+      "summary": "Diagonal Gaussian mixture model that computes log-likelihoods for observations and supports proprietary and HTK save/load formats."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java": {
+      "name": "HMMSet",
+      "type": "file",
+      "summary": "Container for a set of HTK hidden Markov models with states and transitions, providing monophone and triphone iterators."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java": {
+      "name": "HMMState",
+      "type": "file",
+      "summary": "Lightweight HTK HMM state that pairs a GMMDiag with a name label and state number."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java": {
+      "name": "SingleHMM",
+      "type": "file",
+      "summary": "HMM built from an array of HMMState instances with a transition matrix and name-based left/right context parsing."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java": {
+      "name": "HTKLoader",
+      "type": "file",
+      "summary": "Loader that reads HTK acoustic models in ASCII or binary MMF format and populates the tied-state acoustic model structures."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java": {
+      "name": "SplitEventMap",
+      "type": "file",
+      "summary": "Binary decision-tree node that splits on a key and routes to yes/no child event maps."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java": {
+      "name": "TableEventMap",
+      "type": "file",
+      "summary": "Table-based decision-tree node that selects a child event map by key value."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java": {
+      "name": "TransitionModel",
+      "type": "file",
+      "summary": "Kaldi transition model holding phone states, triples and log probabilities, producing per-phone transition matrices."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java": {
+      "name": "Sphinx3Loader",
+      "type": "file",
+      "summary": "Loader for tied-state acoustic models generated by the Sphinx-3 trainer, reading binary model data files."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java": {
+      "name": "ConstantEventMap",
+      "type": "file",
+      "summary": "Leaf node in a Kaldi decision tree that always returns a constant probability-distribution identifier."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java": {
+      "name": "EventMap",
+      "type": "file",
+      "summary": "Interface mapping a speech unit and its context to a probability-distribution function identifier in a decision tree."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java": {
+      "name": "KaldiGmmPool",
+      "type": "file",
+      "summary": "Pool of diagonal GMMs loaded from a Kaldi model text file."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java": {
+      "name": "KaldiTextParser",
+      "type": "file",
+      "summary": "Token scanner that reads Kaldi model text files (final.mdl and tree), providing token, integer, float and array parsing."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java": {
+      "name": "SpeedTracker.java",
+      "type": "file",
+      "summary": "Tracks recognition speed and response times, reporting timing statistics via signal and result events."
+    },
+    "file:src/edu/cmu/sphinx/linguist/Linguist.java": {
+      "name": "Linguist.java",
+      "type": "file",
+      "summary": "Defines the linguist interface responsible for providing the word graph used during recognition search."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java": {
+      "name": "BatchForcedAlignerGrammar.java",
+      "type": "file",
+      "summary": "Builds a forced-alignment grammar from a reference transcript for batch forced-alignment tasks."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java": {
+      "name": "ForcedAlignerGrammar.java",
+      "type": "file",
+      "summary": "Constructs a forced-aligner grammar from reference text for aligning hypotheses to transcripts."
+    },
+    "file:src/edu/cmu/sphinx/recognizer/Recognizer.java": {
+      "name": "Recognizer.java",
+      "type": "file",
+      "summary": "Core recognizer component that manages decoding, state transitions, and result/state listeners during recognition."
+    },
+    "file:src/edu/cmu/sphinx/recognizer/StateListener.java": {
+      "name": "StateListener.java",
+      "type": "file",
+      "summary": "Interface for receiving recognizer state-change notifications such as allocation and deallocation."
+    },
+    "file:src/edu/cmu/sphinx/result/Result.java": {
+      "name": "Result.java",
+      "type": "file",
+      "summary": "Represents a recognition result holding word tokens, alternative hypotheses, timing, and lattice information."
+    },
+    "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java": {
+      "name": "BatchForcedAlignerRecognizer.java",
+      "type": "file",
+      "summary": "Batch forced-aligner recognizer tool that processes control files and aligns reference transcripts to audio."
+    },
+    "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java": {
+      "name": "BatchModeRecognizer.java",
+      "type": "file",
+      "summary": "Batch mode recognizer tool driving recognition over batches of audio files through an interactive command shell."
+    },
+    "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java": {
+      "name": "LiveModeRecognizer.java",
+      "type": "file",
+      "summary": "Live mode recognizer tool that decodes streaming audio, aligns results to references, and reports timing."
+    },
+    "file:src/edu/cmu/sphinx/trainer/ControlFile.java": {
+      "name": "ControlFile.java",
+      "type": "file",
+      "summary": "Iterates over utterances in a control file, providing audio and transcript paths for batch processing."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Learner.java": {
+      "name": "Learner.java",
+      "type": "file",
+      "summary": "Trainer learner component that manages computation lifecycle, graph assignment, and scoring during training."
+    },
+    "file:src/edu/cmu/sphinx/util/BatchFile.java": {
+      "name": "BatchFile.java",
+      "type": "file",
+      "summary": "Parses batch control-file lines into audio filenames and reference transcripts."
+    },
+    "file:src/edu/cmu/sphinx/util/NISTAlign.java": {
+      "name": "NISTAlign.java",
+      "type": "file",
+      "summary": "NIST-style word alignment scorer that computes word error rates and prints detailed sentence and total summaries."
+    },
+    "file:src/edu/cmu/sphinx/util/ReferenceSource.java": {
+      "name": "ReferenceSource.java",
+      "type": "file",
+      "summary": "Interface for providing reference transcript lists used during recognition and alignment."
+    },
+    "file:src/edu/cmu/sphinx/util/StatisticsVariable.java": {
+      "name": "StatisticsVariable.java",
+      "type": "file",
+      "summary": "Registry of named statistics variables backed by a pool, supporting get, set, reset, and dump operations."
+    },
+    "file:src/edu/cmu/sphinx/util/props/Configurable.java": {
+      "name": "Configurable.java",
+      "type": "file",
+      "summary": "Interface for components that can be configured from a property sheet, exposing newProperties."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java": {
+      "name": "BestPathAccuracyTracker.java",
+      "type": "file",
+      "summary": "Tracks recognition accuracy by comparing results against reference text and reporting the best-token path."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/MemoryTracker.java": {
+      "name": "MemoryTracker.java",
+      "type": "file",
+      "summary": "Monitors JVM memory usage during recognition and reports statistics through result and state events."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/Monitor.java": {
+      "name": "Monitor.java",
+      "type": "file",
+      "summary": "Marker interface for components that receive status-change notifications from the recognizer."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java": {
+      "name": "RecognizerMonitor.java",
+      "type": "file",
+      "summary": "Listens to recognizer state changes and manages allocated monitor components for instrumentation."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/RejectionTracker.java": {
+      "name": "RejectionTracker.java",
+      "type": "file",
+      "summary": "Tracks recognition rejection statistics, comparing reference and hypothesis text to measure out-of-grammar performance."
+    },
+    "file:src/edu/cmu/sphinx/instrumentation/Resetable.java": {
+      "name": "Resetable.java",
+      "type": "file",
+      "summary": "Interface for components that can be reset, typically invoked when recognizer monitors are reset."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java": {
+      "name": "GrXMLGrammar.java",
+      "type": "file",
+      "summary": "GrXML (W3C standard) grammar implementation that parses XML grammar documents via SAX and assembles a network of GrammarNodes from JSGF rules."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/GrXMLHandler.java": {
+      "name": "GrXMLHandler.java",
+      "type": "file",
+      "summary": "SAX content handler that translates GrXML elements (rule, item, one-of) into a tree of JSGFRule objects during grammar parsing."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java": {
+      "name": "JSGFGrammarParseException.java",
+      "type": "file",
+      "summary": "Checked exception for JSGF parse errors, carrying line number, character number, message and error details."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java": {
+      "name": "JSGFRuleGrammar.java",
+      "type": "file",
+      "summary": "In-memory JSGF grammar model managing rules, imports, tags and documentation comments, with cross-grammar rule resolution and JSGF text serialization."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java": {
+      "name": "JSGFRuleSequence.java",
+      "type": "file",
+      "summary": "JSGF rule node representing an ordered sequence of sub-rules."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java": {
+      "name": "JSGFRuleTag.java",
+      "type": "file",
+      "summary": "JSGF rule node attaching a (possibly escaped) tag string to a sub-rule."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java": {
+      "name": "JSGFRuleToken.java",
+      "type": "file",
+      "summary": "JSGF rule leaf node representing a terminal text token with whitespace-aware formatting."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java": {
+      "name": "JSGFRule.java",
+      "type": "file",
+      "summary": "Base type for JSGF rule tree nodes carrying a rule name and parent reference."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java": {
+      "name": "JSGFRuleAlternatives.java",
+      "type": "file",
+      "summary": "JSGF rule node representing an alternatives (one-of) group with weighted rule choices."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java": {
+      "name": "JSGFRuleCount.java",
+      "type": "file",
+      "summary": "JSGF rule node applying a repetition quantifier (optional, once-or-more, zero-or-more) to a sub-rule."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java": {
+      "name": "JSGFRuleName.java",
+      "type": "file",
+      "summary": "Parses and resolves qualified JSGF rule names into grammar package, grammar name and rule name components."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java": {
+      "name": "JSGFRuleGrammarFactory.java",
+      "type": "file",
+      "summary": "Factory that creates JSGFRuleGrammar instances and stores them in a grammar manager."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java": {
+      "name": "JSGFRuleGrammarManager.java",
+      "type": "file",
+      "summary": "Registry that stores, retrieves and links JSGFRuleGrammar instances by name, resolving all rules across grammars."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java": {
+      "name": "JSGFParser.java",
+      "type": "file",
+      "summary": "JavaCC-generated JSGF parser with a command-line entry point that parses grammar input into grammar units and rules."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java": {
+      "name": "JSGFParserTokenManager.java",
+      "type": "file",
+      "summary": "JavaCC-generated lexical analyzer (token manager) that tokenizes JSGF input for the parser."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/Item.java": {
+      "name": "Item.java",
+      "type": "file",
+      "summary": "Utterance item node in a relation graph, supporting parent/daughter/next/prev linkages, shared feature contents, and utterance-level feature lookups."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java": {
+      "name": "NumberExpander.java",
+      "type": "file",
+      "summary": "Number-to-words expander that converts numeric strings (digits, ordinals, IDs, reals, Roman numerals, letters) into spoken-word form for text normalization in the US English tokenizer."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java": {
+      "name": "PrefixFSM.java",
+      "type": "file",
+      "summary": "Prefix finite-state machine that loads transition data from a stream and tests whether an input string is accepted, used for pronounceability checking during tokenization."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java": {
+      "name": "PronounceableFSM.java",
+      "type": "file",
+      "summary": "Pronounceable finite-state machine that loads vocabulary transitions from a text stream and accepts input strings based on state transitions, supporting US English word-splitting heuristics."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/Relation.java": {
+      "name": "Relation.java",
+      "type": "file",
+      "summary": "Relation of utterance items with named head/tail pointers and append operations, serving as the core sequence container for token, word, and segment relations in an utterance."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java": {
+      "name": "SuffixFSM.java",
+      "type": "file",
+      "summary": "Suffix finite-state machine that loads transition data from a stream and tests whether an input string is accepted, complementing the prefix FSM for pronounceability checking."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java": {
+      "name": "Utterance.java",
+      "type": "file",
+      "summary": "Utterance container managing named relations and feature sets, providing item lookup by relation and time, token-list construction from a CharTokenizer, and segment boundary search."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java": {
+      "name": "WordRelation.java",
+      "type": "file",
+      "summary": "Word-level relation built on top of a parent Relation, mapping token items to words via createWordRelation, addBreak, addWord, setLastWord, and getTail operations."
+    },
+    "file:src/edu/cmu/sphinx/alignment/Token.java": {
+      "name": "Token.java",
+      "type": "file",
+      "summary": "Immutable token record holding word text plus whitespace, pre-punctuation, post-punctuation, position, and line-number metadata produced by the alignment tokenizer pipeline."
+    },
+    "file:src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java": {
+      "name": "USEnglishTokenizer.java",
+      "type": "file",
+      "summary": "US English text tokenizer that normalizes raw text into utterance word items, expanding numbers, dates, times, money, ordinals, Roman numerals, and phone numbers using regex pattern sets and prefix/suffix FSM pronounceability checks."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java": {
+      "name": "CharTokenizer.java",
+      "type": "file",
+      "summary": "Character-based text tokenizer that segments input into tokens using whitespace, single-character, pre-punctuation, and post-punctuation symbol classes, emitting Token objects with position and line metadata."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java": {
+      "name": "DecisionTree.java",
+      "type": "file",
+      "summary": "CART decision tree implementation that parses tree definitions from an input stream and interprets items by traversing matching, comparison, and leaf nodes for data-driven classification."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java": {
+      "name": "FeatureSet.java",
+      "type": "file",
+      "summary": "Generic feature map storing name-value pairs of strings, integers, floats, and objects used to attach linguistic features to utterance items during tokenization."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/DeltasFeatureExtractor.java": {
+      "name": "DeltasFeatureExtractor.java",
+      "type": "file",
+      "summary": "Computes delta cepstral coefficients from a window of past and future frames."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/FeatureTransform.java": {
+      "name": "FeatureTransform.java",
+      "type": "file",
+      "summary": "Applies a configurable linear transformation matrix to incoming feature vectors."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/KaldiDeltasFeatureExtractor.java": {
+      "name": "KaldiDeltasFeatureExtractor.java",
+      "type": "file",
+      "summary": "Computes Kaldi-style delta cepstral features from a frame context window."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/S3FeatureExtractor.java": {
+      "name": "S3FeatureExtractor.java",
+      "type": "file",
+      "summary": "Implements the classic Sphinx-3 frontend feature extraction pipeline."
+    },
+    "file:src/edu/cmu/sphinx/frontend/filter/Preemphasizer.java": {
+      "name": "Preemphasizer.java",
+      "type": "file",
+      "summary": "Applies configurable pre-emphasis filtering to double-precision audio data."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java": {
+      "name": "FrequencyWarper.java",
+      "type": "file",
+      "summary": "Converts between linear frequency in Hertz and the psychoacoustic Bark scale."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java": {
+      "name": "LinearPredictor.java",
+      "type": "file",
+      "summary": "Computes linear prediction AR filter coefficients and bilinear cepstra from autocorrelation data."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java": {
+      "name": "MelFilter.java",
+      "type": "file",
+      "summary": "Implements one triangular filter of a Mel frequency filter bank."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter2.java": {
+      "name": "MelFilter2.java",
+      "type": "file",
+      "summary": "Applies weighted Mel filter bands to a power spectrum."
+    },
+    "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java": {
+      "name": "PLPFilter.java",
+      "type": "file",
+      "summary": "Computes perceptual linear prediction filter coefficients using Bark-warped bands."
+    },
+    "file:src/edu/cmu/sphinx/frontend/SignalListener.java": {
+      "name": "SignalListener.java",
+      "type": "file",
+      "summary": "Listener interface for components notified when a frontend Signal is generated."
+    },
+    "file:src/edu/cmu/sphinx/frontend/transform/KaldiDiscreteCosineTransform.java": {
+      "name": "KaldiDiscreteCosineTransform.java",
+      "type": "file",
+      "summary": "Computes the discrete cosine transform used for Mel cepstral analysis."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/ItemContents.java": {
+      "name": "ItemContents.java",
+      "type": "file",
+      "summary": "Data holder for the feature set and named relations shared between alignment tokenizer items."
+    },
+    "file:src/edu/cmu/sphinx/alignment/tokenizer/PathExtractor.java": {
+      "name": "PathExtractor.java",
+      "type": "file",
+      "summary": "Compiles path expressions over alignment item relations and locates items or features along those paths."
+    },
+    "config:src/edu/cmu/sphinx/api/default.config.xml": {
+      "name": "default.config.xml",
+      "type": "config",
+      "summary": "Default Sphinx-4 recognizer configuration wiring decoder, search managers, linguists, and monitors as property-sheet components."
+    },
+    "file:src/edu/cmu/sphinx/api/Microphone.java": {
+      "name": "Microphone.java",
+      "type": "file",
+      "summary": "Adapts a Java Sound TargetDataLine microphone input into an InputStream for the Sphinx-4 API."
+    },
+    "file:src/edu/cmu/sphinx/api/SpeechSourceProvider.java": {
+      "name": "SpeechSourceProvider.java",
+      "type": "file",
+      "summary": "Creates a default 16 kHz microphone speech source for API-based recognition."
+    },
+    "file:src/edu/cmu/sphinx/decoder/search/SkewPruningSearchManager.java": {
+      "name": "SkewPruningSearchManager.java",
+      "type": "file",
+      "summary": "Empty placeholder file for a skew pruning search manager in the decoder search package."
+    },
+    "file:src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav": {
+      "name": "10001-90210-01803.wav",
+      "type": "file",
+      "summary": "Demo audio recording used by the aligner demonstration for forced alignment testing."
+    },
+    "file:src/edu/cmu/sphinx/demo/dialog/dialog.gram": {
+      "name": "dialog.gram",
+      "type": "file",
+      "summary": "JSGF grammar defining digit, menu command, and bank command rules for the dialog demo."
+    },
+    "file:src/edu/cmu/sphinx/demo/dialog/digits.grxml": {
+      "name": "digits.grxml",
+      "type": "file",
+      "summary": "GRXML grammar recognizing spoken digit sequences from one to nine plus zero and oh."
+    },
+    "file:src/edu/cmu/sphinx/demo/dialog/weather.lm": {
+      "name": "weather.lm",
+      "type": "file",
+      "summary": "Large ARPA language model for weather forecast recognition in the dialog demonstration."
+    },
+    "file:src/edu/cmu/sphinx/demo/dialog/weather.samples": {
+      "name": "weather.samples",
+      "type": "file",
+      "summary": "Sample weather forecast utterances used with the weather dialog language model."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/AbstractFeatureExtractor.java": {
+      "name": "AbstractFeatureExtractor.java",
+      "type": "file",
+      "summary": "Abstract base class for frontend feature extractors, managing a cepstrum buffer and signal chain."
+    },
+    "file:src/edu/cmu/sphinx/frontend/feature/ConcatFeatureExtractor.java": {
+      "name": "ConcatFeatureExtractor.java",
+      "type": "file",
+      "summary": "Concatenates consecutive cepstral frames into a single wider feature vector."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java": {
+      "name": "AudioContinuityTester.java",
+      "type": "file",
+      "summary": "FrontEnd data processor that asserts the incoming audio stream is continuous by tracking first sample numbers across DoubleData frames, helping debug VAD implementations where data blocks get lost."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/Utterance.java": {
+      "name": "Utterance.java",
+      "type": "file",
+      "summary": "Represents the complete audio data of an utterance, buffering raw samples with a name and audio format, and able to save itself as a WAV file via the Java Sound API."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java": {
+      "name": "VUMeterMonitor.java",
+      "type": "file",
+      "summary": "FrontEnd element that displays a Swing-based VU (volume unit) meter window, showing RMS levels only when the preceding data source is a Microphone; includes a standalone test main."
+    },
+    "file:src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java": {
+      "name": "VUMeterPanel.java",
+      "type": "file",
+      "summary": "Swing JPanel that paints a VU meter with color-coded level bars (blue/green/yellow/red) driven by a repaint thread, based on VUMeter dB values."
+    },
+    "file:src/edu/cmu/sphinx/fst/Export.java": {
+      "name": "Export.java",
+      "type": "file",
+      "summary": "Command-line utility that loads a Java binary FST model via Fst.loadModel and exports it to OpenFST text format symbol and model files."
+    },
+    "file:src/edu/cmu/sphinx/fst/ImmutableState.java": {
+      "name": "ImmutableState.java",
+      "type": "file",
+      "summary": "Immutable FST state that holds outgoing arcs in a fixed-size array and disallows additions or deletions, with arc access plus hashCode and equals."
+    },
+    "file:src/edu/cmu/sphinx/fst/semiring/LogSemiring.java": {
+      "name": "LogSemiring.java",
+      "type": "file",
+      "summary": "Log semiring implementation for FST weights: plus is log-add-exp, times is addition, with NaN and negative-infinity membership checks."
+    },
+    "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java": {
+      "name": "ProbabilitySemiring.java",
+      "type": "file",
+      "summary": "Probability semiring implementation for FST weights: plus is addition, times is multiplication, with non-negative membership checks."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java": {
+      "name": "JSGFGrammarException.java",
+      "type": "file",
+      "summary": "Exception type thrown for JSGF grammar errors, extending Exception with a single message constructor."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java": {
+      "name": "JSGFParserConstants.java",
+      "type": "file",
+      "summary": "JavaCC-generated interface holding token kind constants and the literal token image table for the JSGF parser."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java": {
+      "name": "JavaCharStream.java",
+      "type": "file",
+      "summary": "JavaCC-generated character stream for the JSGF parser; buffers ASCII input with unicode-escape processing and tracks line and column positions."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java": {
+      "name": "ParseException.java",
+      "type": "file",
+      "summary": "JavaCC-generated parse error exception that builds detailed 'expected token' messages and escapes unprintable characters in token text."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/Token.java": {
+      "name": "Token.java",
+      "type": "file",
+      "summary": "JavaCC-generated token implementation holding the token kind, begin/end positions, image, and linked-list navigation for the token stream."
+    },
+    "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java": {
+      "name": "TokenMgrError.java",
+      "type": "file",
+      "summary": "JavaCC-generated token manager error extending Error; defines lexical error ordinals and formats detailed lexical error messages."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java": {
+      "name": "Lab.java",
+      "type": "file",
+      "summary": "Represents an HTK label consisting of an HMM model name, state number, and start/end times, with a copy constructor and name/state equality check."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java": {
+      "name": "NamesConversion.java",
+      "type": "file",
+      "summary": "Converts case-sensitive HTK model names to upper-case Sphinx names while resolving conflicts, and applies the mapping to MMF, lexicon, and grammar files through a command-line tool."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java": {
+      "name": "EventMapWithKey.java",
+      "type": "file",
+      "summary": "Abstract event map for kaldi acoustic modeling that splits contexts on a key integer, returning the pdf class or the context value at the key."
+    },
+    "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java": {
+      "name": "MixtureComponentSetScores.java",
+      "type": "file",
+      "summary": "Holds per-frame mixture component scores and Gaussian IDs per feature stream, used by fast match to avoid scoring Gaussians twice."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/BranchState.java": {
+      "name": "BranchState.java",
+      "type": "file",
+      "summary": "Represents a branching grammar node in the flat linguist, labeled 'B[left,right]' with state order 2."
+    },
+    "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java": {
+      "name": "SentenceHMMStateVisitor.java",
+      "type": "file",
+      "summary": "Visitor interface for flat linguist states; visit(SentenceHMMState) returns true to terminate the visitation."
+    },
+    "file:src/edu/cmu/sphinx/linguist/g2p/PathComparator.java": {
+      "name": "PathComparator.java",
+      "type": "file",
+      "summary": "Comparator for g2p Path objects ordered by their cost, used to sort recognition paths."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java": {
+      "name": "ClassProbability.java",
+      "type": "file",
+      "summary": "Holds a class name together with its log probability for class-based language modeling."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java": {
+      "name": "GrammarInterface.java",
+      "type": "file",
+      "summary": "Interface exposing the entry points of a grammar: the initial node and the set of all grammar nodes."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java": {
+      "name": "BinaryStreamLoader.java",
+      "type": "file",
+      "summary": "Language model loader that reads an entire binary model into memory from an input stream for fast random-access buffer reads."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java": {
+      "name": "NGramBuffer.java",
+      "type": "file",
+      "summary": "Buffer over a byte array of N-grams providing binary-search based lookup of word IDs and probability IDs, handling big/little-endian 16- and 32-bit entries."
+    },
+    "file:src/edu/cmu/sphinx/linguist/LinguistProcessor.java": {
+      "name": "LinguistProcessor.java",
+      "type": "file",
+      "summary": "Wraps a Linguist component with property-based configuration and lifecycle management, exposing run and getLinguist accessors."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java": {
+      "name": "NGramProbability.java",
+      "type": "file",
+      "summary": "Represents a single n-gram probability entry with backoff, storing follower, word, probability, and backoff identifiers."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java": {
+      "name": "NMaxGramBuffer.java",
+      "type": "file",
+      "summary": "Buffer for maximum n-gram storage with endian-aware integer reading and probability lookup."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java": {
+      "name": "UnigramProbability.java",
+      "type": "file",
+      "summary": "Represents a unigram probability with log probability, log backoff, and first bigram entry pointer."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java": {
+      "name": "NgramTrie.java",
+      "type": "file",
+      "summary": "Trie data structure for compact n-gram storage and lookup, supporting quantized probabilities and backoff values."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java": {
+      "name": "NgramTrieBitarr.java",
+      "type": "file",
+      "summary": "Bit array reader for n-gram trie memory, providing integer and float extraction from packed binary data."
+    },
+    "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java": {
+      "name": "NgramTrieQuant.java",
+      "type": "file",
+      "summary": "Quantization table reader for n-gram probabilities and backoff values, supporting binned value decoding."
+    },
+    "file:src/edu/cmu/sphinx/linguist/util/LinguistStats.java": {
+      "name": "LinguistStats.java",
+      "type": "file",
+      "summary": "Collects linguist state type statistics by traversing the search graph and counting state occurrences."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict": {
+      "name": "cmudict-en-us.dict",
+      "type": "file",
+      "summary": "CMU pronunciation dictionary for US English, mapping words to ARPABET phoneme sequences for acoustic modeling."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old": {
+      "name": "cmudict-en-us.dict.old",
+      "type": "file",
+      "summary": "Legacy version of the CMU pronunciation dictionary for US English speech recognition."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us.lm.bin": {
+      "name": "en-us.lm.bin",
+      "type": "file",
+      "summary": "Binary language model file for US English, used by the decoder for n-gram probability lookups."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/feat.params": {
+      "name": "feat.params",
+      "type": "file",
+      "summary": "Feature extraction parameter configuration for the US English acoustic model frontend."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/mdef": {
+      "name": "mdef",
+      "type": "file",
+      "summary": "Model definition file specifying HMM states, transitions, and tieings for acoustic modeling."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/means": {
+      "name": "means",
+      "type": "file",
+      "summary": "Gaussian mean values for acoustic model mixture components in the US English model set."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights": {
+      "name": "mixture_weights",
+      "type": "file",
+      "summary": "Mixture weights for acoustic model Gaussian components in the US English model set."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/noisedict": {
+      "name": "noisedict",
+      "type": "file",
+      "summary": "Noise dictionary for the US English acoustic model, defining noise words and pronunciations."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/README": {
+      "name": "README",
+      "type": "file",
+      "summary": "Documentation for the US English acoustic model directory, describing model files and usage."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/sendump": {
+      "name": "sendump",
+      "type": "file",
+      "summary": "Senone dump file for the US English acoustic model, mapping senones to Gaussian densities."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices": {
+      "name": "transition_matrices",
+      "type": "file",
+      "summary": "HMM transition matrix definitions for the US English acoustic model."
+    },
+    "file:src/edu/cmu/sphinx/models/en-us/en-us/variances": {
+      "name": "variances",
+      "type": "file",
+      "summary": "Gaussian variance values for acoustic model mixture components in the US English model set."
+    },
+    "file:src/edu/cmu/sphinx/result/BoundedPriorityQueue.java": {
+      "name": "BoundedPriorityQueue.java",
+      "type": "file",
+      "summary": "Bounded priority queue backed by a TreeSet, evicting lowest-priority items when capacity is exceeded."
+    },
+    "file:src/edu/cmu/sphinx/result/LatticeOptimizer.java": {
+      "name": "LatticeOptimizer.java",
+      "type": "file",
+      "summary": "Optimizes word lattices by merging equivalent nodes forward and backward, removing hanging nodes, and merging acoustic and language scores."
+    },
+    "file:src/edu/cmu/sphinx/result/Nbest.java": {
+      "name": "Nbest.java",
+      "type": "file",
+      "summary": "Extracts N-best hypotheses from a lattice using a bounded priority queue for path enumeration."
+    },
+    "file:src/edu/cmu/sphinx/result/Path.java": {
+      "name": "Path.java",
+      "type": "file",
+      "summary": "Represents a path through a lattice with score, confidence, words, and transcription methods."
+    },
+    "file:src/edu/cmu/sphinx/speakerid/Tester.java": {
+      "name": "Tester.java",
+      "type": "file",
+      "summary": "Speaker identification test harness that generates speaker vectors, runs identification tests, and prints interval results."
+    },
+    "file:src/edu/cmu/sphinx/util/BatchItem.java": {
+      "name": "BatchItem.java",
+      "type": "file",
+      "summary": "Pairing of an audio filename with its transcript, used as a unit of work in batch processing."
+    },
+    "file:src/edu/cmu/sphinx/util/BatchManager.java": {
+      "name": "BatchManager.java",
+      "type": "file",
+      "summary": "Manages iteration over batch processing items during training workflows."
+    },
+    "file:src/edu/cmu/sphinx/util/CommandInterface.java": {
+      "name": "CommandInterface.java",
+      "type": "file",
+      "summary": "Interface for commands executed by the interactive command-line interpreter tool."
+    },
+    "file:src/edu/cmu/sphinx/util/CommandInterpreter.java": {
+      "name": "CommandInterpreter.java",
+      "type": "file",
+      "summary": "Interactive socket-based command shell for Sphinx-4 trainer tooling with command registration, history, and script loading."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Node.java": {
+      "name": "Node.java",
+      "type": "file",
+      "summary": "Graph node carrying a typed object payload with incoming and outgoing edge collections."
+    },
+    "file:src/edu/cmu/sphinx/trainer/NodeType.java": {
+      "name": "NodeType.java",
+      "type": "file",
+      "summary": "Typed constants used to categorize graph nodes (DUMMY, WORD, PHONE, STATE, and related trainer types)."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Stage.java": {
+      "name": "Stage.java",
+      "type": "file",
+      "summary": "Trainer pipeline stage constants covering initialization, training, pruning, and model creation."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TrainerLink.java": {
+      "name": "TrainerLink.java",
+      "type": "file",
+      "summary": "Link between two trainer graph nodes annotated with a transition."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TrainerToken.java": {
+      "name": "TrainerToken.java",
+      "type": "file",
+      "summary": "Token marker used during trainer graph traversal."
+    },
+    "file:src/edu/cmu/sphinx/trainer/TranscriptGraph.java": {
+      "name": "TranscriptGraph.java",
+      "type": "file",
+      "summary": "Minimal graph specialization used to represent transcript structure."
+    },
+    "file:src/edu/cmu/sphinx/trainer/UtteranceGraph.java": {
+      "name": "UtteranceGraph.java",
+      "type": "file",
+      "summary": "Graph representing an utterance, exposing initial/final node queries and validation."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/RawRecorder.java": {
+      "name": "RawRecorder.java",
+      "type": "file",
+      "summary": "Captures audio from a microphone line, optionally downsamples it, and buffers it for offline reading."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/RawWriter.java": {
+      "name": "RawWriter.java",
+      "type": "file",
+      "summary": "Writes PCM audio samples to an output stream according to a given audio format."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/Sinusoid.java": {
+      "name": "Sinusoid.java",
+      "type": "file",
+      "summary": "Generates a sine-wave tone given frequency, phase, amplitude, and duration."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml": {
+      "name": "spectrogram.config.xml",
+      "type": "config",
+      "summary": "XML configuration for the spectrogram display front-end component in the audio tools."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/Utils.java": {
+      "name": "Utils.java",
+      "type": "file",
+      "summary": "Collection of audio conversion and file I/O helpers for PCM data and AudioData objects."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Edge.java": {
+      "name": "Edge.java",
+      "type": "file",
+      "summary": "Directed graph edge connecting a source node to a destination node with an identifier."
+    },
+    "file:src/edu/cmu/sphinx/trainer/Graph.java": {
+      "name": "Graph.java",
+      "type": "file",
+      "summary": "Mutable graph structure storing nodes and edges with iterator, copy, insert, and validation operations."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/AudioData.java": {
+      "name": "AudioData.java",
+      "type": "file",
+      "summary": "Holds raw PCM audio samples with an associated audio format and change-listener support for audio editing tools."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/AudioDataInputStream.java": {
+      "name": "AudioDataInputStream.java",
+      "type": "file",
+      "summary": "Adapts an AudioData object as a Java InputStream so its sample data can be read through the standard stream API."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/AudioPanel.java": {
+      "name": "AudioPanel.java",
+      "type": "file",
+      "summary": "Swing component that renders a waveform view of audio data with zooming, selection, and mouse interaction."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/AudioPlayer.java": {
+      "name": "AudioPlayer.java",
+      "type": "file",
+      "summary": "Plays back AudioData through the Java Sound API on a dedicated playback thread."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/Downsampler.java": {
+      "name": "Downsampler.java",
+      "type": "file",
+      "summary": "Downsamples PCM audio from one sample rate to another."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/FilenameDialog.java": {
+      "name": "FilenameDialog.java",
+      "type": "file",
+      "summary": "Swing dialog prompting the user for a filename, with a standalone main entry point."
+    },
+    "file:src/edu/cmu/sphinx/tools/audio/RawReader.java": {
+      "name": "RawReader.java",
+      "type": "file",
+      "summary": "Reads raw PCM audio from an input stream into an AudioData object, handling encoding and byte order."
+    },
+    "file:src/edu/cmu/sphinx/util/FileReferenceSource.java": {
+      "name": "FileReferenceSource.java",
+      "type": "file",
+      "summary": "Reads a reference transcript file and exposes its non-silence reference segments as a list of reference strings, implementing the ReferenceSource interface."
+    },
+    "file:src/edu/cmu/sphinx/util/GapInsertionDetector.java": {
+      "name": "GapInsertionDetector.java",
+      "type": "file",
+      "summary": "Command-line tool that compares a timestamped hypothesis transcript against a reference transcript to count gap-insertion recognition errors, with helper types ReferenceFile, ReferenceUtterance, HypothesisFile, HypothesisUtterance and HypothesisWord."
+    },
+    "file:src/edu/cmu/sphinx/util/PooledBatchManager.java": {
+      "name": "PooledBatchManager.java",
+      "type": "file",
+      "summary": "Manages a pool of batch items for batch processing, moving files through input, in-process, completed and results directories with file locking and stdout redirection; implements BatchManager."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfCategory.java": {
+      "name": "ConfCategory.java",
+      "type": "file",
+      "summary": "Annotation used to tag configurable classes so they can be sorted into module categories in the graphical system designer."
+    },
+    "file:src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java": {
+      "name": "ConfigurationChangeListener.java",
+      "type": "file",
+      "summary": "Listener interface for processing configuration change events from a ConfigurationManager, including component add, remove and rename notifications."
+    },
+    "file:src/edu/cmu/sphinx/util/props/InternalConfigurationException.java": {
+      "name": "InternalConfigurationException.java",
+      "type": "file",
+      "summary": "Exception indicating a problem while setting component properties, distinguishable from general PropertyException errors and instantiable only by configuration management classes."
+    },
+    "file:src/edu/cmu/sphinx/util/props/PropertyType.java": {
+      "name": "PropertyType.java",
+      "type": "file",
+      "summary": "Enum defining the possible property types (INT, BOOLEAN, FLOAT, DOUBLE, COMPONENT, STRING, RESOURCE, STRING_LIST) with per-type string validation."
+    },
+    "file:src/edu/cmu/sphinx/util/props/RawPropertyData.java": {
+      "name": "RawPropertyData.java",
+      "type": "file",
+      "summary": "Holds raw property data as read from a properties file, providing add, remove and contains accessors plus ${}-variable flattening through a ConfigurationManager."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4Property.java": {
+      "name": "S4Property.java",
+      "type": "file",
+      "summary": "Marker annotation that superclasses all Sphinx property annotations with runtime retention."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4PropWrapper.java": {
+      "name": "S4PropWrapper.java",
+      "type": "file",
+      "summary": "Wraps a java.lang.annotation.Annotation instance and exposes it through a getter."
+    },
+    "file:src/edu/cmu/sphinx/util/props/S4StringList.java": {
+      "name": "S4StringList.java",
+      "type": "file",
+      "summary": "Marker annotation for list fields, annotated with S4Property and targeting fields with runtime retention."
+    },
+    "file:src/edu/cmu/sphinx/util/props/SaxLoader.java": {
+      "name": "SaxLoader.java",
+      "type": "file",
+      "summary": "Loads configuration data from an XML file using SAX parsing into a map of RawPropertyData objects keyed by component name."
+    },
+    "file:src/edu/cmu/sphinx/util/SimpleBatchManager.java": {
+      "name": "SimpleBatchManager.java",
+      "type": "file",
+      "summary": "Simple single-threaded implementation of BatchManager that reads batch items from a file and supports chunked processing across total batches."
+    },
+    "file:src/edu/cmu/sphinx/util/SocketCommandClient.java": {
+      "name": "SocketCommandClient.java",
+      "type": "file",
+      "summary": "Client for a socketed command interpreter that opens a socket connection, sends commands and reads responses with retry logic, including a command-line test main."
+    },
+    "file:src/edu/cmu/sphinx/util/SocketCommandInterpreter.java": {
+      "name": "SocketCommandInterpreter.java",
+      "type": "file",
+      "summary": "Threaded command interpreter that listens on a server socket, spawns a CommandInterpreter per connection and registers executable commands; extends Thread."
+    },
+    "file:src/edu/cmu/sphinx/util/SphinxHelp.java": {
+      "name": "SphinxHelp.java",
+      "type": "file",
+      "summary": "Provides version and usage information for Sphinx-4 through a command-line main entry point."
+    }
+  },
+  "totalNodes": 484,
+  "totalEdges": 5834
+}

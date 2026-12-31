@@ -1,0 +1,7007 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 13,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/alignment/Token.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 160,
+      "nonEmptyLines": 143,
+      "functions": [
+        {
+          "name": "getWhitespace",
+          "startLine": 31,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "getPrepunctuation",
+          "startLine": 41,
+          "endLine": 43,
+          "params": []
+        },
+        {
+          "name": "getPostpunctuation",
+          "startLine": 51,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "getPosition",
+          "startLine": 60,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "getLineNumber",
+          "startLine": 69,
+          "endLine": 71,
+          "params": []
+        },
+        {
+          "name": "setWhitespace",
+          "startLine": 78,
+          "endLine": 80,
+          "params": [
+            "whitespace"
+          ]
+        },
+        {
+          "name": "setPrepunctuation",
+          "startLine": 87,
+          "endLine": 89,
+          "params": [
+            "prepunctuation"
+          ]
+        },
+        {
+          "name": "setPostpunctuation",
+          "startLine": 96,
+          "endLine": 98,
+          "params": [
+            "postpunctuation"
+          ]
+        },
+        {
+          "name": "setPosition",
+          "startLine": 105,
+          "endLine": 107,
+          "params": [
+            "position"
+          ]
+        },
+        {
+          "name": "setLineNumber",
+          "startLine": 114,
+          "endLine": 116,
+          "params": [
+            "lineNumber"
+          ]
+        },
+        {
+          "name": "getWord",
+          "startLine": 123,
+          "endLine": 125,
+          "params": []
+        },
+        {
+          "name": "setWord",
+          "startLine": 132,
+          "endLine": 134,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 141,
+          "endLine": 158,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Token",
+          "startLine": 16,
+          "endLine": 160,
+          "methods": [
+            "getWhitespace",
+            "getPrepunctuation",
+            "getPostpunctuation",
+            "getPosition",
+            "getLineNumber",
+            "setWhitespace",
+            "setPrepunctuation",
+            "setPostpunctuation",
+            "setPosition",
+            "setLineNumber",
+            "getWord",
+            "setWord",
+            "toString"
+          ],
+          "properties": [
+            "token",
+            "whitespace",
+            "prepunctuation",
+            "postpunctuation",
+            "position",
+            "lineNumber"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getWhitespace",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "getPrepunctuation",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getPostpunctuation",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getPosition",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "getLineNumber",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "setWhitespace",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "setPrepunctuation",
+          "line": 87,
+          "isDefault": false
+        },
+        {
+          "name": "setPostpunctuation",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "setPosition",
+          "line": 105,
+          "isDefault": false
+        },
+        {
+          "name": "setLineNumber",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "getWord",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "setWord",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "Token",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 143
+        },
+        {
+          "caller": "toString",
+          "callee": "fullToken.append",
+          "lineNumber": 146
+        },
+        {
+          "caller": "toString",
+          "callee": "fullToken.append",
+          "lineNumber": 149
+        },
+        {
+          "caller": "toString",
+          "callee": "fullToken.append",
+          "lineNumber": 152
+        },
+        {
+          "caller": "toString",
+          "callee": "fullToken.append",
+          "lineNumber": 155
+        },
+        {
+          "caller": "toString",
+          "callee": "fullToken.toString",
+          "lineNumber": 157
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 14,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 1089,
+      "nonEmptyLines": 981,
+      "functions": [
+        {
+          "name": "UsEnglish",
+          "startLine": 168,
+          "endLine": 168,
+          "params": []
+        },
+        {
+          "name": "USEnglishTokenizer",
+          "startLine": 358,
+          "endLine": 368,
+          "params": []
+        },
+        {
+          "name": "getTokenItem",
+          "startLine": 375,
+          "endLine": 377,
+          "params": []
+        },
+        {
+          "name": "expand",
+          "startLine": 385,
+          "endLine": 422,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "simplifyChars",
+          "startLine": 424,
+          "endLine": 436,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "matchesPartPhoneNumber",
+          "startLine": 446,
+          "endLine": 464,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "tokenToWords",
+          "startLine": 474,
+          "endLine": 634,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "digitsDashToWords",
+          "startLine": 642,
+          "endLine": 653,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "digitsToWords",
+          "startLine": 660,
+          "endLine": 696,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "romanToWords",
+          "startLine": 704,
+          "endLine": 722,
+          "params": [
+            "romanString"
+          ]
+        },
+        {
+          "name": "inKingSectionLikeMap",
+          "startLine": 734,
+          "endLine": 739,
+          "params": [
+            "key",
+            "value"
+          ]
+        },
+        {
+          "name": "kingLike",
+          "startLine": 749,
+          "endLine": 759,
+          "params": [
+            "tokenItem"
+          ]
+        },
+        {
+          "name": "sectionLike",
+          "startLine": 769,
+          "endLine": 773,
+          "params": [
+            "tokenItem"
+          ]
+        },
+        {
+          "name": "drStToWords",
+          "startLine": 781,
+          "endLine": 830,
+          "params": [
+            "drStString"
+          ]
+        },
+        {
+          "name": "usMoneyToWords",
+          "startLine": 837,
+          "endLine": 877,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "digitsSlashDigitsToWords",
+          "startLine": 885,
+          "endLine": 913,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "dashToWords",
+          "startLine": 921,
+          "endLine": 938,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "notJustAlphasToWords",
+          "startLine": 946,
+          "endLine": 968,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "isPronounceable",
+          "startLine": 978,
+          "endLine": 981,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "isStateName",
+          "startLine": 989,
+          "endLine": 1039,
+          "params": [
+            "tokenVal"
+          ]
+        },
+        {
+          "name": "matches",
+          "startLine": 1050,
+          "endLine": 1053,
+          "params": [
+            "pattern",
+            "input"
+          ]
+        },
+        {
+          "name": "isTextSplitable",
+          "startLine": 1071,
+          "endLine": 1088,
+          "params": [
+            "text",
+            "index"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "UsEnglish",
+          "startLine": 44,
+          "endLine": 169,
+          "methods": [
+            "UsEnglish"
+          ],
+          "properties": [
+            "RX_DEFAULT_US_EN_WHITESPACE",
+            "RX_DEFAULT_US_EN_ALPHABET",
+            "RX_DEFAULT_US_EN_UPPERCASE",
+            "RX_DEFAULT_US_EN_LOWERCASE",
+            "RX_DEFAULT_US_EN_ALPHANUMERIC",
+            "RX_DEFAULT_US_EN_IDENTIFIER",
+            "RX_DEFAULT_US_EN_INT",
+            "RX_DEFAULT_US_EN_DOUBLE",
+            "RX_DEFAULT_US_EN_COMMAINT",
+            "RX_DEFAULT_US_EN_DIGITS",
+            "RX_DEFAULT_US_EN_DOTTED_ABBREV",
+            "RX_DEFAULT_US_EN_ORDINAL_NUMBER",
+            "RX_DEFAULT_HAS_VOWEL",
+            "RX_DEFAULT_US_MONEY",
+            "RX_DEFAULT_ILLION",
+            "RX_DEFAULT_DIGITS2DASH",
+            "RX_DEFAULT_DIGITSSLASHDIGITS",
+            "RX_DEFAULT_NUMBER_TIME",
+            "RX_DEFAULT_ROMAN_NUMBER",
+            "RX_DEFAULT_DRST",
+            "RX_DEFAULT_NUMESS",
+            "RX_DEFAULT_SEVEN_DIGIT_PHONE_NUMBER",
+            "RX_DEFAULT_FOUR_DIGIT",
+            "RX_DEFAULT_THREE_DIGIT",
+            "RX_WHITESPACE",
+            "RX_ALPHABET",
+            "RX_UPPERCASE",
+            "RX_LOWERCASE",
+            "RX_ALPHANUMERIC",
+            "RX_IDENTIFIER",
+            "RX_INT",
+            "RX_DOUBLE",
+            "RX_COMMAINT",
+            "RX_DIGITS",
+            "RX_DOTTED_ABBREV",
+            "RX_ORDINAL_NUMBER",
+            "RX_HAS_VOWEL",
+            "RX_US_MONEY",
+            "RX_ILLION",
+            "RX_DIGITS2DASH",
+            "RX_DIGITSSLASHDIGITS",
+            "RX_NUMBER_TIME",
+            "RX_ROMAN_NUMBER",
+            "RX_DRST",
+            "RX_NUMESS",
+            "RX_SEVEN_DIGIT_PHONE_NUMBER",
+            "RX_FOUR_DIGIT",
+            "RX_THREE_DIGIT",
+            "PUNCTUATION_SYMBOLS",
+            "PREPUNCTUATION_SYMBOLS",
+            "SINGLE_CHAR_SYMBOLS",
+            "WHITESPACE_SYMBOLS"
+          ]
+        },
+        {
+          "name": "USEnglishTokenizer",
+          "startLine": 182,
+          "endLine": 1089,
+          "methods": [
+            "USEnglishTokenizer",
+            "getTokenItem",
+            "expand",
+            "simplifyChars",
+            "matchesPartPhoneNumber",
+            "tokenToWords",
+            "digitsDashToWords",
+            "digitsToWords",
+            "romanToWords",
+            "inKingSectionLikeMap",
+            "kingLike",
+            "sectionLike",
+            "drStToWords",
+            "usMoneyToWords",
+            "digitsSlashDigitsToWords",
+            "dashToWords",
+            "notJustAlphasToWords",
+            "isPronounceable",
+            "isStateName",
+            "matches",
+            "isTextSplitable"
+          ],
+          "properties": [
+            "alphabetPattern",
+            "commaIntPattern",
+            "digits2DashPattern",
+            "digitsPattern",
+            "digitsSlashDigitsPattern",
+            "dottedAbbrevPattern",
+            "doublePattern",
+            "drStPattern",
+            "fourDigitsPattern",
+            "illionPattern",
+            "numberTimePattern",
+            "numessPattern",
+            "ordinalPattern",
+            "romanNumbersPattern",
+            "sevenPhoneNumberPattern",
+            "threeDigitsPattern",
+            "usMoneyPattern",
+            "kingNames",
+            "kingTitles",
+            "sectionTypes",
+            "kingSectionLikeMap",
+            "KING_NAMES",
+            "KING_TITLES",
+            "SECTION_TYPES",
+            "prefixFSM",
+            "suffixFSM",
+            "usStates",
+            "usStatesMap",
+            "wordRelation",
+            "tokenItem",
+            "cart"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RX_DEFAULT_US_EN_WHITESPACE",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_ALPHABET",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_UPPERCASE",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_LOWERCASE",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_ALPHANUMERIC",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_IDENTIFIER",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_INT",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_DOUBLE",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_COMMAINT",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_DIGITS",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_DOTTED_ABBREV",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_EN_ORDINAL_NUMBER",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_HAS_VOWEL",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_US_MONEY",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_ILLION",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_DIGITS2DASH",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_DIGITSSLASHDIGITS",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_NUMBER_TIME",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_ROMAN_NUMBER",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_DRST",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_NUMESS",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_SEVEN_DIGIT_PHONE_NUMBER",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_FOUR_DIGIT",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DEFAULT_THREE_DIGIT",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "RX_WHITESPACE",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "RX_ALPHABET",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "RX_UPPERCASE",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "RX_LOWERCASE",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "RX_ALPHANUMERIC",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "RX_IDENTIFIER",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "RX_INT",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DOUBLE",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "RX_COMMAINT",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DIGITS",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DOTTED_ABBREV",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "RX_ORDINAL_NUMBER",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "RX_HAS_VOWEL",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "RX_US_MONEY",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "RX_ILLION",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DIGITS2DASH",
+          "line": 134,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DIGITSSLASHDIGITS",
+          "line": 136,
+          "isDefault": false
+        },
+        {
+          "name": "RX_NUMBER_TIME",
+          "line": 139,
+          "isDefault": false
+        },
+        {
+          "name": "RX_ROMAN_NUMBER",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "RX_DRST",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "RX_NUMESS",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "RX_SEVEN_DIGIT_PHONE_NUMBER",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "RX_FOUR_DIGIT",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "RX_THREE_DIGIT",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "PUNCTUATION_SYMBOLS",
+          "line": 157,
+          "isDefault": false
+        },
+        {
+          "name": "PREPUNCTUATION_SYMBOLS",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "SINGLE_CHAR_SYMBOLS",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "WHITESPACE_SYMBOLS",
+          "line": 163,
+          "isDefault": false
+        },
+        {
+          "name": "USEnglishTokenizer",
+          "line": 358,
+          "isDefault": false
+        },
+        {
+          "name": "getTokenItem",
+          "line": 375,
+          "isDefault": false
+        },
+        {
+          "name": "expand",
+          "line": 385,
+          "isDefault": false
+        },
+        {
+          "name": "kingLike",
+          "line": 749,
+          "isDefault": false
+        },
+        {
+          "name": "sectionLike",
+          "line": 769,
+          "isDefault": false
+        },
+        {
+          "name": "isPronounceable",
+          "line": 978,
+          "isDefault": false
+        },
+        {
+          "name": "USEnglishTokenizer",
+          "line": 182,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "new DecisionTree",
+          "lineNumber": 360
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass().getResource",
+          "lineNumber": 360
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass",
+          "lineNumber": 360
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "new PrefixFSM",
+          "lineNumber": 362
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass().getResource",
+          "lineNumber": 362
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass",
+          "lineNumber": 362
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "new SuffixFSM",
+          "lineNumber": 364
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass().getResource",
+          "lineNumber": 364
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "getClass",
+          "lineNumber": 364
+        },
+        {
+          "caller": "USEnglishTokenizer",
+          "callee": "new IllegalStateException",
+          "lineNumber": 366
+        },
+        {
+          "caller": "expand",
+          "callee": "simplifyChars",
+          "lineNumber": 387
+        },
+        {
+          "caller": "expand",
+          "callee": "new CharTokenizer",
+          "lineNumber": 389
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenizer.setWhitespaceSymbols",
+          "lineNumber": 390
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenizer.setSingleCharSymbols",
+          "lineNumber": 391
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenizer.setPrepunctuationSymbols",
+          "lineNumber": 392
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenizer.setPostpunctuationSymbols",
+          "lineNumber": 393
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenizer.setInputText",
+          "lineNumber": 394
+        },
+        {
+          "caller": "expand",
+          "callee": "new Utterance",
+          "lineNumber": 395
+        },
+        {
+          "caller": "expand",
+          "callee": "utterance.getRelation",
+          "lineNumber": 398
+        },
+        {
+          "caller": "expand",
+          "callee": "new IllegalStateException",
+          "lineNumber": 399
+        },
+        {
+          "caller": "expand",
+          "callee": "WordRelation.createWordRelation",
+          "lineNumber": 402
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenRelation.getHead",
+          "lineNumber": 404
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenItem.getNext",
+          "lineNumber": 405
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 407
+        },
+        {
+          "caller": "expand",
+          "callee": "featureSet.getString",
+          "lineNumber": 408
+        },
+        {
+          "caller": "expand",
+          "callee": "tokenToWords",
+          "lineNumber": 411
+        },
+        {
+          "caller": "expand",
+          "callee": "new ArrayList<>",
+          "lineNumber": 414
+        },
+        {
+          "caller": "expand",
+          "callee": "utterance.getRelation(Relation.WORD).getHead",
+          "lineNumber": 415
+        },
+        {
+          "caller": "expand",
+          "callee": "utterance.getRelation",
+          "lineNumber": 415
+        },
+        {
+          "caller": "expand",
+          "callee": "item.getNext",
+          "lineNumber": 416
+        },
+        {
+          "caller": "expand",
+          "callee": "item.toString().isEmpty",
+          "lineNumber": 417
+        },
+        {
+          "caller": "expand",
+          "callee": "item.toString",
+          "lineNumber": 417
+        },
+        {
+          "caller": "expand",
+          "callee": "item.toString().contains",
+          "lineNumber": 417
+        },
+        {
+          "caller": "expand",
+          "callee": "item.toString",
+          "lineNumber": 417
+        },
+        {
+          "caller": "expand",
+          "callee": "words.add",
+          "lineNumber": 418
+        },
+        {
+          "caller": "expand",
+          "callee": "item.toString",
+          "lineNumber": 418
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 425
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 426
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 427
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 428
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 429
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 430
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 431
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 432
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 433
+        },
+        {
+          "caller": "simplifyChars",
+          "callee": "text.replace",
+          "lineNumber": 434
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 448
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 449
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 450
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 451
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 453
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 455
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 455
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 456
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 456
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 458
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 458
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 459
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 460
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 461
+        },
+        {
+          "caller": "matchesPartPhoneNumber",
+          "callee": "matches",
+          "lineNumber": 462
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 475
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenFeatures.getString",
+          "lineNumber": 476
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 477
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenFeatures.isPresent",
+          "lineNumber": 479
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 480
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 482
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 482
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getNext",
+          "lineNumber": 483
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 484
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "((String) tokenItem\n                            .findFeature(\"punc\")).equals",
+          "lineNumber": 484
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 484
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 487
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 489
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 491
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "romanToWords",
+          "lineNumber": 494
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 496
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 497
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 498
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 500
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 501
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 503
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "drStToWords",
+          "lineNumber": 505
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 506
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures().setString",
+          "lineNumber": 507
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 507
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 508
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 509
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures().setString",
+          "lineNumber": 510
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 510
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 511
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 513
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.charAt",
+          "lineNumber": 513
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "((String) tokenItem.findFeature(\"n.whitespace\")).equals",
+          "lineNumber": 514
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 514
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 516
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "((String) tokenItem\n                            .findFeature(\"n.name\")).charAt",
+          "lineNumber": 516
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 516
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenFeatures.setString",
+          "lineNumber": 519
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.toLowerCase",
+          "lineNumber": 520
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "aaa.equals",
+          "lineNumber": 521
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 522
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 524
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "isStateName",
+          "lineNumber": 526
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "isPronounceable",
+          "lineNumber": 531
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandLetters",
+          "lineNumber": 534
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 538
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.toLowerCase",
+          "lineNumber": 538
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 541
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandLetters",
+          "lineNumber": 545
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.replace",
+          "lineNumber": 545
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 548
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandReal",
+          "lineNumber": 551
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.replace(\",\", \"\").replace",
+          "lineNumber": 551
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.replace",
+          "lineNumber": 551
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 553
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 556
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 557
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 558
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandDigits",
+          "lineNumber": 560
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addBreak",
+          "lineNumber": 561
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandDigits",
+          "lineNumber": 562
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matchesPartPhoneNumber",
+          "lineNumber": 564
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 567
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "punctuation.equals",
+          "lineNumber": 568
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures().setString",
+          "lineNumber": 569
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 569
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandDigits",
+          "lineNumber": 571
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addBreak",
+          "lineNumber": 572
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 574
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 576
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 577
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 578
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 580
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "bbb.equals",
+          "lineNumber": 581
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandID",
+          "lineNumber": 582
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 584
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "digitsDashToWords",
+          "lineNumber": 586
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 587
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "digitsToWords",
+          "lineNumber": 588
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 590
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.charAt",
+          "lineNumber": 590
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "((String) tokenItem.findFeature(\"n.whitespace\")).equals",
+          "lineNumber": 591
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 591
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 593
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "((String) tokenItem\n                        .findFeature(\"n.name\")).charAt",
+          "lineNumber": 593
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 593
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenFeatures.setString",
+          "lineNumber": 596
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.toLowerCase",
+          "lineNumber": 597
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "aaa.equals",
+          "lineNumber": 598
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 599
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 601
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 603
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandReal",
+          "lineNumber": 604
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 605
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 607
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandOrdinal",
+          "lineNumber": 608
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 609
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "usMoneyToWords",
+          "lineNumber": 611
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.charAt",
+          "lineNumber": 612
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 614
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 614
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 615
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 616
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "NumberExpander.expandNumess",
+          "lineNumber": 617
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 617
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 618
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 619
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "digitsSlashDigitsToWords",
+          "lineNumber": 620
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 621
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "dashToWords",
+          "lineNumber": 622
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "matches",
+          "lineNumber": 623
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "notJustAlphasToWords",
+          "lineNumber": 624
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 625
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 627
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 628
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 632
+        },
+        {
+          "caller": "tokenToWords",
+          "callee": "tokenVal.toLowerCase",
+          "lineNumber": 632
+        },
+        {
+          "caller": "digitsDashToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 643
+        },
+        {
+          "caller": "digitsDashToWords",
+          "callee": "tokenVal.charAt",
+          "lineNumber": 646
+        },
+        {
+          "caller": "digitsDashToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 647
+        },
+        {
+          "caller": "digitsDashToWords",
+          "callee": "NumberExpander.expandDigits",
+          "lineNumber": 648
+        },
+        {
+          "caller": "digitsDashToWords",
+          "callee": "wordRelation.addBreak",
+          "lineNumber": 649
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 661
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "featureSet.isPresent",
+          "lineNumber": 663
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "featureSet.getString",
+          "lineNumber": 664
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "nsw.equals",
+          "lineNumber": 667
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "NumberExpander.expandID",
+          "lineNumber": 668
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "featureSet.getString",
+          "lineNumber": 670
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "tokenVal.equals",
+          "lineNumber": 673
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "cart.interpret",
+          "lineNumber": 674
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 676
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "cart.interpret",
+          "lineNumber": 677
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 678
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "NumberExpander.expandOrdinal",
+          "lineNumber": 683
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "NumberExpander.expandDigits",
+          "lineNumber": 686
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "NumberExpander.expandID",
+          "lineNumber": 689
+        },
+        {
+          "caller": "digitsToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 692
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 705
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "punctuation.equals",
+          "lineNumber": 707
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "String.valueOf",
+          "lineNumber": 709
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "NumberExpander.expandRoman",
+          "lineNumber": 709
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "kingLike",
+          "lineNumber": 711
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 712
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "NumberExpander.expandOrdinal",
+          "lineNumber": 713
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "sectionLike",
+          "lineNumber": 714
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 715
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "NumberExpander.expandLetters",
+          "lineNumber": 717
+        },
+        {
+          "caller": "romanToWords",
+          "callee": "NumberExpander.expandLetters",
+          "lineNumber": 720
+        },
+        {
+          "caller": "inKingSectionLikeMap",
+          "callee": "kingSectionLikeMap.containsKey",
+          "lineNumber": 735
+        },
+        {
+          "caller": "inKingSectionLikeMap",
+          "callee": "kingSectionLikeMap.get(key).equals",
+          "lineNumber": 736
+        },
+        {
+          "caller": "inKingSectionLikeMap",
+          "callee": "kingSectionLikeMap.get",
+          "lineNumber": 736
+        },
+        {
+          "caller": "kingLike",
+          "callee": "((String) tokenItem.findFeature(\"p.name\")).toLowerCase",
+          "lineNumber": 751
+        },
+        {
+          "caller": "kingLike",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 751
+        },
+        {
+          "caller": "kingLike",
+          "callee": "inKingSectionLikeMap",
+          "lineNumber": 752
+        },
+        {
+          "caller": "kingLike",
+          "callee": "((String) tokenItem.findFeature(\"p.p.name\")).toLowerCase",
+          "lineNumber": 756
+        },
+        {
+          "caller": "kingLike",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 756
+        },
+        {
+          "caller": "kingLike",
+          "callee": "inKingSectionLikeMap",
+          "lineNumber": 757
+        },
+        {
+          "caller": "sectionLike",
+          "callee": "((String) tokenItem.findFeature(\"p.name\")).toLowerCase",
+          "lineNumber": 771
+        },
+        {
+          "caller": "sectionLike",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 771
+        },
+        {
+          "caller": "sectionLike",
+          "callee": "inKingSectionLikeMap",
+          "lineNumber": 772
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "drStString.charAt",
+          "lineNumber": 784
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 794
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "featureSet.getString",
+          "lineNumber": 795
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 797
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.getNext",
+          "lineNumber": 799
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "punctuation.indexOf",
+          "lineNumber": 799
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 800
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "featPunctuation.equals",
+          "lineNumber": 801
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 802
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 804
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 805
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "pName.charAt",
+          "lineNumber": 807
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "nName.charAt",
+          "lineNumber": 808
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 810
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isLowerCase",
+          "lineNumber": 810
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 811
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isDigit",
+          "lineNumber": 812
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isLowerCase",
+          "lineNumber": 812
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 813
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isLowerCase",
+          "lineNumber": 814
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 814
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 815
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 818
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "whitespace.equals",
+          "lineNumber": 819
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 820
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 822
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "punctuation.equals",
+          "lineNumber": 827
+        },
+        {
+          "caller": "drStToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 828
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 838
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "matches",
+          "lineNumber": 839
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 839
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "NumberExpander.expandReal",
+          "lineNumber": 840
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 840
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 842
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 843
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "aaa.equals",
+          "lineNumber": 844
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 845
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 847
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 849
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 850
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "NumberExpander.expandReal",
+          "lineNumber": 852
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 852
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 853
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring(1, dotIndex).replace",
+          "lineNumber": 855
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 855
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 856
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 858
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "aaa.equals",
+          "lineNumber": 860
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 861
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 863
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "bbb.equals",
+          "lineNumber": 866
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 869
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "bbb.equals",
+          "lineNumber": 870
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 871
+        },
+        {
+          "caller": "usMoneyToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 873
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 888
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 889
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 890
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "matches",
+          "lineNumber": 894
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 894
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "tokenItem.getPrevious",
+          "lineNumber": 895
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 896
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "aaa.equals",
+          "lineNumber": 899
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "bbb.equals",
+          "lineNumber": 899
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 900
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 901
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "Integer.parseInt",
+          "lineNumber": 902
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "Integer.parseInt",
+          "lineNumber": 902
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 903
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "NumberExpander.expandOrdinal",
+          "lineNumber": 904
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 906
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 909
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 910
+        },
+        {
+          "caller": "digitsSlashDigitsToWords",
+          "callee": "NumberExpander.expandNumber",
+          "lineNumber": 911
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenVal.indexOf",
+          "lineNumber": 922
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 923
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 924
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 924
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "matches",
+          "lineNumber": 926
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "matches",
+          "lineNumber": 926
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 927
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 928
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 929
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 930
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 931
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 932
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 933
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 935
+        },
+        {
+          "caller": "dashToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 936
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenVal.length",
+          "lineNumber": 949
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "isTextSplitable",
+          "lineNumber": 952
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 957
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenVal.toLowerCase",
+          "lineNumber": 957
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 961
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenVal.substring",
+          "lineNumber": 962
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 964
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "featureSet.setString",
+          "lineNumber": 965
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 966
+        },
+        {
+          "caller": "notJustAlphasToWords",
+          "callee": "tokenToWords",
+          "lineNumber": 967
+        },
+        {
+          "caller": "isPronounceable",
+          "callee": "word.toLowerCase",
+          "lineNumber": 979
+        },
+        {
+          "caller": "isPronounceable",
+          "callee": "prefixFSM.accept",
+          "lineNumber": 980
+        },
+        {
+          "caller": "isPronounceable",
+          "callee": "suffixFSM.accept",
+          "lineNumber": 980
+        },
+        {
+          "caller": "isStateName",
+          "callee": "usStatesMap.get",
+          "lineNumber": 990
+        },
+        {
+          "caller": "isStateName",
+          "callee": "state[1].equals",
+          "lineNumber": 996
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 997
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 998
+        },
+        {
+          "caller": "isStateName",
+          "callee": "next.length",
+          "lineNumber": 1000
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem.getFeatures",
+          "lineNumber": 1001
+        },
+        {
+          "caller": "isStateName",
+          "callee": "previous.length",
+          "lineNumber": 1007
+        },
+        {
+          "caller": "isStateName",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 1008
+        },
+        {
+          "caller": "isStateName",
+          "callee": "previous.charAt",
+          "lineNumber": 1008
+        },
+        {
+          "caller": "isStateName",
+          "callee": "matches",
+          "lineNumber": 1009
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem\n                                .findFeature(\"p.punc\").equals",
+          "lineNumber": 1009
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem.findFeature",
+          "lineNumber": 1009
+        },
+        {
+          "caller": "isStateName",
+          "callee": "Character.isLowerCase",
+          "lineNumber": 1016
+        },
+        {
+          "caller": "isStateName",
+          "callee": "next.charAt",
+          "lineNumber": 1016
+        },
+        {
+          "caller": "isStateName",
+          "callee": "tokenItem.getNext",
+          "lineNumber": 1017
+        },
+        {
+          "caller": "isStateName",
+          "callee": "featureSet.getString(\"punc\").equals",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "isStateName",
+          "callee": "featureSet.getString",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "isStateName",
+          "callee": "matches",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "isStateName",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 1032
+        },
+        {
+          "caller": "matches",
+          "callee": "pattern.matcher",
+          "lineNumber": 1051
+        },
+        {
+          "caller": "matches",
+          "callee": "m.matches",
+          "lineNumber": 1052
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "text.charAt",
+          "lineNumber": 1074
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "text.charAt",
+          "lineNumber": 1075
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isLetter",
+          "lineNumber": 1077
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isLetter",
+          "lineNumber": 1077
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isDigit",
+          "lineNumber": 1079
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isDigit",
+          "lineNumber": 1079
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isLetter",
+          "lineNumber": 1081
+        },
+        {
+          "caller": "isTextSplitable",
+          "callee": "Character.isLetter",
+          "lineNumber": 1083
+        }
+      ],
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 59,
+        "functionCount": 22,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 406,
+      "nonEmptyLines": 355,
+      "functions": [
+        {
+          "name": "CharTokenizer",
+          "startLine": 75,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "CharTokenizer",
+          "startLine": 82,
+          "endLine": 84,
+          "params": [
+            "string"
+          ]
+        },
+        {
+          "name": "CharTokenizer",
+          "startLine": 91,
+          "endLine": 93,
+          "params": [
+            "file"
+          ]
+        },
+        {
+          "name": "setWhitespaceSymbols",
+          "startLine": 100,
+          "endLine": 102,
+          "params": [
+            "symbols"
+          ]
+        },
+        {
+          "name": "setSingleCharSymbols",
+          "startLine": 110,
+          "endLine": 112,
+          "params": [
+            "symbols"
+          ]
+        },
+        {
+          "name": "setPrepunctuationSymbols",
+          "startLine": 119,
+          "endLine": 121,
+          "params": [
+            "symbols"
+          ]
+        },
+        {
+          "name": "setPostpunctuationSymbols",
+          "startLine": 128,
+          "endLine": 130,
+          "params": [
+            "symbols"
+          ]
+        },
+        {
+          "name": "setInputText",
+          "startLine": 137,
+          "endLine": 144,
+          "params": [
+            "inputString"
+          ]
+        },
+        {
+          "name": "setInputReader",
+          "startLine": 151,
+          "endLine": 154,
+          "params": [
+            "reader"
+          ]
+        },
+        {
+          "name": "next",
+          "startLine": 161,
+          "endLine": 190,
+          "params": []
+        },
+        {
+          "name": "hasNext",
+          "startLine": 199,
+          "endLine": 202,
+          "params": []
+        },
+        {
+          "name": "remove",
+          "startLine": 204,
+          "endLine": 206,
+          "params": []
+        },
+        {
+          "name": "getNextChar",
+          "startLine": 214,
+          "endLine": 241,
+          "params": []
+        },
+        {
+          "name": "getTokenOfCharClass",
+          "startLine": 256,
+          "endLine": 258,
+          "params": [
+            "charClass"
+          ]
+        },
+        {
+          "name": "getTokenNotOfCharClass",
+          "startLine": 273,
+          "endLine": 275,
+          "params": [
+            "endingCharClass"
+          ]
+        },
+        {
+          "name": "getTokenByCharClass",
+          "startLine": 293,
+          "endLine": 310,
+          "params": [
+            "charClass",
+            "containThisCharClass"
+          ]
+        },
+        {
+          "name": "removeTokenPostpunctuation",
+          "startLine": 317,
+          "endLine": 341,
+          "params": []
+        },
+        {
+          "name": "hasErrors",
+          "startLine": 349,
+          "endLine": 351,
+          "params": []
+        },
+        {
+          "name": "getErrorDescription",
+          "startLine": 359,
+          "endLine": 361,
+          "params": []
+        },
+        {
+          "name": "isSentenceSeparator",
+          "startLine": 368,
+          "endLine": 405,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "CharTokenizer",
+          "startLine": 23,
+          "endLine": 406,
+          "methods": [
+            "CharTokenizer",
+            "CharTokenizer",
+            "CharTokenizer",
+            "setWhitespaceSymbols",
+            "setSingleCharSymbols",
+            "setPrepunctuationSymbols",
+            "setPostpunctuationSymbols",
+            "setInputText",
+            "setInputReader",
+            "next",
+            "hasNext",
+            "remove",
+            "getNextChar",
+            "getTokenOfCharClass",
+            "getTokenNotOfCharClass",
+            "getTokenByCharClass",
+            "removeTokenPostpunctuation",
+            "hasErrors",
+            "getErrorDescription",
+            "isSentenceSeparator"
+          ],
+          "properties": [
+            "EOF",
+            "DEFAULT_WHITESPACE_SYMBOLS",
+            "DEFAULT_SINGLE_CHAR_SYMBOLS",
+            "DEFAULT_PREPUNCTUATION_SYMBOLS",
+            "DEFAULT_POSTPUNCTUATION_SYMBOLS",
+            "lineNumber",
+            "inputText",
+            "reader",
+            "currentChar",
+            "currentPosition",
+            "whitespaceSymbols",
+            "singleCharSymbols",
+            "prepunctuationSymbols",
+            "postpunctuationSymbols",
+            "errorDescription",
+            "token",
+            "lastToken"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EOF",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_WHITESPACE_SYMBOLS",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_SINGLE_CHAR_SYMBOLS",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_PREPUNCTUATION_SYMBOLS",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_POSTPUNCTUATION_SYMBOLS",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "CharTokenizer",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "CharTokenizer",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "CharTokenizer",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "setWhitespaceSymbols",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "setSingleCharSymbols",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "setPrepunctuationSymbols",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "setPostpunctuationSymbols",
+          "line": 128,
+          "isDefault": false
+        },
+        {
+          "name": "setInputText",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "setInputReader",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "next",
+          "line": 161,
+          "isDefault": false
+        },
+        {
+          "name": "hasNext",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 204,
+          "isDefault": false
+        },
+        {
+          "name": "hasErrors",
+          "line": 349,
+          "isDefault": false
+        },
+        {
+          "name": "getErrorDescription",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "isSentenceSeparator",
+          "line": 368,
+          "isDefault": false
+        },
+        {
+          "name": "CharTokenizer",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CharTokenizer",
+          "callee": "setInputText",
+          "lineNumber": 83
+        },
+        {
+          "caller": "CharTokenizer",
+          "callee": "setInputReader",
+          "lineNumber": 92
+        },
+        {
+          "caller": "setInputText",
+          "callee": "getNextChar",
+          "lineNumber": 142
+        },
+        {
+          "caller": "setInputReader",
+          "callee": "getNextChar",
+          "lineNumber": 153
+        },
+        {
+          "caller": "next",
+          "callee": "new Token",
+          "lineNumber": 164
+        },
+        {
+          "caller": "next",
+          "callee": "token.setWhitespace",
+          "lineNumber": 167
+        },
+        {
+          "caller": "next",
+          "callee": "getTokenOfCharClass",
+          "lineNumber": 167
+        },
+        {
+          "caller": "next",
+          "callee": "token.setPrepunctuation",
+          "lineNumber": 172
+        },
+        {
+          "caller": "next",
+          "callee": "getTokenOfCharClass",
+          "lineNumber": 172
+        },
+        {
+          "caller": "next",
+          "callee": "singleCharSymbols.indexOf",
+          "lineNumber": 175
+        },
+        {
+          "caller": "next",
+          "callee": "token.setWord",
+          "lineNumber": 176
+        },
+        {
+          "caller": "next",
+          "callee": "String.valueOf",
+          "lineNumber": 176
+        },
+        {
+          "caller": "next",
+          "callee": "getNextChar",
+          "lineNumber": 177
+        },
+        {
+          "caller": "next",
+          "callee": "token.setWord",
+          "lineNumber": 179
+        },
+        {
+          "caller": "next",
+          "callee": "getTokenNotOfCharClass",
+          "lineNumber": 179
+        },
+        {
+          "caller": "next",
+          "callee": "token.setPosition",
+          "lineNumber": 182
+        },
+        {
+          "caller": "next",
+          "callee": "token.setLineNumber",
+          "lineNumber": 183
+        },
+        {
+          "caller": "next",
+          "callee": "removeTokenPostpunctuation",
+          "lineNumber": 187
+        },
+        {
+          "caller": "remove",
+          "callee": "new UnsupportedOperationException",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getNextChar",
+          "callee": "reader.read",
+          "lineNumber": 217
+        },
+        {
+          "caller": "getNextChar",
+          "callee": "ioe.getMessage",
+          "lineNumber": 225
+        },
+        {
+          "caller": "getNextChar",
+          "callee": "inputText.length",
+          "lineNumber": 228
+        },
+        {
+          "caller": "getNextChar",
+          "callee": "inputText.charAt",
+          "lineNumber": 229
+        },
+        {
+          "caller": "getTokenOfCharClass",
+          "callee": "getTokenByCharClass",
+          "lineNumber": 257
+        },
+        {
+          "caller": "getTokenNotOfCharClass",
+          "callee": "getTokenByCharClass",
+          "lineNumber": 274
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "new StringBuilder",
+          "lineNumber": 295
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "charClass.indexOf",
+          "lineNumber": 303
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "singleCharSymbols.indexOf",
+          "lineNumber": 304
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "buffer.append",
+          "lineNumber": 306
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "getNextChar",
+          "lineNumber": 307
+        },
+        {
+          "caller": "getTokenByCharClass",
+          "callee": "buffer.toString",
+          "lineNumber": 309
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "token.getWord",
+          "lineNumber": 321
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "tokenWord.length",
+          "lineNumber": 323
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "postpunctuationSymbols.indexOf",
+          "lineNumber": 327
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "tokenWord.charAt",
+          "lineNumber": 327
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "token.setPostpunctuation",
+          "lineNumber": 334
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "tokenWord.substring",
+          "lineNumber": 334
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "token.setWord",
+          "lineNumber": 337
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "tokenWord.substring",
+          "lineNumber": 337
+        },
+        {
+          "caller": "removeTokenPostpunctuation",
+          "callee": "token.setPostpunctuation",
+          "lineNumber": 339
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "token.getWhitespace",
+          "lineNumber": 369
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastToken.getPostpunctuation",
+          "lineNumber": 372
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "tokenWhiteSpace.indexOf",
+          "lineNumber": 377
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "tokenWhiteSpace.lastIndexOf",
+          "lineNumber": 377
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastTokenPostpunctuation.indexOf",
+          "lineNumber": 380
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastTokenPostpunctuation.indexOf",
+          "lineNumber": 381
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastTokenPostpunctuation.indexOf",
+          "lineNumber": 382
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastTokenPostpunctuation.indexOf",
+          "lineNumber": 384
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "tokenWhiteSpace.length",
+          "lineNumber": 385
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 386
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "token.getWord().charAt",
+          "lineNumber": 386
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "token.getWord",
+          "lineNumber": 386
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastToken.getWord",
+          "lineNumber": 389
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastWord.length",
+          "lineNumber": 390
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastTokenPostpunctuation.indexOf",
+          "lineNumber": 392
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 395
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "token.getWord().charAt",
+          "lineNumber": 395
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "token.getWord",
+          "lineNumber": 395
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 398
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastWord.charAt",
+          "lineNumber": 398
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "Character.isUpperCase",
+          "lineNumber": 399
+        },
+        {
+          "caller": "isSentenceSeparator",
+          "callee": "lastWord.charAt",
+          "lineNumber": 400
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 21,
+        "functionCount": 20,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 608,
+      "nonEmptyLines": 556,
+      "functions": [
+        {
+          "name": "DecisionTree",
+          "startLine": 126,
+          "endLine": 139,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "DecisionTree",
+          "startLine": 149,
+          "endLine": 158,
+          "params": [
+            "reader",
+            "nodes"
+          ]
+        },
+        {
+          "name": "DecisionTree",
+          "startLine": 165,
+          "endLine": 167,
+          "params": [
+            "numNodes"
+          ]
+        },
+        {
+          "name": "dumpDot",
+          "startLine": 180,
+          "endLine": 205,
+          "params": [
+            "out"
+          ]
+        },
+        {
+          "name": "dumpDotNodeColor",
+          "startLine": 207,
+          "endLine": 212,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "dumpDotNodeShape",
+          "startLine": 214,
+          "endLine": 216,
+          "params": [
+            "n"
+          ]
+        },
+        {
+          "name": "parseAndAdd",
+          "startLine": 224,
+          "endLine": 237,
+          "params": [
+            "line"
+          ]
+        },
+        {
+          "name": "getNode",
+          "startLine": 248,
+          "endLine": 267,
+          "params": [
+            "type",
+            "tokenizer",
+            "currentNode"
+          ]
+        },
+        {
+          "name": "parseValue",
+          "startLine": 276,
+          "endLine": 299,
+          "params": [
+            "string"
+          ]
+        },
+        {
+          "name": "interpret",
+          "startLine": 308,
+          "endLine": 318,
+          "params": [
+            "item"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DecisionTree",
+          "startLine": 78,
+          "endLine": 608,
+          "methods": [
+            "DecisionTree",
+            "DecisionTree",
+            "DecisionTree",
+            "dumpDot",
+            "dumpDotNodeColor",
+            "dumpDotNodeShape",
+            "parseAndAdd",
+            "getNode",
+            "parseValue",
+            "interpret"
+          ],
+          "properties": [
+            "logger",
+            "TOTAL",
+            "NODE",
+            "LEAF",
+            "OPERAND_MATCHES",
+            "cart",
+            "curNode"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DecisionTree",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "DecisionTree",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "dumpDot",
+          "line": 180,
+          "isDefault": false
+        },
+        {
+          "name": "interpret",
+          "line": 308,
+          "isDefault": false
+        },
+        {
+          "name": "DecisionTree",
+          "line": 78,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DecisionTree",
+          "callee": "new BufferedReader",
+          "lineNumber": 130
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "new InputStreamReader",
+          "lineNumber": 130
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "url.openStream",
+          "lineNumber": 130
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "reader.readLine",
+          "lineNumber": 131
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "line.startsWith",
+          "lineNumber": 133
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "parseAndAdd",
+          "lineNumber": 134
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "reader.readLine",
+          "lineNumber": 136
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "reader.close",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "reader.readLine",
+          "lineNumber": 153
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "line.startsWith",
+          "lineNumber": 154
+        },
+        {
+          "caller": "DecisionTree",
+          "callee": "parseAndAdd",
+          "lineNumber": 155
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.write",
+          "lineNumber": 181
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.write",
+          "lineNumber": 182
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.println",
+          "lineNumber": 185
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "n.hashCode",
+          "lineNumber": 185
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "n.toString",
+          "lineNumber": 186
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "dumpDotNodeColor",
+          "lineNumber": 186
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "dumpDotNodeShape",
+          "lineNumber": 187
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.write",
+          "lineNumber": 191
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "n.hashCode",
+          "lineNumber": 191
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "cart[dn.qtrue].hashCode",
+          "lineNumber": 192
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.write",
+          "lineNumber": 196
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "n.hashCode",
+          "lineNumber": 196
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "cart[dn.qfalse].hashCode",
+          "lineNumber": 197
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.write",
+          "lineNumber": 203
+        },
+        {
+          "caller": "dumpDot",
+          "callee": "out.close",
+          "lineNumber": 204
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "new StringTokenizer",
+          "lineNumber": 225
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 226
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "type.equals",
+          "lineNumber": 227
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "type.equals",
+          "lineNumber": 227
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "getNode",
+          "lineNumber": 228
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "cart[curNode].setCreationLine",
+          "lineNumber": 229
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "type.equals",
+          "lineNumber": 231
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "Integer.parseInt",
+          "lineNumber": 232
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 232
+        },
+        {
+          "caller": "parseAndAdd",
+          "callee": "new Error",
+          "lineNumber": 235
+        },
+        {
+          "caller": "getNode",
+          "callee": "type.equals",
+          "lineNumber": 250
+        },
+        {
+          "caller": "getNode",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 251
+        },
+        {
+          "caller": "getNode",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 252
+        },
+        {
+          "caller": "getNode",
+          "callee": "parseValue",
+          "lineNumber": 253
+        },
+        {
+          "caller": "getNode",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 253
+        },
+        {
+          "caller": "getNode",
+          "callee": "Integer.parseInt",
+          "lineNumber": 254
+        },
+        {
+          "caller": "getNode",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 254
+        },
+        {
+          "caller": "getNode",
+          "callee": "operand.equals",
+          "lineNumber": 255
+        },
+        {
+          "caller": "getNode",
+          "callee": "new MatchingNode",
+          "lineNumber": 256
+        },
+        {
+          "caller": "getNode",
+          "callee": "value.toString",
+          "lineNumber": 256
+        },
+        {
+          "caller": "getNode",
+          "callee": "new ComparisonNode",
+          "lineNumber": 259
+        },
+        {
+          "caller": "getNode",
+          "callee": "type.equals",
+          "lineNumber": 262
+        },
+        {
+          "caller": "getNode",
+          "callee": "new LeafNode",
+          "lineNumber": 263
+        },
+        {
+          "caller": "getNode",
+          "callee": "parseValue",
+          "lineNumber": 263
+        },
+        {
+          "caller": "getNode",
+          "callee": "tokenizer.nextToken",
+          "lineNumber": 263
+        },
+        {
+          "caller": "parseValue",
+          "callee": "string.indexOf",
+          "lineNumber": 277
+        },
+        {
+          "caller": "parseValue",
+          "callee": "string.substring",
+          "lineNumber": 278
+        },
+        {
+          "caller": "parseValue",
+          "callee": "string.substring",
+          "lineNumber": 279
+        },
+        {
+          "caller": "parseValue",
+          "callee": "string.length",
+          "lineNumber": 279
+        },
+        {
+          "caller": "parseValue",
+          "callee": "type.equals",
+          "lineNumber": 280
+        },
+        {
+          "caller": "parseValue",
+          "callee": "type.equals",
+          "lineNumber": 282
+        },
+        {
+          "caller": "parseValue",
+          "callee": "new Float",
+          "lineNumber": 283
+        },
+        {
+          "caller": "parseValue",
+          "callee": "Float.parseFloat",
+          "lineNumber": 283
+        },
+        {
+          "caller": "parseValue",
+          "callee": "type.equals",
+          "lineNumber": 284
+        },
+        {
+          "caller": "parseValue",
+          "callee": "new Integer",
+          "lineNumber": 285
+        },
+        {
+          "caller": "parseValue",
+          "callee": "Integer.parseInt",
+          "lineNumber": 285
+        },
+        {
+          "caller": "parseValue",
+          "callee": "type.equals",
+          "lineNumber": 286
+        },
+        {
+          "caller": "parseValue",
+          "callee": "new StringTokenizer",
+          "lineNumber": 287
+        },
+        {
+          "caller": "parseValue",
+          "callee": "tok.countTokens",
+          "lineNumber": 288
+        },
+        {
+          "caller": "parseValue",
+          "callee": "Float.parseFloat",
+          "lineNumber": 292
+        },
+        {
+          "caller": "parseValue",
+          "callee": "tok.nextToken",
+          "lineNumber": 292
+        },
+        {
+          "caller": "parseValue",
+          "callee": "Math.round",
+          "lineNumber": 293
+        },
+        {
+          "caller": "parseValue",
+          "callee": "new Error",
+          "lineNumber": 297
+        },
+        {
+          "caller": "interpret",
+          "callee": "decision.getNextNode",
+          "lineNumber": 314
+        },
+        {
+          "caller": "interpret",
+          "callee": "logger.fine",
+          "lineNumber": 316
+        },
+        {
+          "caller": "interpret",
+          "callee": "cart[nodeIndex].getValue",
+          "lineNumber": 316
+        },
+        {
+          "caller": "interpret",
+          "callee": "((LeafNode) cart[nodeIndex]).getValue",
+          "lineNumber": 317
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.toString",
+          "lineNumber": 350
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.toString",
+          "lineNumber": 352
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.toString",
+          "lineNumber": 354
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.getClass().toString",
+          "lineNumber": 356
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.getClass",
+          "lineNumber": 356
+        },
+        {
+          "caller": "getValueString",
+          "callee": "value.toString",
+          "lineNumber": 356
+        },
+        {
+          "caller": "getFeature",
+          "callee": "path.toString",
+          "lineNumber": 392
+        },
+        {
+          "caller": "findFeature",
+          "callee": "path.findFeature",
+          "lineNumber": 403
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "getNextNode",
+          "lineNumber": 414
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "findFeature",
+          "lineNumber": 414
+        },
+        {
+          "caller": "DecisionNode",
+          "callee": "new PathExtractor",
+          "lineNumber": 427
+        },
+        {
+          "caller": "ComparisonNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 475
+        },
+        {
+          "caller": "ComparisonNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 476
+        },
+        {
+          "caller": "ComparisonNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 477
+        },
+        {
+          "caller": "ComparisonNode",
+          "callee": "new Error",
+          "lineNumber": 478
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 497
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 498
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "((Float) value).floatValue",
+          "lineNumber": 502
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "Float.parseFloat",
+          "lineNumber": 504
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "value.toString",
+          "lineNumber": 504
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "((Float) val).floatValue",
+          "lineNumber": 507
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "Float.parseFloat",
+          "lineNumber": 509
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "val.toString",
+          "lineNumber": 509
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "comparisonType.equals",
+          "lineNumber": 511
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "val.toString",
+          "lineNumber": 517
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "value.toString",
+          "lineNumber": 518
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "sval.equals",
+          "lineNumber": 519
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "logger.fine",
+          "lineNumber": 526
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "trace",
+          "lineNumber": 526
+        },
+        {
+          "caller": "trace",
+          "callee": "getFeature",
+          "lineNumber": 531
+        },
+        {
+          "caller": "trace",
+          "callee": "getValue",
+          "lineNumber": 532
+        },
+        {
+          "caller": "toString",
+          "callee": "getFeature",
+          "lineNumber": 540
+        },
+        {
+          "caller": "toString",
+          "callee": "getValueString",
+          "lineNumber": 541
+        },
+        {
+          "caller": "toString",
+          "callee": "Integer.toString",
+          "lineNumber": 541
+        },
+        {
+          "caller": "toString",
+          "callee": "Integer.toString",
+          "lineNumber": 542
+        },
+        {
+          "caller": "MatchingNode",
+          "callee": "Pattern.compile",
+          "lineNumber": 562
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "pattern.matcher((String) val).matches",
+          "lineNumber": 571
+        },
+        {
+          "caller": "getNextNode",
+          "callee": "pattern.matcher",
+          "lineNumber": 571
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuffer",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "getFeature",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "buf.append",
+          "lineNumber": 581
+        },
+        {
+          "caller": "toString",
+          "callee": "getValueString",
+          "lineNumber": 581
+        },
+        {
+          "caller": "toString",
+          "callee": "buf.append",
+          "lineNumber": 582
+        },
+        {
+          "caller": "toString",
+          "callee": "Integer.toString",
+          "lineNumber": 582
+        },
+        {
+          "caller": "toString",
+          "callee": "buf.append",
+          "lineNumber": 583
+        },
+        {
+          "caller": "toString",
+          "callee": "Integer.toString",
+          "lineNumber": 583
+        },
+        {
+          "caller": "toString",
+          "callee": "buf.toString",
+          "lineNumber": 584
+        },
+        {
+          "caller": "toString",
+          "callee": "getValueString",
+          "lineNumber": 605
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 131,
+      "functions": [
+        {
+          "name": "FeatureSet",
+          "startLine": 28,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "isPresent",
+          "startLine": 39,
+          "endLine": 41,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "remove",
+          "startLine": 48,
+          "endLine": 50,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getString",
+          "startLine": 62,
+          "endLine": 64,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getInt",
+          "startLine": 76,
+          "endLine": 78,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getFloat",
+          "startLine": 90,
+          "endLine": 92,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getObject",
+          "startLine": 102,
+          "endLine": 104,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "setInt",
+          "startLine": 112,
+          "endLine": 114,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setFloat",
+          "startLine": 122,
+          "endLine": 124,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setString",
+          "startLine": 132,
+          "endLine": 134,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setObject",
+          "startLine": 142,
+          "endLine": 144,
+          "params": [
+            "name",
+            "value"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "FeatureSet",
+          "startLine": 20,
+          "endLine": 145,
+          "methods": [
+            "FeatureSet",
+            "isPresent",
+            "remove",
+            "getString",
+            "getInt",
+            "getFloat",
+            "getObject",
+            "setInt",
+            "setFloat",
+            "setString",
+            "setObject"
+          ],
+          "properties": [
+            "featureMap",
+            "formatter"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "FeatureSet",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "isPresent",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "getString",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "getInt",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "getFloat",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "getObject",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "setInt",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "setFloat",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "setString",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "setObject",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "FeatureSet",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FeatureSet",
+          "callee": "new LinkedHashMap<String, Object>",
+          "lineNumber": 29
+        },
+        {
+          "caller": "isPresent",
+          "callee": "featureMap.containsKey",
+          "lineNumber": 40
+        },
+        {
+          "caller": "remove",
+          "callee": "featureMap.remove",
+          "lineNumber": 49
+        },
+        {
+          "caller": "getString",
+          "callee": "getObject",
+          "lineNumber": 63
+        },
+        {
+          "caller": "getInt",
+          "callee": "((Integer) getObject(name)).intValue",
+          "lineNumber": 77
+        },
+        {
+          "caller": "getInt",
+          "callee": "getObject",
+          "lineNumber": 77
+        },
+        {
+          "caller": "getFloat",
+          "callee": "((Float) getObject(name)).floatValue",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getFloat",
+          "callee": "getObject",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getObject",
+          "callee": "featureMap.get",
+          "lineNumber": 103
+        },
+        {
+          "caller": "setInt",
+          "callee": "setObject",
+          "lineNumber": 113
+        },
+        {
+          "caller": "setInt",
+          "callee": "new Integer",
+          "lineNumber": 113
+        },
+        {
+          "caller": "setFloat",
+          "callee": "setObject",
+          "lineNumber": 123
+        },
+        {
+          "caller": "setFloat",
+          "callee": "new Float",
+          "lineNumber": 123
+        },
+        {
+          "caller": "setString",
+          "callee": "setObject",
+          "lineNumber": 133
+        },
+        {
+          "caller": "setObject",
+          "callee": "featureMap.put",
+          "lineNumber": 143
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 12,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 447,
+      "nonEmptyLines": 405,
+      "functions": [
+        {
+          "name": "Item",
+          "startLine": 40,
+          "endLine": 53,
+          "params": [
+            "relation",
+            "sharedContents"
+          ]
+        },
+        {
+          "name": "getItemAs",
+          "startLine": 62,
+          "endLine": 64,
+          "params": [
+            "relationName"
+          ]
+        },
+        {
+          "name": "getOwnerRelation",
+          "startLine": 71,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "getSharedContents",
+          "startLine": 80,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "hasDaughters",
+          "startLine": 89,
+          "endLine": 91,
+          "params": []
+        },
+        {
+          "name": "getDaughter",
+          "startLine": 98,
+          "endLine": 100,
+          "params": []
+        },
+        {
+          "name": "getNthDaughter",
+          "startLine": 109,
+          "endLine": 116,
+          "params": [
+            "which"
+          ]
+        },
+        {
+          "name": "getLastDaughter",
+          "startLine": 123,
+          "endLine": 132,
+          "params": []
+        },
+        {
+          "name": "addDaughter",
+          "startLine": 140,
+          "endLine": 159,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "createDaughter",
+          "startLine": 167,
+          "endLine": 169,
+          "params": []
+        },
+        {
+          "name": "getParent",
+          "startLine": 176,
+          "endLine": 181,
+          "params": []
+        },
+        {
+          "name": "getUtterance",
+          "startLine": 197,
+          "endLine": 199,
+          "params": []
+        },
+        {
+          "name": "getFeatures",
+          "startLine": 206,
+          "endLine": 208,
+          "params": []
+        },
+        {
+          "name": "findFeature",
+          "startLine": 231,
+          "endLine": 258,
+          "params": [
+            "pathAndFeature"
+          ]
+        },
+        {
+          "name": "findItem",
+          "startLine": 281,
+          "endLine": 324,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "getNext",
+          "startLine": 331,
+          "endLine": 333,
+          "params": []
+        },
+        {
+          "name": "getPrevious",
+          "startLine": 340,
+          "endLine": 342,
+          "params": []
+        },
+        {
+          "name": "appendItem",
+          "startLine": 352,
+          "endLine": 374,
+          "params": [
+            "originalItem"
+          ]
+        },
+        {
+          "name": "attach",
+          "startLine": 381,
+          "endLine": 384,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "prependItem",
+          "startLine": 394,
+          "endLine": 420,
+          "params": [
+            "originalItem"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 423,
+          "endLine": 431,
+          "params": []
+        },
+        {
+          "name": "equalsShared",
+          "startLine": 440,
+          "endLine": 446,
+          "params": [
+            "otherItem"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Item",
+          "startLine": 24,
+          "endLine": 447,
+          "methods": [
+            "Item",
+            "getItemAs",
+            "getOwnerRelation",
+            "getSharedContents",
+            "hasDaughters",
+            "getDaughter",
+            "getNthDaughter",
+            "getLastDaughter",
+            "addDaughter",
+            "createDaughter",
+            "getParent",
+            "getUtterance",
+            "getFeatures",
+            "findFeature",
+            "findItem",
+            "getNext",
+            "getPrevious",
+            "appendItem",
+            "attach",
+            "prependItem",
+            "toString",
+            "equalsShared"
+          ],
+          "properties": [
+            "ownerRelation",
+            "contents",
+            "parent",
+            "daughter",
+            "next",
+            "prev"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Item",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getItemAs",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "getOwnerRelation",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "getSharedContents",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "hasDaughters",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "getDaughter",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "getNthDaughter",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "getLastDaughter",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "addDaughter",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "createDaughter",
+          "line": 167,
+          "isDefault": false
+        },
+        {
+          "name": "getParent",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "getUtterance",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "getFeatures",
+          "line": 206,
+          "isDefault": false
+        },
+        {
+          "name": "findFeature",
+          "line": 231,
+          "isDefault": false
+        },
+        {
+          "name": "findItem",
+          "line": 281,
+          "isDefault": false
+        },
+        {
+          "name": "getNext",
+          "line": 331,
+          "isDefault": false
+        },
+        {
+          "name": "getPrevious",
+          "line": 340,
+          "isDefault": false
+        },
+        {
+          "name": "appendItem",
+          "line": 352,
+          "isDefault": false
+        },
+        {
+          "name": "prependItem",
+          "line": 394,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 423,
+          "isDefault": false
+        },
+        {
+          "name": "equalsShared",
+          "line": 440,
+          "isDefault": false
+        },
+        {
+          "name": "Item",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Item",
+          "callee": "new ItemContents",
+          "lineNumber": 45
+        },
+        {
+          "caller": "Item",
+          "callee": "getSharedContents().addItemRelation",
+          "lineNumber": 52
+        },
+        {
+          "caller": "Item",
+          "callee": "getSharedContents",
+          "lineNumber": 52
+        },
+        {
+          "caller": "Item",
+          "callee": "relation.getName",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getItemAs",
+          "callee": "getSharedContents().getItemRelation",
+          "lineNumber": 63
+        },
+        {
+          "caller": "getItemAs",
+          "callee": "getSharedContents",
+          "lineNumber": 63
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "getLastDaughter",
+          "lineNumber": 144
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "p.appendItem",
+          "lineNumber": 147
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "new ItemContents",
+          "lineNumber": 150
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "item.getSharedContents",
+          "lineNumber": 152
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "new Item",
+          "lineNumber": 154
+        },
+        {
+          "caller": "addDaughter",
+          "callee": "getOwnerRelation",
+          "lineNumber": 154
+        },
+        {
+          "caller": "createDaughter",
+          "callee": "addDaughter",
+          "lineNumber": 168
+        },
+        {
+          "caller": "getUtterance",
+          "callee": "getOwnerRelation().getUtterance",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getUtterance",
+          "callee": "getOwnerRelation",
+          "lineNumber": 198
+        },
+        {
+          "caller": "getFeatures",
+          "callee": "getSharedContents().getFeatures",
+          "lineNumber": 207
+        },
+        {
+          "caller": "getFeatures",
+          "callee": "getSharedContents",
+          "lineNumber": 207
+        },
+        {
+          "caller": "findFeature",
+          "callee": "pathAndFeature.lastIndexOf",
+          "lineNumber": 238
+        },
+        {
+          "caller": "findFeature",
+          "callee": "pathAndFeature.substring",
+          "lineNumber": 245
+        },
+        {
+          "caller": "findFeature",
+          "callee": "pathAndFeature.substring",
+          "lineNumber": 246
+        },
+        {
+          "caller": "findFeature",
+          "callee": "findItem",
+          "lineNumber": 249
+        },
+        {
+          "caller": "findFeature",
+          "callee": "item.getFeatures().getObject",
+          "lineNumber": 251
+        },
+        {
+          "caller": "findFeature",
+          "callee": "item.getFeatures",
+          "lineNumber": 251
+        },
+        {
+          "caller": "findItem",
+          "callee": "new StringTokenizer",
+          "lineNumber": 289
+        },
+        {
+          "caller": "findItem",
+          "callee": "tok.hasMoreTokens",
+          "lineNumber": 291
+        },
+        {
+          "caller": "findItem",
+          "callee": "tok.nextToken",
+          "lineNumber": 292
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 293
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 294
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 295
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 296
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 297
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 298
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getNext",
+          "lineNumber": 300
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 302
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 303
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getPrevious",
+          "lineNumber": 305
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 307
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getParent",
+          "lineNumber": 308
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 309
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 309
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getDaughter",
+          "lineNumber": 310
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 311
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getLastDaughter",
+          "lineNumber": 312
+        },
+        {
+          "caller": "findItem",
+          "callee": "token.equals",
+          "lineNumber": 313
+        },
+        {
+          "caller": "findItem",
+          "callee": "tok.nextToken",
+          "lineNumber": 314
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getSharedContents().getItemRelation",
+          "lineNumber": 316
+        },
+        {
+          "caller": "findItem",
+          "callee": "pitem.getSharedContents",
+          "lineNumber": 316
+        },
+        {
+          "caller": "findItem",
+          "callee": "System.out.println",
+          "lineNumber": 319
+        },
+        {
+          "caller": "appendItem",
+          "callee": "originalItem.getSharedContents",
+          "lineNumber": 359
+        },
+        {
+          "caller": "appendItem",
+          "callee": "new Item",
+          "lineNumber": 362
+        },
+        {
+          "caller": "appendItem",
+          "callee": "getOwnerRelation",
+          "lineNumber": 362
+        },
+        {
+          "caller": "appendItem",
+          "callee": "attach",
+          "lineNumber": 368
+        },
+        {
+          "caller": "appendItem",
+          "callee": "this.ownerRelation.getTail",
+          "lineNumber": 370
+        },
+        {
+          "caller": "appendItem",
+          "callee": "this.ownerRelation.setTail",
+          "lineNumber": 371
+        },
+        {
+          "caller": "prependItem",
+          "callee": "originalItem.getSharedContents",
+          "lineNumber": 401
+        },
+        {
+          "caller": "prependItem",
+          "callee": "new Item",
+          "lineNumber": 404
+        },
+        {
+          "caller": "prependItem",
+          "callee": "getOwnerRelation",
+          "lineNumber": 404
+        },
+        {
+          "caller": "prependItem",
+          "callee": "this.ownerRelation.getHead",
+          "lineNumber": 416
+        },
+        {
+          "caller": "prependItem",
+          "callee": "this.ownerRelation.setHead",
+          "lineNumber": 417
+        },
+        {
+          "caller": "toString",
+          "callee": "getFeatures().getString",
+          "lineNumber": 426
+        },
+        {
+          "caller": "toString",
+          "callee": "getFeatures",
+          "lineNumber": 426
+        },
+        {
+          "caller": "equalsShared",
+          "callee": "getSharedContents().equals",
+          "lineNumber": 444
+        },
+        {
+          "caller": "equalsShared",
+          "callee": "getSharedContents",
+          "lineNumber": 444
+        },
+        {
+          "caller": "equalsShared",
+          "callee": "otherItem.getSharedContents",
+          "lineNumber": 444
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 22,
+        "functionCount": 22,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 449,
+      "nonEmptyLines": 406,
+      "functions": [
+        {
+          "name": "NumberExpander",
+          "startLine": 53,
+          "endLine": 53,
+          "params": []
+        },
+        {
+          "name": "expandNumber",
+          "startLine": 62,
+          "endLine": 83,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expand2DigitNumber",
+          "startLine": 91,
+          "endLine": 117,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expand3DigitNumber",
+          "startLine": 125,
+          "endLine": 135,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandBelow7DigitNumber",
+          "startLine": 145,
+          "endLine": 148,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandBelow10DigitNumber",
+          "startLine": 157,
+          "endLine": 160,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandBelow13DigitNumber",
+          "startLine": 169,
+          "endLine": 172,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandLargeNumber",
+          "startLine": 184,
+          "endLine": 199,
+          "params": [
+            "numberString",
+            "order",
+            "numberZeroes",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandNumberAt",
+          "startLine": 209,
+          "endLine": 214,
+          "params": [
+            "numberString",
+            "startIndex",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandDigits",
+          "startLine": 222,
+          "endLine": 233,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandOrdinal",
+          "startLine": 241,
+          "endLine": 276,
+          "params": [
+            "rawNumberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandNumess",
+          "startLine": 279,
+          "endLine": 286,
+          "params": [
+            "rawString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "findMatchInArray",
+          "startLine": 299,
+          "endLine": 311,
+          "params": [
+            "strToMatch",
+            "matchInArray",
+            "returnInArray"
+          ]
+        },
+        {
+          "name": "expandID",
+          "startLine": 319,
+          "endLine": 345,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandReal",
+          "startLine": 353,
+          "endLine": 388,
+          "params": [
+            "numberString",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandLetters",
+          "startLine": 396,
+          "endLine": 411,
+          "params": [
+            "letters",
+            "wordRelation"
+          ]
+        },
+        {
+          "name": "expandRoman",
+          "startLine": 420,
+          "endLine": 447,
+          "params": [
+            "roman"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "NumberExpander",
+          "startLine": 21,
+          "endLine": 449,
+          "methods": [
+            "NumberExpander",
+            "expandNumber",
+            "expand2DigitNumber",
+            "expand3DigitNumber",
+            "expandBelow7DigitNumber",
+            "expandBelow10DigitNumber",
+            "expandBelow13DigitNumber",
+            "expandLargeNumber",
+            "expandNumberAt",
+            "expandDigits",
+            "expandOrdinal",
+            "expandNumess",
+            "findMatchInArray",
+            "expandID",
+            "expandReal",
+            "expandLetters",
+            "expandRoman"
+          ],
+          "properties": [
+            "digit2num",
+            "digit2teen",
+            "digit2enty",
+            "ord2num",
+            "ord2teen",
+            "ord2enty",
+            "digit2Numness"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "expandNumber",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "expandDigits",
+          "line": 222,
+          "isDefault": false
+        },
+        {
+          "name": "expandOrdinal",
+          "line": 241,
+          "isDefault": false
+        },
+        {
+          "name": "expandNumess",
+          "line": 279,
+          "isDefault": false
+        },
+        {
+          "name": "expandID",
+          "line": 319,
+          "isDefault": false
+        },
+        {
+          "name": "expandReal",
+          "line": 353,
+          "isDefault": false
+        },
+        {
+          "name": "expandLetters",
+          "line": 396,
+          "isDefault": false
+        },
+        {
+          "name": "expandRoman",
+          "line": 420,
+          "isDefault": false
+        },
+        {
+          "name": "NumberExpander",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "expandNumber",
+          "callee": "numberString.length",
+          "lineNumber": 64
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expandDigits",
+          "lineNumber": 69
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expand2DigitNumber",
+          "lineNumber": 71
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expand3DigitNumber",
+          "lineNumber": 73
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expandBelow7DigitNumber",
+          "lineNumber": 75
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expandBelow10DigitNumber",
+          "lineNumber": 77
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expandBelow13DigitNumber",
+          "lineNumber": 79
+        },
+        {
+          "caller": "expandNumber",
+          "callee": "expandDigits",
+          "lineNumber": 81
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 93
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 95
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 99
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 100
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 102
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 104
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 105
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 106
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 108
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 109
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 112
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 113
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "expandDigits",
+          "lineNumber": 114
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.substring",
+          "lineNumber": 114
+        },
+        {
+          "caller": "expand2DigitNumber",
+          "callee": "numberString.length",
+          "lineNumber": 114
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 127
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "expandNumberAt",
+          "lineNumber": 128
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "numberString.charAt",
+          "lineNumber": 130
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 131
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 132
+        },
+        {
+          "caller": "expand3DigitNumber",
+          "callee": "expandNumberAt",
+          "lineNumber": 133
+        },
+        {
+          "caller": "expandBelow7DigitNumber",
+          "callee": "expandLargeNumber",
+          "lineNumber": 147
+        },
+        {
+          "caller": "expandBelow10DigitNumber",
+          "callee": "expandLargeNumber",
+          "lineNumber": 159
+        },
+        {
+          "caller": "expandBelow13DigitNumber",
+          "callee": "expandLargeNumber",
+          "lineNumber": 171
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "numberString.length",
+          "lineNumber": 186
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "numberString.substring",
+          "lineNumber": 190
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "wordRelation.getTail",
+          "lineNumber": 193
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "expandNumber",
+          "lineNumber": 194
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "wordRelation.getTail",
+          "lineNumber": 195
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 196
+        },
+        {
+          "caller": "expandLargeNumber",
+          "callee": "expandNumberAt",
+          "lineNumber": 198
+        },
+        {
+          "caller": "expandNumberAt",
+          "callee": "expandNumber",
+          "lineNumber": 211
+        },
+        {
+          "caller": "expandNumberAt",
+          "callee": "numberString.substring",
+          "lineNumber": 212
+        },
+        {
+          "caller": "expandNumberAt",
+          "callee": "numberString.length",
+          "lineNumber": 212
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "numberString.length",
+          "lineNumber": 224
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "numberString.charAt",
+          "lineNumber": 226
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "Character.isDigit",
+          "lineNumber": 227
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 228
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "numberString.charAt",
+          "lineNumber": 228
+        },
+        {
+          "caller": "expandDigits",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 230
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "expandNumber",
+          "lineNumber": 244
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "rawNumberString.replace",
+          "lineNumber": 244
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "wordRelation.getTail",
+          "lineNumber": 247
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "lastItem.getFeatures",
+          "lineNumber": 251
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "featureSet.getString",
+          "lineNumber": 252
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "findMatchInArray",
+          "lineNumber": 253
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "findMatchInArray",
+          "lineNumber": 256
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "findMatchInArray",
+          "lineNumber": 259
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "lastNumber.equals",
+          "lineNumber": 262
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "lastNumber.equals",
+          "lineNumber": 264
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "lastNumber.equals",
+          "lineNumber": 266
+        },
+        {
+          "caller": "expandOrdinal",
+          "callee": "wordRelation.setLastWord",
+          "lineNumber": 273
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "rawString.length",
+          "lineNumber": 280
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "expand2DigitNumber",
+          "lineNumber": 281
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "rawString.substring",
+          "lineNumber": 281
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "expandNumess",
+          "lineNumber": 282
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "rawString.substring",
+          "lineNumber": 282
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 284
+        },
+        {
+          "caller": "expandNumess",
+          "callee": "rawString.charAt",
+          "lineNumber": 284
+        },
+        {
+          "caller": "findMatchInArray",
+          "callee": "strToMatch.equals",
+          "lineNumber": 302
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.length",
+          "lineNumber": 321
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 323
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 324
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 325
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandNumber",
+          "lineNumber": 326
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandNumber",
+          "lineNumber": 328
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.substring",
+          "lineNumber": 328
+        },
+        {
+          "caller": "expandID",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 329
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 331
+        },
+        {
+          "caller": "expandID",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 332
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandDigits",
+          "lineNumber": 333
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.substring",
+          "lineNumber": 333
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 334
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandNumber",
+          "lineNumber": 336
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.charAt",
+          "lineNumber": 338
+        },
+        {
+          "caller": "expandID",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 339
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandID",
+          "lineNumber": 340
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.substring",
+          "lineNumber": 340
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandNumber",
+          "lineNumber": 342
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.substring",
+          "lineNumber": 342
+        },
+        {
+          "caller": "expandID",
+          "callee": "expandID",
+          "lineNumber": 343
+        },
+        {
+          "caller": "expandID",
+          "callee": "numberString.substring",
+          "lineNumber": 343
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.length",
+          "lineNumber": 356
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.charAt",
+          "lineNumber": 359
+        },
+        {
+          "caller": "expandReal",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 361
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandReal",
+          "lineNumber": 362
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 362
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.charAt",
+          "lineNumber": 363
+        },
+        {
+          "caller": "expandReal",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 365
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandReal",
+          "lineNumber": 366
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 366
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.indexOf",
+          "lineNumber": 367
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.indexOf",
+          "lineNumber": 368
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandReal",
+          "lineNumber": 370
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 370
+        },
+        {
+          "caller": "expandReal",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 371
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandReal",
+          "lineNumber": 372
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 372
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.indexOf",
+          "lineNumber": 373
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 375
+        },
+        {
+          "caller": "expandReal",
+          "callee": "beforeDot.length",
+          "lineNumber": 376
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandReal",
+          "lineNumber": 377
+        },
+        {
+          "caller": "expandReal",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 379
+        },
+        {
+          "caller": "expandReal",
+          "callee": "numberString.substring",
+          "lineNumber": 380
+        },
+        {
+          "caller": "expandReal",
+          "callee": "afterDot.length",
+          "lineNumber": 381
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandDigits",
+          "lineNumber": 382
+        },
+        {
+          "caller": "expandReal",
+          "callee": "expandNumber",
+          "lineNumber": 386
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "letters.toLowerCase",
+          "lineNumber": 397
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "letters.length",
+          "lineNumber": 400
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "letters.charAt",
+          "lineNumber": 402
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "Character.isDigit",
+          "lineNumber": 403
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 404
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "letters.equals",
+          "lineNumber": 405
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 406
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "wordRelation.addWord",
+          "lineNumber": 408
+        },
+        {
+          "caller": "expandLetters",
+          "callee": "String.valueOf",
+          "lineNumber": 408
+        },
+        {
+          "caller": "expandRoman",
+          "callee": "roman.length",
+          "lineNumber": 423
+        },
+        {
+          "caller": "expandRoman",
+          "callee": "roman.charAt",
+          "lineNumber": 424
+        },
+        {
+          "caller": "expandRoman",
+          "callee": "roman.length",
+          "lineNumber": 430
+        },
+        {
+          "caller": "expandRoman",
+          "callee": "roman.charAt",
+          "lineNumber": 431
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 17,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 26,
+      "functions": [
+        {
+          "name": "PrefixFSM",
+          "startLine": 26,
+          "endLine": 28,
+          "params": [
+            "url"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PrefixFSM",
+          "startLine": 19,
+          "endLine": 29,
+          "methods": [
+            "PrefixFSM"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "PrefixFSM",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "PrefixFSM",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 172,
+      "nonEmptyLines": 159,
+      "functions": [
+        {
+          "name": "PronounceableFSM",
+          "startLine": 54,
+          "endLine": 59,
+          "params": [
+            "url",
+            "scanFromFront"
+          ]
+        },
+        {
+          "name": "PronounceableFSM",
+          "startLine": 69,
+          "endLine": 74,
+          "params": [
+            "vocabularySize",
+            "transitions",
+            "scanFromFront"
+          ]
+        },
+        {
+          "name": "loadText",
+          "startLine": 83,
+          "endLine": 105,
+          "params": [
+            "is"
+          ]
+        },
+        {
+          "name": "parseLastInt",
+          "startLine": 114,
+          "endLine": 117,
+          "params": [
+            "line"
+          ]
+        },
+        {
+          "name": "transition",
+          "startLine": 126,
+          "endLine": 133,
+          "params": [
+            "state",
+            "symbol"
+          ]
+        },
+        {
+          "name": "accept",
+          "startLine": 143,
+          "endLine": 171,
+          "params": [
+            "inputString"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PronounceableFSM",
+          "startLine": 25,
+          "endLine": 172,
+          "methods": [
+            "PronounceableFSM",
+            "PronounceableFSM",
+            "loadText",
+            "parseLastInt",
+            "transition",
+            "accept"
+          ],
+          "properties": [
+            "VOCAB_SIZE",
+            "NUM_OF_TRANSITIONS",
+            "TRANSITIONS",
+            "vocabularySize",
+            "transitions",
+            "scanFromFront"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PronounceableFSM",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "PronounceableFSM",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "accept",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "PronounceableFSM",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PronounceableFSM",
+          "callee": "url.openStream",
+          "lineNumber": 56
+        },
+        {
+          "caller": "PronounceableFSM",
+          "callee": "loadText",
+          "lineNumber": 57
+        },
+        {
+          "caller": "PronounceableFSM",
+          "callee": "is.close",
+          "lineNumber": 58
+        },
+        {
+          "caller": "loadText",
+          "callee": "new BufferedReader",
+          "lineNumber": 84
+        },
+        {
+          "caller": "loadText",
+          "callee": "new InputStreamReader",
+          "lineNumber": 84
+        },
+        {
+          "caller": "loadText",
+          "callee": "reader.readLine",
+          "lineNumber": 86
+        },
+        {
+          "caller": "loadText",
+          "callee": "line.startsWith",
+          "lineNumber": 87
+        },
+        {
+          "caller": "loadText",
+          "callee": "line.startsWith",
+          "lineNumber": 88
+        },
+        {
+          "caller": "loadText",
+          "callee": "parseLastInt",
+          "lineNumber": 89
+        },
+        {
+          "caller": "loadText",
+          "callee": "line.startsWith",
+          "lineNumber": 90
+        },
+        {
+          "caller": "loadText",
+          "callee": "parseLastInt",
+          "lineNumber": 91
+        },
+        {
+          "caller": "loadText",
+          "callee": "line.startsWith",
+          "lineNumber": 93
+        },
+        {
+          "caller": "loadText",
+          "callee": "new StringTokenizer",
+          "lineNumber": 94
+        },
+        {
+          "caller": "loadText",
+          "callee": "st.nextToken",
+          "lineNumber": 95
+        },
+        {
+          "caller": "loadText",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 97
+        },
+        {
+          "caller": "loadText",
+          "callee": "st.nextToken().trim",
+          "lineNumber": 98
+        },
+        {
+          "caller": "loadText",
+          "callee": "st.nextToken",
+          "lineNumber": 98
+        },
+        {
+          "caller": "loadText",
+          "callee": "Integer.parseInt",
+          "lineNumber": 99
+        },
+        {
+          "caller": "loadText",
+          "callee": "reader.close",
+          "lineNumber": 104
+        },
+        {
+          "caller": "parseLastInt",
+          "callee": "line.trim().substring",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parseLastInt",
+          "callee": "line.trim",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parseLastInt",
+          "callee": "line.lastIndexOf",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parseLastInt",
+          "callee": "Integer.parseInt",
+          "lineNumber": 116
+        },
+        {
+          "caller": "parseLastInt",
+          "callee": "lastInt.trim",
+          "lineNumber": 116
+        },
+        {
+          "caller": "accept",
+          "callee": "transition",
+          "lineNumber": 145
+        },
+        {
+          "caller": "accept",
+          "callee": "inputString.length",
+          "lineNumber": 146
+        },
+        {
+          "caller": "accept",
+          "callee": "inputString.charAt",
+          "lineNumber": 150
+        },
+        {
+          "caller": "accept",
+          "callee": "\"aeiouy\".indexOf",
+          "lineNumber": 153
+        },
+        {
+          "caller": "accept",
+          "callee": "transition",
+          "lineNumber": 158
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 128,
+      "functions": [
+        {
+          "name": "Relation",
+          "startLine": 46,
+          "endLine": 51,
+          "params": [
+            "name",
+            "owner"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 58,
+          "endLine": 60,
+          "params": []
+        },
+        {
+          "name": "getHead",
+          "startLine": 67,
+          "endLine": 69,
+          "params": []
+        },
+        {
+          "name": "setHead",
+          "startLine": 76,
+          "endLine": 78,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "getTail",
+          "startLine": 85,
+          "endLine": 87,
+          "params": []
+        },
+        {
+          "name": "setTail",
+          "startLine": 94,
+          "endLine": 96,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "appendItem",
+          "startLine": 104,
+          "endLine": 106,
+          "params": []
+        },
+        {
+          "name": "appendItem",
+          "startLine": 116,
+          "endLine": 135,
+          "params": [
+            "originalItem"
+          ]
+        },
+        {
+          "name": "getUtterance",
+          "startLine": 142,
+          "endLine": 144,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Relation",
+          "startLine": 22,
+          "endLine": 145,
+          "methods": [
+            "Relation",
+            "getName",
+            "getHead",
+            "setHead",
+            "getTail",
+            "setTail",
+            "appendItem",
+            "appendItem",
+            "getUtterance"
+          ],
+          "properties": [
+            "name",
+            "owner",
+            "head",
+            "tail",
+            "TOKEN",
+            "WORD"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TOKEN",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "WORD",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "getHead",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "getTail",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "appendItem",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "appendItem",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "getUtterance",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "Relation",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "appendItem",
+          "callee": "appendItem",
+          "lineNumber": 105
+        },
+        {
+          "caller": "appendItem",
+          "callee": "originalItem.getSharedContents",
+          "lineNumber": 123
+        },
+        {
+          "caller": "appendItem",
+          "callee": "new Item",
+          "lineNumber": 125
+        },
+        {
+          "caller": "appendItem",
+          "callee": "tail.attach",
+          "lineNumber": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 26,
+      "functions": [
+        {
+          "name": "SuffixFSM",
+          "startLine": 26,
+          "endLine": 28,
+          "params": [
+            "url"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SuffixFSM",
+          "startLine": 19,
+          "endLine": 29,
+          "methods": [
+            "SuffixFSM"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SuffixFSM",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "SuffixFSM",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 227,
+      "nonEmptyLines": 201,
+      "functions": [
+        {
+          "name": "Utterance",
+          "startLine": 36,
+          "endLine": 40,
+          "params": [
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "createRelation",
+          "startLine": 50,
+          "endLine": 54,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getRelation",
+          "startLine": 63,
+          "endLine": 65,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "hasRelation",
+          "startLine": 73,
+          "endLine": 75,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "remove",
+          "startLine": 82,
+          "endLine": 84,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "setInt",
+          "startLine": 92,
+          "endLine": 94,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setFloat",
+          "startLine": 102,
+          "endLine": 104,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setString",
+          "startLine": 112,
+          "endLine": 114,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "setObject",
+          "startLine": 122,
+          "endLine": 124,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "getItem",
+          "startLine": 133,
+          "endLine": 154,
+          "params": [
+            "relation",
+            "time"
+          ]
+        },
+        {
+          "name": "getItem",
+          "startLine": 156,
+          "endLine": 169,
+          "params": [
+            "segmentRelation",
+            "time"
+          ]
+        },
+        {
+          "name": "findFromEnd",
+          "startLine": 171,
+          "endLine": 182,
+          "params": [
+            "segmentRelation",
+            "time"
+          ]
+        },
+        {
+          "name": "findFromFront",
+          "startLine": 184,
+          "endLine": 190,
+          "params": [
+            "segmentRelation",
+            "time"
+          ]
+        },
+        {
+          "name": "getSegmentEnd",
+          "startLine": 192,
+          "endLine": 195,
+          "params": [
+            "segment"
+          ]
+        },
+        {
+          "name": "setTokenList",
+          "startLine": 204,
+          "endLine": 226,
+          "params": [
+            "tokenizer"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Utterance",
+          "startLine": 27,
+          "endLine": 227,
+          "methods": [
+            "Utterance",
+            "createRelation",
+            "getRelation",
+            "hasRelation",
+            "remove",
+            "setInt",
+            "setFloat",
+            "setString",
+            "setObject",
+            "getItem",
+            "getItem",
+            "findFromEnd",
+            "findFromFront",
+            "getSegmentEnd",
+            "setTokenList"
+          ],
+          "properties": [
+            "features",
+            "relations"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Utterance",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "createRelation",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "getRelation",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "hasRelation",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "setInt",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "setFloat",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "setString",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "setObject",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "getItem",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "Utterance",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Utterance",
+          "callee": "new FeatureSet",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Utterance",
+          "callee": "new FeatureSet",
+          "lineNumber": 38
+        },
+        {
+          "caller": "Utterance",
+          "callee": "setTokenList",
+          "lineNumber": 39
+        },
+        {
+          "caller": "createRelation",
+          "callee": "new Relation",
+          "lineNumber": 51
+        },
+        {
+          "caller": "createRelation",
+          "callee": "relations.setObject",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getRelation",
+          "callee": "relations.getObject",
+          "lineNumber": 64
+        },
+        {
+          "caller": "hasRelation",
+          "callee": "relations.isPresent",
+          "lineNumber": 74
+        },
+        {
+          "caller": "remove",
+          "callee": "features.remove",
+          "lineNumber": 83
+        },
+        {
+          "caller": "setInt",
+          "callee": "features.setInt",
+          "lineNumber": 93
+        },
+        {
+          "caller": "setFloat",
+          "callee": "features.setFloat",
+          "lineNumber": 103
+        },
+        {
+          "caller": "setString",
+          "callee": "features.setString",
+          "lineNumber": 113
+        },
+        {
+          "caller": "setObject",
+          "callee": "features.setObject",
+          "lineNumber": 123
+        },
+        {
+          "caller": "getItem",
+          "callee": "relation.equals",
+          "lineNumber": 136
+        },
+        {
+          "caller": "getItem",
+          "callee": "relation.equals",
+          "lineNumber": 138
+        },
+        {
+          "caller": "getItem",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 141
+        },
+        {
+          "caller": "getItem",
+          "callee": "new PathExtractor",
+          "lineNumber": 145
+        },
+        {
+          "caller": "getItem",
+          "callee": "getItem",
+          "lineNumber": 147
+        },
+        {
+          "caller": "getItem",
+          "callee": "getRelation",
+          "lineNumber": 147
+        },
+        {
+          "caller": "getItem",
+          "callee": "path.findItem",
+          "lineNumber": 150
+        },
+        {
+          "caller": "getItem",
+          "callee": "segmentRelation.getTail",
+          "lineNumber": 157
+        },
+        {
+          "caller": "getItem",
+          "callee": "getSegmentEnd",
+          "lineNumber": 161
+        },
+        {
+          "caller": "getItem",
+          "callee": "findFromFront",
+          "lineNumber": 165
+        },
+        {
+          "caller": "getItem",
+          "callee": "findFromEnd",
+          "lineNumber": 167
+        },
+        {
+          "caller": "findFromEnd",
+          "callee": "segmentRelation.getTail",
+          "lineNumber": 172
+        },
+        {
+          "caller": "findFromEnd",
+          "callee": "getSegmentEnd",
+          "lineNumber": 173
+        },
+        {
+          "caller": "findFromEnd",
+          "callee": "item.getPrevious",
+          "lineNumber": 174
+        },
+        {
+          "caller": "findFromEnd",
+          "callee": "segmentRelation.getTail",
+          "lineNumber": 177
+        },
+        {
+          "caller": "findFromEnd",
+          "callee": "item.getNext",
+          "lineNumber": 178
+        },
+        {
+          "caller": "findFromFront",
+          "callee": "segmentRelation.getHead",
+          "lineNumber": 185
+        },
+        {
+          "caller": "findFromFront",
+          "callee": "getSegmentEnd",
+          "lineNumber": 186
+        },
+        {
+          "caller": "findFromFront",
+          "callee": "item.getNext",
+          "lineNumber": 187
+        },
+        {
+          "caller": "getSegmentEnd",
+          "callee": "segment.getFeatures",
+          "lineNumber": 193
+        },
+        {
+          "caller": "getSegmentEnd",
+          "callee": "segmentFeatureSet.getFloat",
+          "lineNumber": 194
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "createRelation",
+          "lineNumber": 205
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "tokenizer.hasNext",
+          "lineNumber": 206
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "tokenizer.next",
+          "lineNumber": 207
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getWord",
+          "lineNumber": 208
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "tokenWord.length",
+          "lineNumber": 210
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "relation.appendItem",
+          "lineNumber": 211
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "item.getFeatures",
+          "lineNumber": 213
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 214
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 215
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getWhitespace",
+          "lineNumber": 215
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 216
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getPrepunctuation",
+          "lineNumber": 217
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 218
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getPostpunctuation",
+          "lineNumber": 218
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 219
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "String.valueOf",
+          "lineNumber": 220
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getPosition",
+          "lineNumber": 220
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "featureSet.setString",
+          "lineNumber": 221
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "String.valueOf",
+          "lineNumber": 222
+        },
+        {
+          "caller": "setTokenList",
+          "callee": "token.getLineNumber",
+          "lineNumber": 222
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 11,
+        "functionCount": 15,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "WordRelation",
+          "startLine": 23,
+          "endLine": 26,
+          "params": [
+            "parentRelation",
+            "tokenToWords"
+          ]
+        },
+        {
+          "name": "createWordRelation",
+          "startLine": 36,
+          "endLine": 40,
+          "params": [
+            "utterance",
+            "tokenToWords"
+          ]
+        },
+        {
+          "name": "addBreak",
+          "startLine": 45,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "addWord",
+          "startLine": 58,
+          "endLine": 64,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "setLastWord",
+          "startLine": 71,
+          "endLine": 75,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "getTail",
+          "startLine": 82,
+          "endLine": 84,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "WordRelation",
+          "startLine": 18,
+          "endLine": 85,
+          "methods": [
+            "WordRelation",
+            "createWordRelation",
+            "addBreak",
+            "addWord",
+            "setLastWord",
+            "getTail"
+          ],
+          "properties": [
+            "relation",
+            "tokenToWords"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "createWordRelation",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "addBreak",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "addWord",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "setLastWord",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "getTail",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "WordRelation",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createWordRelation",
+          "callee": "utterance.createRelation",
+          "lineNumber": 38
+        },
+        {
+          "caller": "createWordRelation",
+          "callee": "new WordRelation",
+          "lineNumber": 39
+        },
+        {
+          "caller": "addBreak",
+          "callee": "relation.getTail",
+          "lineNumber": 46
+        },
+        {
+          "caller": "addBreak",
+          "callee": "wordItem.getFeatures",
+          "lineNumber": 48
+        },
+        {
+          "caller": "addBreak",
+          "callee": "featureSet.setString",
+          "lineNumber": 49
+        },
+        {
+          "caller": "addWord",
+          "callee": "tokenToWords.getTokenItem",
+          "lineNumber": 59
+        },
+        {
+          "caller": "addWord",
+          "callee": "tokenItem.createDaughter",
+          "lineNumber": 60
+        },
+        {
+          "caller": "addWord",
+          "callee": "wordItem.getFeatures",
+          "lineNumber": 61
+        },
+        {
+          "caller": "addWord",
+          "callee": "featureSet.setString",
+          "lineNumber": 62
+        },
+        {
+          "caller": "addWord",
+          "callee": "relation.appendItem",
+          "lineNumber": 63
+        },
+        {
+          "caller": "setLastWord",
+          "callee": "relation.getTail",
+          "lineNumber": 72
+        },
+        {
+          "caller": "setLastWord",
+          "callee": "lastItem.getFeatures",
+          "lineNumber": 73
+        },
+        {
+          "caller": "setLastWord",
+          "callee": "featureSet.setString",
+          "lineNumber": 74
+        },
+        {
+          "caller": "getTail",
+          "callee": "relation.getTail",
+          "lineNumber": 83
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    }
+  ]
+}

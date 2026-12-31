@@ -1,0 +1,9 @@
+npm notice run @understand-anything/dashboard@0.1.0 npx
+npm notice run 'vite' --host 127.0.0.1
+
+  🔑  Dashboard URL: http://127.0.0.1:5173/?token=ff7787796c65da35ca42630b826edb88
+
+
+  VITE v6.4.3  ready in 650 ms
+
+  ➜  Local:   http://127.0.0.1:5173/

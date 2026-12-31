@@ -1,0 +1,1384 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "type": "file",
+      "name": "PhoneLoop.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "summary": "Builds a phone-loop search graph from an acoustic model used as the out-of-grammar recognition branch.",
+      "tags": [
+        "java",
+        "search-graph",
+        "phone-loop",
+        "out-of-grammar",
+        "acoustic-model"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "class",
+      "name": "PhoneLoop",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "lineRange": [
+        28,
+        625
+      ],
+      "summary": "Phone-loop search graph builder for out-of-grammar recognition.",
+      "tags": [
+        "search-graph",
+        "phone-loop",
+        "out-of-grammar"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "function",
+      "name": "PhoneLoop",
+      "filePath": "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "lineRange": [
+        49,
+        61
+      ],
+      "summary": "Builds a phone-loop search graph from an acoustic model for out-of-grammar recognition.",
+      "tags": [
+        "constructor",
+        "phone-loop",
+        "search-graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "type": "file",
+      "name": "DynamicFlatLinguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "summary": "Flat-grammar linguist that dynamically expands grammar nodes into search states so large grammars can be decoded without full upfront compilation.",
+      "tags": [
+        "java",
+        "linguist",
+        "search-graph",
+        "dynamic",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "class",
+      "name": "DynamicFlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        44,
+        1486
+      ],
+      "summary": "Dynamic flat linguist expanding grammar nodes into search states on demand.",
+      "tags": [
+        "linguist",
+        "search-graph",
+        "dynamic"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "function",
+      "name": "DynamicFlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        121,
+        144
+      ],
+      "summary": "Initializes the dynamic flat linguist with grammar, acoustic model and probability settings.",
+      "tags": [
+        "constructor",
+        "linguist",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        154,
+        175
+      ],
+      "summary": "Declares configurable properties for grammar, acoustic model and search parameters.",
+      "tags": [
+        "configuration",
+        "properties",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        187,
+        199
+      ],
+      "summary": "Allocates acoustic model resources and initializes grammar tracking.",
+      "tags": [
+        "allocation",
+        "linguist",
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:initUnitMaps",
+      "type": "function",
+      "name": "initUnitMaps",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        279,
+        308
+      ],
+      "summary": "Recursively initializes unit maps for grammar nodes.",
+      "tags": [
+        "grammar",
+        "unit-map",
+        "traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:collectNextUnits",
+      "type": "function",
+      "name": "collectNextUnits",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "lineRange": [
+        319,
+        341
+      ],
+      "summary": "Collects successor units from a grammar node for dynamic expansion.",
+      "tags": [
+        "grammar",
+        "unit-map",
+        "traversal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "type": "file",
+      "name": "OutOfGrammarGraph.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "summary": "Builds an out-of-grammar phone-loop search graph reachable from a grammar search state for open-vocabulary recognition.",
+      "tags": [
+        "java",
+        "search-graph",
+        "phone-loop",
+        "out-of-grammar",
+        "acoustic-model"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "class",
+      "name": "OutOfGrammarGraph",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "lineRange": [
+        28,
+        625
+      ],
+      "summary": "Search graph builder for the out-of-grammar phone loop.",
+      "tags": [
+        "search-graph",
+        "phone-loop",
+        "out-of-grammar"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "function",
+      "name": "OutOfGrammarGraph",
+      "filePath": "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "lineRange": [
+        47,
+        59
+      ],
+      "summary": "Constructs the out-of-grammar phone loop attached to a grammar search state.",
+      "tags": [
+        "constructor",
+        "phone-loop",
+        "out-of-grammar"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "file",
+      "name": "Dictionary.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "summary": "Interface for dictionaries that resolve words to pronunciations and declare dictionary configuration properties.",
+      "tags": [
+        "java",
+        "interface",
+        "dictionary",
+        "pronunciation",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "class",
+      "name": "Dictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "lineRange": [
+        26,
+        132
+      ],
+      "summary": "Configurable dictionary interface mapping words to pronunciations.",
+      "tags": [
+        "interface",
+        "dictionary",
+        "pronunciation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "file",
+      "name": "Word.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "summary": "Immutable word model storing spelling, pronunciations and filler status, with comparison and hashing behavior.",
+      "tags": [
+        "java",
+        "data-model",
+        "dictionary",
+        "pronunciation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dictionary/Word.java:Word",
+      "type": "class",
+      "name": "Word",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "lineRange": [
+        16,
+        133
+      ],
+      "summary": "Word model holding spelling, pronunciations and filler flag.",
+      "tags": [
+        "data-model",
+        "dictionary",
+        "word"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/Word.java:getMostLikelyPronunciation",
+      "type": "function",
+      "name": "getMostLikelyPronunciation",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "lineRange": [
+        97,
+        107
+      ],
+      "summary": "Returns the pronunciation with the highest probability, or null when none exists.",
+      "tags": [
+        "pronunciation",
+        "dictionary",
+        "lookup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "type": "file",
+      "name": "AlternativeState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "summary": "Sentence HMM state representing a set of alternative word choices under a grammar state in the flat linguist graph.",
+      "tags": [
+        "java",
+        "search-state",
+        "flat-linguist",
+        "alternative",
+        "decodable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java:AlternativeState",
+      "type": "class",
+      "name": "AlternativeState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "lineRange": [
+        21,
+        66
+      ],
+      "summary": "Search state for alternative word choices in the flat linguist graph.",
+      "tags": [
+        "search-state",
+        "flat-linguist",
+        "alternative"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "type": "file",
+      "name": "FlatLinguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "summary": "Flat linguist that compiles a grammar into a SentenceHMMState graph with context-dependent unit expansion, caching and out-of-grammar support.",
+      "tags": [
+        "java",
+        "linguist",
+        "search-graph",
+        "hmm",
+        "decoder"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "class",
+      "name": "FlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        47,
+        1424
+      ],
+      "summary": "Flat linguist compiling grammars into SentenceHMMState search graphs with context expansion.",
+      "tags": [
+        "linguist",
+        "search-graph",
+        "hmm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:UnitContext",
+      "type": "class",
+      "name": "UnitContext",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        1429,
+        1538
+      ],
+      "summary": "Helper representing a left/right unit context with caching and equality semantics.",
+      "tags": [
+        "helper",
+        "context",
+        "cache"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:ContextPair",
+      "type": "class",
+      "name": "ContextPair",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        1544,
+        1638
+      ],
+      "summary": "Helper key pairing left and right context units for context-dependent HMM lookups.",
+      "tags": [
+        "helper",
+        "context",
+        "key"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "function",
+      "name": "FlatLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        177,
+        207
+      ],
+      "summary": "Configures the flat linguist with grammar, acoustic model, context and search graph options.",
+      "tags": [
+        "constructor",
+        "linguist",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        218,
+        244
+      ],
+      "summary": "Declares configurable properties for grammar, acoustic model, flags and probabilities.",
+      "tags": [
+        "configuration",
+        "properties",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:compileGrammar",
+      "type": "function",
+      "name": "compileGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        332,
+        397
+      ],
+      "summary": "Compiles the grammar into SentenceHMMState states and links word/unit contexts.",
+      "tags": [
+        "grammar",
+        "compilation",
+        "search-graph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:getArc",
+      "type": "function",
+      "name": "getArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        463,
+        473
+      ],
+      "summary": "Creates a search state arc combining language and insertion log probabilities.",
+      "tags": [
+        "search-graph",
+        "arc",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "lineRange": [
+        1487,
+        1506
+      ],
+      "summary": "Compares context keys for equality by their contained context units.",
+      "tags": [
+        "equality",
+        "context",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "type": "file",
+      "name": "GrammarState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "summary": "Non-emitting SentenceHMMState wrapping a grammar node in the flat linguist search graph.",
+      "tags": [
+        "java",
+        "search-state",
+        "flat-linguist",
+        "grammar-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/GrammarState.java:GrammarState",
+      "type": "class",
+      "name": "GrammarState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "lineRange": [
+        19,
+        68
+      ],
+      "summary": "Non-emitting search state wrapping a grammar node.",
+      "tags": [
+        "search-state",
+        "flat-linguist",
+        "grammar-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "type": "file",
+      "name": "SentenceHMMState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "summary": "Base class for flat-linguist search states providing graph links, word history, visitation, naming, labels and serialization.",
+      "tags": [
+        "java",
+        "search-state",
+        "base-class",
+        "search-graph",
+        "flat-linguist"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "class",
+      "name": "SentenceHMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        26,
+        645
+      ],
+      "summary": "Abstract base search state for the flat linguist graph with links, word history, naming and traversal support.",
+      "tags": [
+        "search-state",
+        "base-class",
+        "search-graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getAssociatedWord",
+      "type": "function",
+      "name": "getAssociatedWord",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        135,
+        148
+      ],
+      "summary": "Finds the word associated with this state by walking up the state hierarchy.",
+      "tags": [
+        "search-state",
+        "word",
+        "lookup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        408,
+        431
+      ],
+      "summary": "Renders state name, type and properties as a debugging string.",
+      "tags": [
+        "debugging",
+        "formatting",
+        "search-state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getFullName",
+      "type": "function",
+      "name": "getFullName",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        450,
+        460
+      ],
+      "summary": "Builds the fully-qualified state name from parents and state number.",
+      "tags": [
+        "naming",
+        "search-state",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:visitStates",
+      "type": "function",
+      "name": "visitStates",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        544,
+        570
+      ],
+      "summary": "Depth-first traversal of reachable states invoking a visitor, optionally in sorted order.",
+      "tags": [
+        "traversal",
+        "search-state",
+        "visitor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:collectStates",
+      "type": "function",
+      "name": "collectStates",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "lineRange": [
+        617,
+        636
+      ],
+      "summary": "Collects all reachable states into a result set starting from the given state.",
+      "tags": [
+        "traversal",
+        "search-state",
+        "collection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "type": "file",
+      "name": "WordState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "summary": "Sentence HMM state representing a single word alternative in the flat linguist graph.",
+      "tags": [
+        "java",
+        "search-state",
+        "flat-linguist",
+        "word"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/WordState.java:WordState",
+      "type": "class",
+      "name": "WordState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "lineRange": [
+        19,
+        74
+      ],
+      "summary": "Search state representing a word choice in the flat linguist graph.",
+      "tags": [
+        "search-state",
+        "flat-linguist",
+        "word"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/Cache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java:PhoneLoop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:DynamicFlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:allocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:initUnitMaps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java:collectNextUnits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java:OutOfGrammarGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Word.java:Word",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Word.java:Word",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/Word.java:getMostLikelyPronunciation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/Word.java:getMostLikelyPronunciation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java:AlternativeState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java:AlternativeState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:UnitContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:ContextPair",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:FlatLinguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:compileGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:getArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java:equals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/GrammarState.java:GrammarState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/GrammarState.java:GrammarState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getAssociatedWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getAssociatedWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getFullName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:getFullName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:visitStates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:visitStates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:collectStates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:collectStates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/WordState.java:WordState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/WordState.java:WordState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/AlternativeState.java:AlternativeState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/GrammarState.java:GrammarState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/WordState.java:WordState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java:SentenceHMMState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

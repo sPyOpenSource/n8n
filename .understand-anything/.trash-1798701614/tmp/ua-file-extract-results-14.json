@@ -1,0 +1,7389 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 15,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 108,
+      "nonEmptyLines": 91,
+      "functions": [
+        {
+          "name": "loadXML",
+          "startLine": 38,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "commitChanges",
+          "startLine": 68,
+          "endLine": 106,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "GrXMLGrammar",
+          "startLine": 34,
+          "endLine": 108,
+          "methods": [
+            "loadXML",
+            "commitChanges"
+          ],
+          "properties": [
+            "rules"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "commitChanges",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "GrXMLGrammar",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "loadXML",
+          "callee": "SAXParserFactory.newInstance",
+          "lineNumber": 40
+        },
+        {
+          "caller": "loadXML",
+          "callee": "factory.newSAXParser().getXMLReader",
+          "lineNumber": 41
+        },
+        {
+          "caller": "loadXML",
+          "callee": "factory.newSAXParser",
+          "lineNumber": 41
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new HashMap<>",
+          "lineNumber": 42
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new GrXMLHandler",
+          "lineNumber": 43
+        },
+        {
+          "caller": "loadXML",
+          "callee": "xr.setContentHandler",
+          "lineNumber": 44
+        },
+        {
+          "caller": "loadXML",
+          "callee": "xr.setErrorHandler",
+          "lineNumber": 45
+        },
+        {
+          "caller": "loadXML",
+          "callee": "xr.parse",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new InputSource",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadXML",
+          "callee": "is.close",
+          "lineNumber": 48
+        },
+        {
+          "caller": "loadXML",
+          "callee": "e.getLineNumber",
+          "lineNumber": 50
+        },
+        {
+          "caller": "loadXML",
+          "callee": "e.getMessage",
+          "lineNumber": 50
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new IOException",
+          "lineNumber": 51
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new IOException",
+          "lineNumber": 53
+        },
+        {
+          "caller": "loadXML",
+          "callee": "new IOException",
+          "lineNumber": 55
+        },
+        {
+          "caller": "loadXML",
+          "callee": "e.getMessage",
+          "lineNumber": 55
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "getGrammarManager",
+          "lineNumber": 74
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "loadXML",
+          "lineNumber": 75
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "new RuleStack",
+          "lineNumber": 79
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "newGrammar",
+          "lineNumber": 80
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "createGrammarNode",
+          "lineNumber": 82
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "createGrammarNode",
+          "lineNumber": 83
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "finalNode.setFinalNode",
+          "lineNumber": 84
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "rules.entrySet",
+          "lineNumber": 89
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "new GrammarGraph",
+          "lineNumber": 91
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "ruleStack.push",
+          "lineNumber": 92
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "entry.getKey",
+          "lineNumber": 92
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "processRule",
+          "lineNumber": 93
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "entry.getValue",
+          "lineNumber": 93
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "ruleStack.pop",
+          "lineNumber": 94
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "firstNode.add",
+          "lineNumber": 96
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getStartNode",
+          "lineNumber": 96
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getEndNode().add",
+          "lineNumber": 97
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getEndNode",
+          "lineNumber": 97
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getStartNode().add",
+          "lineNumber": 98
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getStartNode",
+          "lineNumber": 98
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "graph.getStartNode",
+          "lineNumber": 98
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "graph.getEndNode().add",
+          "lineNumber": 100
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "graph.getEndNode",
+          "lineNumber": 100
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "publicRuleGraph.getEndNode",
+          "lineNumber": 100
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "postProcessGrammar",
+          "lineNumber": 102
+        },
+        {
+          "caller": "commitChanges",
+          "callee": "new IOException",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "GrXMLHandler",
+          "startLine": 27,
+          "endLine": 31,
+          "params": [
+            "baseURL",
+            "rules",
+            "logger"
+          ]
+        },
+        {
+          "name": "startElement",
+          "startLine": 33,
+          "endLine": 63,
+          "params": [
+            "uri",
+            "localName",
+            "qName",
+            "attributes"
+          ]
+        },
+        {
+          "name": "characters",
+          "startLine": 65,
+          "endLine": 78,
+          "params": [
+            "buf",
+            "offset",
+            "len"
+          ]
+        },
+        {
+          "name": "addToCurrent",
+          "startLine": 80,
+          "endLine": 101,
+          "params": [
+            "newRule",
+            "topRule"
+          ]
+        },
+        {
+          "name": "endElement",
+          "startLine": 104,
+          "endLine": 110,
+          "params": [
+            "uri",
+            "localName",
+            "qName"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GrXMLHandler",
+          "startLine": 20,
+          "endLine": 111,
+          "methods": [
+            "GrXMLHandler",
+            "startElement",
+            "characters",
+            "addToCurrent",
+            "endElement"
+          ],
+          "properties": [
+            "topRuleMap",
+            "logger",
+            "currentRule",
+            "baseURL"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GrXMLHandler",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "startElement",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "characters",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "endElement",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "GrXMLHandler",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "startElement",
+          "callee": "logger.fine",
+          "lineNumber": 38
+        },
+        {
+          "caller": "startElement",
+          "callee": "qName.equals",
+          "lineNumber": 39
+        },
+        {
+          "caller": "startElement",
+          "callee": "attributes.getValue",
+          "lineNumber": 40
+        },
+        {
+          "caller": "startElement",
+          "callee": "new JSGFRuleSequence",
+          "lineNumber": 42
+        },
+        {
+          "caller": "startElement",
+          "callee": "new ArrayList<>",
+          "lineNumber": 42
+        },
+        {
+          "caller": "startElement",
+          "callee": "topRuleMap.put",
+          "lineNumber": 43
+        },
+        {
+          "caller": "startElement",
+          "callee": "qName.equals",
+          "lineNumber": 47
+        },
+        {
+          "caller": "startElement",
+          "callee": "attributes.getValue",
+          "lineNumber": 48
+        },
+        {
+          "caller": "startElement",
+          "callee": "new JSGFRuleSequence",
+          "lineNumber": 50
+        },
+        {
+          "caller": "startElement",
+          "callee": "new ArrayList<>",
+          "lineNumber": 50
+        },
+        {
+          "caller": "startElement",
+          "callee": "new JSGFRuleCount",
+          "lineNumber": 51
+        },
+        {
+          "caller": "startElement",
+          "callee": "new JSGFRuleSequence",
+          "lineNumber": 54
+        },
+        {
+          "caller": "startElement",
+          "callee": "new ArrayList<>",
+          "lineNumber": 54
+        },
+        {
+          "caller": "startElement",
+          "callee": "qName.equals",
+          "lineNumber": 58
+        },
+        {
+          "caller": "startElement",
+          "callee": "new JSGFRuleAlternatives",
+          "lineNumber": 59
+        },
+        {
+          "caller": "startElement",
+          "callee": "new ArrayList<>",
+          "lineNumber": 59
+        },
+        {
+          "caller": "startElement",
+          "callee": "addToCurrent",
+          "lineNumber": 62
+        },
+        {
+          "caller": "characters",
+          "callee": "new String(buf, offset, len).trim",
+          "lineNumber": 67
+        },
+        {
+          "caller": "characters",
+          "callee": "new String",
+          "lineNumber": 67
+        },
+        {
+          "caller": "characters",
+          "callee": "item.length",
+          "lineNumber": 69
+        },
+        {
+          "caller": "characters",
+          "callee": "logger.fine",
+          "lineNumber": 72
+        },
+        {
+          "caller": "characters",
+          "callee": "new JSGFRuleToken",
+          "lineNumber": 74
+        },
+        {
+          "caller": "characters",
+          "callee": "addToCurrent",
+          "lineNumber": 75
+        },
+        {
+          "caller": "addToCurrent",
+          "callee": "ruleSequence.append",
+          "lineNumber": 92
+        },
+        {
+          "caller": "addToCurrent",
+          "callee": "ruleAlternatives.append",
+          "lineNumber": 97
+        },
+        {
+          "caller": "endElement",
+          "callee": "logger.fine",
+          "lineNumber": 106
+        },
+        {
+          "caller": "endElement",
+          "callee": "qName.equals",
+          "lineNumber": 108
+        },
+        {
+          "caller": "endElement",
+          "callee": "qName.equals",
+          "lineNumber": 108
+        },
+        {
+          "caller": "endElement",
+          "callee": "qName.equals",
+          "lineNumber": 108
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "JSGFGrammarParseException",
+          "startLine": 18,
+          "endLine": 23,
+          "params": [
+            "lineNumber",
+            "charNumber",
+            "message",
+            "details"
+          ]
+        },
+        {
+          "name": "JSGFGrammarParseException",
+          "startLine": 24,
+          "endLine": 26,
+          "params": [
+            "message"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFGrammarParseException",
+          "startLine": 10,
+          "endLine": 27,
+          "methods": [
+            "JSGFGrammarParseException",
+            "JSGFGrammarParseException"
+          ],
+          "properties": [
+            "lineNumber",
+            "charNumber",
+            "message",
+            "details"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "lineNumber",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "charNumber",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "message",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "details",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFGrammarParseException",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFGrammarParseException",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFGrammarParseException",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 648,
+      "nonEmptyLines": 572,
+      "functions": [
+        {
+          "name": "JSGFRuleGrammar",
+          "startLine": 84,
+          "endLine": 87,
+          "params": [
+            "name",
+            "manager"
+          ]
+        },
+        {
+          "name": "addGrammarDocComment",
+          "startLine": 92,
+          "endLine": 94,
+          "params": [
+            "comment"
+          ]
+        },
+        {
+          "name": "addImport",
+          "startLine": 102,
+          "endLine": 106,
+          "params": [
+            "importName"
+          ]
+        },
+        {
+          "name": "addImportDocComment",
+          "startLine": 112,
+          "endLine": 114,
+          "params": [
+            "imp",
+            "comment"
+          ]
+        },
+        {
+          "name": "addRuleDocComment",
+          "startLine": 120,
+          "endLine": 122,
+          "params": [
+            "rname",
+            "comment"
+          ]
+        },
+        {
+          "name": "addSampleSentence",
+          "startLine": 130,
+          "endLine": 136,
+          "params": [
+            "ruleName",
+            "sample"
+          ]
+        },
+        {
+          "name": "deleteRule",
+          "startLine": 144,
+          "endLine": 146,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "getGrammarDocComment",
+          "startLine": 151,
+          "endLine": 153,
+          "params": []
+        },
+        {
+          "name": "getImportDocComment",
+          "startLine": 159,
+          "endLine": 161,
+          "params": [
+            "imp"
+          ]
+        },
+        {
+          "name": "getJSGFTags",
+          "startLine": 169,
+          "endLine": 171,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "getKnownRule",
+          "startLine": 179,
+          "endLine": 185,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "getName",
+          "startLine": 187,
+          "endLine": 189,
+          "params": []
+        },
+        {
+          "name": "getRule",
+          "startLine": 198,
+          "endLine": 204,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "getRuleDocComment",
+          "startLine": 210,
+          "endLine": 212,
+          "params": [
+            "rname"
+          ]
+        },
+        {
+          "name": "isRulePublic",
+          "startLine": 221,
+          "endLine": 227,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "getImports",
+          "startLine": 232,
+          "endLine": 234,
+          "params": []
+        },
+        {
+          "name": "getRuleNames",
+          "startLine": 239,
+          "endLine": 241,
+          "params": []
+        },
+        {
+          "name": "removeImport",
+          "startLine": 249,
+          "endLine": 253,
+          "params": [
+            "importName"
+          ]
+        },
+        {
+          "name": "resolve",
+          "startLine": 263,
+          "endLine": 407,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "resolveAllRules",
+          "startLine": 412,
+          "endLine": 430,
+          "params": []
+        },
+        {
+          "name": "resolveRule",
+          "startLine": 438,
+          "endLine": 497,
+          "params": [
+            "r"
+          ]
+        },
+        {
+          "name": "setEnabled",
+          "startLine": 505,
+          "endLine": 509,
+          "params": [
+            "enabled"
+          ]
+        },
+        {
+          "name": "isEnabled",
+          "startLine": 511,
+          "endLine": 517,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "setEnabled",
+          "startLine": 527,
+          "endLine": 532,
+          "params": [
+            "ruleName",
+            "enabled"
+          ]
+        },
+        {
+          "name": "setRule",
+          "startLine": 545,
+          "endLine": 548,
+          "params": [
+            "ruleName",
+            "rule",
+            "isPublic"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 555,
+          "endLine": 589,
+          "params": []
+        },
+        {
+          "name": "formatComment",
+          "startLine": 602,
+          "endLine": 618,
+          "params": [
+            "comment"
+          ]
+        },
+        {
+          "name": "saveJSGF",
+          "startLine": 632,
+          "endLine": 637,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "isRuleChanged",
+          "startLine": 639,
+          "endLine": 642,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "setRuleChanged",
+          "startLine": 644,
+          "endLine": 647,
+          "params": [
+            "ruleName",
+            "changed"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleGrammar",
+          "startLine": 37,
+          "endLine": 648,
+          "methods": [
+            "JSGFRuleGrammar",
+            "addGrammarDocComment",
+            "addImport",
+            "addImportDocComment",
+            "addRuleDocComment",
+            "addSampleSentence",
+            "deleteRule",
+            "getGrammarDocComment",
+            "getImportDocComment",
+            "getJSGFTags",
+            "getKnownRule",
+            "getName",
+            "getRule",
+            "getRuleDocComment",
+            "isRulePublic",
+            "getImports",
+            "getRuleNames",
+            "removeImport",
+            "resolve",
+            "resolveAllRules",
+            "resolveRule",
+            "setEnabled",
+            "isEnabled",
+            "setEnabled",
+            "setRule",
+            "toString",
+            "formatComment",
+            "saveJSGF",
+            "isRuleChanged",
+            "setRuleChanged"
+          ],
+          "properties": [
+            "LINE_SEPARATOR",
+            "rules",
+            "imports",
+            "importedRules",
+            "ruleTags",
+            "name",
+            "manager",
+            "ruleDocComments",
+            "importDocComments",
+            "grammarDocComment"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleGrammar",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "addGrammarDocComment",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "addImport",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "addImportDocComment",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "addRuleDocComment",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "addSampleSentence",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "deleteRule",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "getGrammarDocComment",
+          "line": 151,
+          "isDefault": false
+        },
+        {
+          "name": "getImportDocComment",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "getJSGFTags",
+          "line": 169,
+          "isDefault": false
+        },
+        {
+          "name": "getName",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "getRule",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "getRuleDocComment",
+          "line": 210,
+          "isDefault": false
+        },
+        {
+          "name": "isRulePublic",
+          "line": 221,
+          "isDefault": false
+        },
+        {
+          "name": "getImports",
+          "line": 232,
+          "isDefault": false
+        },
+        {
+          "name": "getRuleNames",
+          "line": 239,
+          "isDefault": false
+        },
+        {
+          "name": "removeImport",
+          "line": 249,
+          "isDefault": false
+        },
+        {
+          "name": "resolve",
+          "line": 263,
+          "isDefault": false
+        },
+        {
+          "name": "resolveAllRules",
+          "line": 412,
+          "isDefault": false
+        },
+        {
+          "name": "setEnabled",
+          "line": 505,
+          "isDefault": false
+        },
+        {
+          "name": "isEnabled",
+          "line": 511,
+          "isDefault": false
+        },
+        {
+          "name": "setEnabled",
+          "line": 527,
+          "isDefault": false
+        },
+        {
+          "name": "setRule",
+          "line": 545,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 555,
+          "isDefault": false
+        },
+        {
+          "name": "saveJSGF",
+          "line": 632,
+          "isDefault": false
+        },
+        {
+          "name": "isRuleChanged",
+          "line": 639,
+          "isDefault": false
+        },
+        {
+          "name": "setRuleChanged",
+          "line": 644,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleGrammar",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleState",
+          "callee": "new ArrayList<String>",
+          "lineNumber": 72
+        },
+        {
+          "caller": "addImport",
+          "callee": "imports.contains",
+          "lineNumber": 103
+        },
+        {
+          "caller": "addImport",
+          "callee": "imports.add",
+          "lineNumber": 104
+        },
+        {
+          "caller": "addImportDocComment",
+          "callee": "importDocComments.put",
+          "lineNumber": 113
+        },
+        {
+          "caller": "addImportDocComment",
+          "callee": "imp.toString",
+          "lineNumber": 113
+        },
+        {
+          "caller": "addRuleDocComment",
+          "callee": "ruleDocComments.put",
+          "lineNumber": 121
+        },
+        {
+          "caller": "addSampleSentence",
+          "callee": "rules.get",
+          "lineNumber": 131
+        },
+        {
+          "caller": "addSampleSentence",
+          "callee": "state.samples.add",
+          "lineNumber": 135
+        },
+        {
+          "caller": "deleteRule",
+          "callee": "rules.remove",
+          "lineNumber": 145
+        },
+        {
+          "caller": "deleteRule",
+          "callee": "getKnownRule",
+          "lineNumber": 145
+        },
+        {
+          "caller": "getImportDocComment",
+          "callee": "importDocComments.getProperty",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getImportDocComment",
+          "callee": "imp.toString",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getJSGFTags",
+          "callee": "ruleTags.get",
+          "lineNumber": 170
+        },
+        {
+          "caller": "getKnownRule",
+          "callee": "rules.get",
+          "lineNumber": 180
+        },
+        {
+          "caller": "getKnownRule",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 182
+        },
+        {
+          "caller": "getRule",
+          "callee": "rules.get",
+          "lineNumber": 199
+        },
+        {
+          "caller": "getRuleDocComment",
+          "callee": "ruleDocComments.getProperty",
+          "lineNumber": 211
+        },
+        {
+          "caller": "isRulePublic",
+          "callee": "rules.get",
+          "lineNumber": 222
+        },
+        {
+          "caller": "getRuleNames",
+          "callee": "rules.keySet",
+          "lineNumber": 240
+        },
+        {
+          "caller": "removeImport",
+          "callee": "imports.contains",
+          "lineNumber": 250
+        },
+        {
+          "caller": "removeImport",
+          "callee": "imports.remove",
+          "lineNumber": 251
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 265
+        },
+        {
+          "caller": "resolve",
+          "callee": "ruleName.getRuleName",
+          "lineNumber": 265
+        },
+        {
+          "caller": "resolve",
+          "callee": "rn.getSimpleRuleName",
+          "lineNumber": 267
+        },
+        {
+          "caller": "resolve",
+          "callee": "rn.getSimpleGrammarName",
+          "lineNumber": 268
+        },
+        {
+          "caller": "resolve",
+          "callee": "rn.getPackageName",
+          "lineNumber": 269
+        },
+        {
+          "caller": "resolve",
+          "callee": "rn.getFullGrammarName",
+          "lineNumber": 270
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 274
+        },
+        {
+          "caller": "resolve",
+          "callee": "ruleName.getSimpleRuleName().equals",
+          "lineNumber": 277
+        },
+        {
+          "caller": "resolve",
+          "callee": "ruleName.getSimpleRuleName",
+          "lineNumber": 277
+        },
+        {
+          "caller": "resolve",
+          "callee": "ruleName.getSimpleRuleName().equals",
+          "lineNumber": 281
+        },
+        {
+          "caller": "resolve",
+          "callee": "ruleName.getSimpleRuleName",
+          "lineNumber": 281
+        },
+        {
+          "caller": "resolve",
+          "callee": "this.getRule",
+          "lineNumber": 286
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 287
+        },
+        {
+          "caller": "resolve",
+          "callee": "manager.retrieveGrammar",
+          "lineNumber": 292
+        },
+        {
+          "caller": "resolve",
+          "callee": "g.getRule",
+          "lineNumber": 294
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 296
+        },
+        {
+          "caller": "resolve",
+          "callee": "new ArrayList<JSGFRuleName>",
+          "lineNumber": 306
+        },
+        {
+          "caller": "resolve",
+          "callee": "new ArrayList<JSGFRuleName>",
+          "lineNumber": 311
+        },
+        {
+          "caller": "resolve",
+          "callee": "imports.add",
+          "lineNumber": 312
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 312
+        },
+        {
+          "caller": "resolve",
+          "callee": "importName.getSimpleRuleName",
+          "lineNumber": 317
+        },
+        {
+          "caller": "resolve",
+          "callee": "importName.getSimpleGrammarName",
+          "lineNumber": 318
+        },
+        {
+          "caller": "resolve",
+          "callee": "importName.getFullGrammarName",
+          "lineNumber": 319
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 323
+        },
+        {
+          "caller": "resolve",
+          "callee": "manager.retrieveGrammar",
+          "lineNumber": 327
+        },
+        {
+          "caller": "resolve",
+          "callee": "System.out.println",
+          "lineNumber": 329
+        },
+        {
+          "caller": "resolve",
+          "callee": "importSimpleName.equals",
+          "lineNumber": 334
+        },
+        {
+          "caller": "resolve",
+          "callee": "gref.getRule",
+          "lineNumber": 334
+        },
+        {
+          "caller": "resolve",
+          "callee": "System.out.println",
+          "lineNumber": 335
+        },
+        {
+          "caller": "resolve",
+          "callee": "importFullGrammarName.equals",
+          "lineNumber": 340
+        },
+        {
+          "caller": "resolve",
+          "callee": "importGrammarName.equals",
+          "lineNumber": 340
+        },
+        {
+          "caller": "resolve",
+          "callee": "importSimpleName.equals",
+          "lineNumber": 347
+        },
+        {
+          "caller": "resolve",
+          "callee": "gref.getRule",
+          "lineNumber": 348
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.add",
+          "lineNumber": 350
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 350
+        },
+        {
+          "caller": "resolve",
+          "callee": "importSimpleName.equals",
+          "lineNumber": 357
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.add",
+          "lineNumber": 360
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 360
+        },
+        {
+          "caller": "resolve",
+          "callee": "importSimpleName.equals",
+          "lineNumber": 375
+        },
+        {
+          "caller": "resolve",
+          "callee": "gref.getRule",
+          "lineNumber": 376
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.add",
+          "lineNumber": 378
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 378
+        },
+        {
+          "caller": "resolve",
+          "callee": "importSimpleName.equals",
+          "lineNumber": 386
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.add",
+          "lineNumber": 387
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 387
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.size",
+          "lineNumber": 393
+        },
+        {
+          "caller": "resolve",
+          "callee": "matches.get",
+          "lineNumber": 397
+        },
+        {
+          "caller": "resolve",
+          "callee": "new StringBuilder",
+          "lineNumber": 399
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append(\"Warning: ambiguous reference \").append(rn).append(\" in \").append(name).append",
+          "lineNumber": 400
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append(\"Warning: ambiguous reference \").append(rn).append(\" in \").append",
+          "lineNumber": 400
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append(\"Warning: ambiguous reference \").append(rn).append",
+          "lineNumber": 400
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append(\"Warning: ambiguous reference \").append",
+          "lineNumber": 400
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append",
+          "lineNumber": 400
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append(tmp).append",
+          "lineNumber": 402
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.append",
+          "lineNumber": 402
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.setLength",
+          "lineNumber": 404
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.length",
+          "lineNumber": 404
+        },
+        {
+          "caller": "resolve",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 405
+        },
+        {
+          "caller": "resolve",
+          "callee": "b.toString",
+          "lineNumber": 405
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "new StringBuilder",
+          "lineNumber": 413
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "ruleName.getFullGrammarName",
+          "lineNumber": 417
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "manager.retrieveGrammar",
+          "lineNumber": 418
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.append(\"Undefined grammar \").append(grammarName).append(\" imported in \").append(name).append",
+          "lineNumber": 420
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.append(\"Undefined grammar \").append(grammarName).append(\" imported in \").append",
+          "lineNumber": 420
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.append(\"Undefined grammar \").append(grammarName).append",
+          "lineNumber": 420
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.append(\"Undefined grammar \").append",
+          "lineNumber": 420
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.append",
+          "lineNumber": 420
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.length",
+          "lineNumber": 423
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 424
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "b.toString",
+          "lineNumber": 424
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "rules.values",
+          "lineNumber": 427
+        },
+        {
+          "caller": "resolveAllRules",
+          "callee": "resolveRule",
+          "lineNumber": 428
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "((JSGFRuleAlternatives) r).getRules",
+          "lineNumber": 445
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolveRule",
+          "lineNumber": 446
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "((JSGFRuleSequence) r).getRules",
+          "lineNumber": 452
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolveRule",
+          "lineNumber": 453
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolveRule",
+          "lineNumber": 459
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "((JSGFRuleCount) r).getRule",
+          "lineNumber": 459
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "rt.getRule",
+          "lineNumber": 466
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "rule.toString",
+          "lineNumber": 467
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "ruleTags.get",
+          "lineNumber": 470
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "new HashSet<String>",
+          "lineNumber": 472
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "ruleTags.put",
+          "lineNumber": 473
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "tags.add",
+          "lineNumber": 475
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "rt.getTag",
+          "lineNumber": 475
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolveRule",
+          "lineNumber": 477
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolve",
+          "lineNumber": 483
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 486
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolved.getRuleName",
+          "lineNumber": 490
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "rn.setRuleName",
+          "lineNumber": 491
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "resolved.getRuleName",
+          "lineNumber": 491
+        },
+        {
+          "caller": "resolveRule",
+          "callee": "new JSGFGrammarException",
+          "lineNumber": 496
+        },
+        {
+          "caller": "setEnabled",
+          "callee": "rules.values",
+          "lineNumber": 506
+        },
+        {
+          "caller": "isEnabled",
+          "callee": "rules.get",
+          "lineNumber": 512
+        },
+        {
+          "caller": "setEnabled",
+          "callee": "rules.get",
+          "lineNumber": 528
+        },
+        {
+          "caller": "setRule",
+          "callee": "new JSGFRuleState",
+          "lineNumber": 546
+        },
+        {
+          "caller": "setRule",
+          "callee": "rules.put",
+          "lineNumber": 547
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 557
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"#JSGF V1.0;\").append",
+          "lineNumber": 558
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 558
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 559
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 560
+        },
+        {
+          "caller": "toString",
+          "callee": "formatComment",
+          "lineNumber": 560
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 561
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"grammar \").append(name).append(';').append",
+          "lineNumber": 562
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"grammar \").append(name).append",
+          "lineNumber": 562
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"grammar \").append",
+          "lineNumber": 562
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 562
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 563
+        },
+        {
+          "caller": "toString",
+          "callee": "importDocComments.keySet",
+          "lineNumber": 565
+        },
+        {
+          "caller": "toString",
+          "callee": "imports.size",
+          "lineNumber": 566
+        },
+        {
+          "caller": "toString",
+          "callee": "imports.get(i).getRuleName",
+          "lineNumber": 567
+        },
+        {
+          "caller": "toString",
+          "callee": "imports.get",
+          "lineNumber": 567
+        },
+        {
+          "caller": "toString",
+          "callee": "docComments.contains",
+          "lineNumber": 568
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 569
+        },
+        {
+          "caller": "toString",
+          "callee": "formatComment",
+          "lineNumber": 569
+        },
+        {
+          "caller": "toString",
+          "callee": "importDocComments.get",
+          "lineNumber": 569
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 570
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"import \").append(curImport + ';').append",
+          "lineNumber": 571
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"import \").append",
+          "lineNumber": 571
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 571
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 572
+        },
+        {
+          "caller": "toString",
+          "callee": "ruleDocComments.keySet",
+          "lineNumber": 575
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.entrySet",
+          "lineNumber": 576
+        },
+        {
+          "caller": "toString",
+          "callee": "entry.getKey",
+          "lineNumber": 577
+        },
+        {
+          "caller": "toString",
+          "callee": "docComments.size",
+          "lineNumber": 578
+        },
+        {
+          "caller": "toString",
+          "callee": "docComments.contains",
+          "lineNumber": 578
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(formatComment((String) ruleDocComments.get(rule))).append",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "formatComment",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "ruleDocComments.get",
+          "lineNumber": 579
+        },
+        {
+          "caller": "toString",
+          "callee": "entry.getValue",
+          "lineNumber": 581
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 583
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append('<').append(rule).append(\"> = \").append(state.rule).append(';').append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append('<').append(rule).append(\"> = \").append(state.rule).append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append('<').append(rule).append(\"> = \").append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append('<').append(rule).append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append('<').append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 585
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 586
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.toString",
+          "lineNumber": 588
+        },
+        {
+          "caller": "formatComment",
+          "callee": "new StringBuilder",
+          "lineNumber": 603
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.toString",
+          "lineNumber": 605
+        },
+        {
+          "caller": "formatComment",
+          "callee": "java.util.regex.Pattern.compile(\"[\\\\n\\\\r\\\\f]+\").matcher(comment).find",
+          "lineNumber": 606
+        },
+        {
+          "caller": "formatComment",
+          "callee": "java.util.regex.Pattern.compile(\"[\\\\n\\\\r\\\\f]+\").matcher",
+          "lineNumber": 606
+        },
+        {
+          "caller": "formatComment",
+          "callee": "java.util.regex.Pattern.compile",
+          "lineNumber": 606
+        },
+        {
+          "caller": "formatComment",
+          "callee": "comment.split",
+          "lineNumber": 607
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append(\"/**\").append",
+          "lineNumber": 608
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append",
+          "lineNumber": 608
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append(\"  *\").append(tokens[0]).append",
+          "lineNumber": 609
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append(\"  *\").append",
+          "lineNumber": 609
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append",
+          "lineNumber": 609
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append(\"  *\").append(tokens[i]).append",
+          "lineNumber": 611
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append(\"  *\").append",
+          "lineNumber": 611
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append",
+          "lineNumber": 611
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.append",
+          "lineNumber": 613
+        },
+        {
+          "caller": "formatComment",
+          "callee": "sb.toString",
+          "lineNumber": 614
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "new PrintStream",
+          "lineNumber": 633
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "new File",
+          "lineNumber": 633
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "url.toURI",
+          "lineNumber": 633
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "out.print",
+          "lineNumber": 634
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "toString",
+          "lineNumber": 634
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "out.flush",
+          "lineNumber": 635
+        },
+        {
+          "caller": "saveJSGF",
+          "callee": "out.close",
+          "lineNumber": 636
+        },
+        {
+          "caller": "isRuleChanged",
+          "callee": "rules.get",
+          "lineNumber": 640
+        },
+        {
+          "caller": "setRuleChanged",
+          "callee": "rules.get",
+          "lineNumber": 645
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 28,
+        "functionCount": 30,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "JSGFRuleGrammarFactory",
+          "startLine": 13,
+          "endLine": 15,
+          "params": [
+            "manager"
+          ]
+        },
+        {
+          "name": "newGrammar",
+          "startLine": 17,
+          "endLine": 23,
+          "params": [
+            "name"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleGrammarFactory",
+          "startLine": 10,
+          "endLine": 24,
+          "methods": [
+            "JSGFRuleGrammarFactory",
+            "newGrammar"
+          ],
+          "properties": [
+            "manager"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleGrammarFactory",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "newGrammar",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleGrammarFactory",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "newGrammar",
+          "callee": "new JSGFRuleGrammar",
+          "lineNumber": 20
+        },
+        {
+          "caller": "newGrammar",
+          "callee": "manager.storeGrammar",
+          "lineNumber": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "JSGFRuleGrammarManager",
+          "startLine": 17,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "grammars",
+          "startLine": 21,
+          "endLine": 23,
+          "params": []
+        },
+        {
+          "name": "remove",
+          "startLine": 25,
+          "endLine": 28,
+          "params": [
+            "grammar"
+          ]
+        },
+        {
+          "name": "remove",
+          "startLine": 30,
+          "endLine": 32,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "storeGrammar",
+          "startLine": 37,
+          "endLine": 39,
+          "params": [
+            "grammar"
+          ]
+        },
+        {
+          "name": "retrieveGrammar",
+          "startLine": 45,
+          "endLine": 51,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "linkGrammars",
+          "startLine": 53,
+          "endLine": 57,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleGrammarManager",
+          "startLine": 14,
+          "endLine": 58,
+          "methods": [
+            "JSGFRuleGrammarManager",
+            "grammars",
+            "remove",
+            "remove",
+            "storeGrammar",
+            "retrieveGrammar",
+            "linkGrammars"
+          ],
+          "properties": [
+            "grammars"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleGrammarManager",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "grammars",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "remove",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "retrieveGrammar",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "linkGrammars",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleGrammarManager",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleGrammarManager",
+          "callee": "new HashMap<String, JSGFRuleGrammar>",
+          "lineNumber": 18
+        },
+        {
+          "caller": "grammars",
+          "callee": "grammars.values",
+          "lineNumber": 22
+        },
+        {
+          "caller": "remove",
+          "callee": "grammar.getName",
+          "lineNumber": 26
+        },
+        {
+          "caller": "remove",
+          "callee": "grammars.remove",
+          "lineNumber": 27
+        },
+        {
+          "caller": "remove",
+          "callee": "grammars.remove",
+          "lineNumber": 31
+        },
+        {
+          "caller": "storeGrammar",
+          "callee": "grammars.put",
+          "lineNumber": 38
+        },
+        {
+          "caller": "storeGrammar",
+          "callee": "grammar.getName",
+          "lineNumber": 38
+        },
+        {
+          "caller": "retrieveGrammar",
+          "callee": "grammars.get",
+          "lineNumber": 50
+        },
+        {
+          "caller": "linkGrammars",
+          "callee": "grammars.values",
+          "lineNumber": 54
+        },
+        {
+          "caller": "linkGrammars",
+          "callee": "grammar.resolveAllRules",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 1111,
+      "nonEmptyLines": 1056,
+      "functions": [
+        {
+          "name": "JSGFEncoding",
+          "startLine": 31,
+          "endLine": 35,
+          "params": [
+            "version",
+            "encoding",
+            "locale"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 48,
+          "endLine": 93,
+          "params": [
+            "args"
+          ]
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "startLine": 95,
+          "endLine": 111,
+          "params": [
+            "i",
+            "factory"
+          ]
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "startLine": 113,
+          "endLine": 129,
+          "params": [
+            "i",
+            "factory"
+          ]
+        },
+        {
+          "name": "getJSGFEncoding",
+          "startLine": 131,
+          "endLine": 218,
+          "params": [
+            "is"
+          ]
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "startLine": 220,
+          "endLine": 233,
+          "params": [
+            "url",
+            "factory"
+          ]
+        },
+        {
+          "name": "ruleForJSGF",
+          "startLine": 235,
+          "endLine": 248,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "extractKeywords",
+          "startLine": 250,
+          "endLine": 262,
+          "params": [
+            "grammar",
+            "rname",
+            "comment"
+          ]
+        },
+        {
+          "name": "GrammarUnit",
+          "startLine": 264,
+          "endLine": 304,
+          "params": [
+            "factory"
+          ]
+        },
+        {
+          "name": "GrammarDeclaration",
+          "startLine": 306,
+          "endLine": 323,
+          "params": [
+            "factory"
+          ]
+        },
+        {
+          "name": "IdentHeader",
+          "startLine": 325,
+          "endLine": 345,
+          "params": []
+        },
+        {
+          "name": "ImportDeclaration",
+          "startLine": 347,
+          "endLine": 378,
+          "params": [
+            "grammar"
+          ]
+        },
+        {
+          "name": "Name",
+          "startLine": 380,
+          "endLine": 417,
+          "params": []
+        },
+        {
+          "name": "RuleDeclaration",
+          "startLine": 419,
+          "endLine": 454,
+          "params": [
+            "grammar"
+          ]
+        },
+        {
+          "name": "alternatives",
+          "startLine": 456,
+          "endLine": 523,
+          "params": []
+        },
+        {
+          "name": "ruleDef",
+          "startLine": 525,
+          "endLine": 551,
+          "params": []
+        },
+        {
+          "name": "sequence",
+          "startLine": 553,
+          "endLine": 581,
+          "params": []
+        },
+        {
+          "name": "weight",
+          "startLine": 583,
+          "endLine": 602,
+          "params": []
+        },
+        {
+          "name": "item",
+          "startLine": 604,
+          "endLine": 733,
+          "params": []
+        },
+        {
+          "name": "tags",
+          "startLine": 735,
+          "endLine": 754,
+          "params": []
+        },
+        {
+          "name": "terminal",
+          "startLine": 756,
+          "endLine": 791,
+          "params": []
+        },
+        {
+          "name": "ruleRef",
+          "startLine": 793,
+          "endLine": 802,
+          "params": []
+        },
+        {
+          "name": "importRef",
+          "startLine": 804,
+          "endLine": 825,
+          "params": []
+        },
+        {
+          "name": "jj_2_1",
+          "startLine": 827,
+          "endLine": 832,
+          "params": [
+            "xla"
+          ]
+        },
+        {
+          "name": "jj_3_1",
+          "startLine": 834,
+          "endLine": 838,
+          "params": []
+        },
+        {
+          "name": "jj_la1_init_0",
+          "startLine": 856,
+          "endLine": 858,
+          "params": []
+        },
+        {
+          "name": "jj_la1_init_1",
+          "startLine": 859,
+          "endLine": 861,
+          "params": []
+        },
+        {
+          "name": "JSGFParser",
+          "startLine": 866,
+          "endLine": 868,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "JSGFParser",
+          "startLine": 869,
+          "endLine": 877,
+          "params": [
+            "stream",
+            "encoding"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 879,
+          "endLine": 881,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 882,
+          "endLine": 890,
+          "params": [
+            "stream",
+            "encoding"
+          ]
+        },
+        {
+          "name": "JSGFParser",
+          "startLine": 892,
+          "endLine": 900,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 902,
+          "endLine": 910,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "JSGFParser",
+          "startLine": 912,
+          "endLine": 919,
+          "params": [
+            "tm"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 921,
+          "endLine": 928,
+          "params": [
+            "tm"
+          ]
+        },
+        {
+          "name": "jj_consume_token",
+          "startLine": 930,
+          "endLine": 952,
+          "params": [
+            "kind"
+          ]
+        },
+        {
+          "name": "jj_scan_token",
+          "startLine": 957,
+          "endLine": 976,
+          "params": [
+            "kind"
+          ]
+        },
+        {
+          "name": "getNextToken",
+          "startLine": 979,
+          "endLine": 985,
+          "params": []
+        },
+        {
+          "name": "getToken",
+          "startLine": 987,
+          "endLine": 994,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "jj_ntk",
+          "startLine": 996,
+          "endLine": 1001,
+          "params": []
+        },
+        {
+          "name": "jj_add_error_token",
+          "startLine": 1009,
+          "endLine": 1032,
+          "params": [
+            "kind",
+            "pos"
+          ]
+        },
+        {
+          "name": "generateParseException",
+          "startLine": 1034,
+          "endLine": 1068,
+          "params": []
+        },
+        {
+          "name": "enable_tracing",
+          "startLine": 1070,
+          "endLine": 1071,
+          "params": []
+        },
+        {
+          "name": "disable_tracing",
+          "startLine": 1073,
+          "endLine": 1074,
+          "params": []
+        },
+        {
+          "name": "jj_rescan_token",
+          "startLine": 1076,
+          "endLine": 1093,
+          "params": []
+        },
+        {
+          "name": "jj_save",
+          "startLine": 1095,
+          "endLine": 1102,
+          "params": [
+            "index",
+            "xla"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFEncoding",
+          "startLine": 23,
+          "endLine": 36,
+          "methods": [
+            "JSGFEncoding"
+          ],
+          "properties": [
+            "version",
+            "encoding",
+            "locale"
+          ]
+        },
+        {
+          "name": "JSGFParser",
+          "startLine": 38,
+          "endLine": 1111,
+          "methods": [
+            "main",
+            "newGrammarFromJSGF",
+            "newGrammarFromJSGF",
+            "getJSGFEncoding",
+            "newGrammarFromJSGF",
+            "ruleForJSGF",
+            "extractKeywords",
+            "GrammarUnit",
+            "GrammarDeclaration",
+            "IdentHeader",
+            "ImportDeclaration",
+            "Name",
+            "RuleDeclaration",
+            "alternatives",
+            "ruleDef",
+            "sequence",
+            "weight",
+            "item",
+            "tags",
+            "terminal",
+            "ruleRef",
+            "importRef",
+            "jj_2_1",
+            "jj_3_1",
+            "jj_la1_init_0",
+            "jj_la1_init_1",
+            "JSGFParser",
+            "JSGFParser",
+            "ReInit",
+            "ReInit",
+            "JSGFParser",
+            "ReInit",
+            "JSGFParser",
+            "ReInit",
+            "jj_consume_token",
+            "jj_scan_token",
+            "getNextToken",
+            "getToken",
+            "jj_ntk",
+            "jj_add_error_token",
+            "generateParseException",
+            "enable_tracing",
+            "disable_tracing",
+            "jj_rescan_token",
+            "jj_save"
+          ],
+          "properties": [
+            "version",
+            "parser",
+            "token_source",
+            "jj_input_stream",
+            "token",
+            "jj_nt",
+            "jj_ntk",
+            "jj_scanpos",
+            "jj_lastpos",
+            "jj_la",
+            "jj_gen",
+            "jj_la1",
+            "jj_la1_0",
+            "jj_la1_1",
+            "jj_2_rtns",
+            "jj_rescan",
+            "jj_gc",
+            "jj_ls",
+            "jj_expentries",
+            "jj_expentry",
+            "jj_kind",
+            "jj_lasttokens",
+            "jj_endpos"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "version",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "encoding",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "locale",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "line": 113,
+          "isDefault": false
+        },
+        {
+          "name": "newGrammarFromJSGF",
+          "line": 220,
+          "isDefault": false
+        },
+        {
+          "name": "ruleForJSGF",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "GrammarUnit",
+          "line": 264,
+          "isDefault": false
+        },
+        {
+          "name": "GrammarDeclaration",
+          "line": 306,
+          "isDefault": false
+        },
+        {
+          "name": "IdentHeader",
+          "line": 325,
+          "isDefault": false
+        },
+        {
+          "name": "ImportDeclaration",
+          "line": 347,
+          "isDefault": false
+        },
+        {
+          "name": "Name",
+          "line": 380,
+          "isDefault": false
+        },
+        {
+          "name": "RuleDeclaration",
+          "line": 419,
+          "isDefault": false
+        },
+        {
+          "name": "alternatives",
+          "line": 456,
+          "isDefault": false
+        },
+        {
+          "name": "ruleDef",
+          "line": 525,
+          "isDefault": false
+        },
+        {
+          "name": "sequence",
+          "line": 553,
+          "isDefault": false
+        },
+        {
+          "name": "weight",
+          "line": 583,
+          "isDefault": false
+        },
+        {
+          "name": "item",
+          "line": 604,
+          "isDefault": false
+        },
+        {
+          "name": "tags",
+          "line": 735,
+          "isDefault": false
+        },
+        {
+          "name": "terminal",
+          "line": 756,
+          "isDefault": false
+        },
+        {
+          "name": "ruleRef",
+          "line": 793,
+          "isDefault": false
+        },
+        {
+          "name": "importRef",
+          "line": 804,
+          "isDefault": false
+        },
+        {
+          "name": "token_source",
+          "line": 840,
+          "isDefault": false
+        },
+        {
+          "name": "token",
+          "line": 843,
+          "isDefault": false
+        },
+        {
+          "name": "jj_nt",
+          "line": 844,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParser",
+          "line": 866,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParser",
+          "line": 869,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 879,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 882,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParser",
+          "line": 892,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 902,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParser",
+          "line": 912,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 921,
+          "isDefault": false
+        },
+        {
+          "name": "getNextToken",
+          "line": 979,
+          "isDefault": false
+        },
+        {
+          "name": "getToken",
+          "line": 987,
+          "isDefault": false
+        },
+        {
+          "name": "generateParseException",
+          "line": 1034,
+          "isDefault": false
+        },
+        {
+          "name": "enable_tracing",
+          "line": 1070,
+          "isDefault": false
+        },
+        {
+          "name": "disable_tracing",
+          "line": 1073,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParser",
+          "line": 38,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 50
+        },
+        {
+          "caller": "main",
+          "callee": "new JSGFParser",
+          "lineNumber": 51
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 54
+        },
+        {
+          "caller": "main",
+          "callee": "new File",
+          "lineNumber": 57
+        },
+        {
+          "caller": "main",
+          "callee": "f.getAbsolutePath",
+          "lineNumber": 58
+        },
+        {
+          "caller": "main",
+          "callee": "new URL",
+          "lineNumber": 60
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 62
+        },
+        {
+          "caller": "main",
+          "callee": "new BufferedInputStream",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "codeBase.openStream",
+          "lineNumber": 65
+        },
+        {
+          "caller": "main",
+          "callee": "getJSGFEncoding",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 69
+        },
+        {
+          "caller": "main",
+          "callee": "new InputStreamReader",
+          "lineNumber": 70
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "new InputStreamReader",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "new JSGFParser",
+          "lineNumber": 75
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 77
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 81
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 82
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "parser.GrammarUnit",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "new JSGFRuleGrammarFactory",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "new JSGFRuleGrammarManager",
+          "lineNumber": 88
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 89
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 91
+        },
+        {
+          "caller": "main",
+          "callee": "e.getMessage",
+          "lineNumber": 91
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new JSGFParser",
+          "lineNumber": 99
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "parser.ReInit",
+          "lineNumber": 101
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "parser.GrammarUnit",
+          "lineNumber": 104
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new JSGFGrammarParseException",
+          "lineNumber": 108
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "e.getMessage",
+          "lineNumber": 108
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new JSGFParser",
+          "lineNumber": 117
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "parser.ReInit",
+          "lineNumber": 119
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "parser.GrammarUnit",
+          "lineNumber": 122
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new JSGFGrammarParseException",
+          "lineNumber": 126
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "e.getMessage",
+          "lineNumber": 126
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.mark",
+          "lineNumber": 135
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.read",
+          "lineNumber": 138
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 139
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.read",
+          "lineNumber": 148
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 149
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.read",
+          "lineNumber": 160
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 161
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.read",
+          "lineNumber": 173
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 174
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 185
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 192
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "new String",
+          "lineNumber": 200
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "new StringTokenizer",
+          "lineNumber": 201
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 206
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.nextToken",
+          "lineNumber": 206
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "id.equals",
+          "lineNumber": 207
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "is.reset",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.nextToken",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.nextToken",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.hasMoreTokens",
+          "lineNumber": 216
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "st.nextToken",
+          "lineNumber": 216
+        },
+        {
+          "caller": "getJSGFEncoding",
+          "callee": "new JSGFEncoding",
+          "lineNumber": 217
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new BufferedInputStream",
+          "lineNumber": 223
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "url.openStream",
+          "lineNumber": 223
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "getJSGFEncoding",
+          "lineNumber": 224
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "System.out.println",
+          "lineNumber": 226
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new InputStreamReader",
+          "lineNumber": 227
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "System.out.println",
+          "lineNumber": 229
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "new InputStreamReader",
+          "lineNumber": 230
+        },
+        {
+          "caller": "newGrammarFromJSGF",
+          "callee": "newGrammarFromJSGF",
+          "lineNumber": 232
+        },
+        {
+          "caller": "ruleForJSGF",
+          "callee": "new StringReader",
+          "lineNumber": 238
+        },
+        {
+          "caller": "ruleForJSGF",
+          "callee": "new JSGFParser",
+          "lineNumber": 239
+        },
+        {
+          "caller": "ruleForJSGF",
+          "callee": "parser.ReInit",
+          "lineNumber": 240
+        },
+        {
+          "caller": "ruleForJSGF",
+          "callee": "parser.alternatives",
+          "lineNumber": 241
+        },
+        {
+          "caller": "ruleForJSGF",
+          "callee": "System.out.println",
+          "lineNumber": 245
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.indexOf",
+          "lineNumber": 252
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "Math.max",
+          "lineNumber": 253
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.indexOf",
+          "lineNumber": 253
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.indexOf",
+          "lineNumber": 253
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.length",
+          "lineNumber": 255
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.endsWith",
+          "lineNumber": 256
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "grammar.addSampleSentence",
+          "lineNumber": 259
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.substring(i, j).trim",
+          "lineNumber": 259
+        },
+        {
+          "caller": "extractKeywords",
+          "callee": "comment.substring",
+          "lineNumber": 259
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "jj_ntk",
+          "lineNumber": 267
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "IdentHeader",
+          "lineNumber": 269
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "GrammarDeclaration",
+          "lineNumber": 275
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "jj_ntk",
+          "lineNumber": 278
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "ImportDeclaration",
+          "lineNumber": 286
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "jj_ntk",
+          "lineNumber": 290
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "RuleDeclaration",
+          "lineNumber": 299
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "jj_consume_token",
+          "lineNumber": 301
+        },
+        {
+          "caller": "GrammarUnit",
+          "callee": "new Error",
+          "lineNumber": 303
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 311
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "Name",
+          "lineNumber": 312
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 313
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "factory.newGrammar",
+          "lineNumber": 314
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "t.specialToken.image.startsWith",
+          "lineNumber": 316
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "JG.addGrammarDocComment",
+          "lineNumber": 318
+        },
+        {
+          "caller": "GrammarDeclaration",
+          "callee": "new Error",
+          "lineNumber": 322
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_consume_token",
+          "lineNumber": 326
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_consume_token",
+          "lineNumber": 327
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_ntk",
+          "lineNumber": 328
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_consume_token",
+          "lineNumber": 330
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_ntk",
+          "lineNumber": 331
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_consume_token",
+          "lineNumber": 333
+        },
+        {
+          "caller": "IdentHeader",
+          "callee": "jj_consume_token",
+          "lineNumber": 344
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 351
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 352
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "Name",
+          "lineNumber": 353
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_ntk",
+          "lineNumber": 354
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 356
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 357
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 364
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 365
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 368
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "grammar.addImport",
+          "lineNumber": 370
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "t.specialToken.image.startsWith",
+          "lineNumber": 372
+        },
+        {
+          "caller": "ImportDeclaration",
+          "callee": "JG.addImportDocComment",
+          "lineNumber": 374
+        },
+        {
+          "caller": "Name",
+          "callee": "new StringBuilder",
+          "lineNumber": 383
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_ntk",
+          "lineNumber": 384
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 386
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 389
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 392
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 395
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 399
+        },
+        {
+          "caller": "Name",
+          "callee": "new ParseException",
+          "lineNumber": 400
+        },
+        {
+          "caller": "Name",
+          "callee": "sb.append",
+          "lineNumber": 402
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_2_1",
+          "lineNumber": 405
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 410
+        },
+        {
+          "caller": "Name",
+          "callee": "jj_consume_token",
+          "lineNumber": 411
+        },
+        {
+          "caller": "Name",
+          "callee": "sb.append",
+          "lineNumber": 412
+        },
+        {
+          "caller": "Name",
+          "callee": "sb.append",
+          "lineNumber": 413
+        },
+        {
+          "caller": "Name",
+          "callee": "sb.toString",
+          "lineNumber": 415
+        },
+        {
+          "caller": "Name",
+          "callee": "new Error",
+          "lineNumber": 416
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_ntk",
+          "lineNumber": 425
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 427
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 434
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "ruleDef",
+          "lineNumber": 435
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 436
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 437
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "alternatives",
+          "lineNumber": 438
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "jj_consume_token",
+          "lineNumber": 439
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "grammar.setRule",
+          "lineNumber": 442
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "docComment.startsWith",
+          "lineNumber": 446
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "extractKeywords",
+          "lineNumber": 447
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "grammar.addRuleDocComment",
+          "lineNumber": 448
+        },
+        {
+          "caller": "RuleDeclaration",
+          "callee": "System.out.println",
+          "lineNumber": 452
+        },
+        {
+          "caller": "alternatives",
+          "callee": "new ArrayList<JSGFRule>",
+          "lineNumber": 458
+        },
+        {
+          "caller": "alternatives",
+          "callee": "new ArrayList<Float>",
+          "lineNumber": 461
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_ntk",
+          "lineNumber": 462
+        },
+        {
+          "caller": "alternatives",
+          "callee": "sequence",
+          "lineNumber": 473
+        },
+        {
+          "caller": "alternatives",
+          "callee": "ruleList.add",
+          "lineNumber": 474
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_ntk",
+          "lineNumber": 477
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_consume_token",
+          "lineNumber": 485
+        },
+        {
+          "caller": "alternatives",
+          "callee": "sequence",
+          "lineNumber": 486
+        },
+        {
+          "caller": "alternatives",
+          "callee": "ruleList.add",
+          "lineNumber": 487
+        },
+        {
+          "caller": "alternatives",
+          "callee": "weight",
+          "lineNumber": 491
+        },
+        {
+          "caller": "alternatives",
+          "callee": "sequence",
+          "lineNumber": 492
+        },
+        {
+          "caller": "alternatives",
+          "callee": "ruleList.add",
+          "lineNumber": 493
+        },
+        {
+          "caller": "alternatives",
+          "callee": "weights.add",
+          "lineNumber": 494
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_consume_token",
+          "lineNumber": 497
+        },
+        {
+          "caller": "alternatives",
+          "callee": "weight",
+          "lineNumber": 498
+        },
+        {
+          "caller": "alternatives",
+          "callee": "sequence",
+          "lineNumber": 499
+        },
+        {
+          "caller": "alternatives",
+          "callee": "ruleList.add",
+          "lineNumber": 500
+        },
+        {
+          "caller": "alternatives",
+          "callee": "weights.add",
+          "lineNumber": 501
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_ntk",
+          "lineNumber": 502
+        },
+        {
+          "caller": "alternatives",
+          "callee": "jj_consume_token",
+          "lineNumber": 514
+        },
+        {
+          "caller": "alternatives",
+          "callee": "new ParseException",
+          "lineNumber": 515
+        },
+        {
+          "caller": "alternatives",
+          "callee": "new JSGFRuleAlternatives",
+          "lineNumber": 517
+        },
+        {
+          "caller": "alternatives",
+          "callee": "weights.size",
+          "lineNumber": 518
+        },
+        {
+          "caller": "alternatives",
+          "callee": "ra.setWeights",
+          "lineNumber": 519
+        },
+        {
+          "caller": "alternatives",
+          "callee": "new Error",
+          "lineNumber": 522
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_ntk",
+          "lineNumber": 528
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 530
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 533
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 536
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 539
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 542
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "jj_consume_token",
+          "lineNumber": 546
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "new ParseException",
+          "lineNumber": 547
+        },
+        {
+          "caller": "ruleDef",
+          "callee": "new Error",
+          "lineNumber": 550
+        },
+        {
+          "caller": "sequence",
+          "callee": "new ArrayList<JSGFRule>",
+          "lineNumber": 556
+        },
+        {
+          "caller": "sequence",
+          "callee": "item",
+          "lineNumber": 559
+        },
+        {
+          "caller": "sequence",
+          "callee": "ruleList.add",
+          "lineNumber": 560
+        },
+        {
+          "caller": "sequence",
+          "callee": "jj_ntk",
+          "lineNumber": 561
+        },
+        {
+          "caller": "sequence",
+          "callee": "new JSGFRuleSequence",
+          "lineNumber": 579
+        },
+        {
+          "caller": "sequence",
+          "callee": "new Error",
+          "lineNumber": 580
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_consume_token",
+          "lineNumber": 586
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_ntk",
+          "lineNumber": 587
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_consume_token",
+          "lineNumber": 589
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_consume_token",
+          "lineNumber": 592
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_consume_token",
+          "lineNumber": 596
+        },
+        {
+          "caller": "weight",
+          "callee": "new ParseException",
+          "lineNumber": 597
+        },
+        {
+          "caller": "weight",
+          "callee": "jj_consume_token",
+          "lineNumber": 599
+        },
+        {
+          "caller": "weight",
+          "callee": "Float.valueOf(t.image).floatValue",
+          "lineNumber": 600
+        },
+        {
+          "caller": "weight",
+          "callee": "Float.valueOf",
+          "lineNumber": 600
+        },
+        {
+          "caller": "weight",
+          "callee": "new Error",
+          "lineNumber": 601
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 609
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 618
+        },
+        {
+          "caller": "item",
+          "callee": "terminal",
+          "lineNumber": 626
+        },
+        {
+          "caller": "item",
+          "callee": "ruleRef",
+          "lineNumber": 629
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 633
+        },
+        {
+          "caller": "item",
+          "callee": "new ParseException",
+          "lineNumber": 634
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 636
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 639
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 641
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 645
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 650
+        },
+        {
+          "caller": "item",
+          "callee": "new ParseException",
+          "lineNumber": 651
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 658
+        },
+        {
+          "caller": "item",
+          "callee": "tags",
+          "lineNumber": 660
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 668
+        },
+        {
+          "caller": "item",
+          "callee": "alternatives",
+          "lineNumber": 669
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 670
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 671
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 674
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 676
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 680
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 685
+        },
+        {
+          "caller": "item",
+          "callee": "new ParseException",
+          "lineNumber": 686
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 693
+        },
+        {
+          "caller": "item",
+          "callee": "tags",
+          "lineNumber": 695
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 703
+        },
+        {
+          "caller": "item",
+          "callee": "alternatives",
+          "lineNumber": 704
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 705
+        },
+        {
+          "caller": "item",
+          "callee": "jj_ntk",
+          "lineNumber": 707
+        },
+        {
+          "caller": "item",
+          "callee": "tags",
+          "lineNumber": 709
+        },
+        {
+          "caller": "item",
+          "callee": "jj_consume_token",
+          "lineNumber": 718
+        },
+        {
+          "caller": "item",
+          "callee": "new ParseException",
+          "lineNumber": 719
+        },
+        {
+          "caller": "item",
+          "callee": "new JSGFRuleCount",
+          "lineNumber": 721
+        },
+        {
+          "caller": "item",
+          "callee": "tag.charAt",
+          "lineNumber": 724
+        },
+        {
+          "caller": "item",
+          "callee": "tag.substring",
+          "lineNumber": 725
+        },
+        {
+          "caller": "item",
+          "callee": "tag.length",
+          "lineNumber": 725
+        },
+        {
+          "caller": "item",
+          "callee": "tag.replace",
+          "lineNumber": 726
+        },
+        {
+          "caller": "item",
+          "callee": "new JSGFRuleTag",
+          "lineNumber": 728
+        },
+        {
+          "caller": "item",
+          "callee": "new Error",
+          "lineNumber": 732
+        },
+        {
+          "caller": "tags",
+          "callee": "new ArrayList<String>",
+          "lineNumber": 738
+        },
+        {
+          "caller": "tags",
+          "callee": "jj_consume_token",
+          "lineNumber": 741
+        },
+        {
+          "caller": "tags",
+          "callee": "tags.add",
+          "lineNumber": 742
+        },
+        {
+          "caller": "tags",
+          "callee": "jj_ntk",
+          "lineNumber": 743
+        },
+        {
+          "caller": "tags",
+          "callee": "new Error",
+          "lineNumber": 753
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_ntk",
+          "lineNumber": 759
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 761
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 764
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 767
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 770
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 773
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 776
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 779
+        },
+        {
+          "caller": "terminal",
+          "callee": "jj_consume_token",
+          "lineNumber": 783
+        },
+        {
+          "caller": "terminal",
+          "callee": "new ParseException",
+          "lineNumber": 784
+        },
+        {
+          "caller": "terminal",
+          "callee": "tn.startsWith",
+          "lineNumber": 787
+        },
+        {
+          "caller": "terminal",
+          "callee": "tn.endsWith",
+          "lineNumber": 787
+        },
+        {
+          "caller": "terminal",
+          "callee": "tn.substring",
+          "lineNumber": 787
+        },
+        {
+          "caller": "terminal",
+          "callee": "tn.length",
+          "lineNumber": 787
+        },
+        {
+          "caller": "terminal",
+          "callee": "new JSGFRuleToken",
+          "lineNumber": 788
+        },
+        {
+          "caller": "terminal",
+          "callee": "new Error",
+          "lineNumber": 790
+        },
+        {
+          "caller": "ruleRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 796
+        },
+        {
+          "caller": "ruleRef",
+          "callee": "Name",
+          "lineNumber": 797
+        },
+        {
+          "caller": "ruleRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 798
+        },
+        {
+          "caller": "ruleRef",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 799
+        },
+        {
+          "caller": "ruleRef",
+          "callee": "new Error",
+          "lineNumber": 801
+        },
+        {
+          "caller": "importRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 808
+        },
+        {
+          "caller": "importRef",
+          "callee": "Name",
+          "lineNumber": 809
+        },
+        {
+          "caller": "importRef",
+          "callee": "jj_ntk",
+          "lineNumber": 810
+        },
+        {
+          "caller": "importRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 812
+        },
+        {
+          "caller": "importRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 813
+        },
+        {
+          "caller": "importRef",
+          "callee": "jj_consume_token",
+          "lineNumber": 820
+        },
+        {
+          "caller": "importRef",
+          "callee": "new JSGFRuleName",
+          "lineNumber": 822
+        },
+        {
+          "caller": "importRef",
+          "callee": "new Error",
+          "lineNumber": 824
+        },
+        {
+          "caller": "jj_2_1",
+          "callee": "jj_3_1",
+          "lineNumber": 829
+        },
+        {
+          "caller": "jj_2_1",
+          "callee": "jj_save",
+          "lineNumber": 831
+        },
+        {
+          "caller": "jj_3_1",
+          "callee": "jj_scan_token",
+          "lineNumber": 835
+        },
+        {
+          "caller": "jj_3_1",
+          "callee": "jj_scan_token",
+          "lineNumber": 836
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JavaCharStream",
+          "lineNumber": 870
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new RuntimeException",
+          "lineNumber": 870
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JSGFParserTokenManager",
+          "lineNumber": 871
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new Token",
+          "lineNumber": 872
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JJCalls",
+          "lineNumber": 876
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 880
+        },
+        {
+          "caller": "ReInit",
+          "callee": "jj_input_stream.ReInit",
+          "lineNumber": 883
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new RuntimeException",
+          "lineNumber": 883
+        },
+        {
+          "caller": "ReInit",
+          "callee": "token_source.ReInit",
+          "lineNumber": 884
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new Token",
+          "lineNumber": 885
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new JJCalls",
+          "lineNumber": 889
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JavaCharStream",
+          "lineNumber": 893
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JSGFParserTokenManager",
+          "lineNumber": 894
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new Token",
+          "lineNumber": 895
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JJCalls",
+          "lineNumber": 899
+        },
+        {
+          "caller": "ReInit",
+          "callee": "jj_input_stream.ReInit",
+          "lineNumber": 903
+        },
+        {
+          "caller": "ReInit",
+          "callee": "token_source.ReInit",
+          "lineNumber": 904
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new Token",
+          "lineNumber": 905
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new JJCalls",
+          "lineNumber": 909
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new Token",
+          "lineNumber": 914
+        },
+        {
+          "caller": "JSGFParser",
+          "callee": "new JJCalls",
+          "lineNumber": 918
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new Token",
+          "lineNumber": 923
+        },
+        {
+          "caller": "ReInit",
+          "callee": "new JJCalls",
+          "lineNumber": 927
+        },
+        {
+          "caller": "jj_consume_token",
+          "callee": "token_source.getNextToken",
+          "lineNumber": 933
+        },
+        {
+          "caller": "jj_consume_token",
+          "callee": "generateParseException",
+          "lineNumber": 951
+        },
+        {
+          "caller": "jj_scan_token",
+          "callee": "token_source.getNextToken",
+          "lineNumber": 961
+        },
+        {
+          "caller": "jj_scan_token",
+          "callee": "jj_add_error_token",
+          "lineNumber": 971
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "token_source.getNextToken",
+          "lineNumber": 981
+        },
+        {
+          "caller": "getToken",
+          "callee": "token_source.getNextToken",
+          "lineNumber": 991
+        },
+        {
+          "caller": "jj_ntk",
+          "callee": "token_source.getNextToken",
+          "lineNumber": 998
+        },
+        {
+          "caller": "jj_add_error_token",
+          "callee": "jj_expentries.iterator",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "jj_add_error_token",
+          "callee": "it.hasNext",
+          "lineNumber": 1018
+        },
+        {
+          "caller": "jj_add_error_token",
+          "callee": "it.next",
+          "lineNumber": 1019
+        },
+        {
+          "caller": "jj_add_error_token",
+          "callee": "jj_expentries.add",
+          "lineNumber": 1026
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_expentries.clear",
+          "lineNumber": 1035
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_expentries.add",
+          "lineNumber": 1057
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_rescan_token",
+          "lineNumber": 1061
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_add_error_token",
+          "lineNumber": 1062
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_expentries.size",
+          "lineNumber": 1063
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_expentries.size",
+          "lineNumber": 1064
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "jj_expentries.get",
+          "lineNumber": 1065
+        },
+        {
+          "caller": "generateParseException",
+          "callee": "new ParseException",
+          "lineNumber": 1067
+        },
+        {
+          "caller": "jj_rescan_token",
+          "callee": "jj_3_1",
+          "lineNumber": 1085
+        },
+        {
+          "caller": "jj_save",
+          "callee": "new JJCalls",
+          "lineNumber": 1098
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 40,
+        "functionCount": 46,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 1241,
+      "nonEmptyLines": 1220,
+      "functions": [
+        {
+          "name": "setDebugStream",
+          "startLine": 27,
+          "endLine": 27,
+          "params": [
+            "ds"
+          ]
+        },
+        {
+          "name": "jjStopStringLiteralDfa_0",
+          "startLine": 28,
+          "endLine": 108,
+          "params": [
+            "pos",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjStartNfa_0",
+          "startLine": 109,
+          "endLine": 112,
+          "params": [
+            "pos",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjStopAtPos",
+          "startLine": 113,
+          "endLine": 118,
+          "params": [
+            "pos",
+            "kind"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa0_0",
+          "startLine": 119,
+          "endLine": 161,
+          "params": []
+        },
+        {
+          "name": "jjMoveStringLiteralDfa1_0",
+          "startLine": 162,
+          "endLine": 191,
+          "params": [
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa2_0",
+          "startLine": 192,
+          "endLine": 215,
+          "params": [
+            "old0",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa3_0",
+          "startLine": 216,
+          "endLine": 241,
+          "params": [
+            "old0",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa4_0",
+          "startLine": 242,
+          "endLine": 263,
+          "params": [
+            "old0",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa5_0",
+          "startLine": 264,
+          "endLine": 289,
+          "params": [
+            "old0",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa6_0",
+          "startLine": 290,
+          "endLine": 309,
+          "params": [
+            "old0",
+            "active0"
+          ]
+        },
+        {
+          "name": "jjStartNfaWithStates_0",
+          "startLine": 310,
+          "endLine": 317,
+          "params": [
+            "pos",
+            "kind",
+            "state"
+          ]
+        },
+        {
+          "name": "jjMoveNfa_0",
+          "startLine": 342,
+          "endLine": 731,
+          "params": [
+            "startState",
+            "curPos"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa0_3",
+          "startLine": 732,
+          "endLine": 741,
+          "params": []
+        },
+        {
+          "name": "jjMoveStringLiteralDfa1_3",
+          "startLine": 742,
+          "endLine": 758,
+          "params": [
+            "active0"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa0_1",
+          "startLine": 759,
+          "endLine": 762,
+          "params": []
+        },
+        {
+          "name": "jjMoveNfa_1",
+          "startLine": 763,
+          "endLine": 869,
+          "params": [
+            "startState",
+            "curPos"
+          ]
+        },
+        {
+          "name": "jjMoveStringLiteralDfa0_2",
+          "startLine": 870,
+          "endLine": 879,
+          "params": []
+        },
+        {
+          "name": "jjMoveStringLiteralDfa1_2",
+          "startLine": 880,
+          "endLine": 896,
+          "params": [
+            "active0"
+          ]
+        },
+        {
+          "name": "jjCanMove_0",
+          "startLine": 903,
+          "endLine": 914,
+          "params": [
+            "hiByte",
+            "i1",
+            "i2",
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "name": "jjCanMove_1",
+          "startLine": 915,
+          "endLine": 934,
+          "params": [
+            "hiByte",
+            "i1",
+            "i2",
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "name": "JSGFParserTokenManager",
+          "startLine": 974,
+          "endLine": 978,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "JSGFParserTokenManager",
+          "startLine": 980,
+          "endLine": 983,
+          "params": [
+            "stream",
+            "lexState"
+          ]
+        },
+        {
+          "name": "ReInit",
+          "startLine": 985,
+          "endLine": 991,
+          "params": [
+            "stream"
+          ]
+        },
+        {
+          "name": "ReInitRounds",
+          "startLine": 992,
+          "endLine": 998,
+          "params": []
+        },
+        {
+          "name": "ReInit",
+          "startLine": 1000,
+          "endLine": 1004,
+          "params": [
+            "stream",
+            "lexState"
+          ]
+        },
+        {
+          "name": "SwitchTo",
+          "startLine": 1006,
+          "endLine": 1012,
+          "params": [
+            "lexState"
+          ]
+        },
+        {
+          "name": "jjFillToken",
+          "startLine": 1014,
+          "endLine": 1048,
+          "params": []
+        },
+        {
+          "name": "getNextToken",
+          "startLine": 1057,
+          "endLine": 1190,
+          "params": []
+        },
+        {
+          "name": "SkipLexicalActions",
+          "startLine": 1192,
+          "endLine": 1199,
+          "params": [
+            "matchedToken"
+          ]
+        },
+        {
+          "name": "MoreLexicalActions",
+          "startLine": 1200,
+          "endLine": 1213,
+          "params": []
+        },
+        {
+          "name": "jjCheckNAdd",
+          "startLine": 1214,
+          "endLine": 1221,
+          "params": [
+            "state"
+          ]
+        },
+        {
+          "name": "jjAddStates",
+          "startLine": 1222,
+          "endLine": 1227,
+          "params": [
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "jjCheckNAddTwoStates",
+          "startLine": 1228,
+          "endLine": 1232,
+          "params": [
+            "state1",
+            "state2"
+          ]
+        },
+        {
+          "name": "jjCheckNAddStates",
+          "startLine": 1234,
+          "endLine": 1239,
+          "params": [
+            "start",
+            "end"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFParserTokenManager",
+          "startLine": 21,
+          "endLine": 1241,
+          "methods": [
+            "setDebugStream",
+            "jjStopStringLiteralDfa_0",
+            "jjStartNfa_0",
+            "jjStopAtPos",
+            "jjMoveStringLiteralDfa0_0",
+            "jjMoveStringLiteralDfa1_0",
+            "jjMoveStringLiteralDfa2_0",
+            "jjMoveStringLiteralDfa3_0",
+            "jjMoveStringLiteralDfa4_0",
+            "jjMoveStringLiteralDfa5_0",
+            "jjMoveStringLiteralDfa6_0",
+            "jjStartNfaWithStates_0",
+            "jjMoveNfa_0",
+            "jjMoveStringLiteralDfa0_3",
+            "jjMoveStringLiteralDfa1_3",
+            "jjMoveStringLiteralDfa0_1",
+            "jjMoveNfa_1",
+            "jjMoveStringLiteralDfa0_2",
+            "jjMoveStringLiteralDfa1_2",
+            "jjCanMove_0",
+            "jjCanMove_1",
+            "JSGFParserTokenManager",
+            "JSGFParserTokenManager",
+            "ReInit",
+            "ReInitRounds",
+            "ReInit",
+            "SwitchTo",
+            "jjFillToken",
+            "getNextToken",
+            "SkipLexicalActions",
+            "MoreLexicalActions",
+            "jjCheckNAdd",
+            "jjAddStates",
+            "jjCheckNAddTwoStates",
+            "jjCheckNAddStates"
+          ],
+          "properties": [
+            "debugStream",
+            "jjbitVec0",
+            "jjbitVec2",
+            "jjbitVec3",
+            "jjbitVec4",
+            "jjbitVec5",
+            "jjbitVec6",
+            "jjbitVec7",
+            "jjbitVec8",
+            "jjnextStates",
+            "jjstrLiteralImages",
+            "lexStateNames",
+            "jjnewLexState",
+            "jjtoToken",
+            "jjtoSkip",
+            "jjtoSpecial",
+            "jjtoMore",
+            "input_stream",
+            "jjrounds",
+            "jjstateSet",
+            "jjimage",
+            "image",
+            "jjimageLen",
+            "lengthOfMatch",
+            "curChar",
+            "curLexState",
+            "defaultLexState",
+            "jjnewStateCnt",
+            "jjround",
+            "jjmatchedPos",
+            "jjmatchedKind"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "debugStream",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "setDebugStream",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "jjstrLiteralImages",
+          "line": 936,
+          "isDefault": false
+        },
+        {
+          "name": "lexStateNames",
+          "line": 942,
+          "isDefault": false
+        },
+        {
+          "name": "jjnewLexState",
+          "line": 949,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParserTokenManager",
+          "line": 974,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParserTokenManager",
+          "line": 980,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 985,
+          "isDefault": false
+        },
+        {
+          "name": "ReInit",
+          "line": 1000,
+          "isDefault": false
+        },
+        {
+          "name": "SwitchTo",
+          "line": 1006,
+          "isDefault": false
+        },
+        {
+          "name": "getNextToken",
+          "line": 1057,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFParserTokenManager",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "jjStartNfa_0",
+          "callee": "jjMoveNfa_0",
+          "lineNumber": 111
+        },
+        {
+          "caller": "jjStartNfa_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 111
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 124
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 126
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 128
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 130
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStartNfaWithStates_0",
+          "lineNumber": 132
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveStringLiteralDfa1_0",
+          "lineNumber": 135
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 137
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 139
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 141
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 143
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveStringLiteralDfa1_0",
+          "lineNumber": 145
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 147
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 149
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveStringLiteralDfa1_0",
+          "lineNumber": 151
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveStringLiteralDfa1_0",
+          "lineNumber": 153
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveStringLiteralDfa1_0",
+          "lineNumber": 155
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 157
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_0",
+          "callee": "jjMoveNfa_0",
+          "lineNumber": 159
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 164
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 166
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjStartNfaWithStates_0",
+          "lineNumber": 173
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 177
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjMoveStringLiteralDfa2_0",
+          "lineNumber": 180
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjMoveStringLiteralDfa2_0",
+          "lineNumber": 182
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjMoveStringLiteralDfa2_0",
+          "lineNumber": 184
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjMoveStringLiteralDfa2_0",
+          "lineNumber": 186
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 190
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 195
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 196
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 198
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjMoveStringLiteralDfa3_0",
+          "lineNumber": 204
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjMoveStringLiteralDfa3_0",
+          "lineNumber": 206
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjMoveStringLiteralDfa3_0",
+          "lineNumber": 208
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjMoveStringLiteralDfa3_0",
+          "lineNumber": 210
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa2_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 214
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 219
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 220
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 222
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjStopAtPos",
+          "lineNumber": 229
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjMoveStringLiteralDfa4_0",
+          "lineNumber": 232
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjMoveStringLiteralDfa4_0",
+          "lineNumber": 234
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjMoveStringLiteralDfa4_0",
+          "lineNumber": 236
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa3_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 240
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 245
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 246
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 248
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjMoveStringLiteralDfa5_0",
+          "lineNumber": 254
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjMoveStringLiteralDfa5_0",
+          "lineNumber": 256
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjMoveStringLiteralDfa5_0",
+          "lineNumber": 258
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa4_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 262
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 267
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 268
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 270
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjMoveStringLiteralDfa6_0",
+          "lineNumber": 276
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjStartNfaWithStates_0",
+          "lineNumber": 279
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjStartNfaWithStates_0",
+          "lineNumber": 283
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa5_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 288
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa6_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 293
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa6_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 294
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa6_0",
+          "callee": "jjStopStringLiteralDfa_0",
+          "lineNumber": 296
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa6_0",
+          "callee": "jjStartNfaWithStates_0",
+          "lineNumber": 303
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa6_0",
+          "callee": "jjStartNfa_0",
+          "lineNumber": 308
+        },
+        {
+          "caller": "jjStartNfaWithStates_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 314
+        },
+        {
+          "caller": "jjStartNfaWithStates_0",
+          "callee": "jjMoveNfa_0",
+          "lineNumber": 316
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "ReInitRounds",
+          "lineNumber": 352
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 365
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 368
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 370
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 377
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 380
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 396
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 403
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 407
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 414
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 418
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 422
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 430
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 434
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 438
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 446
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 450
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 454
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 458
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 466
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 470
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 478
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 481
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 485
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 489
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 493
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 501
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 508
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 515
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 522
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 526
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 533
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 540
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 544
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 551
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 555
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 559
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 566
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 570
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 574
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddTwoStates",
+          "lineNumber": 578
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 596
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 599
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 607
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 615
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 619
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 623
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 627
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 631
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 635
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 639
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 643
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 647
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 651
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 662
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 666
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 670
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 674
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCanMove_1",
+          "lineNumber": 693
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 697
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCanMove_0",
+          "lineNumber": 700
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCanMove_0",
+          "lineNumber": 704
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCanMove_0",
+          "lineNumber": 708
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 709
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjCanMove_0",
+          "lineNumber": 712
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "jjAddStates",
+          "lineNumber": 713
+        },
+        {
+          "caller": "jjMoveNfa_0",
+          "callee": "input_stream.readChar",
+          "lineNumber": 728
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_3",
+          "callee": "jjMoveStringLiteralDfa1_3",
+          "lineNumber": 737
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_3",
+          "callee": "input_stream.readChar",
+          "lineNumber": 744
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_3",
+          "callee": "jjStopAtPos",
+          "lineNumber": 752
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_1",
+          "callee": "jjMoveNfa_1",
+          "lineNumber": 761
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "ReInitRounds",
+          "lineNumber": 773
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 786
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 800
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 828
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "jjCanMove_0",
+          "lineNumber": 847
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "jjCheckNAddStates",
+          "lineNumber": 851
+        },
+        {
+          "caller": "jjMoveNfa_1",
+          "callee": "input_stream.readChar",
+          "lineNumber": 866
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa0_2",
+          "callee": "jjMoveStringLiteralDfa1_2",
+          "lineNumber": 875
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_2",
+          "callee": "input_stream.readChar",
+          "lineNumber": 882
+        },
+        {
+          "caller": "jjMoveStringLiteralDfa1_2",
+          "callee": "jjStopAtPos",
+          "lineNumber": 890
+        },
+        {
+          "caller": "JSGFParserTokenManager",
+          "callee": "new Error",
+          "lineNumber": 976
+        },
+        {
+          "caller": "JSGFParserTokenManager",
+          "callee": "SwitchTo",
+          "lineNumber": 982
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInitRounds",
+          "lineNumber": 990
+        },
+        {
+          "caller": "ReInit",
+          "callee": "ReInit",
+          "lineNumber": 1002
+        },
+        {
+          "caller": "ReInit",
+          "callee": "SwitchTo",
+          "lineNumber": 1003
+        },
+        {
+          "caller": "SwitchTo",
+          "callee": "new TokenMgrError",
+          "lineNumber": 1009
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "image.toString",
+          "lineNumber": 1027
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getBeginLine",
+          "lineNumber": 1028
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getBeginColumn",
+          "lineNumber": 1029
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.GetImage",
+          "lineNumber": 1034
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getBeginLine",
+          "lineNumber": 1035
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getBeginColumn",
+          "lineNumber": 1036
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getEndLine",
+          "lineNumber": 1037
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "input_stream.getEndColumn",
+          "lineNumber": 1038
+        },
+        {
+          "caller": "jjFillToken",
+          "callee": "Token.newToken",
+          "lineNumber": 1040
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.BeginToken",
+          "lineNumber": 1068
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjFillToken",
+          "lineNumber": 1073
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "image.setLength",
+          "lineNumber": 1078
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.backup",
+          "lineNumber": 1086
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.BeginToken",
+          "lineNumber": 1088
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjMoveStringLiteralDfa0_0",
+          "lineNumber": 1093
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjMoveStringLiteralDfa0_1",
+          "lineNumber": 1099
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjMoveStringLiteralDfa0_2",
+          "lineNumber": 1109
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjMoveStringLiteralDfa0_3",
+          "lineNumber": 1118
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.backup",
+          "lineNumber": 1128
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjFillToken",
+          "lineNumber": 1131
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "jjFillToken",
+          "lineNumber": 1141
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "SkipLexicalActions",
+          "lineNumber": 1149
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "SkipLexicalActions",
+          "lineNumber": 1152
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "MoreLexicalActions",
+          "lineNumber": 1157
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.readChar",
+          "lineNumber": 1163
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.getEndLine",
+          "lineNumber": 1168
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.getEndColumn",
+          "lineNumber": 1169
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.readChar",
+          "lineNumber": 1172
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.backup",
+          "lineNumber": 1172
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.GetImage",
+          "lineNumber": 1175
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.backup",
+          "lineNumber": 1184
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "input_stream.GetImage",
+          "lineNumber": 1185
+        },
+        {
+          "caller": "getNextToken",
+          "callee": "new TokenMgrError",
+          "lineNumber": 1187
+        },
+        {
+          "caller": "MoreLexicalActions",
+          "callee": "image.append",
+          "lineNumber": 1206
+        },
+        {
+          "caller": "MoreLexicalActions",
+          "callee": "input_stream.GetSuffix",
+          "lineNumber": 1206
+        },
+        {
+          "caller": "MoreLexicalActions",
+          "callee": "input_stream.backup",
+          "lineNumber": 1208
+        },
+        {
+          "caller": "jjCheckNAddTwoStates",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 1230
+        },
+        {
+          "caller": "jjCheckNAddTwoStates",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 1231
+        },
+        {
+          "caller": "jjCheckNAddStates",
+          "callee": "jjCheckNAdd",
+          "lineNumber": 1237
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 12,
+        "functionCount": 35,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 16,
+      "functions": [
+        {
+          "name": "toString",
+          "startLine": 15,
+          "endLine": 18,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRule",
+          "startLine": 10,
+          "endLine": 19,
+          "methods": [
+            "toString"
+          ],
+          "properties": [
+            "ruleName",
+            "parent"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ruleName",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "parent",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRule",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 109,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "JSGFRuleAlternatives",
+          "startLine": 16,
+          "endLine": 17,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleAlternatives",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "rules"
+          ]
+        },
+        {
+          "name": "JSGFRuleAlternatives",
+          "startLine": 24,
+          "endLine": 29,
+          "params": [
+            "rules",
+            "weights"
+          ]
+        },
+        {
+          "name": "append",
+          "startLine": 31,
+          "endLine": 36,
+          "params": [
+            "rule"
+          ]
+        },
+        {
+          "name": "getRules",
+          "startLine": 38,
+          "endLine": 40,
+          "params": []
+        },
+        {
+          "name": "getWeights",
+          "startLine": 42,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "setRules",
+          "startLine": 46,
+          "endLine": 51,
+          "params": [
+            "rules"
+          ]
+        },
+        {
+          "name": "setWeights",
+          "startLine": 53,
+          "endLine": 84,
+          "params": [
+            "newWeights"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 86,
+          "endLine": 108,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleAlternatives",
+          "startLine": 12,
+          "endLine": 109,
+          "methods": [
+            "JSGFRuleAlternatives",
+            "JSGFRuleAlternatives",
+            "JSGFRuleAlternatives",
+            "append",
+            "getRules",
+            "getWeights",
+            "setRules",
+            "setWeights",
+            "toString"
+          ],
+          "properties": [
+            "rules",
+            "weights"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleAlternatives",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleAlternatives",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleAlternatives",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "append",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "getRules",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "getWeights",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "setRules",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "setWeights",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleAlternatives",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleAlternatives",
+          "callee": "setRules",
+          "lineNumber": 20
+        },
+        {
+          "caller": "JSGFRuleAlternatives",
+          "callee": "rules.size",
+          "lineNumber": 26
+        },
+        {
+          "caller": "JSGFRuleAlternatives",
+          "callee": "weights.size",
+          "lineNumber": 26
+        },
+        {
+          "caller": "JSGFRuleAlternatives",
+          "callee": "setRules",
+          "lineNumber": 27
+        },
+        {
+          "caller": "JSGFRuleAlternatives",
+          "callee": "setWeights",
+          "lineNumber": 28
+        },
+        {
+          "caller": "append",
+          "callee": "rules.add",
+          "lineNumber": 33
+        },
+        {
+          "caller": "append",
+          "callee": "weights.add",
+          "lineNumber": 35
+        },
+        {
+          "caller": "setRules",
+          "callee": "rules.size",
+          "lineNumber": 47
+        },
+        {
+          "caller": "setRules",
+          "callee": "weights.size",
+          "lineNumber": 47
+        },
+        {
+          "caller": "setWeights",
+          "callee": "newWeights.size",
+          "lineNumber": 55
+        },
+        {
+          "caller": "setWeights",
+          "callee": "newWeights.size",
+          "lineNumber": 60
+        },
+        {
+          "caller": "setWeights",
+          "callee": "rules.size",
+          "lineNumber": 60
+        },
+        {
+          "caller": "setWeights",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 61
+        },
+        {
+          "caller": "setWeights",
+          "callee": "Float.isNaN",
+          "lineNumber": 67
+        },
+        {
+          "caller": "setWeights",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 68
+        },
+        {
+          "caller": "setWeights",
+          "callee": "Float.isInfinite",
+          "lineNumber": 69
+        },
+        {
+          "caller": "setWeights",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 70
+        },
+        {
+          "caller": "setWeights",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 73
+        },
+        {
+          "caller": "setWeights",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 80
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.size",
+          "lineNumber": 88
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 91
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.size",
+          "lineNumber": 93
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 95
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 98
+        },
+        {
+          "caller": "toString",
+          "callee": "weights.get",
+          "lineNumber": 98
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.get",
+          "lineNumber": 100
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.get",
+          "lineNumber": 101
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"( \").append(r).append",
+          "lineNumber": 102
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"( \").append",
+          "lineNumber": 102
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 102
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 104
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.toString",
+          "lineNumber": 107
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "JSGFRuleCount",
+          "startLine": 18,
+          "endLine": 21,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleCount",
+          "startLine": 23,
+          "endLine": 26,
+          "params": [
+            "rule",
+            "count"
+          ]
+        },
+        {
+          "name": "getCount",
+          "startLine": 28,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "getRule",
+          "startLine": 32,
+          "endLine": 34,
+          "params": []
+        },
+        {
+          "name": "setCount",
+          "startLine": 36,
+          "endLine": 42,
+          "params": [
+            "count"
+          ]
+        },
+        {
+          "name": "setRule",
+          "startLine": 44,
+          "endLine": 46,
+          "params": [
+            "rule"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 48,
+          "endLine": 67,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleCount",
+          "startLine": 10,
+          "endLine": 68,
+          "methods": [
+            "JSGFRuleCount",
+            "JSGFRuleCount",
+            "getCount",
+            "getRule",
+            "setCount",
+            "setRule",
+            "toString"
+          ],
+          "properties": [
+            "rule",
+            "count",
+            "OPTIONAL",
+            "ONCE_OR_MORE",
+            "ZERO_OR_MORE"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OPTIONAL",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "ONCE_OR_MORE",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "ZERO_OR_MORE",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleCount",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleCount",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "getCount",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "getRule",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "setCount",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "setRule",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleCount",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleCount",
+          "callee": "setRule",
+          "lineNumber": 19
+        },
+        {
+          "caller": "JSGFRuleCount",
+          "callee": "setCount",
+          "lineNumber": 20
+        },
+        {
+          "caller": "JSGFRuleCount",
+          "callee": "setRule",
+          "lineNumber": 24
+        },
+        {
+          "caller": "JSGFRuleCount",
+          "callee": "setCount",
+          "lineNumber": 25
+        },
+        {
+          "caller": "toString",
+          "callee": "rule.toString",
+          "lineNumber": 51
+        },
+        {
+          "caller": "toString",
+          "callee": "rule.toString",
+          "lineNumber": 56
+        },
+        {
+          "caller": "toString",
+          "callee": "rule.toString",
+          "lineNumber": 58
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 152,
+      "nonEmptyLines": 121,
+      "functions": [
+        {
+          "name": "JSGFRuleName",
+          "startLine": 26,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleName",
+          "startLine": 30,
+          "endLine": 33,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "getFullGrammarName",
+          "startLine": 35,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "getPackageName",
+          "startLine": 44,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "getRuleName",
+          "startLine": 48,
+          "endLine": 50,
+          "params": []
+        },
+        {
+          "name": "getSimpleGrammarName",
+          "startLine": 52,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "getSimpleRuleName",
+          "startLine": 56,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "isLegalRuleName",
+          "startLine": 60,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "isLegalRuleName",
+          "startLine": 64,
+          "endLine": 99,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "isRuleNamePart",
+          "startLine": 101,
+          "endLine": 114,
+          "params": [
+            "c"
+          ]
+        },
+        {
+          "name": "setRuleName",
+          "startLine": 116,
+          "endLine": 139,
+          "params": [
+            "ruleName"
+          ]
+        },
+        {
+          "name": "stripRuleName",
+          "startLine": 141,
+          "endLine": 146,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 148,
+          "endLine": 151,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleName",
+          "startLine": 12,
+          "endLine": 152,
+          "methods": [
+            "JSGFRuleName",
+            "JSGFRuleName",
+            "getFullGrammarName",
+            "getPackageName",
+            "getRuleName",
+            "getSimpleGrammarName",
+            "getSimpleRuleName",
+            "isLegalRuleName",
+            "isLegalRuleName",
+            "isRuleNamePart",
+            "setRuleName",
+            "stripRuleName",
+            "toString"
+          ],
+          "properties": [
+            "fullRuleName",
+            "packageName",
+            "simpleGrammarName",
+            "simpleRuleName",
+            "resolvedRuleName",
+            "NULL",
+            "VOID"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "resolvedRuleName",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "NULL",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "VOID",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleName",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleName",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "getFullGrammarName",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "getPackageName",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "getRuleName",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "getSimpleGrammarName",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "getSimpleRuleName",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "isLegalRuleName",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "isLegalRuleName",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "isRuleNamePart",
+          "line": 101,
+          "isDefault": false
+        },
+        {
+          "name": "setRuleName",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "stripRuleName",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 148,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleName",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleName",
+          "callee": "setRuleName",
+          "lineNumber": 32
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "isLegalRuleName",
+          "lineNumber": 61
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "stripRuleName",
+          "lineNumber": 68
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.endsWith",
+          "lineNumber": 70
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.substring",
+          "lineNumber": 71
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.length",
+          "lineNumber": 71
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.length",
+          "lineNumber": 74
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.startsWith",
+          "lineNumber": 78
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.endsWith",
+          "lineNumber": 78
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "name.indexOf",
+          "lineNumber": 79
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "new StringTokenizer",
+          "lineNumber": 83
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "localStringTokenizer.hasMoreTokens",
+          "lineNumber": 85
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "localStringTokenizer.nextToken",
+          "lineNumber": 86
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "str.length",
+          "lineNumber": 88
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "isRuleNamePart",
+          "lineNumber": 94
+        },
+        {
+          "caller": "isLegalRuleName",
+          "callee": "str.charAt",
+          "lineNumber": 94
+        },
+        {
+          "caller": "isRuleNamePart",
+          "callee": "Character.isJavaIdentifierPart",
+          "lineNumber": 102
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "stripRuleName",
+          "lineNumber": 117
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.lastIndexOf",
+          "lineNumber": 120
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.lastIndexOf",
+          "lineNumber": 127
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.substring",
+          "lineNumber": 131
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.substring",
+          "lineNumber": 132
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.substring",
+          "lineNumber": 134
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.substring",
+          "lineNumber": 135
+        },
+        {
+          "caller": "setRuleName",
+          "callee": "strippedName.substring",
+          "lineNumber": 136
+        },
+        {
+          "caller": "stripRuleName",
+          "callee": "name.startsWith",
+          "lineNumber": 142
+        },
+        {
+          "caller": "stripRuleName",
+          "callee": "name.endsWith",
+          "lineNumber": 142
+        },
+        {
+          "caller": "stripRuleName",
+          "callee": "name.substring",
+          "lineNumber": 143
+        },
+        {
+          "caller": "stripRuleName",
+          "callee": "name.length",
+          "lineNumber": 143
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 17,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "JSGFRuleSequence",
+          "startLine": 15,
+          "endLine": 17,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleSequence",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "rules"
+          ]
+        },
+        {
+          "name": "append",
+          "startLine": 23,
+          "endLine": 28,
+          "params": [
+            "rule"
+          ]
+        },
+        {
+          "name": "getRules",
+          "startLine": 30,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "setRules",
+          "startLine": 34,
+          "endLine": 36,
+          "params": [
+            "rules"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 38,
+          "endLine": 57,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleSequence",
+          "startLine": 12,
+          "endLine": 58,
+          "methods": [
+            "JSGFRuleSequence",
+            "JSGFRuleSequence",
+            "append",
+            "getRules",
+            "setRules",
+            "toString"
+          ],
+          "properties": [
+            "rules"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleSequence",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleSequence",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "append",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "getRules",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "setRules",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleSequence",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleSequence",
+          "callee": "setRules",
+          "lineNumber": 16
+        },
+        {
+          "caller": "JSGFRuleSequence",
+          "callee": "setRules",
+          "lineNumber": 20
+        },
+        {
+          "caller": "append",
+          "callee": "new NullPointerException",
+          "lineNumber": 25
+        },
+        {
+          "caller": "append",
+          "callee": "rules.add",
+          "lineNumber": 27
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.size",
+          "lineNumber": 40
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 43
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.size",
+          "lineNumber": 45
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 47
+        },
+        {
+          "caller": "toString",
+          "callee": "rules.get",
+          "lineNumber": 49
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"( \").append(r).append",
+          "lineNumber": 51
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append(\"( \").append",
+          "lineNumber": 51
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 51
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.append",
+          "lineNumber": 53
+        },
+        {
+          "caller": "toString",
+          "callee": "sb.toString",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 56,
+      "functions": [
+        {
+          "name": "JSGFRuleTag",
+          "startLine": 14,
+          "endLine": 17,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleTag",
+          "startLine": 19,
+          "endLine": 22,
+          "params": [
+            "rule",
+            "tag"
+          ]
+        },
+        {
+          "name": "escapeTag",
+          "startLine": 24,
+          "endLine": 37,
+          "params": [
+            "tag"
+          ]
+        },
+        {
+          "name": "getRule",
+          "startLine": 39,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "getTag",
+          "startLine": 43,
+          "endLine": 45,
+          "params": []
+        },
+        {
+          "name": "setRule",
+          "startLine": 47,
+          "endLine": 49,
+          "params": [
+            "rule"
+          ]
+        },
+        {
+          "name": "setTag",
+          "startLine": 51,
+          "endLine": 56,
+          "params": [
+            "tag"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 58,
+          "endLine": 66,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleTag",
+          "startLine": 10,
+          "endLine": 67,
+          "methods": [
+            "JSGFRuleTag",
+            "JSGFRuleTag",
+            "escapeTag",
+            "getRule",
+            "getTag",
+            "setRule",
+            "setTag",
+            "toString"
+          ],
+          "properties": [
+            "rule",
+            "tag"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleTag",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleTag",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "getRule",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "getTag",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "setRule",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "setTag",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleTag",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleTag",
+          "callee": "setRule",
+          "lineNumber": 15
+        },
+        {
+          "caller": "JSGFRuleTag",
+          "callee": "setTag",
+          "lineNumber": 16
+        },
+        {
+          "caller": "JSGFRuleTag",
+          "callee": "setRule",
+          "lineNumber": 20
+        },
+        {
+          "caller": "JSGFRuleTag",
+          "callee": "setTag",
+          "lineNumber": 21
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "new StringBuilder",
+          "lineNumber": 25
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "tag.indexOf",
+          "lineNumber": 27
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "tag.indexOf",
+          "lineNumber": 27
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "tag.indexOf",
+          "lineNumber": 28
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "stringBuilder.length",
+          "lineNumber": 29
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "stringBuilder.charAt",
+          "lineNumber": 30
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "stringBuilder.insert",
+          "lineNumber": 32
+        },
+        {
+          "caller": "escapeTag",
+          "callee": "stringBuilder.toString",
+          "lineNumber": 36
+        },
+        {
+          "caller": "toString",
+          "callee": "escapeTag",
+          "lineNumber": 60
+        },
+        {
+          "caller": "toString",
+          "callee": "rule.toString",
+          "lineNumber": 63
+        },
+        {
+          "caller": "toString",
+          "callee": "rule.toString",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "JSGFRuleToken",
+          "startLine": 13,
+          "endLine": 15,
+          "params": []
+        },
+        {
+          "name": "JSGFRuleToken",
+          "startLine": 17,
+          "endLine": 19,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "containsWhiteSpace",
+          "startLine": 21,
+          "endLine": 27,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "getText",
+          "startLine": 29,
+          "endLine": 31,
+          "params": []
+        },
+        {
+          "name": "setText",
+          "startLine": 33,
+          "endLine": 35,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "toString",
+          "startLine": 37,
+          "endLine": 56,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JSGFRuleToken",
+          "startLine": 10,
+          "endLine": 57,
+          "methods": [
+            "JSGFRuleToken",
+            "JSGFRuleToken",
+            "containsWhiteSpace",
+            "getText",
+            "setText",
+            "toString"
+          ],
+          "properties": [
+            "text"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JSGFRuleToken",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleToken",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "getText",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "setText",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "toString",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "JSGFRuleToken",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JSGFRuleToken",
+          "callee": "setText",
+          "lineNumber": 14
+        },
+        {
+          "caller": "JSGFRuleToken",
+          "callee": "setText",
+          "lineNumber": 18
+        },
+        {
+          "caller": "containsWhiteSpace",
+          "callee": "text.length",
+          "lineNumber": 22
+        },
+        {
+          "caller": "containsWhiteSpace",
+          "callee": "Character.isWhitespace",
+          "lineNumber": 23
+        },
+        {
+          "caller": "containsWhiteSpace",
+          "callee": "text.charAt",
+          "lineNumber": 23
+        },
+        {
+          "caller": "toString",
+          "callee": "containsWhiteSpace",
+          "lineNumber": 39
+        },
+        {
+          "caller": "toString",
+          "callee": "text.indexOf",
+          "lineNumber": 39
+        },
+        {
+          "caller": "toString",
+          "callee": "text.indexOf",
+          "lineNumber": 40
+        },
+        {
+          "caller": "toString",
+          "callee": "new StringBuilder",
+          "lineNumber": 41
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.length",
+          "lineNumber": 43
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.charAt",
+          "lineNumber": 45
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.insert",
+          "lineNumber": 47
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.insert",
+          "lineNumber": 50
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.append",
+          "lineNumber": 51
+        },
+        {
+          "caller": "toString",
+          "callee": "stringBuilder.toString",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    }
+  ]
+}

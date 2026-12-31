@@ -1,0 +1,2077 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "type": "file",
+      "name": "TranscriberDemo.java",
+      "filePath": "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "summary": "Demo transcribing audio from a classpath resource stream into text using StreamSpeechRecognizer.",
+      "tags": [
+        "demo",
+        "transcription",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:TranscriberDemo",
+      "type": "class",
+      "name": "TranscriberDemo",
+      "filePath": "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "lineRange": [
+        25,
+        97
+      ],
+      "summary": "Transcribes audio from a stream and prints the recognition hypothesis.",
+      "tags": [
+        "demo",
+        "transcription"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "lineRange": [
+        27,
+        96
+      ],
+      "summary": "Entry point configuring and running stream transcription.",
+      "tags": [
+        "entry-point",
+        "main",
+        "transcription"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "type": "file",
+      "name": "MelFrequencyFilterBank2.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "summary": "Frontend DSP component that builds and applies a mel-frequency filter bank to convert linear FFT spectra into mel-scale filterbank energies.",
+      "tags": [
+        "frontend",
+        "dsp",
+        "filter-bank"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2",
+      "type": "class",
+      "name": "MelFrequencyFilterBank2",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        98,
+        264
+      ],
+      "summary": "Computes mel filter bank coefficients and applies them to input spectra.",
+      "tags": [
+        "frontend",
+        "dsp"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@122",
+      "type": "function",
+      "name": "MelFrequencyFilterBank2",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        122,
+        128
+      ],
+      "summary": "Constructs the filter bank with frequency range and filter count.",
+      "tags": [
+        "constructor",
+        "dsp",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@130",
+      "type": "function",
+      "name": "MelFrequencyFilterBank2",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        130,
+        131
+      ],
+      "summary": "Default constructor.",
+      "tags": [
+        "constructor",
+        "dsp",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        139,
+        145
+      ],
+      "summary": "Initializes properties from a property sheet.",
+      "tags": [
+        "dsp",
+        "configuration",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        153,
+        156
+      ],
+      "summary": "Initializes the filter bank.",
+      "tags": [
+        "dsp",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:buildFilterbank",
+      "type": "function",
+      "name": "buildFilterbank",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        180,
+        212
+      ],
+      "summary": "Builds the triangular mel filter bank.",
+      "tags": [
+        "dsp",
+        "filter-bank",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        221,
+        244
+      ],
+      "summary": "Applies the filter bank to an input spectrum, producing mel-scale DoubleData.",
+      "tags": [
+        "dsp",
+        "filter-bank",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "lineRange": [
+        254,
+        263
+      ],
+      "summary": "Returns filtered data from the predecessor processor.",
+      "tags": [
+        "accessor",
+        "getter",
+        "dsp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "type": "file",
+      "name": "AlignerGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "summary": "Builds a grammar from a word set for alignment, creating grammar nodes for words and alternatives, then post-processing the structure.",
+      "tags": [
+        "grammar",
+        "linguist",
+        "alignment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar",
+      "type": "class",
+      "name": "AlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        22,
+        78
+      ],
+      "summary": "Extends Grammar to construct alignment grammars from tokenized text.",
+      "tags": [
+        "grammar",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@27",
+      "type": "function",
+      "name": "AlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "Constructs the aligner grammar with configuration flags and a dictionary.",
+      "tags": [
+        "constructor",
+        "grammar",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@32",
+      "type": "function",
+      "name": "AlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        32,
+        33
+      ],
+      "summary": "Default constructor.",
+      "tags": [
+        "constructor",
+        "grammar",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setText",
+      "type": "function",
+      "name": "setText",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Sets the text and rebuilds the grammar from its words.",
+      "tags": [
+        "grammar",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setWords",
+      "type": "function",
+      "name": "setWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        42,
+        51
+      ],
+      "summary": "Sets the words, clearing and rebuilding tokens and grammar structure.",
+      "tags": [
+        "grammar",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "lineRange": [
+        53,
+        76
+      ],
+      "summary": "Builds the grammar node structure from the token list.",
+      "tags": [
+        "grammar",
+        "algorithm",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "file",
+      "name": "WordResult.java",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "summary": "Represents a single recognized word with its time frame, score, confidence, and pronunciation.",
+      "tags": [
+        "data-model",
+        "result"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/WordResult.java:WordResult",
+      "type": "class",
+      "name": "WordResult",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        25,
+        121
+      ],
+      "summary": "Encapsulates a word result with score, confidence, pronunciation, and timing information.",
+      "tags": [
+        "data-model",
+        "result"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@40",
+      "type": "function",
+      "name": "WordResult",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        40,
+        46
+      ],
+      "summary": "Constructs a word result from a word and its attributes.",
+      "tags": [
+        "constructor",
+        "result",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@56",
+      "type": "function",
+      "name": "WordResult",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        56,
+        60
+      ],
+      "summary": "Constructs a word result from a recognition node.",
+      "tags": [
+        "constructor",
+        "result",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:getScore",
+      "type": "function",
+      "name": "getScore",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        65,
+        67
+      ],
+      "summary": "Returns the word score.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:getConfidence",
+      "type": "function",
+      "name": "getConfidence",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        78,
+        81
+      ],
+      "summary": "Returns the word confidence.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:getPronunciation",
+      "type": "function",
+      "name": "getPronunciation",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        88,
+        90
+      ],
+      "summary": "Returns the word pronunciation.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:getWord",
+      "type": "function",
+      "name": "getWord",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        97,
+        99
+      ],
+      "summary": "Returns the recognized word.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:getTimeFrame",
+      "type": "function",
+      "name": "getTimeFrame",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        104,
+        106
+      ],
+      "summary": "Returns the word time frame.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:isFiller",
+      "type": "function",
+      "name": "isFiller",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        113,
+        115
+      ],
+      "summary": "Returns whether the word is a filler word.",
+      "tags": [
+        "accessor",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/WordResult.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/result/WordResult.java",
+      "lineRange": [
+        117,
+        120
+      ],
+      "summary": "Returns a string representation of the word result.",
+      "tags": [
+        "result",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "type": "file",
+      "name": "Segment.java",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "summary": "Represents a time-bounded audio segment with start time, length, and features, comparable by start time.",
+      "tags": [
+        "data-model",
+        "speaker-id"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/speakerid/Segment.java:Segment",
+      "type": "class",
+      "name": "Segment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        15,
+        69
+      ],
+      "summary": "Stores segment timing and features with Comparable ordering by start time.",
+      "tags": [
+        "data-model",
+        "speaker-id"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@22",
+      "type": "function",
+      "name": "Segment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        22,
+        25
+      ],
+      "summary": "Copy constructor.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@27",
+      "type": "function",
+      "name": "Segment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "Constructs a segment with timing.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@32",
+      "type": "function",
+      "name": "Segment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        32,
+        35
+      ],
+      "summary": "Constructs a segment with timing and features.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@37",
+      "type": "function",
+      "name": "Segment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Default constructor.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setStartTime",
+      "type": "function",
+      "name": "setStartTime",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Sets the segment start time.",
+      "tags": [
+        "accessor",
+        "setter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setLength",
+      "type": "function",
+      "name": "setLength",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Sets the segment length.",
+      "tags": [
+        "accessor",
+        "setter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getStartTime",
+      "type": "function",
+      "name": "getStartTime",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "Returns the segment start time.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getLength",
+      "type": "function",
+      "name": "getLength",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        53,
+        55
+      ],
+      "summary": "Returns the segment length.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        57,
+        59
+      ],
+      "summary": "Compares this segment to another reference.",
+      "tags": [
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        61,
+        64
+      ],
+      "summary": "Returns a string representation of the segment.",
+      "tags": [
+        "speaker-id",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/Segment.java:compareTo",
+      "type": "function",
+      "name": "compareTo",
+      "filePath": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "lineRange": [
+        66,
+        68
+      ],
+      "summary": "Compares segments by start time.",
+      "tags": [
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "type": "file",
+      "name": "SpeakerCluster.java",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "summary": "Groups speaker segments with an associated feature matrix and BIC value, supporting segment management, merging, and interval extraction.",
+      "tags": [
+        "speaker-id",
+        "data-model",
+        "clustering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster",
+      "type": "class",
+      "name": "SpeakerCluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        21,
+        129
+      ],
+      "summary": "Manages a cluster of segments with feature-matrix based merging and BIC scoring.",
+      "tags": [
+        "speaker-id",
+        "clustering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getBicValue",
+      "type": "function",
+      "name": "getBicValue",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "Returns the Bayesian Information Criterion value.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:setBicValue",
+      "type": "function",
+      "name": "setBicValue",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Sets the BIC value.",
+      "tags": [
+        "accessor",
+        "setter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getFeatureMatrix",
+      "type": "function",
+      "name": "getFeatureMatrix",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Returns the cluster feature matrix.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@39",
+      "type": "function",
+      "name": "SpeakerCluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        39,
+        41
+      ],
+      "summary": "Default constructor.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@43",
+      "type": "function",
+      "name": "SpeakerCluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        43,
+        48
+      ],
+      "summary": "Constructs a cluster from a segment and feature matrix.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@50",
+      "type": "function",
+      "name": "SpeakerCluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        50,
+        56
+      ],
+      "summary": "Copy constructor merging another cluster.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSegments",
+      "type": "function",
+      "name": "getSegments",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Returns the segment set.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getArrayOfSegments",
+      "type": "function",
+      "name": "getArrayOfSegments",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        62,
+        68
+      ],
+      "summary": "Returns the segments as an array list.",
+      "tags": [
+        "accessor",
+        "getter",
+        "speaker-id"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:addSegment",
+      "type": "function",
+      "name": "addSegment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        70,
+        72
+      ],
+      "summary": "Adds a segment to the cluster.",
+      "tags": [
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:removeSegment",
+      "type": "function",
+      "name": "removeSegment",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        74,
+        76
+      ],
+      "summary": "Removes a segment from the cluster.",
+      "tags": [
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSpeakerIntervals",
+      "type": "function",
+      "name": "getSpeakerIntervals",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        89,
+        110
+      ],
+      "summary": "Computes merged speaker intervals from the segments.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:mergeWith",
+      "type": "function",
+      "name": "mergeWith",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "lineRange": [
+        112,
+        128
+      ],
+      "summary": "Merges another cluster into this one, recomputing features and BIC.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "type": "file",
+      "name": "SpeakerIdentification.java",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "summary": "Performs speaker identification and clustering using BIC-based distance, change-point detection, and agglomerative merging of speaker clusters.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "class",
+      "name": "SpeakerIdentification",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        33,
+        324
+      ],
+      "summary": "Implements speaker identification with feature extraction, BIC scoring, and hierarchical clustering.",
+      "tags": [
+        "speaker-id",
+        "clustering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "function",
+      "name": "SpeakerIdentification",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        41,
+        46
+      ],
+      "summary": "Constructs the identifier and configures the frontend and audio source.",
+      "tags": [
+        "constructor",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getFeatures",
+      "type": "function",
+      "name": "getFeatures",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        52,
+        82
+      ],
+      "summary": "Extracts feature frames from the frontend audio source.",
+      "tags": [
+        "speaker-id",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getLikelihoodRatio",
+      "type": "function",
+      "name": "getLikelihoodRatio",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        97,
+        108
+      ],
+      "summary": "Computes the log likelihood ratio between BIC values for a feature split.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getPoint",
+      "type": "function",
+      "name": "getPoint",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        121,
+        137
+      ],
+      "summary": "Extracts a point (sub-matrix) from the feature matrix.",
+      "tags": [
+        "speaker-id",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getAllChangingPoints",
+      "type": "function",
+      "name": "getAllChangingPoints",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        145,
+        161
+      ],
+      "summary": "Finds all change points in the feature sequence via BIC scoring.",
+      "tags": [
+        "speaker-id",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getBICValue",
+      "type": "function",
+      "name": "getBICValue",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        169,
+        176
+      ],
+      "summary": "Computes the BIC value for a feature matrix.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@182",
+      "type": "function",
+      "name": "cluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        182,
+        186
+      ],
+      "summary": "Clusters audio from an input stream.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@192",
+      "type": "function",
+      "name": "cluster",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        192,
+        240
+      ],
+      "summary": "Performs agglomerative clustering of speaker segments into speaker clusters.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:updateDistances@253",
+      "type": "function",
+      "name": "updateDistances",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        253,
+        267
+      ],
+      "summary": "Updates distance matrix entries after merging clusters at two positions.",
+      "tags": [
+        "speaker-id",
+        "clustering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:updateDistances@273",
+      "type": "function",
+      "name": "updateDistances",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        273,
+        283
+      ],
+      "summary": "Recomputes distances for one cluster against all others.",
+      "tags": [
+        "speaker-id",
+        "clustering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:computeDistance",
+      "type": "function",
+      "name": "computeDistance",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        285,
+        296
+      ],
+      "summary": "Computes the BIC-based distance between two speaker clusters.",
+      "tags": [
+        "speaker-id",
+        "clustering",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:ArrayToRealMatrix",
+      "type": "function",
+      "name": "ArrayToRealMatrix",
+      "filePath": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "lineRange": [
+        304,
+        315
+      ],
+      "summary": "Converts a list of float arrays into a real matrix.",
+      "tags": [
+        "utility",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:TranscriberDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:TranscriberDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@122",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@122",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@130",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:MelFrequencyFilterBank2@130",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:initialize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:buildFilterbank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@27",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:AlignerGrammar@32",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:setWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "class:src/edu/cmu/sphinx/result/WordResult.java:WordResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "class:src/edu/cmu/sphinx/result/WordResult.java:WordResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@40",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@56",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:WordResult@56",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getConfidence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getConfidence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getPronunciation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getPronunciation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getTimeFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:getTimeFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:isFiller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:isFiller",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "function:src/edu/cmu/sphinx/result/WordResult.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/Segment.java:Segment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/Segment.java:Segment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@22",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@22",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@27",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@32",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@37",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:Segment@37",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setStartTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setStartTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:setLength",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getStartTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getStartTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:getLength",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:equals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:compareTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/Segment.java:compareTo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getBicValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getBicValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:setBicValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:setBicValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getFeatureMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getFeatureMatrix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@39",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@43",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:SpeakerCluster@50",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSegments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getArrayOfSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getArrayOfSegments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:addSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:addSegment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:removeSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:removeSegment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSpeakerIntervals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getSpeakerIntervals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:mergeWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:mergeWith",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "class:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:SpeakerIdentification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getFeatures",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getLikelihoodRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getAllChangingPoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getBICValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getBICValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@182",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@182",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@192",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:cluster@192",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:updateDistances@253",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:updateDistances@273",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:computeDistance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:ArrayToRealMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:mergeWith",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:getBICValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java:computeDistance",
+      "target": "function:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java:getBicValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

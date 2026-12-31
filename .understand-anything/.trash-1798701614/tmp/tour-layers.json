@@ -1,0 +1,32 @@
+[
+ {
+  "id": "layer:utility",
+  "name": "Utility Layer",
+  "description": "Shared foundations used across the recognizer: LogMath log-domain math, caches and timers, the property-sheet configuration system, and FST/semiring primitives."
+ },
+ {
+  "id": "layer:frontend",
+  "name": "Frontend Layer",
+  "description": "Audio front-end pipeline that converts raw audio into cepstral features: data sources (microphone, files, streams), processors, feature extractors, filter banks, FFT/DCT transforms, and voice-activity endpointing."
+ },
+ {
+  "id": "layer:service",
+  "name": "Service Layer",
+  "description": "Core recognition services: linguists that build search graphs from grammars/dictionaries/language models, decoders and search managers that run the token search, JSGF grammars, and result/lattice data structures."
+ },
+ {
+  "id": "layer:data",
+  "name": "Data Layer",
+  "description": "Acoustic and language model data files shipped with the recognizer: pronunciation dictionaries, language models, and HMM parameter definitions (means, variances, mixtures, transition matrices)."
+ },
+ {
+  "id": "layer:api",
+  "name": "API Layer",
+  "description": "Public recognizer entry points and configuration (StreamSpeechRecognizer, LiveSpeechRecognizer, Configuration, Recognizer contract) plus the default recognizer configuration that wires the decoder, search manager, and linguist."
+ },
+ {
+  "id": "layer:infrastructure",
+  "name": "Infrastructure Layer",
+  "description": "Applications and tooling built on the recognition core: model training, forced alignment, speaker identification, batch/live/demo recognizers, audio utilities, and runtime instrumentation monitors."
+ }
+]

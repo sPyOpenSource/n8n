@@ -1,0 +1,1951 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "file",
+      "name": "Result.java",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "summary": "Represents a recognition result holding word tokens, alternative hypotheses, timing, and lattice information.",
+      "tags": [
+        "data-model",
+        "result",
+        "search",
+        "nbest"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Heavy use of generics (ArrayList<Token>, LinkedList<Data>) and token-path traversal."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "class",
+      "name": "Result",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        41,
+        553
+      ],
+      "summary": "Defines the Result component with 31 method(s) Key members: isFinal, toCreateLattice, getLogMath, getActiveTokens.",
+      "tags": [
+        "data-model",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "function",
+      "name": "Result",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        68,
+        72
+      ],
+      "summary": "Constructs a new Result.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:isFinal",
+      "type": "function",
+      "name": "isFinal",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        107,
+        109
+      ],
+      "summary": "Checks whether final.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:toCreateLattice",
+      "type": "function",
+      "name": "toCreateLattice",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        117,
+        119
+      ],
+      "summary": "Performs the to create lattice operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getLogMath",
+      "type": "function",
+      "name": "getLogMath",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        126,
+        128
+      ],
+      "summary": "Returns the logMath.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getActiveTokens",
+      "type": "function",
+      "name": "getActiveTokens",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        145,
+        147
+      ],
+      "summary": "Returns the activeTokens.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getResultTokens",
+      "type": "function",
+      "name": "getResultTokens",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        164,
+        166
+      ],
+      "summary": "Returns the resultTokens.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getAlternateHypothesisManager",
+      "type": "function",
+      "name": "getAlternateHypothesisManager",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        173,
+        175
+      ],
+      "summary": "Returns the alternateHypothesisManager.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getCollectTime",
+      "type": "function",
+      "name": "getCollectTime",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        182,
+        184
+      ],
+      "summary": "Returns the collectTime.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalToken",
+      "type": "function",
+      "name": "getBestFinalToken",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        192,
+        200
+      ],
+      "summary": "Returns the bestFinalToken.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestToken",
+      "type": "function",
+      "name": "getBestToken",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        210,
+        218
+      ],
+      "summary": "Returns the bestToken.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveToken",
+      "type": "function",
+      "name": "getBestActiveToken",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        225,
+        235
+      ],
+      "summary": "Returns the bestActiveToken.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:findToken",
+      "type": "function",
+      "name": "findToken",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        245,
+        253
+      ],
+      "summary": "Performs the find token operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:findPartialMatchingTokens",
+      "type": "function",
+      "name": "findPartialMatchingTokens",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        263,
+        272
+      ],
+      "summary": "Performs the find partial matching tokens operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveParitalMatchingToken",
+      "type": "function",
+      "name": "getBestActiveParitalMatchingToken",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        282,
+        291
+      ],
+      "summary": "Returns the bestActiveParitalMatchingToken.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getFrameStatistics",
+      "type": "function",
+      "name": "getFrameStatistics",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        300,
+        302
+      ],
+      "summary": "Returns the frameStatistics.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getStartFrame",
+      "type": "function",
+      "name": "getStartFrame",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        310,
+        312
+      ],
+      "summary": "Returns the startFrame.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getEndFrame",
+      "type": "function",
+      "name": "getEndFrame",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        320,
+        322
+      ],
+      "summary": "Returns the endFrame.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getDataFrames",
+      "type": "function",
+      "name": "getDataFrames",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        330,
+        348
+      ],
+      "summary": "Returns the dataFrames.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestResultNoFiller",
+      "type": "function",
+      "name": "getBestResultNoFiller",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        359,
+        366
+      ],
+      "summary": "Returns the bestResultNoFiller.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalResultNoFiller",
+      "type": "function",
+      "name": "getBestFinalResultNoFiller",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        377,
+        384
+      ],
+      "summary": "Returns the bestFinalResultNoFiller.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getBestPronunciationResult",
+      "type": "function",
+      "name": "getBestPronunciationResult",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        394,
+        401
+      ],
+      "summary": "Returns the bestPronunciationResult.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getTimedBestResult",
+      "type": "function",
+      "name": "getTimedBestResult",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        410,
+        421
+      ],
+      "summary": "Returns the timedBestResult.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getTimedWordPath",
+      "type": "function",
+      "name": "getTimedWordPath",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        431,
+        453
+      ],
+      "summary": "Returns the timedWordPath.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getTimedWordTokenLastPath",
+      "type": "function",
+      "name": "getTimedWordTokenLastPath",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        462,
+        485
+      ],
+      "summary": "Returns the timedWordTokenLastPath.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        488,
+        496
+      ],
+      "summary": "Performs the to string operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:validate",
+      "type": "function",
+      "name": "validate",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        513,
+        522
+      ],
+      "summary": "Performs the validate operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:setReferenceText",
+      "type": "function",
+      "name": "setReferenceText",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        530,
+        532
+      ],
+      "summary": "Sets the referenceText.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getReferenceText",
+      "type": "function",
+      "name": "getReferenceText",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        540,
+        542
+      ],
+      "summary": "Returns the referenceText.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Result.java:getWordTokenFirst",
+      "type": "function",
+      "name": "getWordTokenFirst",
+      "filePath": "src/edu/cmu/sphinx/result/Result.java",
+      "lineRange": [
+        549,
+        551
+      ],
+      "summary": "Returns the wordTokenFirst.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "type": "file",
+      "name": "BatchForcedAlignerRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "summary": "Batch forced-aligner recognizer tool that processes control files and aligns reference transcripts to audio.",
+      "tags": [
+        "tool",
+        "batch-processing",
+        "forced-alignment",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "class",
+      "name": "BatchForcedAlignerRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "lineRange": [
+        34,
+        117
+      ],
+      "summary": "Defines the BatchForcedAlignerRecognizer component with 7 method(s) Key members: setInputStream, handleResult, dumpTokenTimes, newProperties.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "function",
+      "name": "BatchForcedAlignerRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "lineRange": [
+        64,
+        89
+      ],
+      "summary": "Constructs a new BatchForcedAlignerRecognizer.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "lineRange": [
+        100,
+        105
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "lineRange": [
+        108,
+        116
+      ],
+      "summary": "Application entry point.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "command-line"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "type": "file",
+      "name": "BatchModeRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "summary": "Batch mode recognizer tool driving recognition over batches of audio files through an interactive command shell.",
+      "tags": [
+        "tool",
+        "batch-processing",
+        "entry-point",
+        "command-line"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Large addCommands method registering an interactive command interface."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "class",
+      "name": "BatchModeRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        68,
+        675
+      ],
+      "summary": "Defines the BatchModeRecognizer component with 12 method(s) Key members: newProperties, setBatchFile, decode, setInputStream.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "function",
+      "name": "BatchModeRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        133,
+        153
+      ],
+      "summary": "Constructs a new BatchModeRecognizer.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        165,
+        181
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:setBatchFile",
+      "type": "function",
+      "name": "setBatchFile",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        189,
+        196
+      ],
+      "summary": "Sets the batchFile.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:decode",
+      "type": "function",
+      "name": "decode",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        204,
+        230
+      ],
+      "summary": "Performs the decode operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:setInputStream",
+      "type": "function",
+      "name": "setInputStream",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        239,
+        273
+      ],
+      "summary": "Sets the inputStream.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:addCommands",
+      "type": "function",
+      "name": "addCommands",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        281,
+        572
+      ],
+      "summary": "Performs the add commands operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:shell",
+      "type": "function",
+      "name": "shell",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        575,
+        591
+      ],
+      "summary": "Performs the shell operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        599,
+        639
+      ],
+      "summary": "Application entry point.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "command-line"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:start",
+      "type": "function",
+      "name": "start",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        645,
+        652
+      ],
+      "summary": "Performs the start operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:stop",
+      "type": "function",
+      "name": "stop",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        655,
+        658
+      ],
+      "summary": "Performs the stop operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "lineRange": [
+        661,
+        674
+      ],
+      "summary": "Performs the recognize operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "type": "file",
+      "name": "LiveModeRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "summary": "Live mode recognizer tool that decodes streaming audio, aligns results to references, and reports timing.",
+      "tags": [
+        "tool",
+        "live-recognition",
+        "alignment",
+        "entry-point"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "class",
+      "name": "LiveModeRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        33,
+        301
+      ],
+      "summary": "Defines the LiveModeRecognizer component with 12 method(s) Key members: newProperties, decode, showLiveSummary, detectGapInsertionErrors.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "function",
+      "name": "LiveModeRecognizer",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        77,
+        84
+      ],
+      "summary": "Constructs a new LiveModeRecognizer.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        95,
+        106
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:decode",
+      "type": "function",
+      "name": "decode",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        111,
+        158
+      ],
+      "summary": "Performs the decode operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:showLiveSummary",
+      "type": "function",
+      "name": "showLiveSummary",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        161,
+        170
+      ],
+      "summary": "Performs the show live summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:alignResults",
+      "type": "function",
+      "name": "alignResults",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        190,
+        206
+      ],
+      "summary": "Performs the align results operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:saveAlignedText",
+      "type": "function",
+      "name": "saveAlignedText",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        214,
+        224
+      ],
+      "summary": "Performs the save aligned text operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:close",
+      "type": "function",
+      "name": "close",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        248,
+        250
+      ],
+      "summary": "Performs the close operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "lineRange": [
+        257,
+        290
+      ],
+      "summary": "Application entry point.",
+      "tags": [
+        "entry-point",
+        "utility",
+        "command-line"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "type": "file",
+      "name": "ControlFile.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "summary": "Iterates over utterances in a control file, providing audio and transcript paths for batch processing.",
+      "tags": [
+        "utility",
+        "batch-processing",
+        "data-pipeline"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/ControlFile.java:ControlFile",
+      "type": "class",
+      "name": "ControlFile",
+      "filePath": "src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "lineRange": [
+        21,
+        52
+      ],
+      "summary": "Defines the ControlFile component with 3 method(s) Key members: startUtteranceIterator, hasMoreUtterances, nextUtterance.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Learner.java",
+      "type": "file",
+      "name": "Learner.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Learner.java",
+      "summary": "Trainer learner component that manages computation lifecycle, graph assignment, and scoring during training.",
+      "tags": [
+        "trainer",
+        "training",
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Learner.java:Learner",
+      "type": "class",
+      "name": "Learner",
+      "filePath": "src/edu/cmu/sphinx/trainer/Learner.java",
+      "lineRange": [
+        22,
+        62
+      ],
+      "summary": "Defines the Learner component with 6 method(s) Key members: start, stop, setUtterance, initializeComputation.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "class:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "class:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:Result",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:isFinal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:isFinal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:toCreateLattice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:toCreateLattice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getLogMath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getLogMath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getActiveTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getActiveTokens",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getResultTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getResultTokens",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getAlternateHypothesisManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getAlternateHypothesisManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getCollectTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getCollectTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:findToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:findToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:findPartialMatchingTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:findPartialMatchingTokens",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveParitalMatchingToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestActiveParitalMatchingToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getFrameStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getFrameStatistics",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getStartFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getStartFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getEndFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getEndFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getDataFrames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getDataFrames",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestResultNoFiller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestResultNoFiller",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalResultNoFiller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestFinalResultNoFiller",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestPronunciationResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getBestPronunciationResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getTimedBestResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getTimedBestResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getTimedWordPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getTimedWordTokenLastPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:validate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:validate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:setReferenceText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:setReferenceText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getReferenceText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getReferenceText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getWordTokenFirst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "function:src/edu/cmu/sphinx/result/Result.java:getWordTokenFirst",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Result.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:BatchForcedAlignerRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:BatchModeRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:setBatchFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:setBatchFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:decode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:decode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:setInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:addCommands",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:shell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:shell",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:start",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:stop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java:recognize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:LiveModeRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:decode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:decode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:showLiveSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:alignResults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:saveAlignedText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:close",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:close",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/ControlFile.java:ControlFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/ControlFile.java:ControlFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Learner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Learner.java:Learner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Learner.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Learner.java:Learner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Learner.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Learner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

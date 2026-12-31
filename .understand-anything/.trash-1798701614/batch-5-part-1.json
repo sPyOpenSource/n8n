@@ -1,0 +1,1067 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "file",
+      "name": "Token.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "summary": "Represents a single token in the decoder's recognition trellis, tracking search state, predecessor links, acoustic/language/insertion scores, and path reconstruction helpers. It is the core unit propagated through the search manager.",
+      "tags": [
+        "data-model",
+        "decoder",
+        "search",
+        "scoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "type": "file",
+      "name": "TokenTracker.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "summary": "Debugging helper that tracks active token counts per search state across frames and utterances and reports summary and detailed statistics.",
+      "tags": [
+        "utility",
+        "debugging",
+        "tracking",
+        "decoder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "type": "file",
+      "name": "TokenTypeTracker.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "summary": "Debugging utility that counts tokens by search-state type and HMM position (word, unit, begin/end/single/internal HMM, other) and prints the breakdown.",
+      "tags": [
+        "utility",
+        "debugging",
+        "statistics",
+        "decoder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "file",
+      "name": "HMMSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "summary": "Interface for search states that wrap an HMM state, exposing the underlying HMMState to the decoder.",
+      "tags": [
+        "interface",
+        "search-state",
+        "hmm",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "file",
+      "name": "SearchGraph.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "summary": "Interface defining the search graph contract: initial search state, number of state orders, and whether word tokens come first.",
+      "tags": [
+        "interface",
+        "search-graph",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "file",
+      "name": "SearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "summary": "Core interface for a state in a language search space, declaring successor arcs, emitting/final flags, pretty/signature strings, word history, lex state, and order.",
+      "tags": [
+        "interface",
+        "search-state",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "file",
+      "name": "SearchStateArc.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "summary": "Interface representing a transition arc to a successor search state with composite, language, and insertion probabilities.",
+      "tags": [
+        "interface",
+        "search-state",
+        "arc",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "file",
+      "name": "UnitSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "summary": "Interface for search states associated with an acoustic Unit.",
+      "tags": [
+        "interface",
+        "search-state",
+        "unit",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "file",
+      "name": "WordSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "summary": "Interface for word-level search states exposing the pronunciation and whether the state marks the start of a word.",
+      "tags": [
+        "interface",
+        "search-state",
+        "word",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "type": "file",
+      "name": "AcousticModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "summary": "Interface for an acoustic model, defining allocation lifecycle, HMM lookup/iteration, context-independent unit access, context sizes, and configuration support.",
+      "tags": [
+        "interface",
+        "acoustic-model",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "type": "file",
+      "name": "Context.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "summary": "Base class representing phonetic context for a unit, providing equality, hashing, naming, and partial-match semantics extended by LeftRightContext.",
+      "tags": [
+        "data-model",
+        "context",
+        "phonetic",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "file",
+      "name": "HMM.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "summary": "Interface representing a left-to-right hidden Markov model with its unit, base unit, states, position, order, and initial state.",
+      "tags": [
+        "interface",
+        "hmm",
+        "acoustic-model",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "type": "file",
+      "name": "HMMPosition.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "summary": "Enumeration of HMM positions within a word (BEGIN, END, SINGLE, INTERNAL, UNDEFINED) with character lookup and word beginning/end predicates.",
+      "tags": [
+        "enum",
+        "hmm",
+        "position",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "file",
+      "name": "HMMState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "summary": "Interface for an individual state in an HMM, exposing mixture components and weights, senone scoring, emitting status, and successor arcs.",
+      "tags": [
+        "interface",
+        "hmm-state",
+        "scoring",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "type": "class",
+      "name": "Token",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        36,
+        477
+      ],
+      "summary": "Token class representing one node in the recognition trellis, with scores, predecessor chain, search state, and word-path extraction.",
+      "tags": [
+        "token",
+        "trellis",
+        "decoder",
+        "scoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:TokenTracker",
+      "type": "class",
+      "name": "TokenTracker",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "lineRange": [
+        11,
+        196
+      ],
+      "summary": "Tracks token counts per search state within each frame and summarizes state usage across an utterance.",
+      "tags": [
+        "tracker",
+        "debugging",
+        "decoder",
+        "statistics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:TokenTypeTracker",
+      "type": "class",
+      "name": "TokenTypeTracker",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "lineRange": [
+        15,
+        80
+      ],
+      "summary": "Counts tokens by search-state category and HMM position and prints accumulated totals and percentages.",
+      "tags": [
+        "tracker",
+        "debugging",
+        "statistics",
+        "decoder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/SearchGraph.java:SearchGraph",
+      "type": "class",
+      "name": "SearchGraph",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "lineRange": [
+        16,
+        37
+      ],
+      "summary": "Contract for a linguist's search graph defining initial state, state ordering, and token ordering.",
+      "tags": [
+        "interface",
+        "search-graph",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "class",
+      "name": "SearchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "lineRange": [
+        16,
+        80
+      ],
+      "summary": "Interface for states in a language search space, with successor arcs, emitting/final status, signatures, and word history.",
+      "tags": [
+        "interface",
+        "search-state",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "class",
+      "name": "SearchStateArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "lineRange": [
+        17,
+        48
+      ],
+      "summary": "Interface for arcs between search states carrying composite, language, and insertion log-probabilities.",
+      "tags": [
+        "interface",
+        "search-state",
+        "arc",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "class",
+      "name": "WordSearchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "lineRange": [
+        18,
+        36
+      ],
+      "summary": "Interface for word-level search states exposing the pronunciation and start-of-word marker.",
+      "tags": [
+        "interface",
+        "search-state",
+        "word",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "type": "class",
+      "name": "AcousticModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "lineRange": [
+        23,
+        103
+      ],
+      "summary": "Interface for acoustic models, declaring configuration, allocation, HMM lookup and iteration, unit iteration, and context sizes.",
+      "tags": [
+        "interface",
+        "acoustic-model",
+        "linguist",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/Context.java:Context",
+      "type": "class",
+      "name": "Context",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "lineRange": [
+        18,
+        78
+      ],
+      "summary": "Base class for unit phonetic context, supporting partial matches and value semantics with an EMPTY_CONTEXT singleton.",
+      "tags": [
+        "context",
+        "phonetic",
+        "data-model",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/HMM.java:HMM",
+      "type": "class",
+      "name": "HMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "lineRange": [
+        22,
+        69
+      ],
+      "summary": "Interface for a left-to-right hidden Markov model exposing its unit, states, position, order, and initial state.",
+      "tags": [
+        "interface",
+        "hmm",
+        "acoustic-model",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java:HMMPosition",
+      "type": "class",
+      "name": "HMMPosition",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "lineRange": [
+        18,
+        87
+      ],
+      "summary": "Enum of word-relative HMM positions with lookup by character representation and beginning/end predicates.",
+      "tags": [
+        "enum",
+        "hmm",
+        "position",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java:HMMState",
+      "type": "class",
+      "name": "HMMState",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "lineRange": [
+        19,
+        88
+      ],
+      "summary": "Interface for one HMM state, exposing mixture components/weights, senone state ID, scoring, emitting flags, and successors.",
+      "tags": [
+        "interface",
+        "hmm-state",
+        "scoring",
+        "acoustic-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "type": "function",
+      "name": "Token",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        65,
+        78
+      ],
+      "summary": "Constructs a token with predecessor, search state, log total/insertion/language scores, and collection time.",
+      "tags": [
+        "constructor",
+        "token",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:calculateScore",
+      "type": "function",
+      "name": "calculateScore",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        169,
+        178
+      ],
+      "summary": "Computes the token's acoustic/total score for a feature frame using its search state as score provider.",
+      "tags": [
+        "scoring",
+        "token",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:dumpTokenPath",
+      "type": "function",
+      "name": "dumpTokenPath",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        309,
+        325
+      ],
+      "summary": "Builds a textual dump of the token's predecessor chain, optionally including HMM state details.",
+      "tags": [
+        "debugging",
+        "token",
+        "path"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:getWordPath",
+      "type": "function",
+      "name": "getWordPath",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        335,
+        365
+      ],
+      "summary": "Walks predecessor tokens to reconstruct the word sequence (and optionally pronunciations) leading to this token.",
+      "tags": [
+        "path-reconstruction",
+        "token",
+        "decoder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:getWordUnitPath",
+      "type": "function",
+      "name": "getWordUnitPath",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        393,
+        411
+      ],
+      "summary": "Builds a colon-delimited string of words and base units along the token's predecessor path.",
+      "tags": [
+        "path-reconstruction",
+        "token",
+        "decoder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Token.java:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "lineRange": [
+        467,
+        476
+      ],
+      "summary": "Produces an updated successor token from this token with a new search state and entry/insertion/language scores.",
+      "tags": [
+        "token",
+        "transition",
+        "scoring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:dumpSummary",
+      "type": "function",
+      "name": "dumpSummary",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "lineRange": [
+        82,
+        99
+      ],
+      "summary": "Prints per-utterance token tracking summary statistics such as max and average active states.",
+      "tags": [
+        "debugging",
+        "reporting",
+        "statistics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:dumpDetails",
+      "type": "function",
+      "name": "dumpDetails",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "lineRange": [
+        103,
+        142
+      ],
+      "summary": "Prints per-state token-count details collected for the current frame.",
+      "tags": [
+        "debugging",
+        "reporting",
+        "statistics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "lineRange": [
+        33,
+        53
+      ],
+      "summary": "Classifies a token by its search-state type and HMM position and increments the matching counters.",
+      "tags": [
+        "statistics",
+        "tracking",
+        "token"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:dump",
+      "type": "function",
+      "name": "dump",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "lineRange": [
+        57,
+        67
+      ],
+      "summary": "Prints accumulated token-type counts and their percentages.",
+      "tags": [
+        "reporting",
+        "statistics",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/Context.java:equals",
+      "type": "function",
+      "name": "equals",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "lineRange": [
+        55,
+        65
+      ],
+      "summary": "Compares this context with another object for value equality.",
+      "tags": [
+        "equality",
+        "context",
+        "value-semantics"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:TokenTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:TokenTypeTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchGraph.java:SearchGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/Context.java:Context",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMM.java:HMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java:HMMPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java:HMMState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:calculateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:dumpTokenPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:getWordPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:getWordUnitPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Token.java:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:dumpSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:dumpDetails",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/Context.java:equals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java:TokenTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java:TokenTypeTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchGraph.java:SearchGraph",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/Context.java:Context",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMM.java:HMM",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java:HMMPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java:HMMState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/decoder/search/Token.java:Token",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

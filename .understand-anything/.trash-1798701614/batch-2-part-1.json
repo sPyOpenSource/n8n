@@ -1,0 +1,2053 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "type": "file",
+      "name": "DynamicTrigramModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "summary": "Dynamic trigram language model backed by a dictionary and word history, computing runtime word probabilities and unigram smear.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "probability",
+        "dynamic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:DynamicTrigramModel",
+      "type": "class",
+      "name": "DynamicTrigramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "lineRange": [
+        19,
+        212
+      ],
+      "summary": "Trigram language model that adds dynamic sequences to a small on-the-fly n-gram store.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "probability",
+        "dynamic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "lineRange": [
+        47,
+        160
+      ],
+      "summary": "Allocates the model from configuration, loading the dictionary and computing unigram probabilities and smear.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "probability",
+        "dynamic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "lineRange": [
+        174,
+        189
+      ],
+      "summary": "Returns the log-domain probability of the given word sequence using dynamic trigram counts and backoff.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "probability",
+        "dynamic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "type": "file",
+      "name": "InterpolatedLanguageModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "summary": "Language model that linearly interpolates probabilities from multiple wrapped language models using configurable weights.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "type": "class",
+      "name": "InterpolatedLanguageModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        21,
+        185
+      ],
+      "summary": "Combines several sub-language-models with weighted log-domain interpolation.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "type": "function",
+      "name": "InterpolatedLanguageModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        46,
+        63
+      ],
+      "summary": "Constructs the interpolator, instantiating sub-models and validating their weights.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        69,
+        106
+      ],
+      "summary": "Declares properties for the wrapped language model list and interpolation weights.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        108,
+        117
+      ],
+      "summary": "Allocates all configured sub-language models.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        131,
+        145
+      ],
+      "summary": "Interpolates and returns the probability of a word sequence across all sub-models.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:getMaxDepth",
+      "type": "function",
+      "name": "getMaxDepth",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "lineRange": [
+        170,
+        179
+      ],
+      "summary": "Returns the maximum n-gram depth across all wrapped language models.",
+      "tags": [
+        "language-model",
+        "interpolation",
+        "ngram",
+        "configurable"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "file",
+      "name": "LanguageModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "summary": "Core interface defining the contract for all language models: probability lookup, smear, vocabulary access, and lifecycle.",
+      "tags": [
+        "interface",
+        "language-model",
+        "probability",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "class",
+      "name": "LanguageModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "lineRange": [
+        30,
+        107
+      ],
+      "summary": "Interface for n-gram language models with Configurable lifecycle and log-domain probability APIs.",
+      "tags": [
+        "interface",
+        "language-model",
+        "probability",
+        "contract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "type": "file",
+      "name": "NetworkLanguageModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "summary": "Language model client that queries word-sequence probabilities from a remote network service and caches responses in an LRU cache.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:NetworkLanguageModel",
+      "type": "class",
+      "name": "NetworkLanguageModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "lineRange": [
+        20,
+        176
+      ],
+      "summary": "Remote language model communicating over a host/port socket and caching word-sequence probabilities.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "lineRange": [
+        71,
+        83
+      ],
+      "summary": "Declares properties for the server host and port.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "lineRange": [
+        85,
+        97
+      ],
+      "summary": "Opens the network connection to the language model server.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "lineRange": [
+        112,
+        144
+      ],
+      "summary": "Requests the probability of a word sequence from the server, using the LRU cache when possible.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:getVocabulary",
+      "type": "function",
+      "name": "getVocabulary",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "lineRange": [
+        150,
+        169
+      ],
+      "summary": "Fetches the model vocabulary from the remote server.",
+      "tags": [
+        "language-model",
+        "network",
+        "client",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "type": "file",
+      "name": "SimpleNGramModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "summary": "Text ARPA n-gram language model loader that parses n-gram files into memory and answers probability and backoff queries.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "type": "class",
+      "name": "SimpleNGramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        42,
+        445
+      ],
+      "summary": "In-memory ARPA n-gram model supporting unigram/bigram/trigram parsing, backoff, and probability lookup.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:Probability",
+      "type": "class",
+      "name": "Probability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        450,
+        475
+      ],
+      "summary": "Internal holder pairing a probability score with its backoff weight.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "type": "function",
+      "name": "SimpleNGramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        70,
+        81
+      ],
+      "summary": "Constructs the model and optionally preloads the language model file.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        93,
+        108
+      ],
+      "summary": "Declares properties for the language model location and max depth.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        114,
+        123
+      ],
+      "summary": "Loads the dictionary and n-gram model data.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        150,
+        168
+      ],
+      "summary": "Computes the backoff-smoothed probability of a word sequence from the loaded n-gram tables.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:getRepresentation",
+      "type": "function",
+      "name": "getRepresentation",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        256,
+        265
+      ],
+      "summary": "Formats an n-gram probability entry for logging and debugging.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "lineRange": [
+        274,
+        354
+      ],
+      "summary": "Parses the ARPA-format n-gram file line by line, building unigram, bigram and trigram tables.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "file-loader",
+        "probability"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "type": "file",
+      "name": "KeywordOptimizerLargeNGramModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "summary": "Large n-gram model subclass that boosts probabilities for configured keyword phrases.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "keyword",
+        "optimizer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:KeywordOptimizerLargeNGramModel",
+      "type": "class",
+      "name": "KeywordOptimizerLargeNGramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "lineRange": [
+        32,
+        64
+      ],
+      "summary": "LargeNGramModel variant that adds a probability bonus for configured keywords.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "keyword",
+        "optimizer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "lineRange": [
+        47,
+        62
+      ],
+      "summary": "Returns the base large-ngram probability, overriding it with a keyword bonus when a keyword is present.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "keyword",
+        "optimizer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "type": "file",
+      "name": "LargeNGramModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "summary": "High-performance binary n-gram language model using memory-mapped n-gram buffers, caching, and waited smear info for large vocabularies.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching",
+        "performance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "class",
+      "name": "LargeNGramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        38,
+        1101
+      ],
+      "summary": "Efficient large-vocabulary n-gram model backed by binary buffers, LRU caches, and smear statistics.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "function",
+      "name": "LargeNGramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        136,
+        155
+      ],
+      "summary": "Configures the large n-gram model from properties and opens the binary model buffers.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        167,
+        182
+      ],
+      "summary": "Declares properties for log file, cache sizes, language weights, and smear behavior.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        189,
+        265
+      ],
+      "summary": "Allocates model resources, loading dictionary mappings, buffers, and smear information.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:buildUnigramIDMap",
+      "type": "function",
+      "name": "buildUnigramIDMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        283,
+        304
+      ],
+      "summary": "Builds the mapping between dictionary word IDs and language model unigram IDs.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:clearCache",
+      "type": "function",
+      "name": "clearCache",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        326,
+        347
+      ],
+      "summary": "Clears probability caches and reconstructs cache state.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        358,
+        387
+      ],
+      "summary": "Computes the smoothed log-domain probability of a word sequence using the large n-gram model.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getNGramProbability",
+      "type": "function",
+      "name": "getNGramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        389,
+        423
+      ],
+      "summary": "Computes the probability of an n-gram of arbitrary order from the model buffers.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:findNGram",
+      "type": "function",
+      "name": "findNGram",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        432,
+        451
+      ],
+      "summary": "Looks up an n-gram in the binary buffer and returns its decoded probability/backoff entry.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:loadNGramBuffer",
+      "type": "function",
+      "name": "loadNGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        472,
+        546
+      ],
+      "summary": "Loads a binary n-gram buffer from the model file into memory.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getNGramBuffer",
+      "type": "function",
+      "name": "getNGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        555,
+        578
+      ],
+      "summary": "Returns the n-gram buffer covering the requested word-sequence range.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getSmearOld",
+      "type": "function",
+      "name": "getSmearOld",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        675,
+        691
+      ],
+      "summary": "Computes the legacy unigram smear value for a word.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getSmear",
+      "type": "function",
+      "name": "getSmear",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        696,
+        729
+      ],
+      "summary": "Computes the unigram smear value used for unseen-word backoff.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:buildSmearInfo",
+      "type": "function",
+      "name": "buildSmearInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        821,
+        947
+      ],
+      "summary": "Builds the full smear probability information for all model words.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:dumpProbs",
+      "type": "function",
+      "name": "dumpProbs",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        949,
+        965
+      ],
+      "summary": "Dumps probability data to the query log file.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:writeSmearInfo",
+      "type": "function",
+      "name": "writeSmearInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        975,
+        1006
+      ],
+      "summary": "Writes computed smear information to disk.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:readSmearInfo",
+      "type": "function",
+      "name": "readSmearInfo",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "lineRange": [
+        1016,
+        1055
+      ],
+      "summary": "Reads previously saved smear information from disk.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "binary",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "type": "file",
+      "name": "LargeTrigramModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "summary": "Convenience subclass of LargeNGramModel preconfigured for trigram language models with a trigram cache.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trigram",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "type": "class",
+      "name": "LargeTrigramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "lineRange": [
+        29,
+        95
+      ],
+      "summary": "LargeNGramModel specialization that forces trigram depth and configures the trigram cache.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trigram",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "type": "function",
+      "name": "LargeTrigramModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "lineRange": [
+        50,
+        63
+      ],
+      "summary": "Initializes the trigram model and its cache size.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trigram",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "lineRange": [
+        78,
+        94
+      ],
+      "summary": "Declares the trigram cache size property.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trigram",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "type": "file",
+      "name": "NgramTrieModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "summary": "Trie-based n-gram language model that stores n-grams in compact trie structures for fast probability and backoff lookups.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability",
+        "performance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "type": "class",
+      "name": "NgramTrieModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        40,
+        488
+      ],
+      "summary": "Trie-backed n-gram language model with compact node storage and probability caching.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "type": "function",
+      "name": "NgramTrieModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        122,
+        140
+      ],
+      "summary": "Constructs the trie model and loads its binary trie data.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        151,
+        167
+      ],
+      "summary": "Declares properties for log file, cache size, weights, and word-insertion probability.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:buildUnigramIDMap",
+      "type": "function",
+      "name": "buildUnigramIDMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        175,
+        196
+      ],
+      "summary": "Builds the unigram ID mapping from the loaded dictionary.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        204,
+        242
+      ],
+      "summary": "Allocates the trie structures and loads the n-gram model data.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getAvailableProb",
+      "type": "function",
+      "name": "getAvailableProb",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        264,
+        277
+      ],
+      "summary": "Finds the highest-order available probability in the trie for a word sequence.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getAvailableBackoff",
+      "type": "function",
+      "name": "getAvailableBackoff",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        286,
+        303
+      ],
+      "summary": "Finds and combines backoff weights along the trie for a word sequence.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getProbabilityRaw",
+      "type": "function",
+      "name": "getProbabilityRaw",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        311,
+        326
+      ],
+      "summary": "Computes the raw probability of a word sequence from the trie without weights.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "lineRange": [
+        348,
+        371
+      ],
+      "summary": "Computes the weighted log-domain probability of a word sequence from the trie model.",
+      "tags": [
+        "language-model",
+        "ngram",
+        "trie",
+        "probability"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "type": "file",
+      "name": "LRUCache.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "summary": "Sized least-recently-used cache built on LinkedHashMap with automatic eviction of the eldest entry.",
+      "tags": [
+        "utility",
+        "cache",
+        "data-structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/LRUCache.java:LRUCache",
+      "type": "class",
+      "name": "LRUCache",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "lineRange": [
+        7,
+        33
+      ],
+      "summary": "Generic bounded LRU cache implemented by overriding LinkedHashMap eviction behavior.",
+      "tags": [
+        "utility",
+        "cache",
+        "data-structure"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:DynamicTrigramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:DynamicTrigramModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:getMaxDepth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:NetworkLanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:getVocabulary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:NetworkLanguageModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:Probability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:getRepresentation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:KeywordOptimizerLargeNGramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:KeywordOptimizerLargeNGramModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:buildUnigramIDMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:clearCache",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getNGramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:findNGram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:loadNGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getNGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getSmearOld",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:getSmear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:buildSmearInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:dumpProbs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:writeSmearInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:readSmearInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:buildUnigramIDMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getAvailableProb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getAvailableBackoff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getProbabilityRaw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LRUCache.java:LRUCache",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LRUCache.java:LRUCache",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java:KeywordOptimizerLargeNGramModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java:LargeTrigramModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:DynamicTrigramModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:InterpolatedLanguageModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java:NetworkLanguageModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:SimpleNGramModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:LargeNGramModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:NgramTrieModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java:LanguageModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:allocate",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:getLogMath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:allocate",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java:getProbability",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java:getProbability",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:load",
+      "target": "function:src/edu/cmu/sphinx/util/LogMath.java:addAsLinear",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java:newProperties",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getResource",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:allocate",
+      "target": "function:src/edu/cmu/sphinx/util/TimerPool.java:getTimer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java:newProperties",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getResource",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java:newProperties",
+      "target": "function:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java:getResource",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

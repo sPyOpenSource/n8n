@@ -1,0 +1,927 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "type": "file",
+      "name": "ClassProbability.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "summary": "Holds a class name together with its log probability for class-based language modeling.",
+      "tags": [
+        "data-model",
+        "language-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "function",
+      "name": "ClassProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "lineRange": [
+        20,
+        23
+      ],
+      "summary": "Constructs the probability entry with a class name and log probability.",
+      "tags": [
+        "constructor",
+        "language-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getClassName",
+      "type": "function",
+      "name": "getClassName",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "Returns the name of the class.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getLogProbability",
+      "type": "function",
+      "name": "getLogProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Returns the log probability of the class.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "class",
+      "name": "ClassProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "lineRange": [
+        11,
+        32
+      ],
+      "summary": "Immutable value class with final className and logProbability fields.",
+      "tags": [
+        "data-model",
+        "language-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "type": "file",
+      "name": "GrammarInterface.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "summary": "Interface exposing the entry points of a grammar: the initial node and the set of all grammar nodes.",
+      "tags": [
+        "interface",
+        "linguist",
+        "grammar"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java:GrammarInterface",
+      "type": "class",
+      "name": "GrammarInterface",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "lineRange": [
+        17,
+        23
+      ],
+      "summary": "Declares getInitialNode and getGrammarNodes for navigating grammar structure.",
+      "tags": [
+        "interface",
+        "linguist"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "type": "file",
+      "name": "BinaryStreamLoader.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "summary": "Language model loader that reads an entire binary model into memory from an input stream for fast random-access buffer reads.",
+      "tags": [
+        "data-pipeline",
+        "language-model",
+        "io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "function",
+      "name": "BinaryStreamLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "lineRange": [
+        32,
+        46
+      ],
+      "summary": "Constructs the loader from an input stream and format parameters, loading model layout and data.",
+      "tags": [
+        "constructor",
+        "language-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadModelData",
+      "type": "function",
+      "name": "loadModelData",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "lineRange": [
+        54,
+        64
+      ],
+      "summary": "Reads the entire stream into a byte array via DataInputStream and ByteArrayOutputStream.",
+      "tags": [
+        "io",
+        "language-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadBuffer",
+      "type": "function",
+      "name": "loadBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "lineRange": [
+        66,
+        71
+      ],
+      "summary": "Copies a slice of the in-memory model data into a result array.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "class",
+      "name": "BinaryStreamLoader",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "lineRange": [
+        28,
+        73
+      ],
+      "summary": "Extends BinaryLoader; loads the model layout and data into a modelData byte array and serves loadBuffer slices.",
+      "tags": [
+        "data-pipeline",
+        "language-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "type": "file",
+      "name": "NGramBuffer.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "summary": "Buffer over a byte array of N-grams providing binary-search based lookup of word IDs and probability IDs, handling big/little-endian 16- and 32-bit entries.",
+      "tags": [
+        "data-pipeline",
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "function",
+      "name": "NGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        45,
+        53
+      ],
+      "summary": "Constructs the buffer from a byte array with number of n-grams, endianness, bit width, order, and first entry offset.",
+      "tags": [
+        "constructor",
+        "language-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getBuffer",
+      "type": "function",
+      "name": "getBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Returns the underlying n-gram byte array.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getFirstNGramEntry",
+      "type": "function",
+      "name": "getFirstNGramEntry",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        70,
+        72
+      ],
+      "summary": "Returns the offset of the first n-gram entry.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getSize",
+      "type": "function",
+      "name": "getSize",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        80,
+        82
+      ],
+      "summary": "Returns the size of the buffer in bytes.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNumberNGrams",
+      "type": "function",
+      "name": "getNumberNGrams",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Returns the number of n-grams in the buffer.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getPosition",
+      "type": "function",
+      "name": "getPosition",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        100,
+        102
+      ],
+      "summary": "Returns the current buffer read position.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getN",
+      "type": "function",
+      "name": "getN",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        105,
+        107
+      ],
+      "summary": "Returns the n-gram order.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setPosition",
+      "type": "function",
+      "name": "setPosition",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        115,
+        117
+      ],
+      "summary": "Sets the current buffer read position.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getWordID",
+      "type": "function",
+      "name": "getWordID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        126,
+        130
+      ],
+      "summary": "Reads the word ID of the nth follower from the buffer.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:isBigEndian",
+      "type": "function",
+      "name": "isBigEndian",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        138,
+        140
+      ],
+      "summary": "Returns whether the buffer uses big-endian byte order.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:is32bits",
+      "type": "function",
+      "name": "is32bits",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        148,
+        150
+      ],
+      "summary": "Returns whether the buffer uses 32-bit n-gram entries.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:readBytesAsInt",
+      "type": "function",
+      "name": "readBytesAsInt",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        157,
+        194
+      ],
+      "summary": "Reads the next two or four bytes from the current position as an integer according to endianness and bit width.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getUsed",
+      "type": "function",
+      "name": "getUsed",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        202,
+        204
+      ],
+      "summary": "Returns whether this buffer was used in the last utterance.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setUsed",
+      "type": "function",
+      "name": "setUsed",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        212,
+        214
+      ],
+      "summary": "Sets the used-in-last-utterance flag.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findProbabilityID",
+      "type": "function",
+      "name": "findProbabilityID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        223,
+        241
+      ],
+      "summary": "Binary-searches for an n-gram by word ID and returns its probability ID.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getProbabilityID",
+      "type": "function",
+      "name": "getProbabilityID",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        250,
+        257
+      ],
+      "summary": "Returns the probability ID for the nth follower.",
+      "tags": [
+        "language-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGram",
+      "type": "function",
+      "name": "findNGram",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        266,
+        285
+      ],
+      "summary": "Finds an n-gram by word ID and returns its NGramProbability.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGramIndex",
+      "type": "function",
+      "name": "findNGramIndex",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        293,
+        310
+      ],
+      "summary": "Returns the index of an n-gram matching the given word ID.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNGramProbability",
+      "type": "function",
+      "name": "getNGramProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        319,
+        332
+      ],
+      "summary": "Reads word ID, probability ID, backoff ID, and first n-gram fields to build an NGramProbability.",
+      "tags": [
+        "language-model",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "class",
+      "name": "NGramBuffer",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "lineRange": [
+        24,
+        333
+      ],
+      "summary": "Wraps an n-gram byte buffer with endianness and order metadata; supports position-based access and binary search over n-gram entries.",
+      "tags": [
+        "data-pipeline",
+        "language-model"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getClassName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getClassName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getLogProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:getLogProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java:ClassProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java:GrammarInterface",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java:GrammarInterface",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadModelData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadModelData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:loadBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java:BinaryStreamLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getFirstNGramEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getFirstNGramEntry",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNumberNGrams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNumberNGrams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getN",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getWordID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getWordID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:isBigEndian",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:isBigEndian",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:is32bits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:is32bits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:readBytesAsInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:readBytesAsInt",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getUsed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getUsed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setUsed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:setUsed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findProbabilityID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findProbabilityID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getProbabilityID",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getProbabilityID",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGram",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGram",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGramIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:findNGramIndex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNGramProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:getNGramProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java:NGramBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

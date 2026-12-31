@@ -1,0 +1,714 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "type": "file",
+      "name": "TrainManager.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "summary": "Configurable interface defining model initialization, context-independent training, and save/copy operations for the trainer pipeline.",
+      "tags": [
+        "training",
+        "interface",
+        "orchestration",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "type": "file",
+      "name": "Trainer.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "summary": "Configurable training driver that runs configured initialization, context-independent, and context-dependent training stages via a TrainManager.",
+      "tags": [
+        "trainer",
+        "entry-point",
+        "pipeline",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "file",
+      "name": "PropertyException.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "summary": "Runtime exception describing property configuration errors with the affected component instance and property name.",
+      "tags": [
+        "configuration",
+        "exception",
+        "property-system"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "file",
+      "name": "PropertySheet.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "summary": "Core property sheet holding annotated properties, resolving annotation defaults, components and component lists, and applying overrides for a Configurable.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "reflection",
+        "core"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "file",
+      "name": "S4Boolean.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "summary": "Annotation declaring a boolean configuration property with default and mandatory metadata.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "property-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "file",
+      "name": "S4Component.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "summary": "Annotation declaring a Configurable component property with its expected type and default class.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "property-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "file",
+      "name": "S4ComponentList.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "summary": "Annotation declaring a list of Configurable component properties.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "property-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "file",
+      "name": "S4Double.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "summary": "Annotation declaring a double configuration property with default value and range constraints.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "property-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "file",
+      "name": "S4Integer.java",
+      "filePath": "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "summary": "Annotation declaring an integer configuration property with default value and range constraints.",
+      "tags": [
+        "configuration",
+        "annotation",
+        "property-system"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/TrainManager.java:TrainManager",
+      "type": "class",
+      "name": "TrainManager",
+      "filePath": "src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "lineRange": [
+        22,
+        75
+      ],
+      "summary": "Interface for managing trainer stages and model lifecycle operations.",
+      "tags": [
+        "training",
+        "interface",
+        "orchestration",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Trainer.java:Trainer",
+      "type": "class",
+      "name": "Trainer",
+      "filePath": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "lineRange": [
+        30,
+        156
+      ],
+      "summary": "Configurable training driver executing ordered training stages through a TrainManager.",
+      "tags": [
+        "trainer",
+        "entry-point",
+        "pipeline",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/PropertyException.java:PropertyException",
+      "type": "class",
+      "name": "PropertyException",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "lineRange": [
+        16,
+        78
+      ],
+      "summary": "Exception type carrying property name and component instance for configuration failures.",
+      "tags": [
+        "configuration",
+        "exception",
+        "property-system"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/util/props/PropertySheet.java:PropertySheet",
+      "type": "class",
+      "name": "PropertySheet",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        18,
+        947
+      ],
+      "summary": "Central property sheet that registers, resolves, and validates annotated component properties.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "reflection",
+        "core"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Trainer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "lineRange": [
+        50,
+        63
+      ],
+      "summary": "Reads the train manager and stage bounds, then registers the standard ordered training stage list.",
+      "tags": [
+        "trainer",
+        "configuration",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Trainer.java:processStages",
+      "type": "function",
+      "name": "processStages",
+      "filePath": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "lineRange": [
+        80,
+        133
+      ],
+      "summary": "Executes training stages between the configured initial and final stage, invoking TrainManager operations and saving models.",
+      "tags": [
+        "trainer",
+        "pipeline",
+        "orchestration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/Trainer.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "lineRange": [
+        140,
+        155
+      ],
+      "summary": "Command-line entry point that builds a Trainer from configuration and runs the configured stages.",
+      "tags": [
+        "trainer",
+        "entry-point",
+        "cli"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:registerProperty",
+      "type": "function",
+      "name": "registerProperty",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        66,
+        77
+      ],
+      "summary": "Registers an annotated property wrapper and initializes its value and raw property slots when absent.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "registration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getProperty",
+      "type": "function",
+      "name": "getProperty",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        87,
+        105
+      ],
+      "summary": "Looks up an annotated property wrapper, validates its annotation type, and raises configuration errors when missing or mismatched.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "lookup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getString",
+      "type": "function",
+      "name": "getString",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        114,
+        136
+      ],
+      "summary": "Resolves a string property from explicit values or defaults and validates it against the annotation range.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getInt",
+      "type": "function",
+      "name": "getInt",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        153,
+        180
+      ],
+      "summary": "Resolves an integer property from stored values or defaults and enforces mandatory and range constraints.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "validation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getDouble",
+      "type": "function",
+      "name": "getDouble",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        204,
+        238
+      ],
+      "summary": "Resolves a double property from stored numbers or defaults and enforces mandatory and range constraints.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "validation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponent",
+      "type": "function",
+      "name": "getComponent",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        278,
+        312
+      ],
+      "summary": "Resolves a component property by looking up the named instance or instantiating the annotation default class.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "component-resolution"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponentFromAnnotation",
+      "type": "function",
+      "name": "getComponentFromAnnotation",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        315,
+        343
+      ],
+      "summary": "Instantiates or looks up the default component class declared on an S4Component annotation.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "reflection"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponentList",
+      "type": "function",
+      "name": "getComponentList",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        395,
+        455
+      ],
+      "summary": "Resolves a component-list property from configured instance names or annotation defaults and validates element types.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "component-resolution"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getUndefinedMandatoryProps",
+      "type": "function",
+      "name": "getUndefinedMandatoryProps",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        532,
+        552
+      ],
+      "summary": "Returns the names of mandatory registered properties that have neither a configured value nor a default.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:setConfigurableClass",
+      "type": "function",
+      "name": "setConfigurableClass",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        566,
+        592
+      ],
+      "summary": "Registers all S4-annotated static fields of a configurable class as properties on this sheet.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "reflection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:clone",
+      "type": "function",
+      "name": "clone",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        874,
+        896
+      ],
+      "summary": "Creates a copy with independent property maps and deep-copied raw component-list values, resetting owner state.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "cloning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:validate",
+      "type": "function",
+      "name": "validate",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        903,
+        913
+      ],
+      "summary": "Checks that every configured raw property name is registered on this sheet, ignoring the global log level.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:parseClass",
+      "type": "function",
+      "name": "parseClass",
+      "filePath": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "lineRange": [
+        921,
+        946
+      ],
+      "summary": "Reflectively scans a Configurable class's public static final fields for S4 property annotations.",
+      "tags": [
+        "configuration",
+        "property-system",
+        "reflection"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/TrainManager.java:TrainManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/TrainManager.java:TrainManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Trainer.java:Trainer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Trainer.java:Trainer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/PropertyException.java:PropertyException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/PropertyException.java:PropertyException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/PropertySheet.java:PropertySheet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "class:src/edu/cmu/sphinx/util/props/PropertySheet.java:PropertySheet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Trainer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Trainer.java:processStages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/Trainer.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:registerProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getProperty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getDouble",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponentFromAnnotation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getComponentList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:getUndefinedMandatoryProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:setConfigurableClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:clone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:validate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "target": "function:src/edu/cmu/sphinx/util/props/PropertySheet.java:parseClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Trainer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/TrainManager.java:TrainManager",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/Trainer.java:Trainer",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

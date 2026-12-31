@@ -1,0 +1,134 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {"path": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java", "language": "java", "sizeLines": 85, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java", "language": "java", "sizeLines": 148, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/Monitor.java", "language": "java", "sizeLines": 29, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java", "language": "java", "sizeLines": 93, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java", "language": "java", "sizeLines": 182, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/Resetable.java", "language": "java", "sizeLines": 22, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java", "language": "java", "sizeLines": 291, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/linguist/Linguist.java", "language": "java", "sizeLines": 164, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java", "language": "java", "sizeLines": 116, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java", "language": "java", "sizeLines": 95, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/recognizer/Recognizer.java", "language": "java", "sizeLines": 243, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/recognizer/StateListener.java", "language": "java", "sizeLines": 28, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/result/Result.java", "language": "java", "sizeLines": 553, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java", "language": "java", "sizeLines": 117, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java", "language": "java", "sizeLines": 675, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java", "language": "java", "sizeLines": 301, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/trainer/ControlFile.java", "language": "java", "sizeLines": 52, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/trainer/Learner.java", "language": "java", "sizeLines": 62, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/BatchFile.java", "language": "java", "sizeLines": 90, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/NISTAlign.java", "language": "java", "sizeLines": 980, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/ReferenceSource.java", "language": "java", "sizeLines": 21, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/StatisticsVariable.java", "language": "java", "sizeLines": 200, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/util/props/Configurable.java", "language": "java", "sizeLines": 73, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/Monitor.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java": [
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/Resetable.java": [],
+    "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/Linguist.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/recognizer/Recognizer.java": [
+      "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/recognizer/StateListener.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/result/Result.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/TimeFrame.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/result/WordResult.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/ControlFile.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/trainer/Learner.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/util/BatchFile.java": [],
+    "src/edu/cmu/sphinx/util/NISTAlign.java": [],
+    "src/edu/cmu/sphinx/util/ReferenceSource.java": [],
+    "src/edu/cmu/sphinx/util/StatisticsVariable.java": [],
+    "src/edu/cmu/sphinx/util/props/Configurable.java": []
+  }
+}

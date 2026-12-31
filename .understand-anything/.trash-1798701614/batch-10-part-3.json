@@ -1,0 +1,1559 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "file",
+      "name": "State.java",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "summary": "Represents a state in an FST, managing arcs, final weights, and state identity with equality and hashing support.",
+      "tags": [
+        "data-model",
+        "fst",
+        "state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/State.java:State",
+      "type": "class",
+      "name": "State",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        28,
+        212
+      ],
+      "summary": "State in an FST managing outgoing arcs, final weight, and state identity.",
+      "tags": [
+        "data-model",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:State#45",
+      "type": "function",
+      "name": "State#45",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Default constructor creating a state with zero final weight.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:State#54",
+      "type": "function",
+      "name": "State#54",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        54,
+        57
+      ],
+      "summary": "Constructs a state with the specified final weight.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:State#65",
+      "type": "function",
+      "name": "State#65",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        65,
+        70
+      ],
+      "summary": "Constructs a state with pre-allocated arc capacity.",
+      "tags": [
+        "constructor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:arcSort#76",
+      "type": "function",
+      "name": "arcSort#76",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        76,
+        78
+      ],
+      "summary": "Sorts the outgoing arcs of this state using the provided comparator.",
+      "tags": [
+        "sorting",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:getFinalWeight#84",
+      "type": "function",
+      "name": "getFinalWeight#84",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        84,
+        86
+      ],
+      "summary": "Returns the final weight associated with this state.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:setArcs#93",
+      "type": "function",
+      "name": "setArcs#93",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        93,
+        95
+      ],
+      "summary": "Replaces the arc list for this state.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:setFinalWeight#102",
+      "type": "function",
+      "name": "setFinalWeight#102",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        102,
+        104
+      ],
+      "summary": "Sets the final weight for this state.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:getId#110",
+      "type": "function",
+      "name": "getId#110",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        110,
+        112
+      ],
+      "summary": "Returns the unique identifier for this state.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:getNumArcs#118",
+      "type": "function",
+      "name": "getNumArcs#118",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        118,
+        120
+      ],
+      "summary": "Returns the number of outgoing arcs from this state.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:addArc#127",
+      "type": "function",
+      "name": "addArc#127",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        127,
+        129
+      ],
+      "summary": "Adds an outgoing arc to this state.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:getArc#137",
+      "type": "function",
+      "name": "getArc#137",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        137,
+        139
+      ],
+      "summary": "Returns the outgoing arc at the given index.",
+      "tags": [
+        "accessor",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:equals#146",
+      "type": "function",
+      "name": "equals#146",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        146,
+        168
+      ],
+      "summary": "Compares this state to another object for structural equality.",
+      "tags": [
+        "equality",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:toString#175",
+      "type": "function",
+      "name": "toString#175",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        175,
+        180
+      ],
+      "summary": "Returns a string representation of this state for debugging.",
+      "tags": [
+        "debugging",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:deleteArc#188",
+      "type": "function",
+      "name": "deleteArc#188",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        188,
+        190
+      ],
+      "summary": "Removes the outgoing arc at the given index.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:hashCode#197",
+      "type": "function",
+      "name": "hashCode#197",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        197,
+        200
+      ],
+      "summary": "Computes a hash code for this state based on its arcs and weight.",
+      "tags": [
+        "hashing",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/State.java:setArc#208",
+      "type": "function",
+      "name": "setArc#208",
+      "filePath": "src/edu/cmu/sphinx/fst/State.java",
+      "lineRange": [
+        208,
+        210
+      ],
+      "summary": "Replaces the outgoing arc at the given index.",
+      "tags": [
+        "mutator",
+        "fst"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "type": "file",
+      "name": "ProjectType.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "summary": "Type definition defining projection modes for FST projection operations.",
+      "tags": [
+        "type-definition",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "type": "file",
+      "name": "Reverse.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "summary": "FST operation that reverses the direction of all arcs in a transducer, swapping input/output symbol tables and inverting arc weights.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse",
+      "type": "class",
+      "name": "Reverse",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "lineRange": [
+        27,
+        85
+      ],
+      "summary": "FST operation reversing all arcs and swapping input/output symbol tables.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse#31",
+      "type": "function",
+      "name": "Reverse#31",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "lineRange": [
+        31,
+        32
+      ],
+      "summary": "Default constructor for the Reverse operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:get#40",
+      "type": "function",
+      "name": "get#40",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "lineRange": [
+        40,
+        84
+      ],
+      "summary": "Reverses all arcs in the given FST, swapping input and output symbol tables.",
+      "tags": [
+        "fst-operation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "type": "file",
+      "name": "RmEpsilon.java",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "summary": "FST operation that removes epsilon transitions from a transducer using epsilon-closure computation and path weight propagation.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "optimization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon",
+      "type": "class",
+      "name": "RmEpsilon",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "lineRange": [
+        29,
+        198
+      ],
+      "summary": "FST operation removing epsilon transitions using closure computation and weight propagation.",
+      "tags": [
+        "fst-operation",
+        "algorithm",
+        "optimization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon#33",
+      "type": "function",
+      "name": "RmEpsilon#33",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "lineRange": [
+        33,
+        34
+      ],
+      "summary": "Default constructor for the RmEpsilon operation.",
+      "tags": [
+        "constructor",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:add#52",
+      "type": "function",
+      "name": "add#52",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "lineRange": [
+        52,
+        61
+      ],
+      "summary": "Adds a transition between states with the given weight, accumulating with semiring plus.",
+      "tags": [
+        "fst-operation",
+        "optimization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:calcClosure#66",
+      "type": "function",
+      "name": "calcClosure#66",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "lineRange": [
+        66,
+        90
+      ],
+      "summary": "Computes the epsilon-closure for a state, accumulating path weights through epsilon transitions.",
+      "tags": [
+        "fst-operation",
+        "optimization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:get#112",
+      "type": "function",
+      "name": "get#112",
+      "filePath": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "lineRange": [
+        112,
+        197
+      ],
+      "summary": "Removes all epsilon transitions from the given FST.",
+      "tags": [
+        "fst-operation",
+        "optimization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "file",
+      "name": "Semiring.java",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "summary": "Abstract base class defining the semiring interface (plus, times, zero, one) for weighted finite-state transducer operations, implementing Serializable.",
+      "tags": [
+        "type-definition",
+        "semiring",
+        "math",
+        "abstract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/semiring/Semiring.java:Semiring",
+      "type": "class",
+      "name": "Semiring",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        24,
+        97
+      ],
+      "summary": "Abstract semiring base defining plus, times, zero, one for weighted FST operations.",
+      "tags": [
+        "type-definition",
+        "semiring",
+        "abstract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:plus#32",
+      "type": "function",
+      "name": "plus#32",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        32,
+        32
+      ],
+      "summary": "Abstract semiring addition operation combining two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:reverse#34",
+      "type": "function",
+      "name": "reverse#34",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "Abstract semiring reverse operation for weight inversion.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:times#36",
+      "type": "function",
+      "name": "times#36",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "Abstract semiring multiplication operation combining two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:divide#39",
+      "type": "function",
+      "name": "divide#39",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "Abstract semiring division operation on two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:zero#41",
+      "type": "function",
+      "name": "zero#41",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        41,
+        41
+      ],
+      "summary": "Returns the additive identity element for this semiring.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:one#43",
+      "type": "function",
+      "name": "one#43",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        43,
+        43
+      ],
+      "summary": "Returns the multiplicative identity element for this semiring.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:isMember#45",
+      "type": "function",
+      "name": "isMember#45",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        45,
+        45
+      ],
+      "summary": "Checks whether a weight is a valid member of this semiring.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:equals#52",
+      "type": "function",
+      "name": "equals#52",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        52,
+        61
+      ],
+      "summary": "Compares this semiring to another object for equality.",
+      "tags": [
+        "equality",
+        "semiring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:toString#68",
+      "type": "function",
+      "name": "toString#68",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        68,
+        71
+      ],
+      "summary": "Returns a string representation of this semiring.",
+      "tags": [
+        "debugging",
+        "semiring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:naturalLess#93",
+      "type": "function",
+      "name": "naturalLess#93",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "lineRange": [
+        93,
+        95
+      ],
+      "summary": "Compares two weights using the natural ordering induced by the semiring plus operation.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "type": "file",
+      "name": "TropicalSemiring.java",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "summary": "Tropical semiring implementation for FST weights, using min-plus arithmetic with float values for shortest-path and Viterbi computations.",
+      "tags": [
+        "semiring",
+        "math",
+        "fst-weights"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:TropicalSemiring",
+      "type": "class",
+      "name": "TropicalSemiring",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        22,
+        128
+      ],
+      "summary": "Tropical semiring using min-plus arithmetic for FST weights in shortest-path computations.",
+      "tags": [
+        "semiring",
+        "math",
+        "fst-weights"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:plus#39",
+      "type": "function",
+      "name": "plus#39",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        39,
+        46
+      ],
+      "summary": "Computes the tropical (min) sum of two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:times#55",
+      "type": "function",
+      "name": "times#55",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        55,
+        62
+      ],
+      "summary": "Computes the tropical (sum) product of two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:divide#71",
+      "type": "function",
+      "name": "divide#71",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        71,
+        84
+      ],
+      "summary": "Computes tropical division of two weights.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:zero#91",
+      "type": "function",
+      "name": "zero#91",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        91,
+        94
+      ],
+      "summary": "Returns positive infinity as the tropical zero element.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:one#101",
+      "type": "function",
+      "name": "one#101",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        101,
+        104
+      ],
+      "summary": "Returns zero as the tropical one element.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:isMember#113",
+      "type": "function",
+      "name": "isMember#113",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        113,
+        117
+      ],
+      "summary": "Checks whether a float weight is a valid tropical semiring member (not NaN).",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:reverse#124",
+      "type": "function",
+      "name": "reverse#124",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "lineRange": [
+        124,
+        127
+      ],
+      "summary": "Computes the tropical reverse of a weight.",
+      "tags": [
+        "semiring",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "type": "file",
+      "name": "SequiturImport.java",
+      "filePath": "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "summary": "Command-line tool that imports Sequitur FSA models via JAXB unmarshalling and converts them to Sphinx-4 FST format, saving the result as a model file.",
+      "tags": [
+        "utility",
+        "entry-point",
+        "cli",
+        "import"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:SequiturImport",
+      "type": "class",
+      "name": "SequiturImport",
+      "filePath": "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "lineRange": [
+        60,
+        268
+      ],
+      "summary": "Command-line tool importing Sequitur FSA models via JAXB and converting to Sphinx-4 FST format.",
+      "tags": [
+        "utility",
+        "entry-point",
+        "import"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:main#250",
+      "type": "function",
+      "name": "main#250",
+      "filePath": "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "lineRange": [
+        250,
+        267
+      ],
+      "summary": "Entry point that unmarshals a Sequitur FSA model and converts it to Sphinx-4 FST format.",
+      "tags": [
+        "entry-point",
+        "cli",
+        "import"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "class:src/edu/cmu/sphinx/fst/State.java:State",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "class:src/edu/cmu/sphinx/fst/State.java:State",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#45",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#54",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#54",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#65",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:State#65",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:arcSort#76",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:arcSort#76",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getFinalWeight#84",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getFinalWeight#84",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setArcs#93",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setArcs#93",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setFinalWeight#102",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setFinalWeight#102",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getId#110",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getId#110",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getNumArcs#118",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getNumArcs#118",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:addArc#127",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:addArc#127",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getArc#137",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:getArc#137",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:equals#146",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:equals#146",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:toString#175",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:toString#175",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:deleteArc#188",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:deleteArc#188",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:hashCode#197",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:hashCode#197",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setArc#208",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/State.java",
+      "target": "function:src/edu/cmu/sphinx/fst/State.java:setArc#208",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse#31",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:Reverse#31",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:get#40",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Reverse.java:get#40",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "class:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon#33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:RmEpsilon#33",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:add#52",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:calcClosure#66",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:get#112",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:get#112",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/Semiring.java:Semiring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/Semiring.java:Semiring",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:plus#32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:plus#32",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:reverse#34",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:reverse#34",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:times#36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:times#36",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:divide#39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:divide#39",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:zero#41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:zero#41",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:one#43",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:one#43",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:isMember#45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:isMember#45",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:equals#52",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:equals#52",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:toString#68",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:toString#68",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:naturalLess#93",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/Semiring.java:naturalLess#93",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:TropicalSemiring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:TropicalSemiring",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:plus#39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:plus#39",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:times#55",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:times#55",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:divide#71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:divide#71",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:zero#91",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:zero#91",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:one#101",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:one#101",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:isMember#113",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:isMember#113",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:reverse#124",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:reverse#124",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "class:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:SequiturImport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "class:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:SequiturImport",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "function:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:main#250",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "function:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java:main#250",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:get#112",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Connect.java:apply#155",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java:TropicalSemiring",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/Semiring.java:Semiring",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

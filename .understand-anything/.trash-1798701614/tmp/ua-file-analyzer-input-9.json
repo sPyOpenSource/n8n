@@ -1,0 +1,274 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "language": "java",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "language": "java",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "language": "java",
+      "sizeLines": 343,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "language": "java",
+      "sizeLines": 268,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "language": "java",
+      "sizeLines": 599,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "language": "java",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "language": "java",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "language": "java",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "language": "java",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Complex.java",
+      "language": "java",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "language": "java",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "language": "java",
+      "sizeLines": 594,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java": [],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java": [
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/result/FrameStatistics.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/Unit.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/AudioTool.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java"
+    ],
+    "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java": [
+      "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java"
+    ],
+    "src/edu/cmu/sphinx/tools/batch/SphinxShell.java": [
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java": [
+      "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java"
+    ],
+    "src/edu/cmu/sphinx/util/Complex.java": [],
+    "src/edu/cmu/sphinx/util/CustomThreadFactory.java": [],
+    "src/edu/cmu/sphinx/util/MatrixUtils.java": [],
+    "src/edu/cmu/sphinx/util/machlearn/OVector.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java": [],
+    "src/edu/cmu/sphinx/util/props/ConfigurationManager.java": [],
+    "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java": [],
+    "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ]
+  }
+}

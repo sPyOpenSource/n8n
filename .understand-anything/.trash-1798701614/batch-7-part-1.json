@@ -1,0 +1,1404 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "type": "file",
+      "name": "PhoneHmmSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "summary": "Search state implementation for allphone decoding that wraps an HMM state and exposes acoustic/language scores and successors.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "hmm",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "type": "file",
+      "name": "PhoneNonEmittingSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "summary": "Non-emitting search state for allphone recognition representing phone/unit transitions without acoustic emission.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "non-emitting",
+        "search-graph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "type": "file",
+      "name": "PhoneWordSearchState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "summary": "Word-level search state for allphone decoding that expands a pronunciation into phone HMM states.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "pronunciation",
+        "word-search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "type": "file",
+      "name": "MappingDictionary.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "summary": "Dictionary implementation that maps words to context-independent units loaded from an external mapping file.",
+      "tags": [
+        "dictionary",
+        "mapping",
+        "lexicon",
+        "linguist"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "file",
+      "name": "Pronunciation.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "summary": "Represents a word's pronunciation as a sequence of unit names together with a tag and probability.",
+      "tags": [
+        "data-model",
+        "pronunciation",
+        "dictionary",
+        "lexicon"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "type": "file",
+      "name": "TextDictionary.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "summary": "Dictionary implementation that loads word and filler dictionaries from text files, supporting addenda, word replacements and G2P fallback.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "loader",
+        "g2p"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "type": "file",
+      "name": "CIPhoneLoop.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "summary": "Builds a flat search graph that loops over context-independent phone HMMs with unknown-word and branch states.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "flat-linguist",
+        "hmm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "type": "file",
+      "name": "ExtendedUnitState.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "summary": "Unit state extended with a full unit name that incorporates pronunciation index for flat HMM graphs.",
+      "tags": [
+        "search-state",
+        "unit",
+        "flat-linguist",
+        "state"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "type": "file",
+      "name": "GrammarPoint.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "summary": "Walks grammar nodes to enumerate context-dependent unit sequences and right contexts during flat grammar compilation.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "unit",
+        "compiler"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "type": "class",
+      "name": "PhoneHmmSearchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "lineRange": [
+        16,
+        120
+      ],
+      "summary": "Concrete allphone search state wrapping an HMM during phone decoding, exposing scores and emitting successors.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "hmm",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:getSuccessors",
+      "type": "function",
+      "name": "getSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "lineRange": [
+        54,
+        69
+      ],
+      "summary": "Returns successor arcs from the wrapped HMM state, forwarding HMM transitions and final word-end exits.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "type": "class",
+      "name": "PhoneNonEmittingSearchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "lineRange": [
+        8,
+        85
+      ],
+      "summary": "Non-emitting search state representing a phone unit transition without acoustic scoring in allphone search.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "non-emitting",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:PhoneWordSearchState",
+      "type": "class",
+      "name": "PhoneWordSearchState",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "lineRange": [
+        15,
+        66
+      ],
+      "summary": "Word-level search state for allphone recognition that expands a word pronunciation into phone successors.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "pronunciation",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:getSuccessors",
+      "type": "function",
+      "name": "getSuccessors",
+      "filePath": "src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "lineRange": [
+        21,
+        31
+      ],
+      "summary": "Builds successor arcs to the next phone non-emitting states and word-end transitions for the pronunciation.",
+      "tags": [
+        "search-state",
+        "allphone",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:MappingDictionary",
+      "type": "class",
+      "name": "MappingDictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "lineRange": [
+        42,
+        113
+      ],
+      "summary": "Dictionary subclass that loads a word-to-unit mapping file and supplies context-independent units.",
+      "tags": [
+        "dictionary",
+        "mapping",
+        "lexicon",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:loadMapping",
+      "type": "function",
+      "name": "loadMapping",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "lineRange": [
+        98,
+        112
+      ],
+      "summary": "Reads a word-to-unit mapping file into the mapping table and registers the units.",
+      "tags": [
+        "dictionary",
+        "mapping",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java:Pronunciation",
+      "type": "class",
+      "name": "Pronunciation",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "lineRange": [
+        21,
+        168
+      ],
+      "summary": "Value object holding a word, its sequence of units, a tag and a probability.",
+      "tags": [
+        "data-model",
+        "pronunciation",
+        "dictionary",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "class",
+      "name": "TextDictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        64,
+        490
+      ],
+      "summary": "Text-file backed dictionary supporting word/filler dictionary loading, custom dictionaries and G2P pronunciation generation.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "loader",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "function",
+      "name": "TextDictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        100,
+        109
+      ],
+      "summary": "Initializes the dictionary with default sentence-start/end and silence words and loads configured dictionaries.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        129,
+        140
+      ],
+      "summary": "Declares configurable properties for dictionary files, addenda, word replacements and G2P settings.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        165,
+        192
+      ],
+      "summary": "Allocates the dictionary from configured files and loads main, filler and custom dictionaries.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:loadDictionary",
+      "type": "function",
+      "name": "loadDictionary",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        219,
+        256
+      ],
+      "summary": "Parses a dictionary file line by line into Word pronunciations with caching and G2P fallback.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:getWord",
+      "type": "function",
+      "name": "getWord",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        320,
+        343
+      ],
+      "summary": "Looks up a word in the dictionary, applying replacements, G2P generation and caching as needed.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:extractPronunciation",
+      "type": "function",
+      "name": "extractPronunciation",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        345,
+        366
+      ],
+      "summary": "Parses the pronunciation portion of a dictionary entry into a Pronunciation object.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:processEntry",
+      "type": "function",
+      "name": "processEntry",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        392,
+        430
+      ],
+      "summary": "Processes one dictionary line, handling word and pronunciation extraction and caching.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "lineRange": [
+        438,
+        449
+      ],
+      "summary": "Returns a diagnostic summary of loaded dictionary words and filler entries.",
+      "tags": [
+        "dictionary",
+        "lexicon",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:CIPhoneLoop",
+      "type": "class",
+      "name": "CIPhoneLoop",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "lineRange": [
+        35,
+        196
+      ],
+      "summary": "Linguist that produces a flat search graph looping over context-independent phone HMMs.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:UnknownWordState",
+      "type": "class",
+      "name": "UnknownWordState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "lineRange": [
+        198,
+        229
+      ],
+      "summary": "Word-start state allowing any phone as an unknown word in the CI phone loop graph.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:LoopBackState",
+      "type": "class",
+      "name": "LoopBackState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "lineRange": [
+        231,
+        243
+      ],
+      "summary": "Search state routing unit exits back to the loop entry in the CI phone loop graph.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:BranchOutState",
+      "type": "class",
+      "name": "BranchOutState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "lineRange": [
+        245,
+        257
+      ],
+      "summary": "Final branch state accepting exits from loop units in the CI phone loop graph.",
+      "tags": [
+        "search-graph",
+        "allphone",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java:ExtendedUnitState",
+      "type": "class",
+      "name": "ExtendedUnitState",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "lineRange": [
+        26,
+        50
+      ],
+      "summary": "UnitState subclass that combines unit name with pronunciation index in its full name.",
+      "tags": [
+        "search-state",
+        "unit",
+        "flat-linguist",
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "class",
+      "name": "GrammarPoint",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        32,
+        329
+      ],
+      "summary": "Cursor over grammar nodes, words and pronunciations used to enumerate context-dependent units during flat grammar compilation.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "unit",
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "function",
+      "name": "GrammarPoint",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        47,
+        63
+      ],
+      "summary": "Creates a grammar point starting at a grammar node with word, pronunciation and unit indices.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getUnit",
+      "type": "function",
+      "name": "getUnit",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        114,
+        132
+      ],
+      "summary": "Computes the context-dependent unit for the current grammar point position.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getRightContexts",
+      "type": "function",
+      "name": "getRightContexts",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        159,
+        189
+      ],
+      "summary": "Derives possible right contexts for the current unit from following grammar points.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getNextGrammarPoints",
+      "type": "function",
+      "name": "getNextGrammarPoints",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        217,
+        276
+      ],
+      "summary": "Advances grammar points across words, pronunciations and grammar arcs to enumerate successor units.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getNextGrammarNodesWithWords",
+      "type": "function",
+      "name": "getNextGrammarNodesWithWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "lineRange": [
+        285,
+        301
+      ],
+      "summary": "Returns grammar nodes reachable through words and their pronunciations.",
+      "tags": [
+        "grammar",
+        "flat-linguist",
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:getSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:getSuccessors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:PhoneWordSearchState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:PhoneWordSearchState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:getSuccessors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:getSuccessors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:MappingDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:MappingDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:loadMapping",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java:Pronunciation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java:Pronunciation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:allocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:loadDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:getWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:getWord",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:extractPronunciation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:processEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:CIPhoneLoop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:CIPhoneLoop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:UnknownWordState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:LoopBackState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:BranchOutState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java:ExtendedUnitState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java:ExtendedUnitState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:GrammarPoint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getUnit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getRightContexts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getRightContexts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getNextGrammarPoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java:getNextGrammarNodesWithWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java:PhoneHmmSearchState",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java:ScoreProvider",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchState.java:SearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/SearchStateArc.java:SearchStateArc",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:PhoneWordSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java:PhoneNonEmittingSearchState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java:PhoneWordSearchState",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:MappingDictionary",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java:MappingDictionary",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java:TextDictionary",
+      "target": "class:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java:Dictionary",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java:UnknownWordState",
+      "target": "class:src/edu/cmu/sphinx/linguist/WordSearchState.java:WordSearchState",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java:ExtendedUnitState",
+      "target": "class:src/edu/cmu/sphinx/linguist/flat/UnitState.java:UnitState",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

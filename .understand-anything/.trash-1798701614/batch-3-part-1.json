@@ -1,0 +1,1266 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "type": "file",
+      "name": "Decoder.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "summary": "Concrete decoder that wires a SearchManager to decode audio into Result objects, applying feature block-size configuration and firing result listeners.",
+      "tags": [
+        "decoder",
+        "speech-recognition",
+        "orchestration",
+        "result-handling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "type": "file",
+      "name": "NullPruner.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "summary": "No-op pruner implementation that leaves the active list untouched while satisfying the Pruner lifecycle.",
+      "tags": [
+        "pruner",
+        "no-op",
+        "search",
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "type": "file",
+      "name": "SimplePruner.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "summary": "Pruner implementation that purges the active list after each frame.",
+      "tags": [
+        "pruner",
+        "search",
+        "active-list",
+        "pruning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "type": "file",
+      "name": "BackgroundModelNormalizer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "summary": "Score normalizer that rescales token scores against the best-scoring background-model token to compensate for pruning bias.",
+      "tags": [
+        "score-normalization",
+        "scoring",
+        "decoder",
+        "background-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "type": "file",
+      "name": "MaxScoreNormalizer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "summary": "Score normalizer that rescales every scoreable token relative to the best token score.",
+      "tags": [
+        "score-normalization",
+        "scoring",
+        "decoder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "file",
+      "name": "Scoreable.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "summary": "Interface for data items that can be acoustically scored, exposing score calculation, score access, normalization, and a descending score comparator.",
+      "tags": [
+        "interface",
+        "scoring",
+        "data-model",
+        "comparator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "type": "file",
+      "name": "SimpleAcousticScorer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "summary": "Single-threaded acoustic scorer that pulls feature frames from the frontend, scores active tokens, and normalizes scores.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "frontend",
+        "single-threaded"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "type": "file",
+      "name": "ActiveListManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "summary": "Interface for managing per-search-state active lists used during token pruning and expansion.",
+      "tags": [
+        "interface",
+        "active-list",
+        "search",
+        "pruning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "type": "file",
+      "name": "AlternateHypothesisManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "summary": "Tracks alternate (losing) predecessors for tokens so lattice and n-best hypotheses can be recovered, capping stored alternates per token.",
+      "tags": [
+        "hypothesis",
+        "n-best",
+        "lattice",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "type": "file",
+      "name": "PartitionActiveListFactory.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "summary": "Active list factory that creates partition-based active lists using quickselect partitioning by token score for linear-time beam pruning.",
+      "tags": [
+        "factory",
+        "active-list",
+        "partitioning",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "type": "file",
+      "name": "Partitioner.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "summary": "Quickselect-style partitioner that splits token arrays around a score threshold for active-list beam pruning.",
+      "tags": [
+        "partitioning",
+        "algorithm",
+        "search",
+        "tokens"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "type": "file",
+      "name": "SimpleActiveListFactory.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "summary": "Active list factory producing array-backed sorted active lists with beam pruning.",
+      "tags": [
+        "factory",
+        "active-list",
+        "search",
+        "pruning"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "type": "file",
+      "name": "SimpleActiveListManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "summary": "Default active list manager that maintains one active list per search-state order and iterates non-emitting lists during search.",
+      "tags": [
+        "active-list-manager",
+        "search",
+        "pruning",
+        "state-machine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "type": "file",
+      "name": "SortingActiveListFactory.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "summary": "Active list factory producing active lists that sort all tokens on purge.",
+      "tags": [
+        "factory",
+        "active-list",
+        "sorting",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/Decoder.java:Decoder",
+      "type": "class",
+      "name": "Decoder",
+      "filePath": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "lineRange": [
+        23,
+        74
+      ],
+      "summary": "Decoder implementation that starts recognition on its SearchManager and returns Result objects.",
+      "tags": [
+        "decoder",
+        "speech-recognition",
+        "orchestration",
+        "result-handling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/Decoder.java:decode",
+      "type": "function",
+      "name": "decode",
+      "filePath": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "lineRange": [
+        60,
+        73
+      ],
+      "summary": "Starts recognition on the search manager, decodes with optional reference text, and fires result listeners with the final Result.",
+      "tags": [
+        "decoder",
+        "recognition",
+        "result-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java:NullPruner",
+      "type": "class",
+      "name": "NullPruner",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "lineRange": [
+        20,
+        71
+      ],
+      "summary": "No-op Pruner that implements all lifecycle hooks without pruning candidates.",
+      "tags": [
+        "pruner",
+        "no-op",
+        "search",
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java:SimplePruner",
+      "type": "class",
+      "name": "SimplePruner",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "lineRange": [
+        20,
+        78
+      ],
+      "summary": "Simple Pruner that purges the active list each frame.",
+      "tags": [
+        "pruner",
+        "search",
+        "active-list",
+        "pruning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java:BackgroundModelNormalizer",
+      "type": "class",
+      "name": "BackgroundModelNormalizer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "lineRange": [
+        17,
+        67
+      ],
+      "summary": "ScoreNormalizer implementation that normalizes tokens using the best background-model token score.",
+      "tags": [
+        "score-normalization",
+        "scoring",
+        "background-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "lineRange": [
+        50,
+        66
+      ],
+      "summary": "Normalizes each scoreable token score relative to the best active-list token, accounting for the background model best score.",
+      "tags": [
+        "score-normalization",
+        "scoring",
+        "background-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java:MaxScoreNormalizer",
+      "type": "class",
+      "name": "MaxScoreNormalizer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "lineRange": [
+        13,
+        30
+      ],
+      "summary": "ScoreNormalizer implementation that normalizes scoreables by the best token score.",
+      "tags": [
+        "score-normalization",
+        "scoring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java:Scoreable",
+      "type": "class",
+      "name": "Scoreable",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "lineRange": [
+        20,
+        68
+      ],
+      "summary": "Scorable data interface with score calculation, normalization, and comparison helpers.",
+      "tags": [
+        "interface",
+        "scoring",
+        "data-model",
+        "comparator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:SimpleAcousticScorer",
+      "type": "class",
+      "name": "SimpleAcousticScorer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "lineRange": [
+        25,
+        194
+      ],
+      "summary": "AcousticScorer implementation that scores active tokens using frontend feature frames in the current thread.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "frontend",
+        "single-threaded"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScores",
+      "type": "function",
+      "name": "calculateScores",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "lineRange": [
+        78,
+        100
+      ],
+      "summary": "Returns scores by either consuming stored frames or pulling the next frontend frame and scoring it.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "buffering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScoresAndStoreData",
+      "type": "function",
+      "name": "calculateScoresAndStoreData",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "lineRange": [
+        102,
+        122
+      ],
+      "summary": "Scores the next frame and stores the consumed data for later retrieval.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "buffering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScoresForData",
+      "type": "function",
+      "name": "calculateScoresForData",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "lineRange": [
+        124,
+        143
+      ],
+      "summary": "Scores all scoreables for one data frame and applies score normalization.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "normalization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:doScoring",
+      "type": "function",
+      "name": "doScoring",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "lineRange": [
+        170,
+        183
+      ],
+      "summary": "Computes acoustic scores for each scoreable against a frame and updates its score.",
+      "tags": [
+        "scorer",
+        "acoustic-scoring",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java:ActiveListManager",
+      "type": "class",
+      "name": "ActiveListManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "lineRange": [
+        22,
+        76
+      ],
+      "summary": "ActiveListManager interface defining operations for per-state active lists during search.",
+      "tags": [
+        "interface",
+        "active-list",
+        "search",
+        "pruning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java:AlternateHypothesisManager",
+      "type": "class",
+      "name": "AlternateHypothesisManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "lineRange": [
+        25,
+        86
+      ],
+      "summary": "Manager of alternate predecessor tokens used for lattice and n-best hypothesis generation.",
+      "tags": [
+        "hypothesis",
+        "n-best",
+        "lattice",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java:purge",
+      "type": "function",
+      "name": "purge",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "lineRange": [
+        71,
+        81
+      ],
+      "summary": "Sorts alternate predecessors per token and truncates each list to the maximum number of edges.",
+      "tags": [
+        "hypothesis",
+        "pruning",
+        "n-best"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java:PartitionActiveListFactory",
+      "type": "class",
+      "name": "PartitionActiveListFactory",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "lineRange": [
+        24,
+        235
+      ],
+      "summary": "Factory creating partition-based active lists with a bounded token array.",
+      "tags": [
+        "factory",
+        "active-list",
+        "partitioning",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java:TokenArrayIterator",
+      "type": "class",
+      "name": "TokenArrayIterator",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "lineRange": [
+        237,
+        270
+      ],
+      "summary": "Iterator over the token array backing a PartitionActiveList, supporting read-only traversal.",
+      "tags": [
+        "iterator",
+        "active-list",
+        "token"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/Partitioner.java:Partitioner",
+      "type": "class",
+      "name": "Partitioner",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "lineRange": [
+        23,
+        180
+      ],
+      "summary": "Utility implementing quickselect-style token partitioning for active-list beam pruning.",
+      "tags": [
+        "partitioning",
+        "algorithm",
+        "search",
+        "tokens"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:endPointPartition",
+      "type": "function",
+      "name": "endPointPartition",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "lineRange": [
+        39,
+        64
+      ],
+      "summary": "Partitions a token array segment around a pivot score using two-pointer swapping.",
+      "tags": [
+        "partitioning",
+        "algorithm",
+        "tokens"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:findBest",
+      "type": "function",
+      "name": "findBest",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "lineRange": [
+        109,
+        131
+      ],
+      "summary": "Finds the best-scoring token and moves it to the front of the array.",
+      "tags": [
+        "partitioning",
+        "algorithm",
+        "tokens"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:midPointSelect",
+      "type": "function",
+      "name": "midPointSelect",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "lineRange": [
+        148,
+        164
+      ],
+      "summary": "Recursively selects a median-like pivot to partition token scores into beam groups.",
+      "tags": [
+        "partitioning",
+        "algorithm",
+        "recursion"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java:SimpleActiveListFactory",
+      "type": "class",
+      "name": "SimpleActiveListFactory",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "lineRange": [
+        24,
+        222
+      ],
+      "summary": "Factory creating simple array-backed active lists.",
+      "tags": [
+        "factory",
+        "active-list",
+        "search",
+        "pruning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:SimpleActiveListManager",
+      "type": "class",
+      "name": "SimpleActiveListManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "lineRange": [
+        30,
+        244
+      ],
+      "summary": "ActiveListManager implementation holding one active list per search-state order.",
+      "tags": [
+        "active-list-manager",
+        "search",
+        "pruning",
+        "state-machine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:setNumStateOrder",
+      "type": "function",
+      "name": "setNumStateOrder",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "lineRange": [
+        87,
+        102
+      ],
+      "summary": "Validates configured factory count and allocates active lists per search-state order.",
+      "tags": [
+        "active-list-manager",
+        "state-management",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:createActiveLists",
+      "type": "function",
+      "name": "createActiveLists",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "lineRange": [
+        109,
+        119
+      ],
+      "summary": "Instantiates active lists from the registered factories for the current state order.",
+      "tags": [
+        "active-list-manager",
+        "factory",
+        "allocation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java:SortingActiveListFactory",
+      "type": "class",
+      "name": "SortingActiveListFactory",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "lineRange": [
+        25,
+        207
+      ],
+      "summary": "Factory creating active lists that sort tokens on purge.",
+      "tags": [
+        "factory",
+        "active-list",
+        "sorting",
+        "search"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/Decoder.java:Decoder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/Decoder.java:Decoder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/Decoder.java:decode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java:NullPruner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java:NullPruner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java:SimplePruner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java:SimplePruner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java:BackgroundModelNormalizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java:BackgroundModelNormalizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java:MaxScoreNormalizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java:MaxScoreNormalizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java:Scoreable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java:Scoreable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:SimpleAcousticScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:SimpleAcousticScorer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScoresAndStoreData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:calculateScoresForData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java:doScoring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java:ActiveListManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java:ActiveListManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java:AlternateHypothesisManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java:AlternateHypothesisManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java:purge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java:PartitionActiveListFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java:PartitionActiveListFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java:TokenArrayIterator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/Partitioner.java:Partitioner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/Partitioner.java:Partitioner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:endPointPartition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:findBest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/Partitioner.java:midPointSelect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java:SimpleActiveListFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java:SimpleActiveListFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:SimpleActiveListManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:SimpleActiveListManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:setNumStateOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:createActiveLists",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java:SortingActiveListFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java:SortingActiveListFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java:SimpleActiveListManager",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveListManager.java:ActiveListManager",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

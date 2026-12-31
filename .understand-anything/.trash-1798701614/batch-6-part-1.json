@@ -1,0 +1,1330 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "type": "file",
+      "name": "EnergyFilter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "summary": "Data processor that silently drops low-energy frames based on a configurable energy threshold, serving as a deterministic alternative to Dither.",
+      "tags": [
+        "frontend",
+        "filter",
+        "energy",
+        "data-processor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "type": "file",
+      "name": "DiscreteCosineTransform2.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "summary": "Optimized mel-cosine transform used in PocketSphinx that converts mel spectra into cepstra, overriding the base DiscreteCosineTransform implementation.",
+      "tags": [
+        "frontend",
+        "transform",
+        "dct",
+        "cepstrum"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "type": "file",
+      "name": "DataConverter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "summary": "Frontend processor that converts DoubleData to FloatData and vice versa according to configuration while passing other Data objects unchanged.",
+      "tags": [
+        "frontend",
+        "converter",
+        "data-processor",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "file",
+      "name": "DataUtil.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "summary": "Utility methods for audio data conversion, byte and array formatting, sample-rate window sizing, and FloatData/DoubleData adaptation.",
+      "tags": [
+        "utility",
+        "audio",
+        "serialization",
+        "formatting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "type": "file",
+      "name": "EnergyPlotter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "summary": "Debugging processor that renders the first coefficient of DoubleData frames as ASCII energy plots on stdout.",
+      "tags": [
+        "frontend",
+        "utility",
+        "visualization",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "type": "file",
+      "name": "StreamCepstrumSource.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "summary": "Frontend data source that produces Mel-cepstrum DoubleData frames from text or binary cepstral streams, emitting start and end signals.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "cepstrum",
+        "stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "type": "file",
+      "name": "RaisedCosineWindower.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "summary": "Data processor that slices sample streams into overlapping frames and applies a raised-cosine (Hamming/Hanning) window, using an internal buffer for leftovers.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "framing",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "type": "file",
+      "name": "Saver.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "summary": "Generic Configurable interface for saving tied-state acoustic model pools and HMMs to storage.",
+      "tags": [
+        "acoustic-model",
+        "serialization",
+        "interface",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "type": "file",
+      "name": "TiedStateAcousticModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "summary": "Tied-state acoustic model that loads Sphinx-3/Kaldi models and resolves context-dependent units to HMMs, including composite senone sequences for unseen contexts.",
+      "tags": [
+        "acoustic-model",
+        "tied-state",
+        "hmm",
+        "speech-recognition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:EnergyFilter",
+      "type": "class",
+      "name": "EnergyFilter",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "lineRange": [
+        24,
+        73
+      ],
+      "summary": "Data processor that filters out frames whose energy falls below the configured threshold.",
+      "tags": [
+        "frontend",
+        "filter",
+        "data-processor",
+        "energy"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:DiscreteCosineTransform2",
+      "type": "class",
+      "name": "DiscreteCosineTransform2",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "lineRange": [
+        7,
+        58
+      ],
+      "summary": "Optimized mel-cosine transform implementation extending DiscreteCosineTransform.",
+      "tags": [
+        "frontend",
+        "transform",
+        "dct",
+        "cepstrum"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/DataConverter.java:DataConverter",
+      "type": "class",
+      "name": "DataConverter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "lineRange": [
+        16,
+        63
+      ],
+      "summary": "Data processor converting between DoubleData and FloatData representations.",
+      "tags": [
+        "frontend",
+        "converter",
+        "data-processor",
+        "audio"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/DataUtil.java:DataUtil",
+      "type": "class",
+      "name": "DataUtil",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        27,
+        508
+      ],
+      "summary": "Stateless utility class for audio byte conversion, string formatting, and data adaptation.",
+      "tags": [
+        "utility",
+        "audio",
+        "serialization",
+        "formatting"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:EnergyPlotter",
+      "type": "class",
+      "name": "EnergyPlotter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "lineRange": [
+        41,
+        130
+      ],
+      "summary": "Configurable processor that prints ASCII energy plots for incoming frames.",
+      "tags": [
+        "frontend",
+        "utility",
+        "visualization",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:StreamCepstrumSource",
+      "type": "class",
+      "name": "StreamCepstrumSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "lineRange": [
+        32,
+        209
+      ],
+      "summary": "Data source reading cepstral frames from text or binary input streams.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "cepstrum",
+        "stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:RaisedCosineWindower",
+      "type": "class",
+      "name": "RaisedCosineWindower",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        53,
+        401
+      ],
+      "summary": "Windowing data processor that frames sample streams and applies a raised-cosine window.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "framing",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:DoubleBuffer",
+      "type": "class",
+      "name": "DoubleBuffer",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        404,
+        485
+      ],
+      "summary": "Internal growable double buffer storing overflow audio samples between windowing calls.",
+      "tags": [
+        "frontend",
+        "buffer",
+        "windowing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java:Saver",
+      "type": "class",
+      "name": "Saver",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "lineRange": [
+        24,
+        121
+      ],
+      "summary": "Interface for component savers that persist acoustic model pools and HMMs.",
+      "tags": [
+        "acoustic-model",
+        "serialization",
+        "interface",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:TiedStateAcousticModel",
+      "type": "class",
+      "name": "TiedStateAcousticModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        58,
+        554
+      ],
+      "summary": "Tied-state acoustic model resolving units to HMMs and building composite senone sequences.",
+      "tags": [
+        "acoustic-model",
+        "tied-state",
+        "hmm",
+        "speech-recognition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "lineRange": [
+        56,
+        71
+      ],
+      "summary": "Reads the next DoubleData frame and discards frames whose summed squared energy is below maxEnergy.",
+      "tags": [
+        "frontend",
+        "filter",
+        "energy",
+        "data-stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:applyMelCosine",
+      "type": "function",
+      "name": "applyMelCosine",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "lineRange": [
+        28,
+        56
+      ],
+      "summary": "Applies the optimized PocketSphinx mel-cosine transform matrix to a mel spectrum to produce cepstra.",
+      "tags": [
+        "transform",
+        "dct",
+        "cepstrum"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataConverter.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "lineRange": [
+        47,
+        62
+      ],
+      "summary": "Pulls the next frame and converts DoubleData to FloatData or FloatData to DoubleData according to convMode.",
+      "tags": [
+        "converter",
+        "data-stream",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:byteToShortArray",
+      "type": "function",
+      "name": "byteToShortArray",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        81,
+        101
+      ],
+      "summary": "Converts a byte array slice into a short array by combining adjacent byte pairs.",
+      "tags": [
+        "utility",
+        "audio",
+        "conversion"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:bytesToValues",
+      "type": "function",
+      "name": "bytesToValues",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        118,
+        150
+      ],
+      "summary": "Converts byte data into double values with 1-4 bytes per value using big-endian ordering and optional signedness.",
+      "tags": [
+        "utility",
+        "audio",
+        "conversion"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:littleEndianBytesToValues",
+      "type": "function",
+      "name": "littleEndianBytesToValues",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        167,
+        203
+      ],
+      "summary": "Converts byte data into double values with 1-4 bytes per value using little-endian ordering.",
+      "tags": [
+        "utility",
+        "audio",
+        "conversion"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:formatDouble",
+      "type": "function",
+      "name": "formatDouble",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        345,
+        367
+      ],
+      "summary": "Formats a double with fixed integer and fraction digit counts in hexadecimal, scientific, or decimal notation.",
+      "tags": [
+        "utility",
+        "formatting",
+        "audio"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:getNativeAudioFormat",
+      "type": "function",
+      "name": "getNativeAudioFormat",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "lineRange": [
+        432,
+        471
+      ],
+      "summary": "Builds a native AudioFormat matching the requested sample format, optionally selecting an audio mixer.",
+      "tags": [
+        "utility",
+        "audio",
+        "format"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:getPlotString",
+      "type": "function",
+      "name": "getPlotString",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "lineRange": [
+        82,
+        94
+      ],
+      "summary": "Builds an ASCII plot bar string for an energy level, encoding two-digit values at the bar end.",
+      "tags": [
+        "frontend",
+        "visualization",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:plot",
+      "type": "function",
+      "name": "plot",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "lineRange": [
+        102,
+        111
+      ],
+      "summary": "Prints a plot line for a DoubleData energy value or dumps non-DoubleData objects to stdout.",
+      "tags": [
+        "frontend",
+        "visualization",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:setInputStream",
+      "type": "function",
+      "name": "setInputStream",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "lineRange": [
+        118,
+        138
+      ],
+      "summary": "Selects binary or text cepstral parsing, scans the header, and prepares the stream for frame reads.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "stream",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "lineRange": [
+        148,
+        208
+      ],
+      "summary": "Emits DataStartSignal, DoubleData cepstrum frames, and DataEndSignal sequentially from the configured input stream.",
+      "tags": [
+        "frontend",
+        "data-source",
+        "cepstrum",
+        "data-stream"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:createWindow",
+      "type": "function",
+      "name": "createWindow",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        118,
+        139
+      ],
+      "summary": "Computes raised-cosine window coefficients from the configured alpha and sample rate.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        150,
+        208
+      ],
+      "summary": "Returns the next queued window or processes incoming data and queued signals until output is available.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "data-stream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        217,
+        275
+      ],
+      "summary": "Reads enough samples to form windows, applies the window function, and saves leftover samples in the overflow buffer.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "framing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:applyRaisedCosineWindow",
+      "type": "function",
+      "name": "applyRaisedCosineWindow",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        300,
+        337
+      ],
+      "summary": "Applies the cosine window to every complete frame and enqueues the resulting DoubleData windows.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:getWindowCount",
+      "type": "function",
+      "name": "getWindowCount",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        348,
+        361
+      ],
+      "summary": "Calculates how many overlapping windows can be extracted from an array of samples for the window size and shift.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "calculation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:roundToFrames",
+      "type": "function",
+      "name": "roundToFrames",
+      "filePath": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "lineRange": [
+        388,
+        400
+      ],
+      "summary": "Rounds a sample count down to a multiple of the configured window shift.",
+      "tags": [
+        "frontend",
+        "windowing",
+        "calculation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getCompositeHMM",
+      "type": "function",
+      "name": "getCompositeHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        145,
+        157
+      ],
+      "summary": "Builds a composite SenoneHMM by combining context-independent transition probabilities with a composite senone sequence.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:lookupNearestHMM",
+      "type": "function",
+      "name": "lookupNearestHMM",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        170,
+        222
+      ],
+      "summary": "Resolves a unit and position to the best matching HMM, falling back to composite, alternate-position, silence-context, and base-unit matches.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "lookup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:isComposite",
+      "type": "function",
+      "name": "isComposite",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        231,
+        248
+      ],
+      "summary": "Returns true when a context-dependent unit has a null left or right context requiring composite handling.",
+      "tags": [
+        "acoustic-model",
+        "context",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getCompositeSenoneSequence",
+      "type": "function",
+      "name": "getCompositeSenoneSequence",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        295,
+        383
+      ],
+      "summary": "Collects matching component senone sequences and combines them into a cached composite senone sequence for partial contexts.",
+      "tags": [
+        "acoustic-model",
+        "senone",
+        "composite"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getHMMInSilenceContext",
+      "type": "function",
+      "name": "getHMMInSilenceContext",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        456,
+        493
+      ],
+      "summary": "Searches for an HMM after replacing non-silence filler contexts with the silence filler.",
+      "tags": [
+        "acoustic-model",
+        "hmm",
+        "context"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:hasNonSilenceFiller",
+      "type": "function",
+      "name": "hasNonSilenceFiller",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        502,
+        514
+      ],
+      "summary": "Checks whether a context unit array contains any filler other than silence.",
+      "tags": [
+        "acoustic-model",
+        "context",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:replaceNonSilenceFillerWithSilence",
+      "type": "function",
+      "name": "replaceNonSilenceFillerWithSilence",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        523,
+        534
+      ],
+      "summary": "Returns a copy of the context array with non-silence filler units replaced by the silence filler.",
+      "tags": [
+        "acoustic-model",
+        "context",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getProperties",
+      "type": "function",
+      "name": "getProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "lineRange": [
+        542,
+        553
+      ],
+      "summary": "Lazily loads and returns the acoustic model properties from the bundled model.props resource.",
+      "tags": [
+        "acoustic-model",
+        "configuration",
+        "resource"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:EnergyFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:EnergyFilter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:DiscreteCosineTransform2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:DiscreteCosineTransform2",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataConverter.java:DataConverter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataConverter.java:DataConverter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataUtil.java:DataUtil",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/DataUtil.java:DataUtil",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:EnergyPlotter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:EnergyPlotter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:StreamCepstrumSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:StreamCepstrumSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:RaisedCosineWindower",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:RaisedCosineWindower",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:DoubleBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java:Saver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java:Saver",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:TiedStateAcousticModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:TiedStateAcousticModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:applyMelCosine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataConverter.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:byteToShortArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:bytesToValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:littleEndianBytesToValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:formatDouble",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/DataUtil.java:getNativeAudioFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:getPlotString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:plot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:setInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:createWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:applyRaisedCosineWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:getWindowCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:roundToFrames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getCompositeHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:lookupNearestHMM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:isComposite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getCompositeSenoneSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getHMMInSilenceContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:hasNonSilenceFiller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:replaceNonSilenceFillerWithSilence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:getProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4String.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java:EnergyFilter",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/DataConverter.java:DataConverter",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java:StreamCepstrumSource",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:RaisedCosineWindower",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java:DiscreteCosineTransform2",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:DiscreteCosineTransform",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java:Saver",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java:EnergyPlotter",
+      "target": "class:src/edu/cmu/sphinx/util/props/Configurable.java:Configurable",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java:TiedStateAcousticModel",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java:AcousticModel",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:getData",
+      "target": "function:src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java:process",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

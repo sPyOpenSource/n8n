@@ -1,0 +1,1397 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "type": "file",
+      "name": "SpeechClassifiedData.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "summary": "Wrapper around DoubleData adding a speech/non-speech classification flag.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "vad"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "type": "file",
+      "name": "MelFrequencyFilterBank.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "summary": "Mel-scale filter bank processor that transforms FFT spectra into Mel-warped filter energies.",
+      "tags": [
+        "frontend",
+        "filter-bank",
+        "frequency-warp",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "type": "file",
+      "name": "PLPCepstrumProducer.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "summary": "Produces PLP cepstra by applying power-law compression, LPC analysis, and cosine transform to filter-bank spectra.",
+      "tags": [
+        "frontend",
+        "plp",
+        "cepstrum",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "type": "file",
+      "name": "PLPFrequencyFilterBank.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "summary": "Bark-scale PLP critical-band filter bank with equal-loudness weighting.",
+      "tags": [
+        "frontend",
+        "plp",
+        "filter-bank",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "type": "file",
+      "name": "DiscreteCosineTransform.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "summary": "Applies a Mel-to-cepstrum discrete cosine transform to log Mel filter energies.",
+      "tags": [
+        "frontend",
+        "dct",
+        "cepstrum",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "type": "file",
+      "name": "DiscreteFourierTransform.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "summary": "Radix-2 FFT processor computing power spectra of windowed frames using precomputed twiddle weights.",
+      "tags": [
+        "frontend",
+        "fft",
+        "signal-processing",
+        "component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "type": "file",
+      "name": "Lifter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "summary": "Applies sinusoidal liftering to cepstral features to compensate for high-order cepstral sensitivity.",
+      "tags": [
+        "frontend",
+        "cepstrum",
+        "signal-processing",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java:SpeechClassifiedData",
+      "type": "class",
+      "name": "SpeechClassifiedData",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "lineRange": [
+        21,
+        117
+      ],
+      "summary": "Data wrapper pairing DoubleData samples with a speech/non-speech classification.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "vad"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:MelFrequencyFilterBank",
+      "type": "class",
+      "name": "MelFrequencyFilterBank",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "lineRange": [
+        65,
+        299
+      ],
+      "summary": "Mel-scale filter bank that converts spectra into Mel-warped filter energies.",
+      "tags": [
+        "frontend",
+        "filter-bank",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:PLPCepstrumProducer",
+      "type": "class",
+      "name": "PLPCepstrumProducer",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "lineRange": [
+        35,
+        210
+      ],
+      "summary": "PLP cepstrum processor combining power-law compression, LPC, and cosine transform.",
+      "tags": [
+        "frontend",
+        "plp",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:PLPFrequencyFilterBank",
+      "type": "class",
+      "name": "PLPFrequencyFilterBank",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "lineRange": [
+        36,
+        249
+      ],
+      "summary": "PLP critical-band filter bank with Bark-scale filters and equal-loudness scaling.",
+      "tags": [
+        "frontend",
+        "plp",
+        "filter-bank"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:DiscreteCosineTransform",
+      "type": "class",
+      "name": "DiscreteCosineTransform",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "lineRange": [
+        29,
+        162
+      ],
+      "summary": "Discrete cosine transform processor converting Mel filter energies to cepstra.",
+      "tags": [
+        "frontend",
+        "dct",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:DiscreteFourierTransform",
+      "type": "class",
+      "name": "DiscreteFourierTransform",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        53,
+        464
+      ],
+      "summary": "Radix-2 FFT processor computing power spectra from windowed input frames.",
+      "tags": [
+        "frontend",
+        "fft",
+        "signal-processing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/transform/Lifter.java:Lifter",
+      "type": "class",
+      "name": "Lifter",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "lineRange": [
+        26,
+        109
+      ],
+      "summary": "Cepstral liftering processor applying sinusoidal weights to cepstral coefficients.",
+      "tags": [
+        "frontend",
+        "cepstrum",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:buildFilterbank",
+      "type": "function",
+      "name": "buildFilterbank",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "lineRange": [
+        180,
+        244
+      ],
+      "summary": "Constructs Mel-spaced triangular filters and bins them for the configured FFT size and frequency range.",
+      "tags": [
+        "filter-bank",
+        "mel-scale",
+        "construction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "lineRange": [
+        255,
+        279
+      ],
+      "summary": "Computes filter-bank energies from an input spectrum by applying each Mel filter.",
+      "tags": [
+        "signal-processing",
+        "filter-bank",
+        "energy"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "lineRange": [
+        289,
+        298
+      ],
+      "summary": "Pulls input data from the predecessor and processes it into filter-bank output.",
+      "tags": [
+        "data-access",
+        "pipeline",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:computeCosine",
+      "type": "function",
+      "name": "computeCosine",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "lineRange": [
+        88,
+        100
+      ],
+      "summary": "Precomputes the cosine transform matrix used for cepstral coefficient calculation.",
+      "tags": [
+        "initialization",
+        "cosine-transform",
+        "plp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "lineRange": [
+        127,
+        140
+      ],
+      "summary": "Reads input spectra from the predecessor and converts them into PLP cepstra.",
+      "tags": [
+        "data-access",
+        "pipeline",
+        "plp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "lineRange": [
+        150,
+        178
+      ],
+      "summary": "Runs power-law compression, LPC analysis, and cosine transformation on filter-bank spectra.",
+      "tags": [
+        "signal-processing",
+        "plp",
+        "lpc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:applyCosine",
+      "type": "function",
+      "name": "applyCosine",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "lineRange": [
+        187,
+        209
+      ],
+      "summary": "Applies the precomputed cosine matrix to the PLP spectrum to produce cepstral coefficients.",
+      "tags": [
+        "signal-processing",
+        "cosine-transform",
+        "plp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:buildCriticalBandFilterbank",
+      "type": "function",
+      "name": "buildCriticalBandFilterbank",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "lineRange": [
+        96,
+        148
+      ],
+      "summary": "Builds Bark-scale critical-band PLP filters covering the configured frequency range.",
+      "tags": [
+        "filter-bank",
+        "bark-scale",
+        "construction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "lineRange": [
+        192,
+        227
+      ],
+      "summary": "Applies critical-band filters and equal-loudness scaling to input spectra.",
+      "tags": [
+        "signal-processing",
+        "filter-bank",
+        "plp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "lineRange": [
+        237,
+        248
+      ],
+      "summary": "Retrieves predecessor data and processes it through the PLP filter bank.",
+      "tags": [
+        "data-access",
+        "pipeline",
+        "plp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "lineRange": [
+        93,
+        119
+      ],
+      "summary": "Transforms Mel filter energies into cepstral coefficients using a log and cosine transform.",
+      "tags": [
+        "dct",
+        "cepstrum",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:computeMelCosine",
+      "type": "function",
+      "name": "computeMelCosine",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "lineRange": [
+        123,
+        132
+      ],
+      "summary": "Precomputes the Mel-to-cepstrum cosine transform matrix.",
+      "tags": [
+        "initialization",
+        "dct",
+        "cepstrum"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:applyMelCosine",
+      "type": "function",
+      "name": "applyMelCosine",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "lineRange": [
+        141,
+        160
+      ],
+      "summary": "Multiplies log Mel energies by the cosine matrix to produce cepstral features.",
+      "tags": [
+        "signal-processing",
+        "dct",
+        "cepstrum"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initializeFFT",
+      "type": "function",
+      "name": "initializeFFT",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        115,
+        129
+      ],
+      "summary": "Computes FFT log size, twiddle weights, and complex work buffers for the configured FFT length.",
+      "tags": [
+        "initialization",
+        "fft",
+        "buffers"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initComplexArrays",
+      "type": "function",
+      "name": "initComplexArrays",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        133,
+        144
+      ],
+      "summary": "Allocates the complex arrays used for FFT input, output, and frame processing.",
+      "tags": [
+        "initialization",
+        "fft",
+        "memory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:process",
+      "type": "function",
+      "name": "process",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        155,
+        205
+      ],
+      "summary": "Windowing and FFT processing that transforms input frames into power spectra.",
+      "tags": [
+        "fft",
+        "signal-processing",
+        "spectrum"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:computeLogBase2",
+      "type": "function",
+      "name": "computeLogBase2",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        216,
+        226
+      ],
+      "summary": "Computes log base 2 of the FFT point count and validates it is a power of two.",
+      "tags": [
+        "utility",
+        "math",
+        "fft"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:createWeightFft",
+      "type": "function",
+      "name": "createWeightFft",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        238,
+        256
+      ],
+      "summary": "Precomputes complex twiddle factors for the forward or inverse FFT.",
+      "tags": [
+        "fft",
+        "twiddle-factors",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        266,
+        307
+      ],
+      "summary": "Pulls input data, initializes FFT state when needed, and returns the transformed power spectrum.",
+      "tags": [
+        "data-access",
+        "fft",
+        "pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:getNumberFftPoints",
+      "type": "function",
+      "name": "getNumberFftPoints",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        317,
+        327
+      ],
+      "summary": "Selects the FFT size that can accommodate the incoming number of samples.",
+      "tags": [
+        "fft",
+        "sizing",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:recurseFft",
+      "type": "function",
+      "name": "recurseFft",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        342,
+        390
+      ],
+      "summary": "Recursively performs the radix-2 FFT decomposition over complex arrays.",
+      "tags": [
+        "fft",
+        "recursion",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:butterflyStage",
+      "type": "function",
+      "name": "butterflyStage",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "lineRange": [
+        406,
+        463
+      ],
+      "summary": "Executes butterfly stages of the radix-2 FFT using precomputed twiddle weights.",
+      "tags": [
+        "fft",
+        "butterfly",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/transform/Lifter.java:liftCepstrum",
+      "type": "function",
+      "name": "liftCepstrum",
+      "filePath": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "lineRange": [
+        80,
+        96
+      ],
+      "summary": "Multiplies cepstral coefficients by sinusoidal lifter weights and validates input length.",
+      "tags": [
+        "cepstrum",
+        "liftering",
+        "signal-processing"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/Complex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java:SpeechClassifiedData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java:SpeechClassifiedData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:MelFrequencyFilterBank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:buildFilterbank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:MelFrequencyFilterBank",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:PLPCepstrumProducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:computeCosine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:applyCosine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:PLPCepstrumProducer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:PLPFrequencyFilterBank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:buildCriticalBandFilterbank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:PLPFrequencyFilterBank",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:DiscreteCosineTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:computeMelCosine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:applyMelCosine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:DiscreteCosineTransform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:DiscreteFourierTransform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initializeFFT",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initComplexArrays",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:process",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:computeLogBase2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:createWeightFft",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:getNumberFftPoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:recurseFft",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:butterflyStage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:DiscreteFourierTransform",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/Lifter.java:Lifter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/transform/Lifter.java:liftCepstrum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/transform/Lifter.java:Lifter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java:SpeechClassifiedData",
+      "target": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:MelFrequencyFilterBank",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:PLPCepstrumProducer",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:PLPFrequencyFilterBank",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:DiscreteCosineTransform",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:DiscreteFourierTransform",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/transform/Lifter.java:Lifter",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:buildFilterbank",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java:MelFilter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java:LinearPredictor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:buildCriticalBandFilterbank",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java:FrequencyWarper",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:buildCriticalBandFilterbank",
+      "target": "class:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java:PLPFilter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initializeFFT",
+      "target": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:initComplexArrays",
+      "target": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:process",
+      "target": "class:src/edu/cmu/sphinx/frontend/DoubleData.java:DoubleData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java:createWeightFft",
+      "target": "class:src/edu/cmu/sphinx/util/Complex.java:Complex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

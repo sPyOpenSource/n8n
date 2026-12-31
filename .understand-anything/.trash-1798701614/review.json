@@ -1,0 +1,51 @@
+{
+  "issues": [],
+  "warnings": [
+    "Node 'config:src/edu/cmu/sphinx/api/default.config.xml' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/decoder/search/SkewPruningSearchManager.java' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/demo/dialog/dialog.gram' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/demo/dialog/digits.grxml' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/demo/dialog/weather.lm' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/demo/dialog/weather.samples' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us.lm.bin' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/feat.params' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/mdef' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/means' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/noisedict' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/README' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/sendump' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/models/en-us/en-us/variances' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/util/props/ConfCategory.java' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/util/props/PropertyType.java' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/util/props/S4Property.java' has no edges (orphan)",
+    "Node 'file:src/edu/cmu/sphinx/util/props/S4StringList.java' has no edges (orphan)"
+  ],
+  "stats": {
+    "totalNodes": 3036,
+    "totalEdges": 5834,
+    "totalLayers": 6,
+    "tourSteps": 10,
+    "nodeTypes": {
+      "file": 482,
+      "class": 476,
+      "function": 2076,
+      "config": 2
+    },
+    "edgeTypes": {
+      "imports": 1113,
+      "contains": 2545,
+      "exports": 1848,
+      "inherits": 61,
+      "implements": 52,
+      "calls": 126,
+      "depends_on": 89
+    }
+  }
+}

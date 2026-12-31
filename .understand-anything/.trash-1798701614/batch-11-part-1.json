@@ -1,0 +1,1858 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "type": "file",
+      "name": "AbstractDecoder.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "summary": "Abstract base class implementing decoder functionality independent of the pull/push paradigm; manages a SearchManager, result listeners, and the allocate/decode/deallocate lifecycle shared by live and batch recognizers.",
+      "tags": [
+        "decoder",
+        "search-manager",
+        "recognition-lifecycle",
+        "abstract-class",
+        "result-listener"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/AbstractDecoder.java:AbstractDecoder",
+      "type": "class",
+      "name": "AbstractDecoder",
+      "filePath": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "lineRange": [
+        23,
+        154
+      ],
+      "summary": "Abstract decoder base class managing the search manager, result listeners, and recognition lifecycle shared by live and batch recognizers.",
+      "tags": [
+        "decoder",
+        "abstract-class",
+        "search-manager",
+        "lifecycle",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/AbstractDecoder.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "lineRange": [
+        84,
+        98
+      ],
+      "summary": "Initializes decoder instance fields and registers result listeners; optionally auto-allocates the search manager.",
+      "tags": [
+        "initialization",
+        "decoder-setup",
+        "lifecycle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "type": "file",
+      "name": "FrameDecoder.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "summary": "Frame-based decoder that processes one audio frame per decode call and drives recognition start/stop on speech boundary signals.",
+      "tags": [
+        "decoder",
+        "frame-processing",
+        "speech-endpoint",
+        "search-manager"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/FrameDecoder.java:FrameDecoder",
+      "type": "class",
+      "name": "FrameDecoder",
+      "filePath": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "lineRange": [
+        29,
+        104
+      ],
+      "summary": "Frame-driven decoder extending AbstractDecoder that processes single frames and starts/stops recognition on speech boundary signals.",
+      "tags": [
+        "decoder",
+        "frame-processing",
+        "search-manager",
+        "data-processor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/FrameDecoder.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "lineRange": [
+        54,
+        88
+      ],
+      "summary": "Pulls data from the predecessor, triggers frame decoding on audio data, and handles start/end speech signals.",
+      "tags": [
+        "frame-processing",
+        "data-pipeline",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "file",
+      "name": "ResultListener.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "summary": "Listener interface invoked when a new recognition result is generated.",
+      "tags": [
+        "listener",
+        "result",
+        "event-handler",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/ResultListener.java:ResultListener",
+      "type": "class",
+      "name": "ResultListener",
+      "filePath": "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "lineRange": [
+        21,
+        29
+      ],
+      "summary": "Interface callback invoked when a new recognition result becomes available.",
+      "tags": [
+        "listener",
+        "result",
+        "interface",
+        "callback"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "type": "file",
+      "name": "ResultProducer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "summary": "Interface for components that produce recognition results and manage result listeners.",
+      "tags": [
+        "interface",
+        "result-producer",
+        "listener-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/ResultProducer.java:ResultProducer",
+      "type": "class",
+      "name": "ResultProducer",
+      "filePath": "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "lineRange": [
+        21,
+        33
+      ],
+      "summary": "Interface for result-producing components, exposing add and remove result listener management.",
+      "tags": [
+        "interface",
+        "result-producer",
+        "listener",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "type": "file",
+      "name": "Pruner.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "summary": "Interface for pruning token state lists during search; prunes and manages ActiveList instances.",
+      "tags": [
+        "pruner",
+        "search",
+        "active-list",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/pruner/Pruner.java:Pruner",
+      "type": "class",
+      "name": "Pruner",
+      "filePath": "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "lineRange": [
+        20,
+        47
+      ],
+      "summary": "Interface defining pruning operations (start, prune, stop, allocate, deallocate) for search token lists.",
+      "tags": [
+        "pruner",
+        "search",
+        "interface",
+        "tokens"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "type": "file",
+      "name": "AcousticScorer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "summary": "Interface for scoring HMM states against acoustic data, returning the best-scoring scoreable.",
+      "tags": [
+        "scorer",
+        "acoustic-model",
+        "search",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java:AcousticScorer",
+      "type": "class",
+      "name": "AcousticScorer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "lineRange": [
+        21,
+        55
+      ],
+      "summary": "Interface for scoring HMM state lists against acoustic frames in the decoder search.",
+      "tags": [
+        "scorer",
+        "acoustic-model",
+        "interface",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "type": "file",
+      "name": "ScoreNormalizer.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "summary": "Interface for normalizing token scores after acoustic scoring.",
+      "tags": [
+        "normalizer",
+        "score",
+        "search",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java:ScoreNormalizer",
+      "type": "class",
+      "name": "ScoreNormalizer",
+      "filePath": "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "lineRange": [
+        15,
+        27
+      ],
+      "summary": "Interface for normalizing token scores computed by an acoustic scorer.",
+      "tags": [
+        "normalizer",
+        "score",
+        "interface",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "type": "file",
+      "name": "ActiveList.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "summary": "Interface for a sorted list of active search tokens with beam-width pruning and best-token tracking.",
+      "tags": [
+        "active-list",
+        "search",
+        "beam-pruning",
+        "tokens"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/ActiveList.java:ActiveList",
+      "type": "class",
+      "name": "ActiveList",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "lineRange": [
+        23,
+        116
+      ],
+      "summary": "Interface for a sorted active list of search tokens supporting beam pruning and best-token access.",
+      "tags": [
+        "active-list",
+        "search",
+        "interface",
+        "tokens"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "type": "file",
+      "name": "SearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "summary": "Interface defining the search execution contract: allocate, start/stop recognition, and frame-bounded recognize.",
+      "tags": [
+        "search-manager",
+        "interface",
+        "recognition-lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/SearchManager.java:SearchManager",
+      "type": "class",
+      "name": "SearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "lineRange": [
+        23,
+        62
+      ],
+      "summary": "Interface defining allocation, recognition start/stop, and frame-bounded recognition execution.",
+      "tags": [
+        "search-manager",
+        "interface",
+        "recognition",
+        "lifecycle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "type": "file",
+      "name": "SimpleBreadthFirstSearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "summary": "Breadth-first search manager that repeatedly grows, scores, and prunes token branches until a final result is produced.",
+      "tags": [
+        "search-manager",
+        "breadth-first-search",
+        "decoding",
+        "complex"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:SimpleBreadthFirstSearchManager",
+      "type": "class",
+      "name": "SimpleBreadthFirstSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        44,
+        676
+      ],
+      "summary": "Concrete breadth-first search manager implementing grow/score/prune cycles with token-lattice statistics and timing.",
+      "tags": [
+        "search-manager",
+        "breadth-first-search",
+        "decoding",
+        "complex"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:SimpleBreadthFirstSearchManager",
+      "type": "function",
+      "name": "SimpleBreadthFirstSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        151,
+        167
+      ],
+      "summary": "Constructs a search manager with linguist, pruner, scorer, active-list factory and beam parameters.",
+      "tags": [
+        "constructor",
+        "search-manager",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        169,
+        189
+      ],
+      "summary": "Configures search manager components and beam settings from a property sheet.",
+      "tags": [
+        "configuration",
+        "search-manager",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:startRecognition",
+      "type": "function",
+      "name": "startRecognition",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        193,
+        203
+      ],
+      "summary": "Starts recognition by notifying the linguist, pruner and scorer and initializing local state.",
+      "tags": [
+        "recognition-lifecycle",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        212,
+        238
+      ],
+      "summary": "Processes up to nFrames, undoing the last grow step and building a final result when complete.",
+      "tags": [
+        "recognition",
+        "search",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:undoLastGrowStep",
+      "type": "function",
+      "name": "undoLastGrowStep",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        247,
+        265
+      ],
+      "summary": "Builds a corrected active list by walking tokens back to real final or emitting states.",
+      "tags": [
+        "search",
+        "token-lattice",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:localStart",
+      "type": "function",
+      "name": "localStart",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        299,
+        308
+      ],
+      "summary": "Initializes the active list from the linguist's initial state and kicks off branch growth.",
+      "tags": [
+        "initialization",
+        "search",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:growBranches",
+      "type": "function",
+      "name": "growBranches",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        320,
+        343
+      ],
+      "summary": "Expands every active token into successor tokens for the next frame.",
+      "tags": [
+        "search",
+        "branch-growth",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:scoreTokens",
+      "type": "function",
+      "name": "scoreTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        351,
+        383
+      ],
+      "summary": "Scores the active token list via the acoustic scorer and tracks throughput statistics.",
+      "tags": [
+        "scoring",
+        "statistics",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:collectSuccessorTokens",
+      "type": "function",
+      "name": "collectSuccessorTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        440,
+        517
+      ],
+      "summary": "Recursively expands a token's successor states, managing best-token maps and the result lattice.",
+      "tags": [
+        "search",
+        "token-expansion",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:isVisited",
+      "type": "function",
+      "name": "isVisited",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        526,
+        538
+      ],
+      "summary": "Detects grammar loops by checking whether a search state was already visited in the current frame.",
+      "tags": [
+        "search",
+        "cycle-detection",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:showTokenCount",
+      "type": "function",
+      "name": "showTokenCount",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        542,
+        561
+      ],
+      "summary": "Logs the size of the active and result token lattices for debugging.",
+      "tags": [
+        "debugging",
+        "statistics",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        629,
+        654
+      ],
+      "summary": "Allocates timers, statistics variables and delegates allocation to subcomponents.",
+      "tags": [
+        "allocation",
+        "lifecycle",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:deallocate",
+      "type": "function",
+      "name": "deallocate",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "lineRange": [
+        661,
+        670
+      ],
+      "summary": "Deallocates the scorer, pruner and linguist and releases runtime resources.",
+      "tags": [
+        "deallocation",
+        "lifecycle",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "type": "file",
+      "name": "WordPruningBreadthFirstLookaheadSearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "summary": "Lookahead-enhanced breadth-first search manager using fast-match pruning and acoustic lookahead to reduce the search space.",
+      "tags": [
+        "search-manager",
+        "lookahead",
+        "fast-match-pruning",
+        "complex"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:WordPruningBreadthFirstLookaheadSearchManager",
+      "type": "class",
+      "name": "WordPruningBreadthFirstLookaheadSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        48,
+        497
+      ],
+      "summary": "Concrete lookahead search manager that prunes with fast-match scoring and acoustic lookahead for efficient decoding.",
+      "tags": [
+        "search-manager",
+        "lookahead",
+        "fast-match-pruning",
+        "complex"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:WordPruningBreadthFirstLookaheadSearchManager",
+      "type": "function",
+      "name": "WordPruningBreadthFirstLookaheadSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        120,
+        141
+      ],
+      "summary": "Constructs the lookahead search manager with Sphinx3 loader and fast-match configuration.",
+      "tags": [
+        "constructor",
+        "search-manager",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        154,
+        170
+      ],
+      "summary": "Configures loader, lookahead weights and fast-match components from properties.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        179,
+        203
+      ],
+      "summary": "Runs fast-match recognition then standard recognition to produce a result.",
+      "tags": [
+        "recognition",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:fastMatchRecognize",
+      "type": "function",
+      "name": "fastMatchRecognize",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        205,
+        214
+      ],
+      "summary": "Scores, prunes and collects fast-match successor tokens for quick pruning.",
+      "tags": [
+        "fast-match",
+        "scoring",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:localStart",
+      "type": "function",
+      "name": "localStart",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        231,
+        247
+      ],
+      "summary": "Initializes fast-match linguist and active list state before recognition.",
+      "tags": [
+        "initialization",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:growFastmatchBranches",
+      "type": "function",
+      "name": "growFastmatchBranches",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        254,
+        281
+      ],
+      "summary": "Grows fast-match branches using collector state and CI scores.",
+      "tags": [
+        "fast-match",
+        "branch-growth",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:scoreFastMatchTokens",
+      "type": "function",
+      "name": "scoreFastMatchTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        283,
+        308
+      ],
+      "summary": "Calculates fast-match acoustic scores and updates best-token tracking.",
+      "tags": [
+        "scoring",
+        "fast-match",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:collectFastMatchSuccessorTokens",
+      "type": "function",
+      "name": "collectFastMatchSuccessorTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        325,
+        373
+      ],
+      "summary": "Collects fast-match successor tokens with lookahead penalty application.",
+      "tags": [
+        "fast-match",
+        "token-expansion",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:collectSuccessorTokens",
+      "type": "function",
+      "name": "collectSuccessorTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        383,
+        472
+      ],
+      "summary": "Expands successor tokens applying state ordering checks, lookahead penalties and alternate hypotheses.",
+      "tags": [
+        "search",
+        "token-expansion",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:updateLookaheadPenalty",
+      "type": "function",
+      "name": "updateLookaheadPenalty",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "lineRange": [
+        474,
+        485
+      ],
+      "summary": "Updates the lookahead penalty map based on collected CI scores.",
+      "tags": [
+        "lookahead",
+        "penalty",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "type": "file",
+      "name": "WordPruningBreadthFirstSearchManager.java",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "summary": "Word-pruned breadth-first search manager with emitting/non-emitting branch growth and alternate hypothesis tracking.",
+      "tags": [
+        "search-manager",
+        "word-pruning",
+        "complex",
+        "decoding"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:WordPruningBreadthFirstSearchManager",
+      "type": "class",
+      "name": "WordPruningBreadthFirstSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        42,
+        796
+      ],
+      "summary": "Concrete word-pruned breadth-first search manager handling emitting and non-emitting branch expansion with alternate hypotheses.",
+      "tags": [
+        "search-manager",
+        "word-pruning",
+        "complex",
+        "decoding"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:WordPruningBreadthFirstSearchManager",
+      "type": "function",
+      "name": "WordPruningBreadthFirstSearchManager",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        171,
+        191
+      ],
+      "summary": "Constructs the word-pruned search manager with linguist, pruner, scorer and lookahead settings.",
+      "tags": [
+        "constructor",
+        "search-manager",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        204,
+        223
+      ],
+      "summary": "Configures all search components and beam/lookahead parameters from a property sheet.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        230,
+        249
+      ],
+      "summary": "Creates timers and statistics variables and allocates the linguist, pruner and scorer.",
+      "tags": [
+        "allocation",
+        "lifecycle",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        284,
+        303
+      ],
+      "summary": "Processes nFrames and builds a final result from the active list when recognition completes.",
+      "tags": [
+        "recognition",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:localStart",
+      "type": "function",
+      "name": "localStart",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        354,
+        375
+      ],
+      "summary": "Initializes search state order, alternate hypothesis manager and the initial token.",
+      "tags": [
+        "initialization",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growBranches",
+      "type": "function",
+      "name": "growBranches",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        387,
+        400
+      ],
+      "summary": "Expands emitting tokens into successors within the relative beam threshold.",
+      "tags": [
+        "search",
+        "branch-growth",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growEmittingBranches",
+      "type": "function",
+      "name": "growEmittingBranches",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        406,
+        425
+      ],
+      "summary": "Applies acoustic lookahead when growing emitting branches.",
+      "tags": [
+        "lookahead",
+        "branch-growth",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growNonEmittingBranches",
+      "type": "function",
+      "name": "growNonEmittingBranches",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        430,
+        439
+      ],
+      "summary": "Grows non-emitting branches until tokens reach emitting states.",
+      "tags": [
+        "search",
+        "branch-growth",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:scoreTokens",
+      "type": "function",
+      "name": "scoreTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        448,
+        477
+      ],
+      "summary": "Scores active tokens and monitors active state counts.",
+      "tags": [
+        "scoring",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:monitorWords",
+      "type": "function",
+      "name": "monitorWords",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        486,
+        518
+      ],
+      "summary": "Tracks active word histories for debugging (currently disabled).",
+      "tags": [
+        "monitoring",
+        "debugging",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:checkStateOrder",
+      "type": "function",
+      "name": "checkStateOrder",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        572,
+        582
+      ],
+      "summary": "Validates that state transitions follow a legitimate search-state order.",
+      "tags": [
+        "validation",
+        "search",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:collectSuccessorTokens",
+      "type": "function",
+      "name": "collectSuccessorTokens",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        592,
+        664
+      ],
+      "summary": "Expands token successors, maintains the best-token map and records alternate hypotheses.",
+      "tags": [
+        "search",
+        "token-expansion",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:isVisited",
+      "type": "function",
+      "name": "isVisited",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        673,
+        686
+      ],
+      "summary": "Detects revisited non-emitting states to prevent grammar loops.",
+      "tags": [
+        "search",
+        "cycle-detection",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:showTokenCount",
+      "type": "function",
+      "name": "showTokenCount",
+      "filePath": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "lineRange": [
+        707,
+        729
+      ],
+      "summary": "Prints the size of the active and result token lattices.",
+      "tags": [
+        "debugging",
+        "statistics",
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/AbstractDecoder.java:AbstractDecoder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/AbstractDecoder.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/FrameDecoder.java:FrameDecoder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/FrameDecoder.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/ResultListener.java:ResultListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/ResultProducer.java:ResultProducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/Pruner.java:Pruner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java:AcousticScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java:ScoreNormalizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveList.java:ActiveList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SearchManager.java:SearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:SimpleBreadthFirstSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:SimpleBreadthFirstSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:startRecognition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:undoLastGrowStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:localStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:growBranches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:scoreTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:collectSuccessorTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:isVisited",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:showTokenCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:deallocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:WordPruningBreadthFirstLookaheadSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:WordPruningBreadthFirstLookaheadSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:fastMatchRecognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:localStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:growFastmatchBranches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:scoreFastMatchTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:collectFastMatchSuccessorTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:collectSuccessorTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:updateLookaheadPenalty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:WordPruningBreadthFirstSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:WordPruningBreadthFirstSearchManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:localStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growBranches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growEmittingBranches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:growNonEmittingBranches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:scoreTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:monitorWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:checkStateOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:collectSuccessorTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:isVisited",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "function:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:showTokenCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/AbstractDecoder.java:AbstractDecoder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/FrameDecoder.java:FrameDecoder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/ResultListener.java:ResultListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/ResultProducer.java:ResultProducer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/pruner/Pruner.java:Pruner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java:AcousticScorer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java:ScoreNormalizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/ActiveList.java:ActiveList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SearchManager.java:SearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java:SimpleBreadthFirstSearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java:WordPruningBreadthFirstLookaheadSearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "target": "class:src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java:WordPruningBreadthFirstSearchManager",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1568 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "type": "file",
+      "name": "ProbabilitySemiring.java",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "summary": "Probability semiring implementation for FST weights: plus is addition, times is multiplication, with non-negative membership checks.",
+      "tags": [
+        "fst",
+        "math",
+        "algorithm"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:plus",
+      "type": "function",
+      "name": "plus",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        37,
+        44
+      ],
+      "summary": "Returns the sum of two probability weights.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:times",
+      "type": "function",
+      "name": "times",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        53,
+        60
+      ],
+      "summary": "Returns the product of two probability weights.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:divide",
+      "type": "function",
+      "name": "divide",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        69,
+        73
+      ],
+      "summary": "Unimplemented stub that returns negative infinity.",
+      "tags": [
+        "fst",
+        "stub"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:zero",
+      "type": "function",
+      "name": "zero",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        80,
+        83
+      ],
+      "summary": "Returns the probability semiring zero value, 0.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:one",
+      "type": "function",
+      "name": "one",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        90,
+        93
+      ],
+      "summary": "Returns the probability semiring one value, 1.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:isMember",
+      "type": "function",
+      "name": "isMember",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        102,
+        106
+      ],
+      "summary": "Checks that a weight is not NaN and is non-negative.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:reverse",
+      "type": "function",
+      "name": "reverse",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        113,
+        118
+      ],
+      "summary": "Unimplemented stub that prints 'Not Implemented' and returns negative infinity.",
+      "tags": [
+        "fst",
+        "stub"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:ProbabilitySemiring",
+      "type": "class",
+      "name": "ProbabilitySemiring",
+      "filePath": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "lineRange": [
+        21,
+        120
+      ],
+      "summary": "Extends Semiring with zero as 0 and one as 1; implements standard probability arithmetic.",
+      "tags": [
+        "fst",
+        "math"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "type": "file",
+      "name": "JSGFGrammarException.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "summary": "Exception type thrown for JSGF grammar errors, extending Exception with a single message constructor.",
+      "tags": [
+        "error-handling",
+        "grammar",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "function",
+      "name": "JSGFGrammarException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Constructs the exception with the given detail message.",
+      "tags": [
+        "constructor",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "class",
+      "name": "JSGFGrammarException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "lineRange": [
+        10,
+        16
+      ],
+      "summary": "Extends Exception to represent errors encountered while parsing or handling JSGF grammars.",
+      "tags": [
+        "error-handling",
+        "exception"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "type": "file",
+      "name": "JSGFParserConstants.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "summary": "JavaCC-generated interface holding token kind constants and the literal token image table for the JSGF parser.",
+      "tags": [
+        "code-generation",
+        "type-definition",
+        "parser"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java:JSGFParserConstants",
+      "type": "class",
+      "name": "JSGFParserConstants",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "lineRange": [
+        9,
+        100
+      ],
+      "summary": "Generated interface defining int constants for every JSGF token kind plus the tokenImage string array.",
+      "tags": [
+        "code-generation",
+        "type-definition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "type": "file",
+      "name": "JavaCharStream.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "summary": "JavaCC-generated character stream for the JSGF parser; buffers ASCII input with unicode-escape processing and tracks line and column positions.",
+      "tags": [
+        "parser",
+        "code-generation",
+        "utility",
+        "lexer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:hexval",
+      "type": "function",
+      "name": "hexval",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        15,
+        60
+      ],
+      "summary": "Converts a hexadecimal character to its integer value, throwing IOException on invalid input.",
+      "tags": [
+        "parser",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:setTabSize",
+      "type": "function",
+      "name": "setTabSize",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        84,
+        84
+      ],
+      "summary": "Sets the tab size used for column tracking.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getTabSize",
+      "type": "function",
+      "name": "getTabSize",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        85,
+        85
+      ],
+      "summary": "Returns the current tab size.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ExpandBuff",
+      "type": "function",
+      "name": "ExpandBuff",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        87,
+        132
+      ],
+      "summary": "Expands the character buffer, optionally wrapping around the token begin position.",
+      "tags": [
+        "parser",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:FillBuff",
+      "type": "function",
+      "name": "FillBuff",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        134,
+        164
+      ],
+      "summary": "Fills the buffer from the input stream and closes it at end of input.",
+      "tags": [
+        "parser",
+        "io"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReadByte",
+      "type": "function",
+      "name": "ReadByte",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        166,
+        172
+      ],
+      "summary": "Reads the next byte from the input stream, filling the buffer as needed.",
+      "tags": [
+        "parser",
+        "io"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:BeginToken",
+      "type": "function",
+      "name": "BeginToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        174,
+        191
+      ],
+      "summary": "Marks the beginning of a new token by recording the current buffer position.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:AdjustBuffSize",
+      "type": "function",
+      "name": "AdjustBuffSize",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        193,
+        211
+      ],
+      "summary": "Adjusts the buffer size by delegating to ExpandBuff.",
+      "tags": [
+        "parser",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:UpdateLineColumn",
+      "type": "function",
+      "name": "UpdateLineColumn",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        213,
+        251
+      ],
+      "summary": "Updates the current line and column state based on the character read.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:readChar",
+      "type": "function",
+      "name": "readChar",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        253,
+        344
+      ],
+      "summary": "Reads the next character from the stream, handling unicode escapes, CR/LF, and buffer refills.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getColumn",
+      "type": "function",
+      "name": "getColumn",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        346,
+        349
+      ],
+      "summary": "Returns the current column position.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getLine",
+      "type": "function",
+      "name": "getLine",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        351,
+        354
+      ],
+      "summary": "Returns the current line position.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndColumn",
+      "type": "function",
+      "name": "getEndColumn",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        356,
+        358
+      ],
+      "summary": "Returns the end column of the current token.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndLine",
+      "type": "function",
+      "name": "getEndLine",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        360,
+        362
+      ],
+      "summary": "Returns the end line of the current token.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginColumn",
+      "type": "function",
+      "name": "getBeginColumn",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        364,
+        366
+      ],
+      "summary": "Returns the begin column of the current token.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginLine",
+      "type": "function",
+      "name": "getBeginLine",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        368,
+        370
+      ],
+      "summary": "Returns the begin line of the current token.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:backup",
+      "type": "function",
+      "name": "backup",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        372,
+        377
+      ],
+      "summary": "Backs up the stream position by the given amount.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "function",
+      "name": "JavaCharStream",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        379,
+        391
+      ],
+      "summary": "Constructor overload initializing the char stream from a reader with line, column, and buffer size (nine overloads exist in this file).",
+      "tags": [
+        "constructor",
+        "parser"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReInit",
+      "type": "function",
+      "name": "ReInit",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        404,
+        422
+      ],
+      "summary": "Reinitializes the char stream with a new reader, line, column, and buffer size (nine overloads exist in this file).",
+      "tags": [
+        "parser",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetImage",
+      "type": "function",
+      "name": "GetImage",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        500,
+        507
+      ],
+      "summary": "Returns the image of the current token as a String.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetSuffix",
+      "type": "function",
+      "name": "GetSuffix",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        509,
+        523
+      ],
+      "summary": "Returns the suffix of the current token of the given length.",
+      "tags": [
+        "parser",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:Done",
+      "type": "function",
+      "name": "Done",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        525,
+        531
+      ],
+      "summary": "Indicates whether the end of input has been reached.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:adjustBeginLineColumn",
+      "type": "function",
+      "name": "adjustBeginLineColumn",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        533,
+        575
+      ],
+      "summary": "Adjusts the begin line and column of the current token to a new position.",
+      "tags": [
+        "parser",
+        "lexer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "class",
+      "name": "JavaCharStream",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "lineRange": [
+        9,
+        577
+      ],
+      "summary": "Package-private CharStream implementation providing ReadByte, readChar, buffer expansion, and token image/suffix access for the JSGF lexer.",
+      "tags": [
+        "parser",
+        "code-generation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "type": "file",
+      "name": "ParseException.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "summary": "JavaCC-generated parse error exception that builds detailed 'expected token' messages and escapes unprintable characters in token text.",
+      "tags": [
+        "error-handling",
+        "code-generation",
+        "parser"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "function",
+      "name": "ParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "lineRange": [
+        19,
+        28
+      ],
+      "summary": "Constructs the exception from the current token, expected token sequences, and token image table.",
+      "tags": [
+        "constructor",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:initialise",
+      "type": "function",
+      "name": "initialise",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "lineRange": [
+        45,
+        86
+      ],
+      "summary": "Builds the full parse error message listing encountered and expected tokens.",
+      "tags": [
+        "error-handling",
+        "code-generation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:add_escapes",
+      "type": "function",
+      "name": "add_escapes",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "lineRange": [
+        90,
+        133
+      ],
+      "summary": "Replaces unprintable characters in a string with Java or unicode escape sequences.",
+      "tags": [
+        "error-handling",
+        "code-generation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "class",
+      "name": "ParseException",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "lineRange": [
+        14,
+        135
+      ],
+      "summary": "Extends Exception with public currentToken, expectedTokenSequences, and tokenImage fields for parse error reporting.",
+      "tags": [
+        "error-handling",
+        "code-generation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "type": "file",
+      "name": "Token.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "summary": "JavaCC-generated token implementation holding the token kind, begin/end positions, image, and linked-list navigation for the token stream.",
+      "tags": [
+        "code-generation",
+        "data-model",
+        "parser"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:getValue",
+      "type": "function",
+      "name": "getValue",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "lineRange": [
+        72,
+        74
+      ],
+      "summary": "Returns the optional attribute value of the token (null by default).",
+      "tags": [
+        "data-model",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "function",
+      "name": "Token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "lineRange": [
+        76,
+        76
+      ],
+      "summary": "Default constructor for a Token (three overloads exist in this file).",
+      "tags": [
+        "constructor",
+        "parser"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "lineRange": [
+        89,
+        92
+      ],
+      "summary": "Returns the string image of the token.",
+      "tags": [
+        "data-model",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:newToken",
+      "type": "function",
+      "name": "newToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "lineRange": [
+        94,
+        100
+      ],
+      "summary": "Factory method creating a Token of the given kind with the given image (two overloads exist in this file).",
+      "tags": [
+        "factory",
+        "parser"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "class",
+      "name": "Token",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "lineRange": [
+        9,
+        107
+      ],
+      "summary": "Implements Serializable; carries kind, line/column positions, image, and next/specialToken links.",
+      "tags": [
+        "data-model",
+        "code-generation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "type": "file",
+      "name": "TokenMgrError.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "summary": "JavaCC-generated token manager error extending Error; defines lexical error ordinals and formats detailed lexical error messages.",
+      "tags": [
+        "error-handling",
+        "code-generation",
+        "lexer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:addEscapes",
+      "type": "function",
+      "name": "addEscapes",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "lineRange": [
+        51,
+        94
+      ],
+      "summary": "Replaces unprintable characters in a string with their escaped or unicode equivalents.",
+      "tags": [
+        "error-handling",
+        "code-generation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:LexicalError",
+      "type": "function",
+      "name": "LexicalError",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "lineRange": [
+        96,
+        102
+      ],
+      "summary": "Formats a lexical error message including line, column, and the offending character.",
+      "tags": [
+        "error-handling",
+        "lexer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:getMessage",
+      "type": "function",
+      "name": "getMessage",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "lineRange": [
+        104,
+        106
+      ],
+      "summary": "Delegates to the superclass getMessage implementation.",
+      "tags": [
+        "error-handling",
+        "accessor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "function",
+      "name": "TokenMgrError",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "lineRange": [
+        108,
+        109
+      ],
+      "summary": "Default constructor (three constructor overloads exist in this file).",
+      "tags": [
+        "constructor",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "class",
+      "name": "TokenMgrError",
+      "filePath": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "lineRange": [
+        6,
+        119
+      ],
+      "summary": "Extends Error with an errorCode field and LEXICAL_ERROR, STATIC_LEXER_ERROR, INVALID_LEXICAL_STATE, and LOOP_DETECTED constants.",
+      "tags": [
+        "error-handling",
+        "code-generation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:plus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:plus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:times",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:times",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:divide",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:divide",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:zero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:zero",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:one",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:one",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:isMember",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:isMember",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:reverse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "function:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:reverse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:ProbabilitySemiring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "target": "class:src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java:ProbabilitySemiring",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java:JSGFGrammarException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java:JSGFParserConstants",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java:JSGFParserConstants",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:hexval",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:hexval",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:setTabSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:setTabSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getTabSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getTabSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ExpandBuff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ExpandBuff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:FillBuff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:FillBuff",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReadByte",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReadByte",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:BeginToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:BeginToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:AdjustBuffSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:AdjustBuffSize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:UpdateLineColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:UpdateLineColumn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:readChar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:readChar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getColumn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndColumn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getEndLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginColumn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:getBeginLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:backup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:backup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:ReInit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetImage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetSuffix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:GetSuffix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:Done",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:Done",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:adjustBeginLineColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:adjustBeginLineColumn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java:JavaCharStream",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:initialise",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:initialise",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:add_escapes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:add_escapes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/ParseException.java:ParseException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:getValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:getValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:newToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/Token.java:newToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/Token.java:Token",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:addEscapes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:addEscapes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:LexicalError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:LexicalError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:getMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:getMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java:TokenMgrError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "file",
+      "name": "SpeechResult.java",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "summary": "Wraps a Sphinx recognition result, exposing words, hypothesis, N-best list, lattice, and confidence information.",
+      "tags": [
+        "data-model",
+        "result",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "class",
+      "name": "SpeechResult",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        25,
+        91
+      ],
+      "summary": "Encapsulates a recognition result and provides access to its words, hypothesis, N-best, lattice, and confidence.",
+      "tags": [
+        "data-model",
+        "result"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "function",
+      "name": "SpeechResult",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        35,
+        43
+      ],
+      "summary": "Wraps a Recognizer result, building an optimized lattice.",
+      "tags": [
+        "constructor",
+        "result",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getWords",
+      "type": "function",
+      "name": "getWords",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Returns the word-result path from the lattice.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getHypothesis",
+      "type": "function",
+      "name": "getHypothesis",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Returns the best recognition hypothesis without filler.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getNbest",
+      "type": "function",
+      "name": "getNbest",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        68,
+        72
+      ],
+      "summary": "Returns the N-best recognition results.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getLattice",
+      "type": "function",
+      "name": "getLattice",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        79,
+        81
+      ],
+      "summary": "Returns the recognition lattice.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getResult",
+      "type": "function",
+      "name": "getResult",
+      "filePath": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "lineRange": [
+        88,
+        90
+      ],
+      "summary": "Returns the wrapped recognizer result.",
+      "tags": [
+        "accessor",
+        "getter",
+        "result"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "type": "file",
+      "name": "StreamSpeechRecognizer.java",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "summary": "Recognizes speech from an arbitrary input stream, managing recognizer allocation and hypothesis retrieval.",
+      "tags": [
+        "api-handler",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "class",
+      "name": "StreamSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "lineRange": [
+        24,
+        67
+      ],
+      "summary": "Extends AbstractSpeechRecognizer for stream-based speech recognition.",
+      "tags": [
+        "api-handler",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "function",
+      "name": "StreamSpeechRecognizer",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "lineRange": [
+        32,
+        36
+      ],
+      "summary": "Constructs the recognizer from a configuration.",
+      "tags": [
+        "constructor",
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@38",
+      "type": "function",
+      "name": "startRecognition",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Starts recognition on a stream, delegating to the time-frame overload.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@51",
+      "type": "function",
+      "name": "startRecognition",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "lineRange": [
+        51,
+        54
+      ],
+      "summary": "Allocates the recognizer and starts recognition on a stream with a time frame.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:stopRecognition",
+      "type": "function",
+      "name": "stopRecognition",
+      "filePath": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "lineRange": [
+        63,
+        65
+      ],
+      "summary": "Stops recognition and deallocates the recognizer.",
+      "tags": [
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "type": "file",
+      "name": "DemoRunner.java",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "summary": "Demo entry point that configures a recognizer, runs each demo class in turn, and prints recognition results.",
+      "tags": [
+        "entry-point",
+        "demo",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "class",
+      "name": "DemoRunner",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "lineRange": [
+        18,
+        152
+      ],
+      "summary": "Runs all speech recognition demos through a shared configuration and prints their results.",
+      "tags": [
+        "demo",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "function",
+      "name": "DemoRunner",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "lineRange": [
+        22,
+        55
+      ],
+      "summary": "Constructs the demo runner and configures model paths.",
+      "tags": [
+        "constructor",
+        "demo",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:startSpeechRecognition",
+      "type": "function",
+      "name": "startSpeechRecognition",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "lineRange": [
+        75,
+        116
+      ],
+      "summary": "Starts recognition, iterates results, and prints spoken words.",
+      "tags": [
+        "demo",
+        "speech-recognition",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:printUsage",
+      "type": "function",
+      "name": "printUsage",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "lineRange": [
+        128,
+        134
+      ],
+      "summary": "Prints usage information listing available demo classes.",
+      "tags": [
+        "demo",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "lineRange": [
+        136,
+        150
+      ],
+      "summary": "Application entry point that runs startSpeechRecognition.",
+      "tags": [
+        "entry-point",
+        "main",
+        "demo"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "type": "file",
+      "name": "AlignerDemo.java",
+      "filePath": "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "summary": "Demo aligning text to audio using SpeechAligner and LongTextAligner, printing per-word alignment timing.",
+      "tags": [
+        "demo",
+        "alignment",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:AlignerDemo",
+      "type": "class",
+      "name": "AlignerDemo",
+      "filePath": "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "lineRange": [
+        40,
+        108
+      ],
+      "summary": "Runs a forced-alignment demo over text read from a file.",
+      "tags": [
+        "demo",
+        "alignment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "lineRange": [
+        48,
+        107
+      ],
+      "summary": "Entry point performing text-to-audio alignment and printing results.",
+      "tags": [
+        "entry-point",
+        "main",
+        "alignment"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "type": "file",
+      "name": "AllphoneDemo.java",
+      "filePath": "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "summary": "Demo running allphone recognition on audio read from a classpath resource stream.",
+      "tags": [
+        "demo",
+        "speech-recognition",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:AllphoneDemo",
+      "type": "class",
+      "name": "AllphoneDemo",
+      "filePath": "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "lineRange": [
+        26,
+        69
+      ],
+      "summary": "Performs context-independent phone recognition and prints the hypothesis.",
+      "tags": [
+        "demo",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "lineRange": [
+        28,
+        67
+      ],
+      "summary": "Entry point configuring and running allphone recognition.",
+      "tags": [
+        "entry-point",
+        "main",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "type": "file",
+      "name": "DialogDemo.java",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "summary": "Dialog demo recognizing digits and weather queries through a live recognizer with grammar-based interaction.",
+      "tags": [
+        "demo",
+        "dialog",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:DialogDemo",
+      "type": "class",
+      "name": "DialogDemo",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        21,
+        186
+      ],
+      "summary": "Implements a voice dialog for digits and weather recognition using grammars.",
+      "tags": [
+        "demo",
+        "dialog"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:parseNumber",
+      "type": "function",
+      "name": "parseNumber",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        49,
+        60
+      ],
+      "summary": "Parses a spoken digit sequence into a number.",
+      "tags": [
+        "demo",
+        "dialog",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizeDigits",
+      "type": "function",
+      "name": "recognizeDigits",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        61,
+        78
+      ],
+      "summary": "Recognizes a spoken digit sequence through the recognizer.",
+      "tags": [
+        "demo",
+        "dialog",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizerBankAccount",
+      "type": "function",
+      "name": "recognizerBankAccount",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        80,
+        112
+      ],
+      "summary": "Handles a bank-account dialog flow with spoken digits.",
+      "tags": [
+        "demo",
+        "dialog",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizeWeather",
+      "type": "function",
+      "name": "recognizeWeather",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        114,
+        130
+      ],
+      "summary": "Recognizes a spoken weather query.",
+      "tags": [
+        "demo",
+        "dialog",
+        "speech-recognition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "lineRange": [
+        132,
+        185
+      ],
+      "summary": "Entry point running digit and weather dialog demos.",
+      "tags": [
+        "entry-point",
+        "main",
+        "demo"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "type": "file",
+      "name": "SpeakerIdentificationDemo.java",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "summary": "Demo for speaker identification: performs adaptive decoding, clusters segments by speaker, and prints speaker intervals.",
+      "tags": [
+        "demo",
+        "speaker-id",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:SpeakerIdentificationDemo",
+      "type": "class",
+      "name": "SpeakerIdentificationDemo",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "lineRange": [
+        16,
+        123
+      ],
+      "summary": "Demonstrates speaker identification and adaptive decoding over audio.",
+      "tags": [
+        "demo",
+        "speaker-id"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:time",
+      "type": "function",
+      "name": "time",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "lineRange": [
+        24,
+        27
+      ],
+      "summary": "Formats milliseconds as a time string.",
+      "tags": [
+        "demo",
+        "utility",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:printSpeakerIntervals",
+      "type": "function",
+      "name": "printSpeakerIntervals",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "lineRange": [
+        37,
+        48
+      ],
+      "summary": "Prints speaker intervals with start times and lengths.",
+      "tags": [
+        "demo",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:speakerAdaptiveDecoding",
+      "type": "function",
+      "name": "speakerAdaptiveDecoding",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "lineRange": [
+        59,
+        113
+      ],
+      "summary": "Decodes audio adaptively per speaker, collecting stats and creating transforms.",
+      "tags": [
+        "demo",
+        "speaker-id",
+        "api"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "lineRange": [
+        115,
+        122
+      ],
+      "summary": "Entry point clustering speakers and running adaptive decoding demos.",
+      "tags": [
+        "entry-point",
+        "main",
+        "demo"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "class:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "class:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:SpeechResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getHypothesis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getHypothesis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getNbest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getNbest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getLattice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getLattice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "function:src/edu/cmu/sphinx/api/SpeechResult.java:getResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "class:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:StreamSpeechRecognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@38",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@38",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@51",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:startRecognition@51",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:stopRecognition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "function:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java:stopRecognition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "class:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "class:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:DemoRunner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:startSpeechRecognition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:startSpeechRecognition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:printUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:printUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "function:src/edu/cmu/sphinx/demo/DemoRunner.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:AlignerDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:AlignerDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:AllphoneDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:AllphoneDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:DialogDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:DialogDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:parseNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizeDigits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizerBankAccount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:recognizeWeather",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:SpeakerIdentificationDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "class:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:SpeakerIdentificationDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:time",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:time",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:printSpeakerIntervals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:printSpeakerIntervals",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:speakerAdaptiveDecoding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:speakerAdaptiveDecoding",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "function:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "file:src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/Context.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/result/WordResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/Configuration.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/SpeechResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/speakerid/Segment.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

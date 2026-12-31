@@ -1,0 +1,4785 @@
+{
+  "scriptCompleted": true,
+  "files": [
+    {
+      "path": ".DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "sizeLines": 1,
+      "fileCategory": "config"
+    },
+    {
+      "path": "build.xml",
+      "language": "xml",
+      "sizeLines": 73,
+      "fileCategory": "config"
+    },
+    {
+      "path": "doc/speaker_adaptation.txt",
+      "language": "txt",
+      "sizeLines": 88,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "license.terms",
+      "language": "terms",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "nbproject/build-impl.xml",
+      "language": "xml",
+      "sizeLines": 1789,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/genfiles.properties",
+      "language": "properties",
+      "sizeLines": 8,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/private/config.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/private/private.properties",
+      "language": "properties",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/private/private.xml",
+      "language": "xml",
+      "sizeLines": 9,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/project.properties",
+      "language": "properties",
+      "sizeLines": 154,
+      "fileCategory": "config"
+    },
+    {
+      "path": "nbproject/project.xml",
+      "language": "xml",
+      "sizeLines": 25,
+      "fileCategory": "config"
+    },
+    {
+      "path": "README",
+      "language": "unknown",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "RELEASE_NOTES",
+      "language": "unknown",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.gradle/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.gradle/9.7.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.gradle/9.7.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/.gradle/9.8.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.gradle/9.8.1/fileHashes/fileHashes.bin",
+      "language": "bin",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/.gradle/9.8.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/.gradle/buildOutputCleanup/cache.properties",
+      "language": "properties",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/.gradle/vcs-1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/build.gradle",
+      "language": "gradle",
+      "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/package.html",
+      "language": "html",
+      "sizeLines": 26,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/pruner/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/scorer/package.html",
+      "language": "html",
+      "sizeLines": 43,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/decoder/search/package.html",
+      "language": "html",
+      "sizeLines": 26,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/databranch/package.html",
+      "language": "html",
+      "sizeLines": 26,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/doc-files/FrontEndConfiguration.html",
+      "language": "html",
+      "sizeLines": 201,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/doc-files/FrontEndFAQ.html",
+      "language": "html",
+      "sizeLines": 272,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/endpoint/doc-files/NonSpeechDataFilter.sxd",
+      "language": "sxd",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/endpoint/package.html",
+      "language": "html",
+      "sizeLines": 57,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/doc-files/deltas.sxd",
+      "language": "sxd",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/doc-files/feature.sxd",
+      "language": "sxd",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/feature/package.html",
+      "language": "html",
+      "sizeLines": 41,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/filter/package.html",
+      "language": "html",
+      "sizeLines": 40,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/doc-files/melfilter.sxd",
+      "language": "sxd",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/doc-files/melfilterbank.sxd",
+      "language": "sxd",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/frequencywarp/package.html",
+      "language": "html",
+      "sizeLines": 41,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/package.html",
+      "language": "html",
+      "sizeLines": 59,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/transform/package.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/util/package.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/window/doc-files/framing.sxd",
+      "language": "sxd",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/frontend/window/package.html",
+      "language": "html",
+      "sizeLines": 40,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/openfst/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/operations/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/semiring/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/fst/utils/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/doc-files/Instrumentation.html",
+      "language": "html",
+      "sizeLines": 726,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/doc-files/silent.config.xml",
+      "language": "xml",
+      "sizeLines": 268,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/instrumentation/package.html",
+      "language": "html",
+      "sizeLines": 22,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/package.html",
+      "language": "html",
+      "sizeLines": 26,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/tiedstate/package.html",
+      "language": "html",
+      "sizeLines": 25,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/package.html",
+      "language": "html",
+      "sizeLines": 21,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/acoustic/trivial/package.html",
+      "language": "html",
+      "sizeLines": 23,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/dictionary/package.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/flat/package.html",
+      "language": "html",
+      "sizeLines": 27,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/g2p/package.html",
+      "language": "html",
+      "sizeLines": 40,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/grammar/package.html",
+      "language": "html",
+      "sizeLines": 22,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/ngram/large/package.html",
+      "language": "html",
+      "sizeLines": 52,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/ngram/package.html",
+      "language": "html",
+      "sizeLines": 21,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/language/package.html",
+      "language": "html",
+      "sizeLines": 25,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/lextree/package.html",
+      "language": "html",
+      "sizeLines": 30,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/package.html",
+      "language": "html",
+      "sizeLines": 48,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/linguist/util/package.html",
+      "language": "html",
+      "sizeLines": 26,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/recognizer/package.html",
+      "language": "html",
+      "sizeLines": 32,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/result/package.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/audio/doc-files/HowToRunAudioTool.html",
+      "language": "html",
+      "sizeLines": 172,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/audio/package.html",
+      "language": "html",
+      "sizeLines": 43,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/batch/package.html",
+      "language": "html",
+      "sizeLines": 24,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/feature/package.html",
+      "language": "html",
+      "sizeLines": 56,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/tools/live/package.html",
+      "language": "html",
+      "sizeLines": 24,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/trainer/package.html",
+      "language": "html",
+      "sizeLines": 43,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/machlearn/package.html",
+      "language": "html",
+      "sizeLines": 24,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/package.html",
+      "language": "html",
+      "sizeLines": 25,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/props/doc-files/ConfigurationManagement.html",
+      "language": "html",
+      "sizeLines": 577,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/edu/cmu/sphinx/util/props/package.html",
+      "language": "html",
+      "sizeLines": 41,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/index.html",
+      "language": "html",
+      "sizeLines": 135,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/javadoc/overview.html",
+      "language": "html",
+      "sizeLines": 97,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/nums_cart.txt",
+      "language": "txt",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/prefix_fsm.txt",
+      "language": "txt",
+      "sizeLines": 16,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/alignment/suffix_fsm.txt",
+      "language": "txt",
+      "sizeLines": 16,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/jsgf/parser/jsgf.jj",
+      "language": "jj",
+      "sizeLines": 758,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/linguist/language/ngram/alphabet.arpaformat",
+      "language": "arpaformat",
+      "sizeLines": 6867,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/speakerid/frontend.config.xml",
+      "language": "xml",
+      "sizeLines": 85,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/tools/endpoint/frontend.config.xml",
+      "language": "xml",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/main/resources/edu/cmu/sphinx/tools/feature/frontend.config.xml",
+      "language": "xml",
+      "sizeLines": 82,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/SpeechAlignerTest.java",
+      "language": "java",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/TextAlignerLargeTest.java",
+      "language": "java",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/TextAlignerSmallTest.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/alignment/UsEnglishWordExpanderTest.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/api/LiveRecognizerTest.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/decoder/scorer/ScorerTests.java",
+      "language": "java",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/decoder/search/test/PartitionerTest.java",
+      "language": "java",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/AudioDataSourcesTest.java",
+      "language": "java",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/DataBlockerTest.java",
+      "language": "java",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/FrontendElementTest.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/RandomDataProcessor.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/RandomSampleRepeater.java",
+      "language": "java",
+      "sizeLines": 301,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/frontend/SpeechMarkerTest.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ArcSortTest.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ComposeEpsilonTest.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ComposeTest.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ConnectTest.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/DeterminizeTest.java",
+      "language": "java",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ImportTest.java",
+      "language": "java",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/NShortestPathsTest.java",
+      "language": "java",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ProjectTest.java",
+      "language": "java",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/ReverseTest.java",
+      "language": "java",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/fst/RmEpsilonTest.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/acoustic/tiedstate/test/MixtureComponentTest.java",
+      "language": "java",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/dictionary/DictionaryTest.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammarTest.java",
+      "language": "java",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.java",
+      "language": "java",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModelTest.java",
+      "language": "java",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/large/LargeNgramTest.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieTest.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/linguist/WordSequenceTest.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/result/LatticeCompTest.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/result/LatticeIOTest.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/result/PosteriorTest.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/tools/bandwidth/BandDetectorTest.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/AnotherDummyFrontEnd.java",
+      "language": "java",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/AnotherDummyProcessor.java",
+      "language": "java",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/CMUTests.java",
+      "language": "java",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ComponentListTests.java",
+      "language": "java",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ComponentPropertyTest.java",
+      "language": "java",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/ConfigurationManagerTest.java",
+      "language": "java",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyComp.java",
+      "language": "java",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyFrontEnd.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyFrontEndProcessor.java",
+      "language": "java",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/DummyProcessor.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/java/edu/cmu/sphinx/util/props/TestConfigurable.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/alignment/transcription-small.txt",
+      "language": "txt",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-cmn.dump",
+      "language": "dump",
+      "sizeLines": 322,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-dct.dump",
+      "language": "dump",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-feature.dump",
+      "language": "dump",
+      "sizeLines": 325,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-fft.dump",
+      "language": "dump",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-mel.dump",
+      "language": "dump",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-preemp.dump",
+      "language": "dump",
+      "sizeLines": 323,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/after-window.dump",
+      "language": "dump",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/frontend.xml",
+      "language": "xml",
+      "sizeLines": 136,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test-feat.wav",
+      "language": "wav",
+      "sizeLines": 481,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.aiff",
+      "language": "aiff",
+      "sizeLines": 737,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.au",
+      "language": "au",
+      "sizeLines": 737,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.ogg",
+      "language": "ogg",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test.wav",
+      "language": "wav",
+      "sizeLines": 737,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/frontend/test8k.wav",
+      "language": "wav",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 10,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.input.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/A.output.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.fst.txt",
+      "language": "txt",
+      "sizeLines": 9,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.input.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/B.output.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst.ser",
+      "language": "ser",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.fst.txt",
+      "language": "txt",
+      "sizeLines": 15,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.input.syms",
+      "language": "syms",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.output.syms",
+      "language": "syms",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/compose/fstcompose.states.syms",
+      "language": "syms",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 9,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/B.fst.txt",
+      "language": "txt",
+      "sizeLines": 7,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.fst.txt",
+      "language": "txt",
+      "sizeLines": 15,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.input.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.output.syms",
+      "language": "syms",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/composeeps/fstcomposeeps.states.syms",
+      "language": "syms",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.fst",
+      "language": "fst",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 32,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.input.syms",
+      "language": "syms",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/A.output.syms",
+      "language": "syms",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/connect/fstconnect.fst.ser",
+      "language": "ser",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 14,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.input.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/A.output.syms",
+      "language": "syms",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/determinize/fstdeterminize.fst.ser",
+      "language": "ser",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 11,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.input.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.output.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/A.states.syms",
+      "language": "syms",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/fstreverse.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/reverse/fstreverse.fst.ser",
+      "language": "ser",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/rmepsilon/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 15,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/rmepsilon/fstrmepsilon.fst.ser",
+      "language": "ser",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.fst.txt",
+      "language": "txt",
+      "sizeLines": 8,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.input.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/A.output.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.fst",
+      "language": "fst",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.fst.txt",
+      "language": "txt",
+      "sizeLines": 37,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.input.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.output.syms",
+      "language": "syms",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/algorithms/shortestpath/nsp.states.syms",
+      "language": "syms",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst",
+      "language": "fst",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst.ser",
+      "language": "ser",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.fst.txt",
+      "language": "txt",
+      "sizeLines": 4,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.input.syms",
+      "language": "syms",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/fst/openfst/basic.output.syms",
+      "language": "syms",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/digits.grxml",
+      "language": "grxml",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/input.txt",
+      "language": "txt",
+      "sizeLines": 186,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/jsgftest.config.xml",
+      "language": "xml",
+      "sizeLines": 27,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/polite.gram",
+      "language": "gram",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/test.gram",
+      "language": "gram",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/jsgf/test/weights.gram",
+      "language": "gram",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/dictionary/bad.dict",
+      "language": "dict",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammarTest.utts",
+      "language": "utts",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.dic",
+      "language": "dic",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/grammar/FSTGrammarTest.gram",
+      "language": "gram",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/arpa/test.dic",
+      "language": "dic",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/arpa/test.lm",
+      "language": "lm",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/large/100.arpa.dmp",
+      "language": "dmp",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/large/100.dict",
+      "language": "dict",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/trie/100.arpa.bin",
+      "language": "bin",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/linguist/language/ngram/trie/100.dict",
+      "language": "dict",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/correct.slf",
+      "language": "slf",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/green.wav",
+      "language": "wav",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/result/hellongram.trigram.lm",
+      "language": "lm",
+      "sizeLines": 2365,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/tools/bandwidth/10001-90210-01803-8khz.wav",
+      "language": "wav",
+      "sizeLines": 718,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/tools/bandwidth/10001-90210-01803.wav",
+      "language": "wav",
+      "sizeLines": 820,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/util/props/ConfigurationManagerTest.sxl",
+      "language": "sxl",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-core/src/test/resources/edu/cmu/sphinx/util/props/ConfigurationManagerTest.testconfig.sxl",
+      "language": "sxl",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.gradle/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.gradle/9.7.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.gradle/9.7.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-data/.gradle/9.8.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.gradle/9.8.1/fileHashes/fileHashes.bin",
+      "language": "bin",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-data/.gradle/9.8.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-data/.gradle/buildOutputCleanup/cache.properties",
+      "language": "properties",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-data/.gradle/vcs-1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-data/build.gradle",
+      "language": "gradle",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/9.7.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/9.7.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/9.8.1/fileChanges/last-build.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/9.8.1/fileHashes/fileHashes.bin",
+      "language": "bin",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/9.8.1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/buildOutputCleanup/cache.properties",
+      "language": "properties",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/.gradle/vcs-1/gc.properties",
+      "language": "properties",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/build.gradle",
+      "language": "gradle",
+      "sizeLines": 11,
+      "fileCategory": "config"
+    },
+    {
+      "path": "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/aligner/README.html",
+      "language": "html",
+      "sizeLines": 42,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/speakerid/test.wav",
+      "language": "wav",
+      "sizeLines": 2451,
+      "fileCategory": "code"
+    },
+    {
+      "path": "sphinx4-samples/src/main/resources/edu/cmu/sphinx/demo/transcriber/README.html",
+      "language": "html",
+      "sizeLines": 104,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/LongTextAligner.java",
+      "language": "java",
+      "sizeLines": 351,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/SimpleTokenizer.java",
+      "language": "java",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/TextTokenizer.java",
+      "language": "java",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/Token.java",
+      "language": "java",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "language": "java",
+      "sizeLines": 406,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "language": "java",
+      "sizeLines": 608,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "language": "java",
+      "sizeLines": 447,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/ItemContents.java",
+      "language": "java",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "language": "java",
+      "sizeLines": 449,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PathExtractor.java",
+      "language": "java",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "language": "java",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java",
+      "language": "java",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java",
+      "language": "java",
+      "sizeLines": 1089,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/AbstractSpeechRecognizer.java",
+      "language": "java",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Configuration.java",
+      "language": "java",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Context.java",
+      "language": "java",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/default.config.xml",
+      "language": "xml",
+      "sizeLines": 340,
+      "fileCategory": "config"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/LiveSpeechRecognizer.java",
+      "language": "java",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/Microphone.java",
+      "language": "java",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechAligner.java",
+      "language": "java",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechResult.java",
+      "language": "java",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/SpeechSourceProvider.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/api/StreamSpeechRecognizer.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "language": "java",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/adaptation/ClusteredDensityFileData.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/adaptation/Stats.java",
+      "language": "java",
+      "sizeLines": 228,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/adaptation/Transform.java",
+      "language": "java",
+      "sizeLines": 182,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "language": "java",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "language": "java",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "language": "java",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "language": "java",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ThreadedAcousticScorer.java",
+      "language": "java",
+      "sizeLines": 200,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "language": "java",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "language": "java",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "language": "java",
+      "sizeLines": 244,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "language": "java",
+      "sizeLines": 676,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SkewPruningSearchManager.java",
+      "language": "java",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 207,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "language": "java",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/TokenTracker.java",
+      "language": "java",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/TokenTypeTracker.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "language": "java",
+      "sizeLines": 477,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 259,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "language": "java",
+      "sizeLines": 497,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "language": "java",
+      "sizeLines": 796,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/aligner/10001-90210-01803.wav",
+      "language": "wav",
+      "sizeLines": 820,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/aligner/AlignerDemo.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/allphone/AllphoneDemo.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/DemoRunner.java",
+      "language": "java",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/dialog.gram",
+      "language": "gram",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/DialogDemo.java",
+      "language": "java",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/digits.grxml",
+      "language": "grxml",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/weather.lm",
+      "language": "lm",
+      "sizeLines": 62229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/dialog/weather.samples",
+      "language": "samples",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/speakerid/SpeakerIdentificationDemo.java",
+      "language": "java",
+      "sizeLines": 123,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/demo/transcriber/TranscriberDemo.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/AutoCepstrum.java",
+      "language": "java",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/Data.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "language": "java",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "language": "java",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataEndSignal.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "language": "java",
+      "sizeLines": 220,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "language": "java",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifiedData.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "language": "java",
+      "sizeLines": 267,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "language": "java",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/AbstractFeatureExtractor.java",
+      "language": "java",
+      "sizeLines": 243,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "language": "java",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "language": "java",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/ConcatFeatureExtractor.java",
+      "language": "java",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/DeltasFeatureExtractor.java",
+      "language": "java",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/FeatureTransform.java",
+      "language": "java",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/KaldiDeltasFeatureExtractor.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "language": "java",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/S3FeatureExtractor.java",
+      "language": "java",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "language": "java",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/EnergyFilter.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/Preemphasizer.java",
+      "language": "java",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "language": "java",
+      "sizeLines": 119,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/FrequencyWarper.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/LinearPredictor.java",
+      "language": "java",
+      "sizeLines": 205,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter.java",
+      "language": "java",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFilter2.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank.java",
+      "language": "java",
+      "sizeLines": 299,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/MelFrequencyFilterBank2.java",
+      "language": "java",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPCepstrumProducer.java",
+      "language": "java",
+      "sizeLines": 210,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFilter.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/frequencywarp/PLPFrequencyFilterBank.java",
+      "language": "java",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "language": "java",
+      "sizeLines": 303,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/Signal.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/SignalListener.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform.java",
+      "language": "java",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteCosineTransform2.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/DiscreteFourierTransform.java",
+      "language": "java",
+      "sizeLines": 464,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/KaldiDiscreteCosineTransform.java",
+      "language": "java",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/transform/Lifter.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioContinuityTester.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioFileDataSource.java",
+      "language": "java",
+      "sizeLines": 352,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "language": "java",
+      "sizeLines": 432,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataConverter.java",
+      "language": "java",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataDumper.java",
+      "language": "java",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "language": "java",
+      "sizeLines": 508,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/EnergyPlotter.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "language": "java",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/Microphone.java",
+      "language": "java",
+      "sizeLines": 744,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamCepstrumSource.java",
+      "language": "java",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamDataSource.java",
+      "language": "java",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/Utterance.java",
+      "language": "java",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeter.java",
+      "language": "java",
+      "sizeLines": 187,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeterMonitor.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/VUMeterPanel.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "language": "java",
+      "sizeLines": 256,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/window/RaisedCosineWindower.java",
+      "language": "java",
+      "sizeLines": 485,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Arc.java",
+      "language": "java",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Convert.java",
+      "language": "java",
+      "sizeLines": 282,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Export.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Fst.java",
+      "language": "java",
+      "sizeLines": 501,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "language": "java",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/ImmutableState.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/Import.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "language": "java",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Connect.java",
+      "language": "java",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Determinize.java",
+      "language": "java",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ExtendFinal.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "language": "java",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "language": "java",
+      "sizeLines": 213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "language": "java",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Project.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/Reverse.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "language": "java",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/LogSemiring.java",
+      "language": "java",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/ProbabilitySemiring.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "language": "java",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/sequitur/SequiturImport.java",
+      "language": "java",
+      "sizeLines": 268,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/State.java",
+      "language": "java",
+      "sizeLines": 212,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "language": "java",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "language": "java",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/BestPathAccuracyTracker.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/ConfigMonitor.java",
+      "language": "java",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/MemoryTracker.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "language": "java",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/RecognizerMonitor.java",
+      "language": "java",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/RejectionTracker.java",
+      "language": "java",
+      "sizeLines": 182,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "language": "java",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "language": "java",
+      "sizeLines": 291,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/GrXMLGrammar.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/GrXMLHandler.java",
+      "language": "java",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "language": "java",
+      "sizeLines": 700,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "language": "java",
+      "sizeLines": 364,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammarException.java",
+      "language": "java",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammarParseException.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammar.java",
+      "language": "java",
+      "sizeLines": 648,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarFactory.java",
+      "language": "java",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFRuleGrammarManager.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JavaCharStream.java",
+      "language": "java",
+      "sizeLines": 578,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "language": "java",
+      "sizeLines": 1111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserConstants.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/JSGFParserTokenManager.java",
+      "language": "java",
+      "sizeLines": 1241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/ParseException.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/Token.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/parser/TokenMgrError.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRule.java",
+      "language": "java",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleAlternatives.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleCount.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleName.java",
+      "language": "java",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "language": "java",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/AcousticModel.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/Context.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMM.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "language": "java",
+      "sizeLines": 399,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMPosition.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMState.java",
+      "language": "java",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMStateArc.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/LeftRightContext.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "language": "java",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "language": "java",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HMMManager.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/GMMDiag.java",
+      "language": "java",
+      "sizeLines": 552,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMSet.java",
+      "language": "java",
+      "sizeLines": 518,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/HMMState.java",
+      "language": "java",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/Lab.java",
+      "language": "java",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/NamesConversion.java",
+      "language": "java",
+      "sizeLines": 354,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTK/SingleHMM.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/HTKLoader.java",
+      "language": "java",
+      "sizeLines": 941,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/ConstantEventMap.java",
+      "language": "java",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMap.java",
+      "language": "java",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/EventMapWithKey.java",
+      "language": "java",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiGmmPool.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/KaldiTextParser.java",
+      "language": "java",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/SplitEventMap.java",
+      "language": "java",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TableEventMap.java",
+      "language": "java",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/TransitionModel.java",
+      "language": "java",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/KaldiLoader.java",
+      "language": "java",
+      "sizeLines": 293,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/LazyHmmManager.java",
+      "language": "java",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "language": "java",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "language": "java",
+      "sizeLines": 343,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Pool.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Saver.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Senone.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMM.java",
+      "language": "java",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneHMMState.java",
+      "language": "java",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/SenoneSequence.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "language": "java",
+      "sizeLines": 1265,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "language": "java",
+      "sizeLines": 268,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSetScores.java",
+      "language": "java",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/TiedStateAcousticModel.java",
+      "language": "java",
+      "sizeLines": 554,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "language": "java",
+      "sizeLines": 313,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/HMMPoolManager.java",
+      "language": "java",
+      "sizeLines": 574,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/ModelInitializerLoader.java",
+      "language": "java",
+      "sizeLines": 632,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Sphinx3Saver.java",
+      "language": "java",
+      "sizeLines": 836,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerAcousticModel.java",
+      "language": "java",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/TrainerScore.java",
+      "language": "java",
+      "sizeLines": 334,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/trivial/TrivialAcousticModel.java",
+      "language": "java",
+      "sizeLines": 394,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/Unit.java",
+      "language": "java",
+      "sizeLines": 226,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1507,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "language": "java",
+      "sizeLines": 625,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneLinguist.java",
+      "language": "java",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/AllphoneSearchGraph.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/PhoneNonEmittingSearchState.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/allphone/PhoneWordSearchState.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1486,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "language": "java",
+      "sizeLines": 625,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "language": "java",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/MappingDictionary.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "language": "java",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/TextDictionary.java",
+      "language": "java",
+      "sizeLines": 490,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "language": "java",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/BranchState.java",
+      "language": "java",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/CIPhoneLoop.java",
+      "language": "java",
+      "sizeLines": 258,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/ExtendedUnitState.java",
+      "language": "java",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1638,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/GrammarPoint.java",
+      "language": "java",
+      "sizeLines": 329,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/HMMStateState.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/NonEmittingHMMState.java",
+      "language": "java",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/PronunciationState.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "language": "java",
+      "sizeLines": 646,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateArc.java",
+      "language": "java",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMStateVisitor.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/UnitState.java",
+      "language": "java",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "language": "java",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "language": "java",
+      "sizeLines": 353,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "language": "java",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/g2p/PathComparator.java",
+      "language": "java",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/HMMSearchState.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "language": "java",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "language": "java",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassPresentingDictionary.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassProbability.java",
+      "language": "java",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/AlignerGrammar.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "language": "java",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "language": "java",
+      "sizeLines": 445,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "language": "java",
+      "sizeLines": 547,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "language": "java",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarInterface.java",
+      "language": "java",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "language": "java",
+      "sizeLines": 439,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "language": "java",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "language": "java",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/DynamicTrigramModel.java",
+      "language": "java",
+      "sizeLines": 212,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/InterpolatedLanguageModel.java",
+      "language": "java",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/KeywordOptimizerModel.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryLoader.java",
+      "language": "java",
+      "sizeLines": 852,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/BinaryStreamLoader.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/KeywordOptimizerLargeNGramModel.java",
+      "language": "java",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeNGramModel.java",
+      "language": "java",
+      "sizeLines": 1101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/LargeTrigramModel.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramBuffer.java",
+      "language": "java",
+      "sizeLines": 333,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NGramProbability.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/NMaxGramBuffer.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/large/UnigramProbability.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/NetworkLanguageModel.java",
+      "language": "java",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/SimpleNGramModel.java",
+      "language": "java",
+      "sizeLines": 475,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/BinaryLoader.java",
+      "language": "java",
+      "sizeLines": 213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrie.java",
+      "language": "java",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieBitarr.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieModel.java",
+      "language": "java",
+      "sizeLines": 488,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/ngram/trie/NgramTrieQuant.java",
+      "language": "java",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/lextree/HMMTree.java",
+      "language": "java",
+      "sizeLines": 1247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/lextree/LexTreeLinguist.java",
+      "language": "java",
+      "sizeLines": 1601,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "language": "java",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/LinguistProcessor.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "language": "java",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "language": "java",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/UnitSearchState.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/GDLDumper.java",
+      "language": "java",
+      "sizeLines": 313,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "language": "java",
+      "sizeLines": 296,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/LinguistStats.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "language": "java",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/util/LRUCache.java",
+      "language": "java",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "language": "java",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "language": "java",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict",
+      "language": "dict",
+      "sizeLines": 133377,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/cmudict-en-us.dict.old",
+      "language": "old",
+      "sizeLines": 134782,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us.lm.bin",
+      "language": "bin",
+      "sizeLines": 126900,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/feat.params",
+      "language": "params",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/mdef",
+      "language": "unknown",
+      "sizeLines": 137105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/means",
+      "language": "unknown",
+      "sizeLines": 2778,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/mixture_weights",
+      "language": "unknown",
+      "sizeLines": 26218,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/noisedict",
+      "language": "unknown",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/README",
+      "language": "unknown",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/sendump",
+      "language": "unknown",
+      "sizeLines": 205,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/transition_matrices",
+      "language": "unknown",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/models/en-us/en-us/variances",
+      "language": "unknown",
+      "sizeLines": 2774,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "language": "java",
+      "sizeLines": 243,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/BoundedPriorityQueue.java",
+      "language": "java",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Edge.java",
+      "language": "java",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/FrameStatistics.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Lattice.java",
+      "language": "java",
+      "sizeLines": 1160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/LatticeOptimizer.java",
+      "language": "java",
+      "sizeLines": 425,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Nbest.java",
+      "language": "java",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Node.java",
+      "language": "java",
+      "sizeLines": 680,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Path.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/Result.java",
+      "language": "java",
+      "sizeLines": 553,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/TokenGraphDumper.java",
+      "language": "java",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/result/WordResult.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/Segment.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/SpeakerCluster.java",
+      "language": "java",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/SpeakerIdentification.java",
+      "language": "java",
+      "sizeLines": 324,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/speakerid/Tester.java",
+      "language": "java",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/aligner/Aligner.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioData.java",
+      "language": "java",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioDataInputStream.java",
+      "language": "java",
+      "sizeLines": 143,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioPanel.java",
+      "language": "java",
+      "sizeLines": 349,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioPlayer.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/AudioTool.java",
+      "language": "java",
+      "sizeLines": 599,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/CepstrumPanel.java",
+      "language": "java",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Downsampler.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/FilenameDialog.java",
+      "language": "java",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawReader.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawRecorder.java",
+      "language": "java",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/RawWriter.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Sinusoid.java",
+      "language": "java",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/spectrogram.config.xml",
+      "language": "xml",
+      "sizeLines": 88,
+      "fileCategory": "config"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/SpectrogramPanel.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/audio/Utils.java",
+      "language": "java",
+      "sizeLines": 234,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/bandwidth/BandDetector.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchDecoderRecognizer.java",
+      "language": "java",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchForcedAlignerRecognizer.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchModeRecognizer.java",
+      "language": "java",
+      "sizeLines": 675,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/BatchNISTRecognizer.java",
+      "language": "java",
+      "sizeLines": 466,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/batch/SphinxShell.java",
+      "language": "java",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/endpoint/Segmenter.java",
+      "language": "java",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/feature/FeatureFileDumper.java",
+      "language": "java",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/live/LiveModeRecognizer.java",
+      "language": "java",
+      "sizeLines": 301,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/tools/transcriber/Transcriber.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/BaumWelchLearner.java",
+      "language": "java",
+      "sizeLines": 761,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/BuildTranscriptHMM.java",
+      "language": "java",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/ControlFile.java",
+      "language": "java",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Edge.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/FlatInitializerLearner.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Graph.java",
+      "language": "java",
+      "sizeLines": 376,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Learner.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Node.java",
+      "language": "java",
+      "sizeLines": 249,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/NodeType.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleControlFile.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleTrainManager.java",
+      "language": "java",
+      "sizeLines": 258,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "language": "java",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Stage.java",
+      "language": "java",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Trainer.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainerDictionary.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainerLink.java",
+      "language": "java",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainerToken.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TrainManager.java",
+      "language": "java",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Transcript.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TranscriptGraph.java",
+      "language": "java",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/TranscriptHMMGraph.java",
+      "language": "java",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/Utterance.java",
+      "language": "java",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/UtteranceGraph.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/trainer/UtteranceHMMGraph.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchFile.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchItem.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/BatchManager.java",
+      "language": "java",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Cache.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CommandInterface.java",
+      "language": "java",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CommandInterpreter.java",
+      "language": "java",
+      "sizeLines": 767,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Complex.java",
+      "language": "java",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/CustomThreadFactory.java",
+      "language": "java",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "language": "java",
+      "sizeLines": 355,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/FileReferenceSource.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/GapInsertionDetector.java",
+      "language": "java",
+      "sizeLines": 460,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/LogMath.java",
+      "language": "java",
+      "sizeLines": 362,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/machlearn/OVector.java",
+      "language": "java",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/NISTAlign.java",
+      "language": "java",
+      "sizeLines": 980,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/PooledBatchManager.java",
+      "language": "java",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfCategory.java",
+      "language": "java",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigHandler.java",
+      "language": "java",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurationChangeListener.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurationManager.java",
+      "language": "java",
+      "sizeLines": 594,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "language": "java",
+      "sizeLines": 743,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/InternalConfigurationException.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "language": "java",
+      "sizeLines": 947,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/PropertyType.java",
+      "language": "java",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/RawPropertyData.java",
+      "language": "java",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "language": "java",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "language": "java",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "language": "java",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4Property.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4PropWrapper.java",
+      "language": "java",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4String.java",
+      "language": "java",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/S4StringList.java",
+      "language": "java",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/SaxLoader.java",
+      "language": "java",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/tools/GDLDumper.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/props/tools/HTMLDumper.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Range.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SimpleBatchManager.java",
+      "language": "java",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SocketCommandClient.java",
+      "language": "java",
+      "sizeLines": 299,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SocketCommandInterpreter.java",
+      "language": "java",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SphinxHelp.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/SphinxLogFormatter.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "language": "java",
+      "sizeLines": 200,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/StreamFactory.java",
+      "language": "java",
+      "sizeLines": 344,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/TimeFrame.java",
+      "language": "java",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Timer.java",
+      "language": "java",
+      "sizeLines": 251,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/TimerPool.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/util/Utilities.java",
+      "language": "java",
+      "sizeLines": 333,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/.DS_Store",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.batch",
+      "language": "batch",
+      "sizeLines": 948,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.bigram.fst",
+      "language": "fst",
+      "sizeLines": 1606,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.bigram.lm",
+      "language": "lm",
+      "sizeLines": 1680,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.flat_unigram.fst",
+      "language": "fst",
+      "sizeLines": 307,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.flat_unigram.lm",
+      "language": "lm",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.trigram.fst",
+      "language": "fst",
+      "sizeLines": 7633,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.trigram.lm",
+      "language": "lm",
+      "sizeLines": 5481,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.unigram.fst",
+      "language": "fst",
+      "sizeLines": 307,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.unigram.lm",
+      "language": "lm",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_full.wordlist",
+      "language": "wordlist",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_plus.trigram.fst",
+      "language": "fst",
+      "sizeLines": 6484,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_plus.trigram.lm",
+      "language": "lm",
+      "sizeLines": 4771,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_plus.wordlist",
+      "language": "wordlist",
+      "sizeLines": 214,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_short_words.list",
+      "language": "list",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelled_out.wordlist",
+      "language": "wordlist",
+      "sizeLines": 220,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling_journey.trigram.fst",
+      "language": "fst",
+      "sizeLines": 6620,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling_journey.trigram.lm",
+      "language": "lm",
+      "sizeLines": 6873,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.alphalist",
+      "language": "alphalist",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.batch",
+      "language": "batch",
+      "sizeLines": 288,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.bigram.fst",
+      "language": "fst",
+      "sizeLines": 351,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.bigram.lm",
+      "language": "lm",
+      "sizeLines": 438,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.flat_unigram.fst",
+      "language": "fst",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.flat_unigram.lm",
+      "language": "lm",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.trigram.fst",
+      "language": "fst",
+      "sizeLines": 2043,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.trigram.lm",
+      "language": "lm",
+      "sizeLines": 1566,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.unigram.fst",
+      "language": "fst",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.unigram.lm",
+      "language": "lm",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_spelling.wordlist",
+      "language": "wordlist",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words_rejection.batch",
+      "language": "batch",
+      "sizeLines": 467,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words_trigram.config.xml",
+      "language": "xml",
+      "sizeLines": 380,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.batch",
+      "language": "batch",
+      "sizeLines": 467,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.bigram.fst",
+      "language": "fst",
+      "sizeLines": 578,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.bigram.fst.prunedloops",
+      "language": "prunedloops",
+      "sizeLines": 577,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.bigram.lm",
+      "language": "lm",
+      "sizeLines": 624,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.flat_unigram.fst",
+      "language": "fst",
+      "sizeLines": 217,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.flat_unigram.lm",
+      "language": "lm",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.trigram.fst",
+      "language": "fst",
+      "sizeLines": 2526,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.trigram.lm",
+      "language": "lm",
+      "sizeLines": 1602,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.unigram.fst",
+      "language": "fst",
+      "sizeLines": 217,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.unigram.lm",
+      "language": "lm",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4_words.wordlist",
+      "language": "wordlist",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/an4/an4.config.xml",
+      "language": "xml",
+      "sizeLines": 395,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/performance/an4/build.xml",
+      "language": "xml",
+      "sizeLines": 742,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/performance/an4/run_an4_tests",
+      "language": "unknown",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/voxforge_en/build.xml",
+      "language": "xml",
+      "sizeLines": 40,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/performance/voxforge_en/voxforge_en_test.batch",
+      "language": "batch",
+      "sizeLines": 4682,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/performance/voxforge_en/voxforge.config.xml",
+      "language": "xml",
+      "sizeLines": 255,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/trainer/build.xml",
+      "language": "xml",
+      "sizeLines": 40,
+      "fileCategory": "config"
+    },
+    {
+      "path": "tests/trainer/phonelist",
+      "language": "unknown",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tests/trainer/trainer.xml",
+      "language": "xml",
+      "sizeLines": 62,
+      "fileCategory": "config"
+    }
+  ],
+  "totalFiles": 788,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "very-large",
+  "stats": {
+    "filesScanned": 788,
+    "byCategory": {
+      "code": 678,
+      "config": 39,
+      "docs": 19,
+      "markup": 52
+    },
+    "byLanguage": {
+      "unknown": 24,
+      "json": 1,
+      "xml": 19,
+      "txt": 19,
+      "terms": 1,
+      "properties": 16,
+      "bin": 11,
+      "gradle": 3,
+      "html": 52,
+      "sxd": 6,
+      "jj": 1,
+      "arpaformat": 1,
+      "java": 511,
+      "dump": 7,
+      "wav": 8,
+      "aiff": 1,
+      "au": 1,
+      "ogg": 1,
+      "fst": 24,
+      "syms": 24,
+      "ser": 6,
+      "grxml": 2,
+      "gram": 5,
+      "dict": 4,
+      "utts": 1,
+      "dic": 2,
+      "lm": 17,
+      "dmp": 1,
+      "slf": 1,
+      "sxl": 2,
+      "samples": 1,
+      "old": 1,
+      "params": 1,
+      "batch": 5,
+      "wordlist": 5,
+      "list": 1,
+      "alphalist": 1,
+      "prunedloops": 1
+    }
+  }
+}

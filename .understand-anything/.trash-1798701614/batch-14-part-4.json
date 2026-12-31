@@ -1,0 +1,701 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "type": "file",
+      "name": "JSGFRuleSequence.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "summary": "JSGF rule node representing an ordered sequence of sub-rules.",
+      "tags": [
+        "data-model",
+        "rule-sequence",
+        "grammar-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "class",
+      "name": "JSGFRuleSequence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        12,
+        58
+      ],
+      "summary": "An ordered list of JSGF rules.",
+      "tags": [
+        "data-model",
+        "rule-sequence",
+        "grammar-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "function",
+      "name": "JSGFRuleSequence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        15,
+        17
+      ],
+      "summary": "Constructs an empty sequence node.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence@19",
+      "type": "function",
+      "name": "JSGFRuleSequence",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "Constructs a sequence from a rules list.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:append",
+      "type": "function",
+      "name": "append",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        23,
+        28
+      ],
+      "summary": "Appends a rule to the sequence, rejecting nulls.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:getRules",
+      "type": "function",
+      "name": "getRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Returns the list of rules in the sequence.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:setRules",
+      "type": "function",
+      "name": "setRules",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        34,
+        36
+      ],
+      "summary": "Replaces the rules list.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "lineRange": [
+        38,
+        57
+      ],
+      "summary": "Serializes the sequence as a parenthesized list.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "type": "file",
+      "name": "JSGFRuleTag.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "summary": "JSGF rule node attaching a (possibly escaped) tag string to a sub-rule.",
+      "tags": [
+        "data-model",
+        "rule-tag",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "class",
+      "name": "JSGFRuleTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        10,
+        67
+      ],
+      "summary": "Associates a tag with a rule and escapes it for output.",
+      "tags": [
+        "data-model",
+        "rule-tag",
+        "grammar-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "function",
+      "name": "JSGFRuleTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        14,
+        17
+      ],
+      "summary": "Constructs an empty tag node.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag@19",
+      "type": "function",
+      "name": "JSGFRuleTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        19,
+        22
+      ],
+      "summary": "Constructs a tag node with a rule and tag.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:escapeTag",
+      "type": "function",
+      "name": "escapeTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        24,
+        37
+      ],
+      "summary": "Escapes special characters in a tag string.",
+      "tags": [
+        "data-model",
+        "text-processing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getRule",
+      "type": "function",
+      "name": "getRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        39,
+        41
+      ],
+      "summary": "Returns the wrapped sub-rule.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getTag",
+      "type": "function",
+      "name": "getTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        43,
+        45
+      ],
+      "summary": "Returns the tag string.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setRule",
+      "type": "function",
+      "name": "setRule",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Sets the wrapped sub-rule.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setTag",
+      "type": "function",
+      "name": "setTag",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        51,
+        56
+      ],
+      "summary": "Sets the tag string.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "lineRange": [
+        58,
+        66
+      ],
+      "summary": "Serializes the rule with its escaped tag.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "type": "file",
+      "name": "JSGFRuleToken.java",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "summary": "JSGF rule leaf node representing a terminal text token with whitespace-aware formatting.",
+      "tags": [
+        "data-model",
+        "rule-token",
+        "terminal-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "class",
+      "name": "JSGFRuleToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        10,
+        57
+      ],
+      "summary": "A terminal token leaf in the JSGF rule tree.",
+      "tags": [
+        "data-model",
+        "rule-token",
+        "terminal-node"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "function",
+      "name": "JSGFRuleToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Constructs an empty token node.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken@17",
+      "type": "function",
+      "name": "JSGFRuleToken",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "Constructs a token node with text.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:getText",
+      "type": "function",
+      "name": "getText",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Returns the token text.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:setText",
+      "type": "function",
+      "name": "setText",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Sets the token text.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "lineRange": [
+        37,
+        56
+      ],
+      "summary": "Serializes the token, inserting escapes around whitespace.",
+      "tags": [
+        "data-model",
+        "serialization"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence@19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:JSGFRuleSequence@19",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:append",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:append",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:getRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:getRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:setRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:setRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleSequence.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag@19",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:JSGFRuleTag@19",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:escapeTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:getTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:setTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleTag.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "class:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken@17",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:JSGFRuleToken@17",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:getText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:getText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:setText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:setText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java",
+      "target": "function:src/edu/cmu/sphinx/jsgf/rule/JSGFRuleToken.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

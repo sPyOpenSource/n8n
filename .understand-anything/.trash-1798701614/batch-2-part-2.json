@@ -1,0 +1,1670 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "type": "file",
+      "name": "LinguistDumper.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "summary": "Instrumentation linguist processor that dumps the search graph nodes and arcs to a file for debugging.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:LinguistDumper",
+      "type": "class",
+      "name": "LinguistDumper",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        27,
+        224
+      ],
+      "summary": "Search-graph dumper that writes state and arc details during recognition.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:StateLevel",
+      "type": "class",
+      "name": "StateLevel",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        228,
+        296
+      ],
+      "summary": "Helper bundling a SearchState with its traversal level for dumps.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        61,
+        73
+      ],
+      "summary": "Runs the dump process over the linguist's search graph.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:dumpSearchGraph",
+      "type": "function",
+      "name": "dumpSearchGraph",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        144,
+        172
+      ],
+      "summary": "Recursively dumps the search graph states and arcs in depth-first order.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:equalCheck",
+      "type": "function",
+      "name": "equalCheck",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        185,
+        223
+      ],
+      "summary": "Checks whether two search states are equivalent for deduplication during dump.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:getTypeLabel",
+      "type": "function",
+      "name": "getTypeLabel",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "lineRange": [
+        284,
+        295
+      ],
+      "summary": "Returns a human-readable label for a search-state type.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "dump",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "type": "file",
+      "name": "LinguistTimer.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "summary": "Instrumentation utility that wraps a linguist to measure and report per-state timing statistics.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "timing",
+        "performance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:LinguistTimer",
+      "type": "class",
+      "name": "LinguistTimer",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "lineRange": [
+        26,
+        131
+      ],
+      "summary": "Wrapper that times linguist operations using pooled timers.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "timing",
+        "performance"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:timeLinguist",
+      "type": "function",
+      "name": "timeLinguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "lineRange": [
+        57,
+        96
+      ],
+      "summary": "Times a linguist's state expansion and reports per-state timing totals.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "timing",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:expandState",
+      "type": "function",
+      "name": "expandState",
+      "filePath": "src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "lineRange": [
+        106,
+        130
+      ],
+      "summary": "Recursively expands search-state successors while timing each expansion.",
+      "tags": [
+        "instrumentation",
+        "linguist",
+        "timing",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "type": "file",
+      "name": "Edge.java",
+      "filePath": "src/edu/cmu/sphinx/result/Edge.java",
+      "summary": "Lattice edge connecting two nodes with acoustic and language-model scores, supporting binary serialization and dump formats.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "edge",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Edge.java:Edge",
+      "type": "class",
+      "name": "Edge",
+      "filePath": "src/edu/cmu/sphinx/result/Edge.java",
+      "lineRange": [
+        20,
+        196
+      ],
+      "summary": "Directed lattice edge carrying acoustic and language model scores between two Nodes.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "edge",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Edge.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/result/Edge.java",
+      "lineRange": [
+        58,
+        76
+      ],
+      "summary": "Reads an Edge from a binary data stream.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "edge",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Edge.java:isEquivalent",
+      "type": "function",
+      "name": "isEquivalent",
+      "filePath": "src/edu/cmu/sphinx/result/Edge.java",
+      "lineRange": [
+        184,
+        195
+      ],
+      "summary": "Checks whether another edge is equivalent in endpoints and scores.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "edge",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "type": "file",
+      "name": "GDLLatticeFactory.java",
+      "filePath": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "summary": "Factory that constructs a Lattice from a GDL (graph description language) grammar file and dictionary.",
+      "tags": [
+        "factory",
+        "lattice",
+        "gdl",
+        "builder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:GDLLatticeFactory",
+      "type": "class",
+      "name": "GDLLatticeFactory",
+      "filePath": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "lineRange": [
+        25,
+        95
+      ],
+      "summary": "Builds Lattice nodes and edges from a GDL grammar.",
+      "tags": [
+        "factory",
+        "lattice",
+        "gdl",
+        "builder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:getLattice",
+      "type": "function",
+      "name": "getLattice",
+      "filePath": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "lineRange": [
+        39,
+        55
+      ],
+      "summary": "Parses the GDL grammar and constructs a lattice using the given dictionary.",
+      "tags": [
+        "factory",
+        "lattice",
+        "gdl",
+        "builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:createNode",
+      "type": "function",
+      "name": "createNode",
+      "filePath": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "lineRange": [
+        58,
+        81
+      ],
+      "summary": "Creates a lattice node for the given word and time frame.",
+      "tags": [
+        "factory",
+        "lattice",
+        "gdl",
+        "builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:createEdge",
+      "type": "function",
+      "name": "createEdge",
+      "filePath": "src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "lineRange": [
+        84,
+        94
+      ],
+      "summary": "Creates an edge between two lattice nodes with initial scores.",
+      "tags": [
+        "factory",
+        "lattice",
+        "gdl",
+        "builder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "type": "file",
+      "name": "Lattice.java",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "summary": "Word lattice of nodes and edges supporting path extraction, SLF serialization, posterior computation, and Viterbi best-path decoding.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Lattice.java:Lattice",
+      "type": "class",
+      "name": "Lattice",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        132,
+        1160
+      ],
+      "summary": "Word result lattice supporting node/edge management, path enumeration, SLF I/O, posteriors, and Viterbi paths.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:Lattice",
+      "type": "function",
+      "name": "Lattice",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        341,
+        374
+      ],
+      "summary": "Constructs and initializes the Lattice instance.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:getTimeFrameWordTokenLast",
+      "type": "function",
+      "name": "getTimeFrameWordTokenLast",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        185,
+        208
+      ],
+      "summary": "Returns the last time frame for the word tokens in a path.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:getNode",
+      "type": "function",
+      "name": "getNode",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        224,
+        235
+      ],
+      "summary": "Looks up a lattice node by word and time frame.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:collapseWordToken",
+      "type": "function",
+      "name": "collapseWordToken",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        245,
+        260
+      ],
+      "summary": "Collapses a single word token into a lattice node.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:collapseWordPath",
+      "type": "function",
+      "name": "collapseWordPath",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        273,
+        322
+      ],
+      "summary": "Collapses a word path into a lattice representation.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:readSlf",
+      "type": "function",
+      "name": "readSlf",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        376,
+        462
+      ],
+      "summary": "Reads a lattice from SLF format input.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpAISee",
+      "type": "function",
+      "name": "dumpAISee",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        628,
+        661
+      ],
+      "summary": "Dumps the lattice in AI-See graph format.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpDot",
+      "type": "function",
+      "name": "dumpDot",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        670,
+        688
+      ],
+      "summary": "Dumps the lattice in Graphviz DOT format.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpSlf",
+      "type": "function",
+      "name": "dumpSlf",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        690,
+        739
+      ],
+      "summary": "Serializes the lattice to SLF format.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:dump",
+      "type": "function",
+      "name": "dump",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        747,
+        759
+      ],
+      "summary": "Dumps internal state for diagnostics.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:removeNodeAndEdges",
+      "type": "function",
+      "name": "removeNodeAndEdges",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        781,
+        798
+      ],
+      "summary": "Removes a node together with its connected edges.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:removeNodeAndCrossConnectEdges",
+      "type": "function",
+      "name": "removeNodeAndCrossConnectEdges",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        813,
+        823
+      ],
+      "summary": "Removes a node and cross-connects its predecessor and successor edges.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:allPathsFrom",
+      "type": "function",
+      "name": "allPathsFrom",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        888,
+        899
+      ],
+      "summary": "Enumerates all paths from the given node to the terminal node.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:checkConsistency",
+      "type": "function",
+      "name": "checkConsistency",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        901,
+        929
+      ],
+      "summary": "Validates the structural consistency of the lattice.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:sortHelper",
+      "type": "function",
+      "name": "sortHelper",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        931,
+        943
+      ],
+      "summary": "Comparison helper used to sort nodes.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:computeNodePosteriors",
+      "type": "function",
+      "name": "computeNodePosteriors",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        990,
+        1033
+      ],
+      "summary": "Computes forward/backward posteriors for all lattice nodes.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:getViterbiPath",
+      "type": "function",
+      "name": "getViterbiPath",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        1041,
+        1050
+      ],
+      "summary": "Computes the highest-scoring (Viterbi) path through the lattice.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:getWordResultPath",
+      "type": "function",
+      "name": "getWordResultPath",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        1058,
+        1067
+      ],
+      "summary": "Returns the best path as a list of WordResult objects.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Lattice.java:checkNodesEquivalent",
+      "type": "function",
+      "name": "checkNodesEquivalent",
+      "filePath": "src/edu/cmu/sphinx/result/Lattice.java",
+      "lineRange": [
+        1111,
+        1151
+      ],
+      "summary": "Checks whether two node collections are equivalent.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "decoding",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "type": "file",
+      "name": "LatticeRescorer.java",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "summary": "Rescores lattice edges using an injected language model and propagates scores along all paths.",
+      "tags": [
+        "lattice",
+        "rescoring",
+        "language-model",
+        "decoding"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/LatticeRescorer.java:LatticeRescorer",
+      "type": "class",
+      "name": "LatticeRescorer",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "lineRange": [
+        26,
+        94
+      ],
+      "summary": "Rescores a lattice with a language model by walking all paths to each node.",
+      "tags": [
+        "lattice",
+        "rescoring",
+        "language-model",
+        "decoding"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeRescorer.java:rescoreEdges",
+      "type": "function",
+      "name": "rescoreEdges",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "lineRange": [
+        46,
+        70
+      ],
+      "summary": "Rescores all lattice edges with language model scores from the configured model.",
+      "tags": [
+        "lattice",
+        "rescoring",
+        "language-model",
+        "decoding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/LatticeRescorer.java:allPathsTo",
+      "type": "function",
+      "name": "allPathsTo",
+      "filePath": "src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "lineRange": [
+        72,
+        89
+      ],
+      "summary": "Computes language model scores for all paths leading to a node.",
+      "tags": [
+        "lattice",
+        "rescoring",
+        "language-model",
+        "decoding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/result/Node.java",
+      "type": "file",
+      "name": "Node.java",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "summary": "Lattice node representing a word at a time frame, with entering/leaving edges, scores, and ancestor relationships.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/result/Node.java:Node",
+      "type": "class",
+      "name": "Node",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        39,
+        680
+      ],
+      "summary": "Lattice node holding word, time frame, edges, forward/backward scores, and graph metadata.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:Node",
+      "type": "function",
+      "name": "Node",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        85,
+        96
+      ],
+      "summary": "Constructs and initializes the Node instance.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:hasEquivalentEnteringEdges",
+      "type": "function",
+      "name": "hasEquivalentEnteringEdges",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        169,
+        180
+      ],
+      "summary": "Checks whether the node has equivalent entering edges.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:hasEquivalentLeavingEdges",
+      "type": "function",
+      "name": "hasEquivalentLeavingEdges",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        189,
+        200
+      ],
+      "summary": "Checks whether the node has equivalent leaving edges.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        420,
+        429
+      ],
+      "summary": "Reads a Node from a binary data stream.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:isAncestorHelper",
+      "type": "function",
+      "name": "isAncestorHelper",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        557,
+        571
+      ],
+      "summary": "Recursively checks whether one node is an ancestor of another.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/result/Node.java:isAncestorOf",
+      "type": "function",
+      "name": "isAncestorOf",
+      "filePath": "src/edu/cmu/sphinx/result/Node.java",
+      "lineRange": [
+        580,
+        590
+      ],
+      "summary": "Returns whether this node is an ancestor of another node.",
+      "tags": [
+        "data-model",
+        "lattice",
+        "node",
+        "graph"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "type": "file",
+      "name": "SimpleTranscript.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "summary": "Concrete Transcript implementation wrapping a word sequence and dictionary for trainer use.",
+      "tags": [
+        "trainer",
+        "data-model",
+        "transcript",
+        "iterator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:SimpleTranscript",
+      "type": "class",
+      "name": "SimpleTranscript",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "lineRange": [
+        21,
+        185
+      ],
+      "summary": "Basic transcript storing a word sequence with dictionary-backed word iteration.",
+      "tags": [
+        "trainer",
+        "data-model",
+        "transcript",
+        "iterator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "lineRange": [
+        172,
+        184
+      ],
+      "summary": "Formats the transcript as a string.",
+      "tags": [
+        "trainer",
+        "data-model",
+        "transcript",
+        "iterator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "type": "file",
+      "name": "SimpleUtterance.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "summary": "Concrete Utterance implementation holding an utterance ID and its collection of transcripts.",
+      "tags": [
+        "trainer",
+        "data-model",
+        "utterance",
+        "collection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/SimpleUtterance.java:SimpleUtterance",
+      "type": "class",
+      "name": "SimpleUtterance",
+      "filePath": "src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "lineRange": [
+        23,
+        107
+      ],
+      "summary": "Basic utterance container storing an ID and a list of transcripts.",
+      "tags": [
+        "trainer",
+        "data-model",
+        "utterance",
+        "collection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/trainer/Transcript.java",
+      "type": "file",
+      "name": "Transcript.java",
+      "filePath": "src/edu/cmu/sphinx/trainer/Transcript.java",
+      "summary": "Interface for a trainer transcript providing text, dictionary, word iteration, and word-count operations.",
+      "tags": [
+        "interface",
+        "trainer",
+        "transcript",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/trainer/Transcript.java:Transcript",
+      "type": "class",
+      "name": "Transcript",
+      "filePath": "src/edu/cmu/sphinx/trainer/Transcript.java",
+      "lineRange": [
+        18,
+        46
+      ],
+      "summary": "Contract for trainer transcripts exposing text, dictionary, and word iteration.",
+      "tags": [
+        "interface",
+        "trainer",
+        "transcript",
+        "contract"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "file:src/edu/cmu/sphinx/util/Cache.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:LinguistDumper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:StateLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:dumpSearchGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:equalCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:getTypeLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistDumper.java:LinguistDumper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchState.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:LinguistTimer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:timeLinguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:expandState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:LinguistTimer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "target": "class:src/edu/cmu/sphinx/result/Edge.java:Edge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/result/Edge.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "target": "function:src/edu/cmu/sphinx/result/Edge.java:isEquivalent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "target": "class:src/edu/cmu/sphinx/result/Edge.java:Edge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "class:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:GDLLatticeFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:getLattice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:createNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "function:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:createEdge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/GDLLatticeFactory.java",
+      "target": "class:src/edu/cmu/sphinx/result/GDLLatticeFactory.java:GDLLatticeFactory",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/search/Token.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "class:src/edu/cmu/sphinx/result/Lattice.java:Lattice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:Lattice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:getTimeFrameWordTokenLast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:getNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:collapseWordToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:collapseWordPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:readSlf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpAISee",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpDot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:dumpSlf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:dump",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:removeNodeAndEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:removeNodeAndCrossConnectEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:allPathsFrom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:checkConsistency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:sortHelper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:computeNodePosteriors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:getViterbiPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:getWordResultPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "function:src/edu/cmu/sphinx/result/Lattice.java:checkNodesEquivalent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "target": "class:src/edu/cmu/sphinx/result/Lattice.java:Lattice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "class:src/edu/cmu/sphinx/result/LatticeRescorer.java:LatticeRescorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeRescorer.java:rescoreEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "function:src/edu/cmu/sphinx/result/LatticeRescorer.java:allPathsTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/LatticeRescorer.java",
+      "target": "class:src/edu/cmu/sphinx/result/LatticeRescorer.java:LatticeRescorer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimeFrame.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "class:src/edu/cmu/sphinx/result/Node.java:Node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:Node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:hasEquivalentEnteringEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:hasEquivalentLeavingEdges",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:isAncestorHelper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "function:src/edu/cmu/sphinx/result/Node.java:isAncestorOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/result/Node.java",
+      "target": "class:src/edu/cmu/sphinx/result/Node.java:Node",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:SimpleTranscript",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "target": "function:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleTranscript.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:SimpleTranscript",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleUtterance.java:SimpleUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/SimpleUtterance.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/SimpleUtterance.java:SimpleUtterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Transcript.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Transcript.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Transcript.java:Transcript",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/trainer/Transcript.java",
+      "target": "class:src/edu/cmu/sphinx/trainer/Transcript.java:Transcript",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/SimpleTranscript.java:SimpleTranscript",
+      "target": "class:src/edu/cmu/sphinx/trainer/Transcript.java:Transcript",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/trainer/SimpleUtterance.java:SimpleUtterance",
+      "target": "class:src/edu/cmu/sphinx/trainer/Utterance.java:Utterance",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:timeLinguist",
+      "target": "function:src/edu/cmu/sphinx/util/TimerPool.java:getTimer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:timeLinguist",
+      "target": "function:src/edu/cmu/sphinx/util/Timer.java:start",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/util/LinguistTimer.java:timeLinguist",
+      "target": "function:src/edu/cmu/sphinx/util/Timer.java:stop",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

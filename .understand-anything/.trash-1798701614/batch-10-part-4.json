@@ -1,0 +1,1106 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "type": "file",
+      "name": "Pair.java",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "summary": "Generic immutable pair data structure holding left and right values, with equals, hashCode, and toString implementations.",
+      "tags": [
+        "data-model",
+        "utility",
+        "generic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair",
+      "type": "class",
+      "name": "Pair",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        25,
+        91
+      ],
+      "summary": "Generic immutable pair holding left and right values with equality and hashing.",
+      "tags": [
+        "data-model",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair#36",
+      "type": "function",
+      "name": "Pair#36",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        36,
+        39
+      ],
+      "summary": "Constructs a pair with the specified left and right values.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setLeft#41",
+      "type": "function",
+      "name": "setLeft#41",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Sets the left value of this pair.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setRight#45",
+      "type": "function",
+      "name": "setRight#45",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Sets the right value of this pair.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getLeft#49",
+      "type": "function",
+      "name": "getLeft#49",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "Returns the left value of this pair.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getRight#53",
+      "type": "function",
+      "name": "getRight#53",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        53,
+        55
+      ],
+      "summary": "Returns the right value of this pair.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:hashCode#57",
+      "type": "function",
+      "name": "hashCode#57",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        57,
+        64
+      ],
+      "summary": "Computes a hash code combining the hash codes of left and right values.",
+      "tags": [
+        "hashing",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:equals#66",
+      "type": "function",
+      "name": "equals#66",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        66,
+        79
+      ],
+      "summary": "Compares this pair to another object for equality based on left and right values.",
+      "tags": [
+        "equality",
+        "data-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:toString#86",
+      "type": "function",
+      "name": "toString#86",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "lineRange": [
+        86,
+        89
+      ],
+      "summary": "Returns a string representation of this pair.",
+      "tags": [
+        "debugging",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "type": "file",
+      "name": "Utils.java",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "summary": "Utility class providing sequence search, index lookup, and string array conversion helpers used across the FST package.",
+      "tags": [
+        "utility",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/fst/utils/Utils.java:Utils",
+      "type": "class",
+      "name": "Utils",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "lineRange": [
+        24,
+        103
+      ],
+      "summary": "Utility class providing sequence search, index lookup, and string array conversion helpers.",
+      "tags": [
+        "utility",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:search#35",
+      "type": "function",
+      "name": "search#35",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "lineRange": [
+        35,
+        70
+      ],
+      "summary": "Searches for a pattern subsequence within a source list starting at a given position.",
+      "tags": [
+        "algorithm",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:getIndex#81",
+      "type": "function",
+      "name": "getIndex#81",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "lineRange": [
+        81,
+        88
+      ],
+      "summary": "Returns the index of a string in an array using case-insensitive comparison.",
+      "tags": [
+        "algorithm",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:toStringArray#96",
+      "type": "function",
+      "name": "toStringArray#96",
+      "filePath": "src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "lineRange": [
+        96,
+        102
+      ],
+      "summary": "Converts a symbol map to a string array ordered by integer values.",
+      "tags": [
+        "utility",
+        "conversion"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "type": "file",
+      "name": "G2PConverter.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "summary": "Grapheme-to-phoneme converter that builds weighted FSTs from dictionary entries, using composition, arc sorting, projection, and N-shortest-paths algorithms for phoneticization.",
+      "tags": [
+        "fst-operation",
+        "linguist",
+        "g2p",
+        "algorithm"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter",
+      "type": "class",
+      "name": "G2PConverter",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        50,
+        353
+      ],
+      "summary": "Grapheme-to-phoneme converter building weighted FSTs from dictionary entries using FST algorithms.",
+      "tags": [
+        "fst-operation",
+        "linguist",
+        "g2p"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#86",
+      "type": "function",
+      "name": "G2PConverter#86",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        86,
+        93
+      ],
+      "summary": "Constructs a G2P converter from a model URL and initializes internal state.",
+      "tags": [
+        "constructor",
+        "g2p"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#102",
+      "type": "function",
+      "name": "G2PConverter#102",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        102,
+        105
+      ],
+      "summary": "Constructs a G2P converter from a model file path and initializes internal state.",
+      "tags": [
+        "constructor",
+        "g2p"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:init#110",
+      "type": "function",
+      "name": "init#110",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        110,
+        128
+      ],
+      "summary": "Initializes the converter by loading the G2P model and configuring skip sequences.",
+      "tags": [
+        "g2p",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "type": "function",
+      "name": "phoneticize#140",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        140,
+        164
+      ],
+      "summary": "Converts a dictionary entry to its phonetic representation as an FST.",
+      "tags": [
+        "g2p",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#175",
+      "type": "function",
+      "name": "phoneticize#175",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        175,
+        184
+      ],
+      "summary": "Converts a single word to its phonetic representation as an FST.",
+      "tags": [
+        "g2p",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:entryToFSA#194",
+      "type": "function",
+      "name": "entryToFSA#194",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        194,
+        246
+      ],
+      "summary": "Builds a weighted finite-state acceptor from a dictionary entry.",
+      "tags": [
+        "g2p",
+        "fst"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:findAllPaths#261",
+      "type": "function",
+      "name": "findAllPaths#261",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        261,
+        332
+      ],
+      "summary": "Enumerates all paths through an FST up to the N-best results, sorted by cost.",
+      "tags": [
+        "g2p",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:loadClusters#337",
+      "type": "function",
+      "name": "loadClusters#337",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "lineRange": [
+        337,
+        352
+      ],
+      "summary": "Loads phoneme cluster definitions from symbol data.",
+      "tags": [
+        "g2p",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "type": "file",
+      "name": "Path.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "summary": "Data structure representing a path through an FST with associated cost, used by the N-shortest-paths algorithm for result tracking.",
+      "tags": [
+        "data-model",
+        "fst-operation",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path",
+      "type": "class",
+      "name": "Path",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        23,
+        99
+      ],
+      "summary": "Path through an FST with associated cost, used by N-shortest-paths for result tracking.",
+      "tags": [
+        "data-model",
+        "fst-operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#38",
+      "type": "function",
+      "name": "Path#38",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        38,
+        42
+      ],
+      "summary": "Constructs a path with the specified state sequence and semiring.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#48",
+      "type": "function",
+      "name": "Path#48",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Constructs an empty path with the specified semiring.",
+      "tags": [
+        "constructor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getPath#56",
+      "type": "function",
+      "name": "getPath#56",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        56,
+        58
+      ],
+      "summary": "Returns the state sequence represented by this path.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getCost#64",
+      "type": "function",
+      "name": "getCost#64",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        64,
+        66
+      ],
+      "summary": "Returns the accumulated cost of this path.",
+      "tags": [
+        "accessor",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setCost#72",
+      "type": "function",
+      "name": "setCost#72",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        72,
+        74
+      ],
+      "summary": "Sets the accumulated cost of this path.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setPath#80",
+      "type": "function",
+      "name": "setPath#80",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        80,
+        82
+      ],
+      "summary": "Sets the state sequence for this path.",
+      "tags": [
+        "mutator",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:toString#89",
+      "type": "function",
+      "name": "toString#89",
+      "filePath": "src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "lineRange": [
+        89,
+        98
+      ],
+      "summary": "Returns a string representation of this path.",
+      "tags": [
+        "debugging",
+        "data-model"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "class:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "class:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair#36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:Pair#36",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setLeft#41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setLeft#41",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setRight#45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:setRight#45",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getLeft#49",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getLeft#49",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getRight#53",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:getRight#53",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:hashCode#57",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:hashCode#57",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:equals#66",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:equals#66",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:toString#86",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Pair.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Pair.java:toString#86",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "class:src/edu/cmu/sphinx/fst/utils/Utils.java:Utils",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "class:src/edu/cmu/sphinx/fst/utils/Utils.java:Utils",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:search#35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:search#35",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:getIndex#81",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:getIndex#81",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:toStringArray#96",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "target": "function:src/edu/cmu/sphinx/fst/utils/Utils.java:toStringArray#96",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#86",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#86",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#102",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#102",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:init#110",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#175",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#175",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:entryToFSA#194",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:findAllPaths#261",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:loadClusters#337",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Arc.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/Fst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/ImmutableFst.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/ArcSort.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/Compose.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/ILabelCompare.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/OLabelCompare.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/Project.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/ProjectType.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/TropicalSemiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/State.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java",
+      "target": "file:src/edu/cmu/sphinx/fst/utils/Utils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#38",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#38",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#48",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:Path#48",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getPath#56",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getPath#56",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getCost#64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:getCost#64",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setCost#72",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setCost#72",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setPath#80",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:setPath#80",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:toString#89",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/g2p/Path.java:toString#89",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/g2p/Path.java",
+      "target": "file:src/edu/cmu/sphinx/fst/semiring/Semiring.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:G2PConverter#86",
+      "target": "function:src/edu/cmu/sphinx/fst/ImmutableFst.java:loadModel#163",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:init#110",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:augment#226",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:init#110",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:apply#44",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:augment#226",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/ArcSort.java:apply#44",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Compose.java:compose#55",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/Project.java:apply#31",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/NShortestPaths.java:get#111",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/g2p/G2PConverter.java:phoneticize#140",
+      "target": "function:src/edu/cmu/sphinx/fst/operations/RmEpsilon.java:get#112",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

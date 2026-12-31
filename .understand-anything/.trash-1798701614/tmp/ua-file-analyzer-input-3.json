@@ -1,0 +1,309 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/Decoder.java",
+      "language": "java",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java",
+      "language": "java",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java",
+      "language": "java",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/Partitioner.java",
+      "language": "java",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java",
+      "language": "java",
+      "sizeLines": 244,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 207,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java",
+      "language": "java",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 259,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataBlocker.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/GainControlProcessor.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java",
+      "language": "java",
+      "sizeLines": 267,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java",
+      "language": "java",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java",
+      "language": "java",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java",
+      "language": "java",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java",
+      "language": "java",
+      "sizeLines": 264,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/filter/Dither.java",
+      "language": "java",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/decoder/Decoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/NullPruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/SimplePruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/BackgroundModelNormalizer.java": [
+      "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/MaxScoreNormalizer.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/SimpleAcousticScorer.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/util/DataUtil.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurableAdapter.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/ActiveListManager.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/AlternateHypothesisManager.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/PartitionActiveListFactory.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/Partitioner.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleActiveListManager.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4ComponentList.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SortingActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/TokenHeapSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/TokenSearchManager.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordActiveListFactory.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/Scoreable.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/DataBlocker.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/GainControlProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechClassifier.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechMarker.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/BatchAGC.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/BatchCMN.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/BatchVarNorm.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/FrameDropper.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/feature/LiveCMN.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/filter/Dither.java": [
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java"
+    ]
+  }
+}

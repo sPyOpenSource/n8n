@@ -1,0 +1,352 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java",
+      "language": "java",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java",
+      "language": "java",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java",
+      "language": "java",
+      "sizeLines": 700,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java",
+      "language": "java",
+      "sizeLines": 364,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "language": "java",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java",
+      "language": "java",
+      "sizeLines": 399,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java",
+      "language": "java",
+      "sizeLines": 313,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1507,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java",
+      "language": "java",
+      "sizeLines": 625,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1486,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java",
+      "language": "java",
+      "sizeLines": 625,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "language": "java",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "language": "java",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java",
+      "language": "java",
+      "sizeLines": 1638,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/GrammarState.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java",
+      "language": "java",
+      "sizeLines": 646,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/flat/WordState.java",
+      "language": "java",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "language": "java",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "language": "java",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "language": "java",
+      "sizeLines": 445,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "language": "java",
+      "sizeLines": 547,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "language": "java",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "language": "java",
+      "sizeLines": 439,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "language": "java",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "language": "java",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/ActiveListFactory.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/StateHistoryTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/stats/WordTracker.java": [
+      "src/edu/cmu/sphinx/decoder/search/Token.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFBaseGrammar.java": [
+      "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/jsgf/JSGFGrammar.java": [
+      "src/edu/cmu/sphinx/api/Configuration.java",
+      "src/edu/cmu/sphinx/jsgf/parser/JSGFParser.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/props/ConfigurationManagerUtils.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/WordSequence.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/HMMPool.java": [
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/trainer/Buffer.java": [
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/aflat/AFlatLinguist.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/aflat/PhoneLoop.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dflat/DynamicFlatLinguist.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dflat/OutOfGrammarGraph.java": [
+      "src/edu/cmu/sphinx/decoder/scorer/ScoreProvider.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java": [
+      "src/edu/cmu/sphinx/linguist/acoustic/UnitManager.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "src/edu/cmu/sphinx/util/props/S4String.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/dictionary/Word.java": [],
+    "src/edu/cmu/sphinx/linguist/flat/AlternativeState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/FlatLinguist.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Pronunciation.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchGraph.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/util/Cache.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/GrammarState.java": [
+      "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/SentenceHMMState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/flat/WordState.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java": [],
+    "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java": [
+      "src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "src/edu/cmu/sphinx/result/Edge.java",
+      "src/edu/cmu/sphinx/result/Lattice.java",
+      "src/edu/cmu/sphinx/result/Node.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java"
+    ],
+    "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java": [
+      "src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "src/edu/cmu/sphinx/util/LogMath.java"
+    ]
+  }
+}

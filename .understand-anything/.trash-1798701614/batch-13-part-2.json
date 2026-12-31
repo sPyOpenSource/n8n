@@ -1,0 +1,1278 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "type": "file",
+      "name": "SpeedTracker.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "summary": "Tracks recognition speed and response times, reporting timing statistics via signal and result events.",
+      "tags": [
+        "instrumentation",
+        "timing",
+        "performance",
+        "listener"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Extensive property set with many timers and cumulative counters."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "class",
+      "name": "SpeedTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        29,
+        291
+      ],
+      "summary": "Defines the SpeedTracker component with 15 method(s) Key members: newProperties, initFrontEnd, initRecognizer, getName.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "function",
+      "name": "SpeedTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        88,
+        96
+      ],
+      "summary": "Constructs a new SpeedTracker.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        106,
+        114
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:initFrontEnd",
+      "type": "function",
+      "name": "initFrontEnd",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        116,
+        125
+      ],
+      "summary": "Performs the init front end operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:initRecognizer",
+      "type": "function",
+      "name": "initRecognizer",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        127,
+        139
+      ],
+      "summary": "Performs the init recognizer operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getName",
+      "type": "function",
+      "name": "getName",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        147,
+        149
+      ],
+      "summary": "Returns the name.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newResult",
+      "type": "function",
+      "name": "newResult",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        157,
+        166
+      ],
+      "summary": "Performs the new result operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:showAudioSummary",
+      "type": "function",
+      "name": "showAudioSummary",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        181,
+        196
+      ],
+      "summary": "Performs the show audio summary operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getSpeed",
+      "type": "function",
+      "name": "getSpeed",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        204,
+        210
+      ],
+      "summary": "Returns the speed.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:reset",
+      "type": "function",
+      "name": "reset",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        214,
+        218
+      ],
+      "summary": "Performs the reset operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getCumulativeSpeed",
+      "type": "function",
+      "name": "getCumulativeSpeed",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        226,
+        232
+      ],
+      "summary": "Returns the cumulativeSpeed.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:signalOccurred",
+      "type": "function",
+      "name": "signalOccurred",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        240,
+        258
+      ],
+      "summary": "Performs the signal occurred operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:statusChanged",
+      "type": "function",
+      "name": "statusChanged",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "lineRange": [
+        271,
+        290
+      ],
+      "summary": "Performs the status changed operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "type": "file",
+      "name": "Linguist.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "summary": "Defines the linguist interface responsible for providing the word graph used during recognition search.",
+      "tags": [
+        "interface",
+        "linguist",
+        "search",
+        "language-model"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/Linguist.java:Linguist",
+      "type": "class",
+      "name": "Linguist",
+      "filePath": "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "lineRange": [
+        78,
+        163
+      ],
+      "summary": "Defines the Linguist component with 5 method(s) Key members: getSearchGraph, startRecognition, stopRecognition, allocate.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "type": "file",
+      "name": "BatchForcedAlignerGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "summary": "Builds a forced-alignment grammar from a reference transcript for batch forced-alignment tasks.",
+      "tags": [
+        "grammar",
+        "forced-alignment",
+        "batch-processing",
+        "tool"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "class",
+      "name": "BatchForcedAlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        27,
+        116
+      ],
+      "summary": "Defines the BatchForcedAlignerGrammar component with 6 method(s) Key members: newProperties, createGrammar, getInitialNode, setUtterance.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "function",
+      "name": "BatchForcedAlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        37,
+        41
+      ],
+      "summary": "Constructs a new BatchForcedAlignerGrammar.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        51,
+        56
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        59,
+        103
+      ],
+      "summary": "Performs the create grammar operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:getInitialNode",
+      "type": "function",
+      "name": "getInitialNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        106,
+        109
+      ],
+      "summary": "Returns the initialNode.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:setUtterance",
+      "type": "function",
+      "name": "setUtterance",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "lineRange": [
+        112,
+        115
+      ],
+      "summary": "Sets the utterance.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "type": "file",
+      "name": "ForcedAlignerGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "summary": "Constructs a forced-aligner grammar from reference text for aligning hypotheses to transcripts.",
+      "tags": [
+        "grammar",
+        "forced-alignment",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "class",
+      "name": "ForcedAlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "lineRange": [
+        26,
+        95
+      ],
+      "summary": "Defines the ForcedAlignerGrammar component with 5 method(s) Key members: createGrammar, createGrammar, createForcedAlignerGrammar.",
+      "tags": [
+        "component",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "function",
+      "name": "ForcedAlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "lineRange": [
+        30,
+        32
+      ],
+      "summary": "Constructs a new ForcedAlignerGrammar.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:createForcedAlignerGrammar",
+      "type": "function",
+      "name": "createForcedAlignerGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "lineRange": [
+        68,
+        94
+      ],
+      "summary": "Performs the create forced aligner grammar operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "file",
+      "name": "Recognizer.java",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "summary": "Core recognizer component that manages decoding, state transitions, and result/state listeners during recognition.",
+      "tags": [
+        "entry-point",
+        "recognizer",
+        "search",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "class",
+      "name": "Recognizer",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        52,
+        243
+      ],
+      "summary": "Defines the Recognizer component with 16 method(s) Key members: newProperties, recognize, recognize, checkState.",
+      "tags": [
+        "entry-point",
+        "recognizer",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "function",
+      "name": "Recognizer",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        72,
+        76
+      ],
+      "summary": "Constructs a new Recognizer.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        84,
+        90
+      ],
+      "summary": "Configures the component from a property sheet.",
+      "tags": [
+        "configuration",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:recognize",
+      "type": "function",
+      "name": "recognize",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        101,
+        111
+      ],
+      "summary": "Performs the recognize operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:allocate",
+      "type": "function",
+      "name": "allocate",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        157,
+        163
+      ],
+      "summary": "Performs the allocate operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:deallocate",
+      "type": "function",
+      "name": "deallocate",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        171,
+        176
+      ],
+      "summary": "Performs the deallocate operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:getState",
+      "type": "function",
+      "name": "getState",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        183,
+        185
+      ],
+      "summary": "Returns the state.",
+      "tags": [
+        "accessor",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:resetMonitors",
+      "type": "function",
+      "name": "resetMonitors",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        188,
+        193
+      ],
+      "summary": "Performs the reset monitors operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addResultListener",
+      "type": "function",
+      "name": "addResultListener",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        201,
+        204
+      ],
+      "summary": "Performs the add result listener operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addStateListener",
+      "type": "function",
+      "name": "addStateListener",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        212,
+        214
+      ],
+      "summary": "Performs the add state listener operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeResultListener",
+      "type": "function",
+      "name": "removeResultListener",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        221,
+        224
+      ],
+      "summary": "Performs the remove result listener operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeStateListener",
+      "type": "function",
+      "name": "removeStateListener",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        231,
+        233
+      ],
+      "summary": "Performs the remove state listener operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "lineRange": [
+        238,
+        241
+      ],
+      "summary": "Performs the to string operation.",
+      "tags": [
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "file",
+      "name": "StateListener.java",
+      "filePath": "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "summary": "Interface for receiving recognizer state-change notifications such as allocation and deallocation.",
+      "tags": [
+        "interface",
+        "listener",
+        "state-management"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Single-method statusChanged listener contract."
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/recognizer/StateListener.java:StateListener",
+      "type": "class",
+      "name": "StateListener",
+      "filePath": "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "lineRange": [
+        20,
+        28
+      ],
+      "summary": "Defines the StateListener component with 1 method(s) Key members: statusChanged.",
+      "tags": [
+        "interface",
+        "listener",
+        "component-model"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:SpeedTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:initFrontEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:initRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:newResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:showAudioSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getSpeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getSpeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:reset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:reset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getCumulativeSpeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:getCumulativeSpeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:signalOccurred",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:signalOccurred",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:statusChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java:statusChanged",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/SpeedTracker.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/Linguist.java:Linguist",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/Linguist.java:Linguist",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/Linguist.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:BatchForcedAlignerGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:getInitialNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:getInitialNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:setUtterance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java:setUtterance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/BatchForcedAlignerGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:ForcedAlignerGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java:createForcedAlignerGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/ForcedAlignerGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "class:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "class:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:Recognizer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:recognize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:recognize",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:allocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:allocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:deallocate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:deallocate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:getState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:getState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:resetMonitors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:resetMonitors",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addResultListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addResultListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addStateListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:addStateListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeResultListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeResultListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeStateListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:removeStateListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "function:src/edu/cmu/sphinx/recognizer/Recognizer.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/Decoder.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/instrumentation/Monitor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/instrumentation/Resetable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "target": "class:src/edu/cmu/sphinx/recognizer/StateListener.java:StateListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "target": "class:src/edu/cmu/sphinx/recognizer/StateListener.java:StateListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

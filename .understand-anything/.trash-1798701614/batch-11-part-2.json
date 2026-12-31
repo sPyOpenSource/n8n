@@ -1,0 +1,1159 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "file",
+      "name": "DataProcessor.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "summary": "Interface for front-end signal-processing pipeline elements that produce Data and link to a predecessor.",
+      "tags": [
+        "interface",
+        "frontend",
+        "pipeline",
+        "data-processor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/DataProcessor.java:DataProcessor",
+      "type": "class",
+      "name": "DataProcessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "lineRange": [
+        35,
+        68
+      ],
+      "summary": "Interface for front-end processors that transform Data and chain via a predecessor.",
+      "tags": [
+        "interface",
+        "frontend",
+        "pipeline",
+        "data-processor"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "type": "file",
+      "name": "Signal.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/Signal.java",
+      "summary": "Data object carrying a timestamp and optional properties to signal events between front-end processors.",
+      "tags": [
+        "signal",
+        "data",
+        "frontend",
+        "event"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/Signal.java:Signal",
+      "type": "class",
+      "name": "Signal",
+      "filePath": "src/edu/cmu/sphinx/frontend/Signal.java",
+      "lineRange": [
+        27,
+        68
+      ],
+      "summary": "Data object carrying a creation timestamp and a lazily initialized property map for front-end events.",
+      "tags": [
+        "signal",
+        "data",
+        "frontend",
+        "event"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "type": "file",
+      "name": "DataProducer.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "summary": "Interface for components that generate Data and register data listeners.",
+      "tags": [
+        "interface",
+        "data-producer",
+        "listener",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java:DataProducer",
+      "type": "class",
+      "name": "DataProducer",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "lineRange": [
+        6,
+        18
+      ],
+      "summary": "Interface for components that emit Data objects to registered listeners.",
+      "tags": [
+        "interface",
+        "data-producer",
+        "listener"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "file",
+      "name": "SpeechEndSignal.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "summary": "Signal indicating the end of speech, carried between front-end processors.",
+      "tags": [
+        "signal",
+        "speech-endpoint",
+        "frontend",
+        "data"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java:SpeechEndSignal",
+      "type": "class",
+      "name": "SpeechEndSignal",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "lineRange": [
+        19,
+        46
+      ],
+      "summary": "Signal subclass marking the end of a speech segment, extending Signal.",
+      "tags": [
+        "signal",
+        "speech-endpoint",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "type": "file",
+      "name": "SpeechStartSignal.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "summary": "Signal indicating the start of speech, carried between front-end processors.",
+      "tags": [
+        "signal",
+        "speech-start",
+        "frontend",
+        "data"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java:SpeechStartSignal",
+      "type": "class",
+      "name": "SpeechStartSignal",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "lineRange": [
+        19,
+        46
+      ],
+      "summary": "Signal subclass marking the start of a speech segment, extending Signal.",
+      "tags": [
+        "signal",
+        "speech-start",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "type": "file",
+      "name": "AudioFileProcessListener.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "summary": "Interface handling audio-file processing lifecycle events (started/finished) for data sources.",
+      "tags": [
+        "listener",
+        "audio-file",
+        "frontend",
+        "interface"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java:AudioFileProcessListener",
+      "type": "class",
+      "name": "AudioFileProcessListener",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "lineRange": [
+        14,
+        30
+      ],
+      "summary": "Interface notified when an audio file data source starts or finishes processing a file.",
+      "tags": [
+        "listener",
+        "audio-file",
+        "interface",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "type": "file",
+      "name": "ConcatAudioFileDataSource.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "summary": "Concatenates multiple audio files into one continuous stream, emitting start/end signals around each file.",
+      "tags": [
+        "audio-source",
+        "concatenation",
+        "stream",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:ConcatAudioFileDataSource",
+      "type": "class",
+      "name": "ConcatAudioFileDataSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "lineRange": [
+        23,
+        227
+      ],
+      "summary": "Data source that concatenates multiple audio files into one stream via a SequenceInputStream and notifies listeners per file.",
+      "tags": [
+        "audio-source",
+        "concatenation",
+        "stream",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "lineRange": [
+        42,
+        55
+      ],
+      "summary": "Builds a SequenceInputStream over the configured batch file URLs.",
+      "tags": [
+        "initialization",
+        "audio-stream",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:setBatchFiles",
+      "type": "function",
+      "name": "setBatchFiles",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "lineRange": [
+        61,
+        72
+      ],
+      "summary": "Converts a list of audio files to URLs and configures them as the batch source.",
+      "tags": [
+        "configuration",
+        "audio-files",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:readDriver",
+      "type": "function",
+      "name": "readDriver",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "lineRange": [
+        84,
+        105
+      ],
+      "summary": "Parses a driver file into a list of audio file URLs.",
+      "tags": [
+        "file-parsing",
+        "audio-files",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "type": "file",
+      "name": "ConcatFileDataSource.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "summary": "Concatenates headerless audio files into a stream, optionally inserting silence and writing a HUB-4 style transcript.",
+      "tags": [
+        "audio-source",
+        "concatenation",
+        "transcript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:ConcatFileDataSource",
+      "type": "class",
+      "name": "ConcatFileDataSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "lineRange": [
+        75,
+        432
+      ],
+      "summary": "Data source concatenating headerless audio files with optional silence insertion and HUB-4 transcript generation.",
+      "tags": [
+        "audio-source",
+        "concatenation",
+        "transcript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:ConcatFileDataSource",
+      "type": "function",
+      "name": "ConcatFileDataSource",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "lineRange": [
+        139,
+        159
+      ],
+      "summary": "Constructs a concatenating file data source with sample format and batch settings.",
+      "tags": [
+        "constructor",
+        "audio-source",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "lineRange": [
+        170,
+        183
+      ],
+      "summary": "Configures silence, skip, transcript and batch-file properties from a property sheet.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:initialize",
+      "type": "function",
+      "name": "initialize",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "lineRange": [
+        187,
+        209
+      ],
+      "summary": "Opens the transcript and batch file and builds the input stream enumeration.",
+      "tags": [
+        "initialization",
+        "audio-stream",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "type": "file",
+      "name": "FrontEndUtils.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "summary": "Utility for locating a DataProcessor of a given type preceding a processor in a front-end chain.",
+      "tags": [
+        "utility",
+        "frontend",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java:FrontEndUtils",
+      "type": "class",
+      "name": "FrontEndUtils",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "lineRange": [
+        11,
+        36
+      ],
+      "summary": "Static utility that walks a front-end chain to find a predecessor DataProcessor of a given type.",
+      "tags": [
+        "utility",
+        "frontend",
+        "helper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java:getFrontEndProcessor",
+      "type": "function",
+      "name": "getFrontEndProcessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "lineRange": [
+        22,
+        35
+      ],
+      "summary": "Walks the predecessor chain to locate a DataProcessor of the requested type.",
+      "tags": [
+        "utility",
+        "frontend-chain",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "type": "file",
+      "name": "StreamHTKCepstrum.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "summary": "Reads HTK-format binary cepstral feature vectors from an input stream and emits them as Data objects.",
+      "tags": [
+        "cepstrum",
+        "feature-extraction",
+        "frontend",
+        "audio-stream"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:StreamHTKCepstrum",
+      "type": "class",
+      "name": "StreamHTKCepstrum",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "lineRange": [
+        33,
+        227
+      ],
+      "summary": "BaseDataProcessor that reads HTK-format cepstral frames from an input stream and emits DoubleData per frame.",
+      "tags": [
+        "cepstrum",
+        "feature-extraction",
+        "frontend",
+        "audio-stream"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "lineRange": [
+        85,
+        97
+      ],
+      "summary": "Configures frame/shift size, endianness and sample rate from properties.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:setInputStream",
+      "type": "function",
+      "name": "setInputStream",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "lineRange": [
+        118,
+        155
+      ],
+      "summary": "Opens the HTK header, reads cepstral parameters and prepares the binary stream.",
+      "tags": [
+        "initialization",
+        "audio-stream",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "lineRange": [
+        174,
+        226
+      ],
+      "summary": "Emits start/end signals and returns successive cepstral frames as DoubleData.",
+      "tags": [
+        "data-production",
+        "cepstrum",
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "type": "file",
+      "name": "WavWriter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "summary": "Buffers audio data and writes numbered WAV files on utterance boundaries using the Java Sound API.",
+      "tags": [
+        "audio-writer",
+        "wav",
+        "java-sound",
+        "data-processor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/util/WavWriter.java:WavWriter",
+      "type": "class",
+      "name": "WavWriter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        21,
+        256
+      ],
+      "summary": "BaseDataProcessor that buffers audio and writes numbered WAV files at utterance boundaries.",
+      "tags": [
+        "audio-writer",
+        "wav",
+        "java-sound",
+        "data-processor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:WavWriter",
+      "type": "function",
+      "name": "WavWriter",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        59,
+        74
+      ],
+      "summary": "Constructs a WavWriter with output pattern, bit depth and capture settings.",
+      "tags": [
+        "constructor",
+        "audio-writer",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        82,
+        98
+      ],
+      "summary": "Configures output pattern, bit depth and capture settings from properties.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        100,
+        143
+      ],
+      "summary": "Buffers audio samples and writes a WAV file on utterance end signals.",
+      "tags": [
+        "audio-writing",
+        "data-processing",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getNextFreeIndex",
+      "type": "function",
+      "name": "getNextFreeIndex",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        146,
+        165
+      ],
+      "summary": "Finds the lowest unused numeric index for the output file name pattern.",
+      "tags": [
+        "file-naming",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getTargetType",
+      "type": "function",
+      "name": "getTargetType",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        186,
+        196
+      ],
+      "summary": "Looks up the WAV audio file format type supported by the system.",
+      "tags": [
+        "audio-format",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:valuesToBytes",
+      "type": "function",
+      "name": "valuesToBytes",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        210,
+        230
+      ],
+      "summary": "Converts an array of double sample values into a byte array.",
+      "tags": [
+        "audio-conversion",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:writeFile",
+      "type": "function",
+      "name": "writeFile",
+      "filePath": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "lineRange": [
+        238,
+        255
+      ],
+      "summary": "Writes buffered audio data to a numbered WAV file via the Java Sound API.",
+      "tags": [
+        "audio-writing",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "type": "file",
+      "name": "AccuracyTracker.java",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "summary": "Abstract tracker that monitors recognition results and state changes to report word/sentence accuracy statistics.",
+      "tags": [
+        "instrumentation",
+        "accuracy-tracking",
+        "recognizer-monitor",
+        "abstract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:AccuracyTracker",
+      "type": "class",
+      "name": "AccuracyTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "lineRange": [
+        24,
+        186
+      ],
+      "summary": "Abstract instrumentation component that tracks recognition results and state changes to compute accuracy statistics.",
+      "tags": [
+        "instrumentation",
+        "accuracy-tracking",
+        "recognizer-monitor",
+        "abstract"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:AccuracyTracker",
+      "type": "function",
+      "name": "AccuracyTracker",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "lineRange": [
+        71,
+        85
+      ],
+      "summary": "Constructs the tracker, initializes the recognizer and configures the NIST aligner.",
+      "tags": [
+        "constructor",
+        "instrumentation",
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "lineRange": [
+        95,
+        108
+      ],
+      "summary": "Configures the recognizer and display flags from a property sheet.",
+      "tags": [
+        "configuration",
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:initRecognizer",
+      "type": "function",
+      "name": "initRecognizer",
+      "filePath": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "lineRange": [
+        110,
+        122
+      ],
+      "summary": "Registers or re-registers this tracker as a result and state listener on a recognizer.",
+      "tags": [
+        "listener-registration",
+        "recognizer",
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/BatchFile.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "file:src/edu/cmu/sphinx/util/ReferenceSource.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "file:src/edu/cmu/sphinx/util/Utilities.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/result/Result.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "file:src/edu/cmu/sphinx/util/NISTAlign.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessor.java:DataProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/Signal.java:Signal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java:DataProducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java:SpeechEndSignal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java:SpeechStartSignal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java:AudioFileProcessListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:ConcatAudioFileDataSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:setBatchFiles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:readDriver",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:ConcatFileDataSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:ConcatFileDataSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:initialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java:FrontEndUtils",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java:getFrontEndProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:StreamHTKCepstrum",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:setInputStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/WavWriter.java:WavWriter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:WavWriter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getNextFreeIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:getTargetType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:valuesToBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/util/WavWriter.java:writeFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:AccuracyTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:AccuracyTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "function:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:initRecognizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/DataProcessor.java:DataProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/Signal.java:Signal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java:DataProducer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java:SpeechEndSignal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java:SpeechStartSignal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java:AudioFileProcessListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java:ConcatAudioFileDataSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java:ConcatFileDataSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java:FrontEndUtils",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java:StreamHTKCepstrum",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/util/WavWriter.java:WavWriter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "target": "class:src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java:AccuracyTracker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "type": "file",
+      "name": "CompositeSenone.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "summary": "CompositeSenone extends ScoreCachingSenone to combine multiple senones into a single weighted composite scorer.",
+      "tags": [
+        "acoustic-model",
+        "senone",
+        "scoring",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:CompositeSenone",
+      "type": "class",
+      "name": "CompositeSenone",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "lineRange": [
+        30,
+        185
+      ],
+      "summary": "CompositeSenone extends ScoreCachingSenone to combine multiple senones into a single weighted composite scorer.",
+      "tags": [
+        "acoustic-model",
+        "senone",
+        "scoring",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:calculateScore",
+      "type": "function",
+      "name": "calculateScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "lineRange": [
+        80,
+        96
+      ],
+      "summary": "Scores the feature frame by taking the maximum weighted score over the composite senones and caching it.",
+      "tags": [
+        "scoring",
+        "senone",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "type": "file",
+      "name": "GaussianMixture.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "summary": "Represents a Gaussian mixture acoustic model that scores feature frames across mixture components and weights.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "scoring",
+        "tied-state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:GaussianMixture",
+      "type": "class",
+      "name": "GaussianMixture",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "lineRange": [
+        27,
+        196
+      ],
+      "summary": "Represents a Gaussian mixture acoustic model that scores feature frames across mixture components and weights.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "scoring",
+        "tied-state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateScore",
+      "type": "function",
+      "name": "calculateScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "lineRange": [
+        111,
+        128
+      ],
+      "summary": "Computes the total mixture score by summing component scores per stream weighted by log mixture weights.",
+      "tags": [
+        "scoring",
+        "gaussian-mixture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateComponentScore",
+      "type": "function",
+      "name": "calculateComponentScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "lineRange": [
+        137,
+        152
+      ],
+      "summary": "Returns per-component mixture scores for the feature across all streams.",
+      "tags": [
+        "scoring",
+        "gaussian-mixture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "type": "file",
+      "name": "GaussianWeights.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "summary": "Stores per-state Gaussian mixture weights and converts them to a pool representation for tied-state acoustic models.",
+      "tags": [
+        "acoustic-model",
+        "mixture-weights",
+        "tied-state",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java:GaussianWeights",
+      "type": "class",
+      "name": "GaussianWeights",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "lineRange": [
+        17,
+        66
+      ],
+      "summary": "Stores per-state Gaussian mixture weights and converts them to a pool representation for tied-state acoustic models.",
+      "tags": [
+        "acoustic-model",
+        "mixture-weights",
+        "tied-state",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "file",
+      "name": "MixtureComponent.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "summary": "Represents a single Gaussian component with mean/variance transformations and precomputed distance scoring for acoustic features.",
+      "tags": [
+        "acoustic-model",
+        "gaussian",
+        "scoring",
+        "transformation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:MixtureComponent",
+      "type": "class",
+      "name": "MixtureComponent",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "lineRange": [
+        32,
+        342
+      ],
+      "summary": "Represents a single Gaussian component with mean/variance transformations and precomputed distance scoring for acoustic features.",
+      "tags": [
+        "acoustic-model",
+        "gaussian",
+        "scoring",
+        "transformation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:getScore",
+      "type": "function",
+      "name": "getScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "lineRange": [
+        178,
+        212
+      ],
+      "summary": "Computes the Gaussian log-likelihood score for a feature frame using precomputed distance terms for FloatData or DoubleData.",
+      "tags": [
+        "scoring",
+        "gaussian",
+        "feature-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:precomputeDistance",
+      "type": "function",
+      "name": "precomputeDistance",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "lineRange": [
+        226,
+        251
+      ],
+      "summary": "Precomputes transformed precision values and the constant log-normalization factor used during scoring.",
+      "tags": [
+        "precompute",
+        "gaussian",
+        "normalization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:transformStats",
+      "type": "function",
+      "name": "transformStats",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "lineRange": [
+        255,
+        303
+      ],
+      "summary": "Applies mean and variance transformation matrices and vectors to derive transformed statistics.",
+      "tags": [
+        "transformation",
+        "gaussian",
+        "statistics"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:clone",
+      "type": "function",
+      "name": "clone",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "lineRange": [
+        305,
+        335
+      ],
+      "summary": "Creates a deep copy of the mixture component including transformed statistics.",
+      "tags": [
+        "clone",
+        "gaussian"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "type": "file",
+      "name": "ScoreCachingSenone.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "summary": "Abstract base class for senones that caches the score computed for the current feature frame.",
+      "tags": [
+        "acoustic-model",
+        "senone",
+        "caching",
+        "abstract-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "class",
+      "name": "ScoreCachingSenone",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "lineRange": [
+        17,
+        54
+      ],
+      "summary": "Abstract base class for senones that caches the score computed for the current feature frame.",
+      "tags": [
+        "acoustic-model",
+        "senone",
+        "caching",
+        "abstract-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "type": "file",
+      "name": "DiagGmm.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "summary": "Kaldi-style diagonal Gaussian mixture model loaded from text model files, extending ScoreCachingSenone.",
+      "tags": [
+        "acoustic-model",
+        "kaldi",
+        "gaussian-mixture",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:DiagGmm",
+      "type": "class",
+      "name": "DiagGmm",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "lineRange": [
+        16,
+        110
+      ],
+      "summary": "Kaldi-style diagonal Gaussian mixture model loaded from text model files, extending ScoreCachingSenone.",
+      "tags": [
+        "acoustic-model",
+        "kaldi",
+        "gaussian-mixture",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:calculateComponentScore",
+      "type": "function",
+      "name": "calculateComponentScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "lineRange": [
+        71,
+        93
+      ],
+      "summary": "Computes diagonal Gaussian component scores from Kaldi-style gconst, inverse variance, and mean-inverse-variance terms.",
+      "tags": [
+        "kaldi",
+        "scoring",
+        "gaussian"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "type": "file",
+      "name": "MixtureComponentSet.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "summary": "Manages a set of mixture components with top-Gaussian pruning and score-queue caching for efficient acoustic scoring.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "pruning",
+        "scoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:MixtureComponentSet",
+      "type": "class",
+      "name": "MixtureComponentSet",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        27,
+        268
+      ],
+      "summary": "Manages a set of mixture components with top-Gaussian pruning and score-queue caching for efficient acoustic scoring.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "pruning",
+        "scoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:getStoredScores",
+      "type": "function",
+      "name": "getStoredScores",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        65,
+        77
+      ],
+      "summary": "Returns cached Gaussian scores for the requested frame, recomputing them when the queue entry is stale.",
+      "tags": [
+        "caching",
+        "scoring",
+        "gaussian-mixture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:insertTopComponent",
+      "type": "function",
+      "name": "insertTopComponent",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        90,
+        103
+      ],
+      "summary": "Inserts a component into the sorted top-Gaussian list, keeping only the best topGauNum entries.",
+      "tags": [
+        "pruning",
+        "gaussian-mixture",
+        "sorting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateTopScores",
+      "type": "function",
+      "name": "updateTopScores",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        112,
+        137
+      ],
+      "summary": "Computes and ranks Gaussian scores for the top components for a feature frame.",
+      "tags": [
+        "scoring",
+        "pruning",
+        "gaussian-mixture"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateScores",
+      "type": "function",
+      "name": "updateScores",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        173,
+        183
+      ],
+      "summary": "Recomputes scores for all components in the set from a feature frame.",
+      "tags": [
+        "scoring",
+        "gaussian-mixture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:concatenate",
+      "type": "function",
+      "name": "concatenate",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "lineRange": [
+        226,
+        236
+      ],
+      "summary": "Concatenates two component arrays into a single array.",
+      "tags": [
+        "utility",
+        "array"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "type": "file",
+      "name": "PrunableMixtureComponent.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "summary": "Extends MixtureComponent with threshold-based pruning and cached partial scores for top-Gaussian selection.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "pruning",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:PrunableMixtureComponent",
+      "type": "class",
+      "name": "PrunableMixtureComponent",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "lineRange": [
+        20,
+        108
+      ],
+      "summary": "Extends MixtureComponent with threshold-based pruning and cached partial scores for top-Gaussian selection.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "pruning",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:convertScore",
+      "type": "function",
+      "name": "convertScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "lineRange": [
+        41,
+        57
+      ],
+      "summary": "Converts raw component scores into log-domain values and updates stored and partial scores.",
+      "tags": [
+        "scoring",
+        "conversion",
+        "gaussian"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:isTopComponent",
+      "type": "function",
+      "name": "isTopComponent",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "lineRange": [
+        59,
+        77
+      ],
+      "summary": "Tests whether the component partial score exceeds a threshold to decide membership among the top Gaussians.",
+      "tags": [
+        "pruning",
+        "scoring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:updateScore",
+      "type": "function",
+      "name": "updateScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "lineRange": [
+        79,
+        94
+      ],
+      "summary": "Recalculates and caches the component score for a feature frame.",
+      "tags": [
+        "scoring",
+        "caching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "type": "file",
+      "name": "SetBasedGaussianMixture.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "summary": "Gaussian mixture that delegates scoring to a shared MixtureComponentSet for set-based tied-mixture models.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "tied-mixture",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:SetBasedGaussianMixture",
+      "type": "class",
+      "name": "SetBasedGaussianMixture",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "lineRange": [
+        25,
+        87
+      ],
+      "summary": "Gaussian mixture that delegates scoring to a shared MixtureComponentSet for set-based tied-mixture models.",
+      "tags": [
+        "acoustic-model",
+        "gaussian-mixture",
+        "tied-mixture",
+        "scoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateScore",
+      "type": "function",
+      "name": "calculateScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "lineRange": [
+        36,
+        50
+      ],
+      "summary": "Scores the frame via the shared MixtureComponentSet, combining top-Gaussian scores with mixture weights.",
+      "tags": [
+        "scoring",
+        "gaussian-mixture",
+        "tied-mixture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateComponentScore",
+      "type": "function",
+      "name": "calculateComponentScore",
+      "filePath": "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "lineRange": [
+        58,
+        69
+      ],
+      "summary": "Returns component-level scores derived from the MixtureComponentSet for the frame.",
+      "tags": [
+        "scoring",
+        "gaussian-mixture"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:CompositeSenone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:CompositeSenone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:calculateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:calculateScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/CompositeSenone.java:CompositeSenone",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:GaussianMixture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:GaussianMixture",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateComponentScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:calculateComponentScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:GaussianMixture",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java:GaussianWeights",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java:GaussianWeights",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:MixtureComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:MixtureComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:getScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:getScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:precomputeDistance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:precomputeDistance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:transformStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:transformStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:clone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:clone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:DiagGmm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:DiagGmm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:calculateComponentScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:calculateComponentScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/kaldi/DiagGmm.java:DiagGmm",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/ScoreCachingSenone.java:ScoreCachingSenone",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:MixtureComponentSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:MixtureComponentSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:getStoredScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:getStoredScores",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:insertTopComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:insertTopComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateTopScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateTopScores",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateScores",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:concatenate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:concatenate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:PrunableMixtureComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:PrunableMixtureComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:convertScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:convertScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:isTopComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:isTopComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:updateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:updateScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/PrunableMixtureComponent.java:PrunableMixtureComponent",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java:MixtureComponent",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:SetBasedGaussianMixture",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:SetBasedGaussianMixture",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateComponentScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateComponentScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianWeights.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/MixtureComponent.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:SetBasedGaussianMixture",
+      "target": "class:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/GaussianMixture.java:GaussianMixture",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateScore",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateTopScores",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/SetBasedGaussianMixture.java:calculateComponentScore",
+      "target": "function:src/edu/cmu/sphinx/linguist/acoustic/tiedstate/tiedmixture/MixtureComponentSet.java:updateScores",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

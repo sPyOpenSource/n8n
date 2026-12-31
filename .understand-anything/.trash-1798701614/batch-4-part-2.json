@@ -1,0 +1,1012 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "type": "file",
+      "name": "FloatData.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "summary": "Float-precision data container implementing Data with stream metadata and conversion from DoubleData.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "feature-container"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "type": "file",
+      "name": "FrontEnd.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "summary": "Audio front-end pipeline that instantiates a configurable chain of data processors, drives frame extraction, and dispatches signal events.",
+      "tags": [
+        "frontend",
+        "pipeline",
+        "component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "type": "file",
+      "name": "DataBufferProcessor.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "summary": "Branches front-end data to listeners while buffering frames for downstream retrieval with optional blocking waits.",
+      "tags": [
+        "frontend",
+        "data-branching",
+        "buffer",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "type": "file",
+      "name": "DataListener.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "summary": "Callback interface for components that consume front-end data frames.",
+      "tags": [
+        "frontend",
+        "interface",
+        "callback",
+        "data-branching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "type": "file",
+      "name": "FrontEndSplitter.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "summary": "Splits the front-end data stream to multiple registered DataListener consumers.",
+      "tags": [
+        "frontend",
+        "data-branching",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "type": "file",
+      "name": "Denoise.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "summary": "Spectral-subtraction noise reduction processor that estimates noise statistics and attenuates noise in double frame data.",
+      "tags": [
+        "frontend",
+        "denoise",
+        "signal-processing",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "type": "file",
+      "name": "AbstractVoiceActivityDetector.java",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "summary": "Abstract base processor for voice activity detectors exposing the isSpeech contract.",
+      "tags": [
+        "frontend",
+        "vad",
+        "base-class",
+        "component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/FloatData.java:FloatData",
+      "type": "class",
+      "name": "FloatData",
+      "filePath": "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "lineRange": [
+        21,
+        119
+      ],
+      "summary": "Data container for float-precision sample arrays with stream metadata and double conversion.",
+      "tags": [
+        "frontend",
+        "data-model",
+        "feature-container"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/FrontEnd.java:FrontEnd",
+      "type": "class",
+      "name": "FrontEnd",
+      "filePath": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "lineRange": [
+        127,
+        303
+      ],
+      "summary": "Configurable front-end pipeline that builds and runs a chain of data processors.",
+      "tags": [
+        "frontend",
+        "pipeline",
+        "component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:DataBufferProcessor",
+      "type": "class",
+      "name": "DataBufferProcessor",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "lineRange": [
+        18,
+        172
+      ],
+      "summary": "Data processor that buffers frames and branches incoming data to listeners.",
+      "tags": [
+        "frontend",
+        "data-branching",
+        "buffer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/databranch/DataListener.java:DataListener",
+      "type": "class",
+      "name": "DataListener",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "lineRange": [
+        9,
+        16
+      ],
+      "summary": "Callback interface for receiving frames from a data-branching component.",
+      "tags": [
+        "frontend",
+        "interface",
+        "callback"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java:FrontEndSplitter",
+      "type": "class",
+      "name": "FrontEndSplitter",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "lineRange": [
+        20,
+        70
+      ],
+      "summary": "Data processor that broadcasts front-end data frames to multiple listeners.",
+      "tags": [
+        "frontend",
+        "data-branching",
+        "component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:Denoise",
+      "type": "class",
+      "name": "Denoise",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        38,
+        220
+      ],
+      "summary": "Spectral-subtraction denoiser for reducing background noise in front-end frames.",
+      "tags": [
+        "frontend",
+        "denoise",
+        "signal-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java:AbstractVoiceActivityDetector",
+      "type": "class",
+      "name": "AbstractVoiceActivityDetector",
+      "filePath": "src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "lineRange": [
+        19,
+        27
+      ],
+      "summary": "Abstract base class for front-end voice activity detectors.",
+      "tags": [
+        "frontend",
+        "vad",
+        "base-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/FloatData.java:toFloatData",
+      "type": "function",
+      "name": "toFloatData",
+      "filePath": "src/edu/cmu/sphinx/frontend/FloatData.java",
+      "lineRange": [
+        106,
+        118
+      ],
+      "summary": "Converts DoubleData values into a new FloatData instance using MatrixUtils.",
+      "tags": [
+        "conversion",
+        "data-model",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:init",
+      "type": "function",
+      "name": "init",
+      "filePath": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "lineRange": [
+        164,
+        180
+      ],
+      "summary": "Initializes the front-end processor chain, wires predecessors, and sets up the timing timer.",
+      "tags": [
+        "initialization",
+        "pipeline",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "lineRange": [
+        219,
+        230
+      ],
+      "summary": "Pulls the next data frame through the pipeline, times the operation, and fires signal listeners.",
+      "tags": [
+        "data-access",
+        "pipeline",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:toString",
+      "type": "function",
+      "name": "toString",
+      "filePath": "src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "lineRange": [
+        289,
+        301
+      ],
+      "summary": "Builds a human-readable description of the configured processor chain.",
+      "tags": [
+        "debugging",
+        "formatting",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "lineRange": [
+        78,
+        89
+      ],
+      "summary": "Reads buffer size, wait behavior, and listener component properties.",
+      "tags": [
+        "configuration",
+        "properties",
+        "buffer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:processDataFrame",
+      "type": "function",
+      "name": "processDataFrame",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "lineRange": [
+        92,
+        104
+      ],
+      "summary": "Handles incoming data frames, notifies listeners, and buffers frames within configured capacity.",
+      "tags": [
+        "data-branching",
+        "buffer",
+        "event-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "lineRange": [
+        114,
+        133
+      ],
+      "summary": "Returns the next buffered frame, optionally waiting when the buffer is empty.",
+      "tags": [
+        "data-access",
+        "buffer",
+        "blocking"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        97,
+        107
+      ],
+      "summary": "Loads denoising tuning parameters from the property sheet.",
+      "tags": [
+        "configuration",
+        "properties",
+        "denoise"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:getData",
+      "type": "function",
+      "name": "getData",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        109,
+        159
+      ],
+      "summary": "Applies spectral-subtraction denoising to incoming DoubleData frames and emits cleaned frames.",
+      "tags": [
+        "denoising",
+        "signal-processing",
+        "data-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:smooth",
+      "type": "function",
+      "name": "smooth",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        161,
+        173
+      ],
+      "summary": "Smooths gain values across frames with bounded windowing to reduce musical noise.",
+      "tags": [
+        "smoothing",
+        "signal-processing",
+        "denoise"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:tempMasking",
+      "type": "function",
+      "name": "tempMasking",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        182,
+        193
+      ],
+      "summary": "Applies temporal masking to gains using previous and current signal statistics.",
+      "tags": [
+        "masking",
+        "signal-processing",
+        "denoise"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:initStatistics",
+      "type": "function",
+      "name": "initStatistics",
+      "filePath": "src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "lineRange": [
+        210,
+        219
+      ],
+      "summary": "Initializes noise power and related statistics arrays from the first input frames.",
+      "tags": [
+        "initialization",
+        "statistics",
+        "denoise"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "file:src/edu/cmu/sphinx/util/MatrixUtils.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataStartSignal.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Double.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/FloatData.java:FloatData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FloatData.java:toFloatData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/FloatData.java:FloatData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FloatData.java:toFloatData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/FrontEnd.java:FrontEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:toString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/FrontEnd.java:FrontEnd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:toString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:DataBufferProcessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:processDataFrame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:DataBufferProcessor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:processDataFrame",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataListener.java:DataListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataListener.java:DataListener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java:FrontEndSplitter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java:FrontEndSplitter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:Denoise",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:getData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:smooth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:tempMasking",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:initStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:Denoise",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/denoise/Denoise.java",
+      "target": "function:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:getData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java:AbstractVoiceActivityDetector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java",
+      "target": "class:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java:AbstractVoiceActivityDetector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/FloatData.java:FloatData",
+      "target": "class:src/edu/cmu/sphinx/frontend/Data.java:Data",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/FrontEnd.java:FrontEnd",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:DataBufferProcessor",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java:DataBufferProcessor",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataListener.java:DataListener",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java:FrontEndSplitter",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java:FrontEndSplitter",
+      "target": "class:src/edu/cmu/sphinx/frontend/databranch/DataProducer.java:DataProducer",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/denoise/Denoise.java:Denoise",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/frontend/endpoint/AbstractVoiceActivityDetector.java:AbstractVoiceActivityDetector",
+      "target": "class:src/edu/cmu/sphinx/frontend/BaseDataProcessor.java:BaseDataProcessor",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FloatData.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DoubleData.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Data.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessingException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/Signal.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/FrontEnd.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/SignalListener.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/Configurable.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Boolean.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4ComponentList.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/DataBufferProcessor.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Integer.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/frontend/databranch/FrontEndSplitter.java",
+      "target": "file:src/edu/cmu/sphinx/frontend/databranch/DataListener.java",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/FloatData.java:toFloatData",
+      "target": "function:src/edu/cmu/sphinx/util/MatrixUtils.java:double2float",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/edu/cmu/sphinx/frontend/FrontEnd.java:init",
+      "target": "function:src/edu/cmu/sphinx/util/TimerPool.java:getTimer",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

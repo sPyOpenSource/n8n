@@ -1,0 +1,1427 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "type": "file",
+      "name": "ClassBasedLanguageModel.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "summary": "Language model wrapper that maps words to classes via a ClassMap and delegates probability queries to a backing class language model.",
+      "tags": [
+        "java",
+        "language-model",
+        "class-based",
+        "wrapper",
+        "nlp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:ClassBasedLanguageModel",
+      "type": "class",
+      "name": "ClassBasedLanguageModel",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "lineRange": [
+        24,
+        176
+      ],
+      "summary": "Language model delegating class-mapped word probabilities to an underlying class LM.",
+      "tags": [
+        "language-model",
+        "class-based",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:newProperties",
+      "type": "function",
+      "name": "newProperties",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "lineRange": [
+        64,
+        73
+      ],
+      "summary": "Declares configurable properties for the class map and class language model.",
+      "tags": [
+        "configuration",
+        "properties",
+        "language-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:getProbability",
+      "type": "function",
+      "name": "getProbability",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "lineRange": [
+        105,
+        125
+      ],
+      "summary": "Computes word-sequence probability through the class map and backing class language model.",
+      "tags": [
+        "language-model",
+        "probability",
+        "class-based"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:makeVocabulary",
+      "type": "function",
+      "name": "makeVocabulary",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "lineRange": [
+        163,
+        174
+      ],
+      "summary": "Builds the word vocabulary from all words belonging to mapped classes.",
+      "tags": [
+        "vocabulary",
+        "language-model",
+        "class-based"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "type": "file",
+      "name": "ClassMap.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "summary": "Loads class definitions and maps words, classes and class probabilities for class-based language modeling.",
+      "tags": [
+        "java",
+        "data-model",
+        "class-map",
+        "loader",
+        "nlp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:ClassMap",
+      "type": "class",
+      "name": "ClassMap",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "lineRange": [
+        21,
+        174
+      ],
+      "summary": "Class definition loader and word-to-class mapping with probabilities.",
+      "tags": [
+        "data-model",
+        "class-map",
+        "loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:loadClassDefs",
+      "type": "function",
+      "name": "loadClassDefs",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "lineRange": [
+        115,
+        139
+      ],
+      "summary": "Loads class definitions and member words from the configured class definitions file.",
+      "tags": [
+        "class-map",
+        "loader",
+        "file-io"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:checkClasses",
+      "type": "function",
+      "name": "checkClasses",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "lineRange": [
+        144,
+        160
+      ],
+      "summary": "Validates that each word belongs to at most one class and reports inconsistencies.",
+      "tags": [
+        "validation",
+        "class-map",
+        "consistency"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "type": "file",
+      "name": "FSTGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "summary": "Grammar implementation that parses finite-state transducer grammar files into grammar nodes and weighted word transitions.",
+      "tags": [
+        "java",
+        "grammar",
+        "fst",
+        "grammar-loader",
+        "speech"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:FSTGrammar",
+      "type": "class",
+      "name": "FSTGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "lineRange": [
+        88,
+        445
+      ],
+      "summary": "Grammar parsing finite-state transducer grammar files into weighted grammar graphs.",
+      "tags": [
+        "grammar",
+        "fst",
+        "grammar-loader"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "lineRange": [
+        158,
+        283
+      ],
+      "summary": "Parses an FST grammar file into grammar nodes, words and transition probabilities.",
+      "tags": [
+        "grammar",
+        "fst",
+        "parser"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:createNodes",
+      "type": "function",
+      "name": "createNodes",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "lineRange": [
+        293,
+        335
+      ],
+      "summary": "Creates grammar nodes for each parsed FST node and attaches transition arcs.",
+      "tags": [
+        "grammar",
+        "fst",
+        "graph-construction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:expandWordNodes",
+      "type": "function",
+      "name": "expandWordNodes",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "lineRange": [
+        345,
+        364
+      ],
+      "summary": "Expands word nodes into word/letter sequences and adds loop-back transitions.",
+      "tags": [
+        "grammar",
+        "fst",
+        "expansion"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "type": "file",
+      "name": "Grammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "summary": "Abstract base grammar maintaining a graph of grammar nodes and arcs with node creation, filler/silence insertion, optimization, sampling and dumping.",
+      "tags": [
+        "java",
+        "grammar",
+        "base-class",
+        "search-graph",
+        "speech"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "class",
+      "name": "Grammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        37,
+        547
+      ],
+      "summary": "Abstract grammar graph base with node creation, filler/silence insertion, optimization and sampling utilities.",
+      "tags": [
+        "grammar",
+        "base-class",
+        "search-graph"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:postProcessGrammar",
+      "type": "function",
+      "name": "postProcessGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        139,
+        150
+      ],
+      "summary": "Runs grammar post-processing such as optimization after grammar creation.",
+      "tags": [
+        "grammar",
+        "post-processing",
+        "optimization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpStatistics",
+      "type": "function",
+      "name": "dumpStatistics",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        154,
+        165
+      ],
+      "summary": "Prints grammar statistics including node and word counts.",
+      "tags": [
+        "grammar",
+        "statistics",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpRandomSentences",
+      "type": "function",
+      "name": "dumpRandomSentences",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        175,
+        190
+      ],
+      "summary": "Generates and prints a number of random sentences from the grammar.",
+      "tags": [
+        "grammar",
+        "sampling",
+        "debugging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:getRandomSentence",
+      "type": "function",
+      "name": "getRandomSentence",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        221,
+        233
+      ],
+      "summary": "Samples a random path through the grammar and returns its sentence.",
+      "tags": [
+        "grammar",
+        "sampling",
+        "sentence"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:selectRandomSuccessor",
+      "type": "function",
+      "name": "selectRandomSuccessor",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        242,
+        275
+      ],
+      "summary": "Chooses a successor grammar node according to arc probabilities.",
+      "tags": [
+        "grammar",
+        "sampling",
+        "probability"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:createGrammarNode",
+      "type": "function",
+      "name": "createGrammarNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        353,
+        374
+      ],
+      "summary": "Creates and registers a grammar node with an identity and alternatives.",
+      "tags": [
+        "grammar",
+        "node-creation",
+        "factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        450,
+        467
+      ],
+      "summary": "Adds a grammar node to the grammar and indexes it by node identity.",
+      "tags": [
+        "grammar",
+        "graph-construction",
+        "indexing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:addSilenceWords",
+      "type": "function",
+      "name": "addSilenceWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        482,
+        497
+      ],
+      "summary": "Inserts optional silence nodes and arcs into the grammar.",
+      "tags": [
+        "grammar",
+        "silence",
+        "graph-construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:addFillerWords",
+      "type": "function",
+      "name": "addFillerWords",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        501,
+        527
+      ],
+      "summary": "Inserts filler-word alternatives between grammar words.",
+      "tags": [
+        "grammar",
+        "filler",
+        "graph-construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:getInterWordFillers",
+      "type": "function",
+      "name": "getInterWordFillers",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "lineRange": [
+        535,
+        546
+      ],
+      "summary": "Collects filler grammar nodes that may occur between words.",
+      "tags": [
+        "grammar",
+        "filler",
+        "lookup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "type": "file",
+      "name": "GrammarArc.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "summary": "Single transition out of a grammar node carrying the destination node and log-domain probability.",
+      "tags": [
+        "java",
+        "data-model",
+        "grammar",
+        "arc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java:GrammarArc",
+      "type": "class",
+      "name": "GrammarArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "lineRange": [
+        23,
+        59
+      ],
+      "summary": "Arc connecting a grammar node to a successor with a log probability.",
+      "tags": [
+        "data-model",
+        "grammar",
+        "arc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "type": "file",
+      "name": "GrammarNode.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "summary": "Node in a grammar graph storing word alternatives, successor arcs and final status, with optimization, traversal and DOT/GDL export.",
+      "tags": [
+        "java",
+        "data-model",
+        "grammar",
+        "graph-node",
+        "traversal"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:GrammarNode",
+      "type": "class",
+      "name": "GrammarNode",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        32,
+        439
+      ],
+      "summary": "Grammar graph node with alternatives, successors, final flag, traversal and DOT/GDL dumping.",
+      "tags": [
+        "data-model",
+        "grammar",
+        "graph-node"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:optimize",
+      "type": "function",
+      "name": "optimize",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        91,
+        107
+      ],
+      "summary": "Optimizes a grammar node by folding redundant alternatives and arcs.",
+      "tags": [
+        "grammar",
+        "optimization",
+        "graph-node"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:optimizeArc",
+      "type": "function",
+      "name": "optimizeArc",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        117,
+        126
+      ],
+      "summary": "Optimizes a single grammar arc by collapsing pass-through nodes.",
+      "tags": [
+        "grammar",
+        "optimization",
+        "arc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:add",
+      "type": "function",
+      "name": "add",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        207,
+        216
+      ],
+      "summary": "Adds a successor grammar node with the given log probability.",
+      "tags": [
+        "grammar",
+        "graph-construction",
+        "arc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverse",
+      "type": "function",
+      "name": "traverse",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        233,
+        277
+      ],
+      "summary": "Recursively traverses successors collecting reachable nodes with log probabilities.",
+      "tags": [
+        "grammar",
+        "traversal",
+        "graph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverseGDL",
+      "type": "function",
+      "name": "traverseGDL",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        287,
+        309
+      ],
+      "summary": "Writes a GDL graph description of reachable grammar nodes.",
+      "tags": [
+        "grammar",
+        "export",
+        "gdl"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpGDL",
+      "type": "function",
+      "name": "dumpGDL",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        368,
+        382
+      ],
+      "summary": "Dumps the grammar graph in GDL format to a file.",
+      "tags": [
+        "grammar",
+        "export",
+        "debugging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpDot",
+      "type": "function",
+      "name": "dumpDot",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        407,
+        418
+      ],
+      "summary": "Writes the grammar graph in Graphviz DOT format.",
+      "tags": [
+        "grammar",
+        "export",
+        "dot"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverseDot",
+      "type": "function",
+      "name": "traverseDot",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "lineRange": [
+        421,
+        438
+      ],
+      "summary": "Recursively emits DOT edges for reachable grammar nodes.",
+      "tags": [
+        "grammar",
+        "export",
+        "dot"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "type": "file",
+      "name": "LMGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "summary": "Grammar that constructs a search graph from a language model vocabulary and n-gram probabilities.",
+      "tags": [
+        "java",
+        "grammar",
+        "language-model",
+        "ngram"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:LMGrammar",
+      "type": "class",
+      "name": "LMGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "lineRange": [
+        33,
+        116
+      ],
+      "summary": "Grammar generating a graph from language model probabilities.",
+      "tags": [
+        "grammar",
+        "language-model",
+        "ngram"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "lineRange": [
+        70,
+        115
+      ],
+      "summary": "Builds a linear grammar graph from the language model vocabulary and probabilities.",
+      "tags": [
+        "grammar",
+        "language-model",
+        "graph-construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "type": "file",
+      "name": "LatticeGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "summary": "Grammar that converts a recognition result lattice into a grammar graph with nodes and word arcs.",
+      "tags": [
+        "java",
+        "grammar",
+        "lattice",
+        "result"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:LatticeGrammar",
+      "type": "class",
+      "name": "LatticeGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "lineRange": [
+        26,
+        94
+      ],
+      "summary": "Grammar built from a recognition result lattice.",
+      "tags": [
+        "grammar",
+        "lattice",
+        "result"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "lineRange": [
+        56,
+        86
+      ],
+      "summary": "Converts a result lattice into a grammar graph of nodes and word arcs.",
+      "tags": [
+        "grammar",
+        "lattice",
+        "graph-construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "type": "file",
+      "name": "SimpleWordListGrammar.java",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "summary": "Grammar that builds a simple word-list graph from a text file, with optional looping between start and end.",
+      "tags": [
+        "java",
+        "grammar",
+        "word-list",
+        "grammar-loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:SimpleWordListGrammar",
+      "type": "class",
+      "name": "SimpleWordListGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "lineRange": [
+        42,
+        128
+      ],
+      "summary": "Grammar reading a word list file into a simple optionally looping graph.",
+      "tags": [
+        "grammar",
+        "word-list",
+        "grammar-loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:createGrammar",
+      "type": "function",
+      "name": "createGrammar",
+      "filePath": "src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "lineRange": [
+        99,
+        127
+      ],
+      "summary": "Reads a word list file and builds a grammar graph, optionally looping back to start.",
+      "tags": [
+        "grammar",
+        "word-list",
+        "graph-construction"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/Timer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Word.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/language/ngram/LanguageModel.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/WordSequence.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/S4Component.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/TimerPool.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/linguist/dictionary/Dictionary.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/result/Edge.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/result/Lattice.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/result/Node.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/ExtendedStreamTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "target": "file:src/edu/cmu/sphinx/util/LogMath.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:ClassBasedLanguageModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:ClassBasedLanguageModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:newProperties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:newProperties",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:getProbability",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:getProbability",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassBasedLanguageModel.java:makeVocabulary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:ClassMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:ClassMap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:loadClassDefs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/classes/ClassMap.java:checkClasses",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:FSTGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:FSTGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:createNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:expandWordNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:postProcessGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpStatistics",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpRandomSentences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:dumpRandomSentences",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:getRandomSentence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:getRandomSentence",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:selectRandomSuccessor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:createGrammarNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:addSilenceWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:addFillerWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:getInterWordFillers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java:GrammarArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarArc.java:GrammarArc",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:GrammarNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:GrammarNode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:optimize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:optimizeArc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:add",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverseGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpGDL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpGDL",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpDot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:dumpDot",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/GrammarNode.java:traverseDot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:LMGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:LMGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:LatticeGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:LatticeGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:SimpleWordListGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:SimpleWordListGrammar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java",
+      "target": "function:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:createGrammar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/grammar/FSTGrammar.java:FSTGrammar",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/grammar/LMGrammar.java:LMGrammar",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/grammar/LatticeGrammar.java:LatticeGrammar",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:src/edu/cmu/sphinx/linguist/language/grammar/SimpleWordListGrammar.java:SimpleWordListGrammar",
+      "target": "class:src/edu/cmu/sphinx/linguist/language/grammar/Grammar.java:Grammar",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

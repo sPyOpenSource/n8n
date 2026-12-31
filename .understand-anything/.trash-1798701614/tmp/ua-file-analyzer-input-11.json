@@ -1,0 +1,267 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {
+      "path": "src/edu/cmu/sphinx/decoder/AbstractDecoder.java",
+      "language": "java",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/FrameDecoder.java",
+      "language": "java",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/ResultProducer.java",
+      "language": "java",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "language": "java",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java",
+      "language": "java",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "language": "java",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java",
+      "language": "java",
+      "sizeLines": 676,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java",
+      "language": "java",
+      "sizeLines": 497,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java",
+      "language": "java",
+      "sizeLines": 796,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/Signal.java",
+      "language": "java",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java",
+      "language": "java",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "language": "java",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java",
+      "language": "java",
+      "sizeLines": 432,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java",
+      "language": "java",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java",
+      "language": "java",
+      "sizeLines": 227,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/frontend/util/WavWriter.java",
+      "language": "java",
+      "sizeLines": 256,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java",
+      "language": "java",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/decoder/AbstractDecoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/FrameDecoder.java": [
+      "src/edu/cmu/sphinx/decoder/search/SearchManager.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java",
+      "src/edu/cmu/sphinx/result/Result.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/ResultListener.java": [
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/ResultProducer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/pruner/Pruner.java": [
+      "src/edu/cmu/sphinx/decoder/search/ActiveList.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java": [
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/scorer/ScoreNormalizer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/ActiveList.java": [],
+    "src/edu/cmu/sphinx/decoder/search/SearchManager.java": [
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/SimpleBreadthFirstSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstLookaheadSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Loader.java",
+      "src/edu/cmu/sphinx/linguist/acoustic/tiedstate/Sphinx3Loader.java",
+      "src/edu/cmu/sphinx/linguist/allphone/PhoneHmmSearchState.java",
+      "src/edu/cmu/sphinx/linguist/Linguist.java",
+      "src/edu/cmu/sphinx/linguist/SearchState.java",
+      "src/edu/cmu/sphinx/linguist/SearchStateArc.java",
+      "src/edu/cmu/sphinx/linguist/WordSearchState.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/props/PropertyException.java",
+      "src/edu/cmu/sphinx/util/props/PropertySheet.java",
+      "src/edu/cmu/sphinx/util/props/S4Component.java",
+      "src/edu/cmu/sphinx/util/props/S4Double.java",
+      "src/edu/cmu/sphinx/util/props/S4Integer.java"
+    ],
+    "src/edu/cmu/sphinx/decoder/search/WordPruningBreadthFirstSearchManager.java": [
+      "src/edu/cmu/sphinx/decoder/pruner/Pruner.java",
+      "src/edu/cmu/sphinx/decoder/scorer/AcousticScorer.java",
+      "src/edu/cmu/sphinx/frontend/Data.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/LogMath.java",
+      "src/edu/cmu/sphinx/util/StatisticsVariable.java",
+      "src/edu/cmu/sphinx/util/Timer.java",
+      "src/edu/cmu/sphinx/util/TimerPool.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/DataProcessor.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/Signal.java": [],
+    "src/edu/cmu/sphinx/frontend/databranch/DataProducer.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java": [
+      "src/edu/cmu/sphinx/frontend/Signal.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java": [
+      "src/edu/cmu/sphinx/frontend/Signal.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/AudioFileProcessListener.java": [
+      "src/edu/cmu/sphinx/util/props/Configurable.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/ConcatAudioFileDataSource.java": [
+      "src/edu/cmu/sphinx/util/ReferenceSource.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/ConcatFileDataSource.java": [
+      "src/edu/cmu/sphinx/util/BatchFile.java",
+      "src/edu/cmu/sphinx/util/ReferenceSource.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/FrontEndUtils.java": [
+      "src/edu/cmu/sphinx/frontend/DataProcessor.java",
+      "src/edu/cmu/sphinx/frontend/FrontEnd.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/StreamHTKCepstrum.java": [
+      "src/edu/cmu/sphinx/util/Utilities.java"
+    ],
+    "src/edu/cmu/sphinx/frontend/util/WavWriter.java": [
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechEndSignal.java",
+      "src/edu/cmu/sphinx/frontend/endpoint/SpeechStartSignal.java"
+    ],
+    "src/edu/cmu/sphinx/instrumentation/AccuracyTracker.java": [
+      "src/edu/cmu/sphinx/decoder/ResultListener.java",
+      "src/edu/cmu/sphinx/recognizer/Recognizer.java",
+      "src/edu/cmu/sphinx/recognizer/StateListener.java",
+      "src/edu/cmu/sphinx/result/Result.java",
+      "src/edu/cmu/sphinx/util/NISTAlign.java"
+    ]
+  }
+}

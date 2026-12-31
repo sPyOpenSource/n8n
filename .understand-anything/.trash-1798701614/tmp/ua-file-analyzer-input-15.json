@@ -1,0 +1,53 @@
+{
+  "projectRoot": "/Users/xuyi/Source/Java/sphinx4",
+  "batchFiles": [
+    {"path": "src/edu/cmu/sphinx/alignment/Token.java", "language": "java", "sizeLines": 160, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java", "language": "java", "sizeLines": 1089, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java", "language": "java", "sizeLines": 406, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java", "language": "java", "sizeLines": 608, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java", "language": "java", "sizeLines": 145, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/Item.java", "language": "java", "sizeLines": 447, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java", "language": "java", "sizeLines": 449, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java", "language": "java", "sizeLines": 29, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java", "language": "java", "sizeLines": 172, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java", "language": "java", "sizeLines": 145, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java", "language": "java", "sizeLines": 29, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java", "language": "java", "sizeLines": 227, "fileCategory": "code"},
+    {"path": "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java", "language": "java", "sizeLines": 85, "fileCategory": "code"}
+  ],
+  "batchImportData": {
+    "src/edu/cmu/sphinx/alignment/Token.java": [],
+    "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java": [
+      "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Item.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java",
+      "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/CharTokenizer.java": [
+      "src/edu/cmu/sphinx/alignment/Token.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/DecisionTree.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/FeatureSet.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Item.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/NumberExpander.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/PrefixFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/PronounceableFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Relation.java": [
+      "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/SuffixFSM.java": [],
+    "src/edu/cmu/sphinx/alignment/tokenizer/Utterance.java": [
+      "src/edu/cmu/sphinx/alignment/Token.java"
+    ],
+    "src/edu/cmu/sphinx/alignment/tokenizer/WordRelation.java": [
+      "src/edu/cmu/sphinx/alignment/USEnglishTokenizer.java"
+    ]
+  }
+}

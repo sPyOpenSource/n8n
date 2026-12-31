@@ -1,0 +1,17 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 7,
+  "edgesRestored": 7,
+  "crossBatchEdgesAdded": 0,
+  "typesRemapped": 0,
+  "complexityRemapped": 0,
+  "notes": [
+    "All 5827 remaining edges resolve to existing nodes (no dangling edges).",
+    "0 duplicate IDs, 0 missing required fields (id/type/name/filePath).",
+    "2 scanned non-Java files (default.config.xml, spectrogram.config.xml) are present as config nodes; all 484 scanned files are represented.",
+    "25 orphan nodes (no in/out edges): mostly resource/model files (.wav, .dict, .lm, .bin, model data) plus 6 Java files with no relations (SkewPruningSearchManager, SentenceHMMStateVisitor, ConfCategory, PropertyType, S4Property, S4StringList) — left as-is, no speculative edges added.",
+    "7 dropped edges investigated: all 7 target files exist on disk and were analyzed; 7 missing target nodes recovered with defaults and edges restored (5 functions, 2 classes). Note: HMMSearchState and UnitSearchState are declared as interfaces in source but modeled as class nodes to match the dropped edge IDs; type vocabulary has no interface type.",
+    "Cross-batch import edges: 0 missing imports edges added (backed by scan-result.json importMap).",
+    "HMMSearchState/UnitSearchState class nodes created with estimated line ranges from source (interface declared at line 18)."
+  ]
+}
