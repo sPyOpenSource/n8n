@@ -515,7 +515,7 @@ final public JSGFRuleAlternatives alternatives() throws ParseException {
       throw new ParseException();
     }
         JSGFRuleAlternatives ra = new JSGFRuleAlternatives(ruleList);
-        if (weights.size() > 0) {
+        if (!weights.isEmpty()) {
                 ra.setWeights(weights);
         }
         {if (true) return ra;}
@@ -553,7 +553,7 @@ final public String ruleDef() throws ParseException {
   @SuppressWarnings("unused")
 final public JSGFRuleSequence sequence() throws ParseException {
     JSGFRule JSGFRule;
-    ArrayList<JSGFRule> ruleList = new ArrayList<JSGFRule>();
+    ArrayList<JSGFRule> ruleList = new ArrayList<>();
     label_6:
     while (true) {
       JSGFRule = item();

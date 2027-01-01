@@ -39,8 +39,6 @@ import edu.cmu.sphinx.fst.operations.RmEpsilon;
 import edu.cmu.sphinx.fst.semiring.Semiring;
 import edu.cmu.sphinx.fst.semiring.TropicalSemiring;
 import edu.cmu.sphinx.fst.utils.Utils;
-import java.io.File;
-import java.io.FileInputStream;
 
 /**
  * The grapheme-to-phoneme (g2p) decoder
@@ -84,10 +82,16 @@ public class G2PConverter {
      * @throws IOException when model is not loaded
      */
     public G2PConverter(InputStream g2pModelUrl) throws IOException {
+        if (g2pModelUrl == null) {
+            throw new IOException("G2P model stream is null");
+        }
         try {
-            g2pmodel = ImmutableFst.loadModel(new FileInputStream(new File("/Users/xuyi/Source/Python/autoresearch-mlx/sphinx/en_us_nostress/model.fst.ser")));
+            g2pmodel = ImmutableFst.loadModel(g2pModelUrl);
         } catch (Exception e) {
-            throw new IOException("Failed to load the model from " + g2pModelUrl, e);
+            throw new IOException("Failed to load the G2P model from stream", e);
+        }
+        if (g2pmodel == null) {
+            throw new IOException("Failed to load the G2P model from stream");
         }
         init();
     }
@@ -100,7 +104,13 @@ public class G2PConverter {
      *            the filename of the serialized model
      */
     public G2PConverter(String g2pmodel_file) {
+        if (g2pmodel_file == null) {
+            throw new IllegalArgumentException("G2P model file is null");
+        }
         g2pmodel = ImmutableFst.loadModel(g2pmodel_file);
+        if (g2pmodel == null) {
+            throw new IllegalArgumentException("Failed to load the G2P model from " + g2pmodel_file);
+        }
         init();
     }
 
